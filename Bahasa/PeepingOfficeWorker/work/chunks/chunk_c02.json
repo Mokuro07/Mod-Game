@@ -1,0 +1,1813 @@
+{
+ "chunk": "c02",
+ "table": "0_001",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/0_001.json::0_first_club2_9",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_9"
+   ],
+   "key": "0_first_club2_9",
+   "category": "dialog",
+   "masked": "\"And you, my friend, found us because you are a wise, virtuous man.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_10",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_10"
+   ],
+   "key": "0_first_club2_10",
+   "category": "dialog",
+   "masked": "\"When the supervisor was trampling on me, you were the only one willing to speak up for me.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_11",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_11"
+   ],
+   "key": "0_first_club2_11",
+   "category": "dialog",
+   "masked": "\"Weren't you enjoying it?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_12",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_12"
+   ],
+   "key": "0_first_club2_12",
+   "category": "dialog",
+   "masked": "\"Th-that's just part of my training! Only by undergoing grueling training of the mind and body can one create the perfect high-value male!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_13",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_13"
+   ],
+   "key": "0_first_club2_13",
+   "category": "dialog",
+   "masked": "\"Join the Gentlemen's Club and fight alongside us! Yorozumi will never prosper until the secret society is taken down!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_14",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_14"
+   ],
+   "key": "0_first_club2_14",
+   "category": "dialog",
+   "masked": "\"OHHHHHH!!! Sounds fucking epic!!! Where's the secret society?! C'mon!!! Tell me!!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_15",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_15"
+   ],
+   "key": "0_first_club2_15",
+   "category": "dialog",
+   "masked": "\"We don't know.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_16",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_16"
+   ],
+   "key": "0_first_club2_16",
+   "category": "dialog",
+   "masked": "\"What?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_17",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_17"
+   ],
+   "key": "0_first_club2_17",
+   "category": "dialog",
+   "masked": "\"...The secret society is incredibly mysterious. Just uncovering the name of their organization exhausted all our resources.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_18",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_18"
+   ],
+   "key": "0_first_club2_18",
+   "category": "dialog",
+   "masked": "\"But, lucky for you, I've got a batch of items for sale. The higher your __VAR_0__position__VAR_1__, the more items I can provide. They'll definitely help you investigate the secret society.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_19",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_19"
+   ],
+   "key": "0_first_club2_19",
+   "category": "dialog",
+   "masked": "\"You blew all your money, and now you're trying to recover your losses by selling me items, aren't you...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_complete_tutorial",
+   "ids": [
+    "string_tables/0_001.json::0_complete_tutorial"
+   ],
+   "key": "0_complete_tutorial",
+   "category": "dialog",
+   "masked": "The tutorial has ended. Gather information around the office and complete the KPI missions assigned to you."
+  },
+  {
+   "id": "string_tables/0_001.json::get_Iori_Underwear",
+   "ids": [
+    "string_tables/0_001.json::get_Iori_Underwear"
+   ],
+   "key": "get_Iori_Underwear",
+   "category": "dialog",
+   "masked": "\"Picked up Sato Iori's panties.\""
+  },
+  {
+   "id": "string_tables/0_001.json::get_Rin_Underwear",
+   "ids": [
+    "string_tables/0_001.json::get_Rin_Underwear"
+   ],
+   "key": "get_Rin_Underwear",
+   "category": "dialog",
+   "masked": "\"Picked up Rin Nakano's socks.\""
+  },
+  {
+   "id": "string_tables/0_001.json::get_Himari_Underwear",
+   "ids": [
+    "string_tables/0_001.json::get_Himari_Underwear"
+   ],
+   "key": "get_Himari_Underwear",
+   "category": "dialog",
+   "masked": "\"Picked up Himari Kimura's bra.\""
+  },
+  {
+   "id": "string_tables/0_001.json::get_UnderWear",
+   "ids": [
+    "string_tables/0_001.json::get_UnderWear"
+   ],
+   "key": "get_UnderWear",
+   "category": "dialog",
+   "masked": "\"Maybe I could bring these to Dr. Wang for an olfactory diagnosis.\""
+  },
+  {
+   "id": "string_tables/0_001.json::got_UnderWear",
+   "ids": [
+    "string_tables/0_001.json::got_UnderWear"
+   ],
+   "key": "got_UnderWear",
+   "category": "dialog",
+   "masked": "There's no more underwear to pick up.Let’s check again during the next time slot!"
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_0",
+   "ids": [
+    "string_tables/0_001.json::tarenSaikyuu_intro_0"
+   ],
+   "key": "tarenSaikyuu_intro_0",
+   "category": "dialog",
+   "masked": "\"Muscles are a fascinating type of tissue.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_1",
+   "ids": [
+    "string_tables/0_001.json::tarenSaikyuu_intro_1"
+   ],
+   "key": "tarenSaikyuu_intro_1",
+   "category": "dialog",
+   "masked": "\"When muscles are damaged, they rebuild themselves stronger than before.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_2",
+   "ids": [
+    "string_tables/0_001.json::tarenSaikyuu_intro_2"
+   ],
+   "key": "tarenSaikyuu_intro_2",
+   "category": "dialog",
+   "masked": "\"That's what makes impact resistance training highly effective.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_3",
+   "ids": [
+    "string_tables/0_001.json::tarenSaikyuu_intro_3"
+   ],
+   "key": "tarenSaikyuu_intro_3",
+   "category": "dialog",
+   "masked": "\"I see. So what I saw before was part of your training.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_4",
+   "ids": [
+    "string_tables/0_001.json::tarenSaikyuu_intro_4"
+   ],
+   "key": "tarenSaikyuu_intro_4",
+   "category": "dialog",
+   "masked": "\"Exactly. The best training comes from everyday life. My personal experiments have revealed that being stepped on not only destroys muscle tissue and promotes healthy growth, but also stimulates massive testosterone production.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_5",
+   "ids": [
+    "string_tables/0_001.json::tarenSaikyuu_intro_5"
+   ],
+   "key": "tarenSaikyuu_intro_5",
+   "category": "dialog",
+   "masked": "\"I possess the __VAR_0__Blood of Saikyuu__VAR_1__. Testosterone not only makes me stronger, I'm also capable of producing an unlimited amount of testosterone.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_6",
+   "ids": [
+    "string_tables/0_001.json::tarenSaikyuu_intro_6"
+   ],
+   "key": "tarenSaikyuu_intro_6",
+   "category": "dialog",
+   "masked": "\"I can surpass the upper limits of the human species.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_7",
+   "ids": [
+    "string_tables/0_001.json::tarenSaikyuu_intro_7"
+   ],
+   "key": "tarenSaikyuu_intro_7",
+   "category": "dialog",
+   "masked": "\"What's it feel like to surpass the testosterone limit for men?\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_8",
+   "ids": [
+    "string_tables/0_001.json::tarenSaikyuu_intro_8"
+   ],
+   "key": "tarenSaikyuu_intro_8",
+   "category": "dialog",
+   "masked": "\"To put it simply, everyone starts looking like the opposite sex.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_9",
+   "ids": [
+    "string_tables/0_001.json::tarenSaikyuu_intro_9"
+   ],
+   "key": "tarenSaikyuu_intro_9",
+   "category": "dialog",
+   "masked": "\"...*shudder*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_0",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_0"
+   ],
+   "key": "grieferNolife_intro_0",
+   "category": "dialog",
+   "masked": "This guy's sitting in a modified electric chair. The nameplate reads...__VAR_0__Griefer Nolife__VAR_1__."
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_1",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_1"
+   ],
+   "key": "grieferNolife_intro_1",
+   "category": "dialog",
+   "masked": "\"Yo n00b, did you enjoy my little gift?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_2",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_2"
+   ],
+   "key": "grieferNolife_intro_2",
+   "category": "dialog",
+   "masked": "\"Gift?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_3",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_3"
+   ],
+   "key": "grieferNolife_intro_3",
+   "category": "dialog",
+   "masked": "\"You didn't seriously think that elevator just happened to malfunction, did you?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_4",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_4"
+   ],
+   "key": "grieferNolife_intro_4",
+   "category": "dialog",
+   "masked": "\"Don't tell me that was you?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_5",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_5"
+   ],
+   "key": "grieferNolife_intro_5",
+   "category": "dialog",
+   "masked": "\"Bingo. As Yorozumi' __VAR_0__technical specialist__VAR_1__, I can do anything if I feel like it.\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_6",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_6"
+   ],
+   "key": "grieferNolife_intro_6",
+   "category": "dialog",
+   "masked": "\"But why help me?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_7",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_7"
+   ],
+   "key": "grieferNolife_intro_7",
+   "category": "dialog",
+   "masked": "\"I need someone to do me a small favor.\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_8",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_8",
+    "string_tables/FinalEpisode.json::ting_labH_013"
+   ],
+   "key": "grieferNolife_intro_8",
+   "category": "dialog",
+   "masked": "\"Me?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_9",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_9"
+   ],
+   "key": "grieferNolife_intro_9",
+   "category": "dialog",
+   "masked": "\"Exactly. Take a look at this.\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_10",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_10"
+   ],
+   "key": "grieferNolife_intro_10",
+   "category": "dialog",
+   "masked": "\"What's this?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_11",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_11"
+   ],
+   "key": "grieferNolife_intro_11",
+   "category": "dialog",
+   "masked": "\"Rumor says the former CTO hid __VAR_0__four buttons__VAR_1__ somewhere in the office. I've worked here for three years and only found one. If you help me locate the others, I'll provide you with __VAR_2__technical support__VAR_3__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_12",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_12"
+   ],
+   "key": "grieferNolife_intro_12",
+   "category": "dialog",
+   "masked": "\"Sure. But what exactly do these buttons do?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_13",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_13"
+   ],
+   "key": "grieferNolife_intro_13",
+   "category": "dialog",
+   "masked": "\"Hmm... I can't tell you at this moment. Honestly, I'm still skeptical myself.\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_14",
+   "ids": [
+    "string_tables/0_001.json::grieferNolife_intro_14"
+   ],
+   "key": "grieferNolife_intro_14",
+   "category": "dialog",
+   "masked": "\"Understood. I'll keep an eye out.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_daily_talk",
+   "ids": [
+    "string_tables/0_001.json::0_iori_daily_talk"
+   ],
+   "key": "0_iori_daily_talk",
+   "category": "dialog",
+   "masked": "\"If you run into any problems at work, feel free to come ask me!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_daily_talk",
+   "ids": [
+    "string_tables/0_001.json::0_ann_daily_talk"
+   ],
+   "key": "0_ann_daily_talk",
+   "category": "dialog",
+   "masked": "\"Hey, I know Iori is cute, but stop staring at her with those filthy eyes or I'll gouge them out.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_daily_balcony_talk_0",
+   "ids": [
+    "string_tables/0_001.json::0_iori_daily_balcony_talk_0"
+   ],
+   "key": "0_iori_daily_balcony_talk_0",
+   "category": "dialog",
+   "masked": "\"It gets pretty stressful around here, so I built this little garden. Cute, right?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_daily_balcony_talk_1",
+   "ids": [
+    "string_tables/0_001.json::0_iori_daily_balcony_talk_1"
+   ],
+   "key": "0_iori_daily_balcony_talk_1",
+   "category": "dialog",
+   "masked": "\"__VAR_0__Every Monday and Thursday afternoon__VAR_1__, I come water the plants.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_daily_tearoom_talk",
+   "ids": [
+    "string_tables/0_001.json::0_iori_daily_tearoom_talk"
+   ],
+   "key": "0_iori_daily_tearoom_talk",
+   "category": "dialog",
+   "masked": "\"That's weird. Where'd the dessert in the fridge go?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_0",
+   "ids": [
+    "string_tables/0_001.json::0_monitor_teamroom_sisters_family_0"
+   ],
+   "key": "0_monitor_teamroom_sisters_family_0",
+   "category": "dialog",
+   "masked": "Iori, you're way too friendly with the new guy. That's why people take advantage of you!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_1",
+   "ids": [
+    "string_tables/0_001.json::0_monitor_teamroom_sisters_family_1"
+   ],
+   "key": "0_monitor_teamroom_sisters_family_1",
+   "category": "dialog",
+   "masked": "R-really? He seems so nice though!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_2",
+   "ids": [
+    "string_tables/0_001.json::0_monitor_teamroom_sisters_family_2"
+   ],
+   "key": "0_monitor_teamroom_sisters_family_2",
+   "category": "dialog",
+   "masked": "Don't tell me you like him?!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_3",
+   "ids": [
+    "string_tables/0_001.json::0_monitor_teamroom_sisters_family_3"
+   ],
+   "key": "0_monitor_teamroom_sisters_family_3",
+   "category": "dialog",
+   "masked": "N-no way! D-don't say weird stuff like that!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_4",
+   "ids": [
+    "string_tables/0_001.json::0_monitor_teamroom_sisters_family_4"
+   ],
+   "key": "0_monitor_teamroom_sisters_family_4",
+   "category": "dialog",
+   "masked": "...Good"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_5",
+   "ids": [
+    "string_tables/0_001.json::0_monitor_teamroom_sisters_family_5"
+   ],
+   "key": "0_monitor_teamroom_sisters_family_5",
+   "category": "dialog",
+   "masked": "I can tell just by looking at his eyes that he's bad news. Don't get too close to him. __VAR_0__I don't like him__VAR_1__"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_6",
+   "ids": [
+    "string_tables/0_001.json::0_monitor_teamroom_sisters_family_6",
+    "string_tables/Messenger.json::201132"
+   ],
+   "key": "0_monitor_teamroom_sisters_family_6",
+   "category": "dialog",
+   "masked": "But..."
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_7",
+   "ids": [
+    "string_tables/0_001.json::0_monitor_teamroom_sisters_family_7"
+   ],
+   "key": "0_monitor_teamroom_sisters_family_7",
+   "category": "dialog",
+   "masked": "If he ever learns about the __VAR_0__Society of Sacred Sisters__VAR_1__, we're screwed"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_8",
+   "ids": [
+    "string_tables/0_001.json::0_monitor_teamroom_sisters_family_8"
+   ],
+   "key": "0_monitor_teamroom_sisters_family_8",
+   "category": "dialog",
+   "masked": "Okay... I'll be careful..."
+  },
+  {
+   "id": "string_tables/0_001.json::0_griefer_default",
+   "ids": [
+    "string_tables/0_001.json::0_griefer_default"
+   ],
+   "key": "0_griefer_default",
+   "category": "dialog",
+   "masked": "\"Need something?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_griefer_givebotton1",
+   "ids": [
+    "string_tables/0_001.json::0_griefer_givebotton1"
+   ],
+   "key": "0_griefer_givebotton1",
+   "category": "dialog",
+   "masked": "\"Bro, I knew you could do it. Here, take this. I know you'll need it.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_on_talk_0",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_on_talk_0"
+   ],
+   "key": "0_iori_balcony_pump_on_talk_0",
+   "category": "dialog",
+   "masked": "\"HELP!!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_0",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_0"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_0",
+   "category": "dialog",
+   "masked": "\"Whoa. Is this like some new kind of remote, outdoor work or something?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_1",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_1"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_1",
+   "category": "dialog",
+   "masked": "\"What are you even talking about?! A pipe suddenly burst and completely soaked me...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_2",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_2"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_2",
+   "category": "dialog",
+   "masked": "\"Y-you're kidding, right? That's ridiculous... Good thing none of the other employees witnessed this miracle sent down from hea—\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_3",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_3"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_3",
+   "category": "dialog",
+   "masked": "\"Yeah! Thank god, or we'd have to change Yorozumi' Seven Mysteries to eight...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_4",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_4"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_4",
+   "category": "dialog",
+   "masked": "\"Oo, ooo! I've got a name for it: The Case of the Soaked Gardener!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_5",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_5"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_5",
+   "category": "dialog",
+   "masked": "\"Alright, alright. Quit teasing me... What am I supposed to do now? If I walk into the office dripping water all over the floor, Miss Nakano's definitely going to yell at me.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_6",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_6"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_6",
+   "category": "dialog",
+   "masked": "\"And it's kinda cold, too...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_7",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_7",
+    "string_tables/0_001.json::0_iori_clothesreturn_0"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_7",
+   "category": "dialog",
+   "masked": "\"Ah... Ah... ACHOO!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_8",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_8"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_8",
+   "category": "dialog",
+   "masked": "\"I've got spare clothes in my desk drawer. Could you grab them for me?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_9",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_9"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_9",
+   "category": "dialog",
+   "masked": "\"Here's my badge holder. The drawer key's attached to the back. Could you help me out~?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_10",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_10"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_10",
+   "category": "dialog",
+   "masked": "\"No problem. I'll go get them for you.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_11",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_11"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_11",
+   "category": "dialog",
+   "masked": "Maybe I could make a copy of the key while I have it?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_timelock",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_timelock"
+   ],
+   "key": "0_iori_balcony_timelock",
+   "category": "dialog",
+   "masked": "You cannot change time periods before returning Iori's ID badge."
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_force_return_key",
+   "ids": [
+    "string_tables/0_001.json::0_iori_force_return_key"
+   ],
+   "key": "0_iori_force_return_key",
+   "category": "dialog",
+   "masked": "Returned Iori's ID card to her."
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_getclothes",
+   "ids": [
+    "string_tables/0_001.json::0_iori_getclothes"
+   ],
+   "key": "0_iori_getclothes",
+   "category": "dialog",
+   "masked": "Obtained Iori's clothes."
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_keycopy_check",
+   "ids": [
+    "string_tables/0_001.json::0_iori_keycopy_check"
+   ],
+   "key": "0_iori_keycopy_check",
+   "category": "dialog",
+   "masked": "Copy Iori's room key?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_room_check1",
+   "ids": [
+    "string_tables/0_001.json::0_iori_room_check1"
+   ],
+   "key": "0_iori_room_check1",
+   "category": "dialog",
+   "masked": "Use Iori's key to enter the room?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_room_check2",
+   "ids": [
+    "string_tables/0_001.json::0_iori_room_check2"
+   ],
+   "key": "0_iori_room_check2",
+   "category": "dialog",
+   "masked": "Use the copied key to enter the room?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_1",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_1"
+   ],
+   "key": "0_iori_clothesreturn_1",
+   "category": "dialog",
+   "masked": "Return the key and clothes?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_2",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_2"
+   ],
+   "key": "0_iori_clothesreturn_2",
+   "category": "dialog",
+   "masked": "Yes/No"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_3",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_3"
+   ],
+   "key": "0_iori_clothesreturn_3",
+   "category": "dialog",
+   "masked": "\"Here are your clothes! Next time, don't water yourself!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_4",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_4"
+   ],
+   "key": "0_iori_clothesreturn_4",
+   "category": "dialog",
+   "masked": "\"...*SOBBB*... Thank you so much!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_5",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_5"
+   ],
+   "key": "0_iori_clothesreturn_5",
+   "category": "dialog",
+   "masked": "\"Y-you mind turning around first?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_0",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_0"
+   ],
+   "key": "0_iori_clothesreturn_after_0",
+   "category": "dialog",
+   "masked": "\"My clothes are still kinda damp...but at least Miss Nakano won't yell at me now.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_1",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_1"
+   ],
+   "key": "0_iori_clothesreturn_after_1",
+   "category": "dialog",
+   "masked": "\"I seriously don't know how to thank you.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_2",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_2"
+   ],
+   "key": "0_iori_clothesreturn_after_2",
+   "category": "dialog",
+   "masked": "\"C'mon. It's seriously not a big deal. I'm just doing what any nice, not creepy coworker would do.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_3",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_3"
+   ],
+   "key": "0_iori_clothesreturn_after_3",
+   "category": "dialog",
+   "masked": "\"O-oh. I mean, yeah, yeah! Thank you so much.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_4",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_4"
+   ],
+   "key": "0_iori_clothesreturn_after_4",
+   "category": "dialog",
+   "masked": "\"Come on, I totally saved your ass. Shouldn't you be, like, moved or something?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_5",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_5"
+   ],
+   "key": "0_iori_clothesreturn_after_5",
+   "category": "dialog",
+   "masked": "\"Sooooo moved. I'm soooo touched. You're such a huuuuge hero.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_6",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_6"
+   ],
+   "key": "0_iori_clothesreturn_after_6",
+   "category": "dialog",
+   "masked": "\"Huge Hero Inc. at your service. Interested in signing up for a membership card, milady?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_7",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_7"
+   ],
+   "key": "0_iori_clothesreturn_after_7",
+   "category": "dialog",
+   "masked": "\"Hahahaha! What kind of company has membership cards? So, does that make me, like, a trial member or something?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_8",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_8"
+   ],
+   "key": "0_iori_clothesreturn_after_8",
+   "category": "dialog",
+   "masked": "\"Exactly. First time's free, but next time I'll be expecting a special reward.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_9",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_9"
+   ],
+   "key": "0_iori_clothesreturn_after_9",
+   "category": "dialog",
+   "masked": "\"Oooooo? You're not planning to take advantage of me while I'm vulnerable, are you?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_10",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_10"
+   ],
+   "key": "0_iori_clothesreturn_after_10",
+   "category": "dialog",
+   "masked": "\"Do I look like that kinda guy? Huge Hero Inc. is an upstanding organization that operates with full transparency.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_11",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_11"
+   ],
+   "key": "0_iori_clothesreturn_after_11",
+   "category": "dialog",
+   "masked": "\"Alright already! I'll buy you coffee next time, okay?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_12",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_12"
+   ],
+   "key": "0_iori_clothesreturn_after_12",
+   "category": "dialog",
+   "masked": "\"We've been outside too long. Miss Nakano's gonna yell at us. Hurry up and get back inside.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_13",
+   "ids": [
+    "string_tables/0_001.json::0_iori_clothesreturn_after_13"
+   ],
+   "key": "0_iori_clothesreturn_after_13",
+   "category": "dialog",
+   "masked": "\"Then it's a deal.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_ioricardboard",
+   "ids": [
+    "string_tables/0_001.json::0_ann_ioricardboard",
+    "string_tables/UI.json::check_Ann_IoriFigure"
+   ],
+   "key": "0_ann_ioricardboard",
+   "category": "dialog",
+   "masked": "A life-sized acrylic stand of Iori."
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_trash",
+   "ids": [
+    "string_tables/0_001.json::0_ann_trash"
+   ],
+   "key": "0_ann_trash",
+   "category": "dialog",
+   "masked": "Trash is piled up all around. How can anyone live here?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_sandbag",
+   "ids": [
+    "string_tables/0_001.json::0_ann_sandbag",
+    "string_tables/UI.json::check_Ann_PunchingBag"
+   ],
+   "key": "0_ann_sandbag",
+   "category": "dialog",
+   "masked": "Is this a picture of me? Guess she really does hate me."
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_niddle_0",
+   "ids": [
+    "string_tables/0_001.json::0_ann_niddle_0"
+   ],
+   "key": "0_ann_niddle_0",
+   "category": "dialog",
+   "masked": "Inside are several unopened disposable syringes along with a note. The note reads:"
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_niddle_1",
+   "ids": [
+    "string_tables/0_001.json::0_ann_niddle_1"
+   ],
+   "key": "0_ann_niddle_1",
+   "category": "dialog",
+   "masked": "Please follow the formula exactly to avoid unnecessary incidents:\n  25% Blue Mushroom Fluid (visual disruption)\n  40% Catcom Powder (loss of speech ability)\n  35% Holy Water (increases duration of all effects)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_HolywaterGathering_1",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_HolywaterGathering_1"
+   ],
+   "key": "1_Iori_HolywaterGathering_1",
+   "category": "dialog",
+   "masked": "Mmh... Nghh..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_HolywaterGathering_2",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_HolywaterGathering_2"
+   ],
+   "key": "1_Iori_HolywaterGathering_2",
+   "category": "dialog",
+   "masked": "Iori... That feels so good..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_HolywaterGathering_3",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_HolywaterGathering_3"
+   ],
+   "key": "1_Iori_HolywaterGathering_3",
+   "category": "dialog",
+   "masked": "K-keep it down, I'm shy..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_HolywaterGathering_4",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_HolywaterGathering_4"
+   ],
+   "key": "1_Iori_HolywaterGathering_4",
+   "category": "dialog",
+   "masked": "(__VAR_0__Collecting pussy juice__VAR_1__ really works?)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_HolywaterGathering_5",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_HolywaterGathering_5"
+   ],
+   "key": "1_Iori_HolywaterGathering_5",
+   "category": "dialog",
+   "masked": "(Ann said to trust the Supreme Leader. As __VAR_0__Sacred Sisters__VAR_1__, this is our duty. And...it's for Dad...)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_1",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_TalkToTheMatriach_1"
+   ],
+   "key": "1_Ann_TalkToTheMatriach_1",
+   "category": "dialog",
+   "masked": "Holy water sales have been doing well these past few weeks"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_2",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_TalkToTheMatriach_2"
+   ],
+   "key": "1_Ann_TalkToTheMatriach_2",
+   "category": "dialog",
+   "masked": "Yes, it's all thanks to your guidance, Supreme Leader"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_3",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_TalkToTheMatriach_3"
+   ],
+   "key": "1_Ann_TalkToTheMatriach_3",
+   "category": "dialog",
+   "masked": "Indeed, indeed... I heard a new employee joined recently?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_4",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_TalkToTheMatriach_4"
+   ],
+   "key": "1_Ann_TalkToTheMatriach_4",
+   "category": "dialog",
+   "masked": "Should we get rid of him?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_6",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_TalkToTheMatriach_6"
+   ],
+   "key": "1_Ann_TalkToTheMatriach_6",
+   "category": "dialog",
+   "masked": "No. Don't go straight to murder every time this happens"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_7",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_TalkToTheMatriach_7"
+   ],
+   "key": "1_Ann_TalkToTheMatriach_7",
+   "category": "dialog",
+   "masked": "But we need to keep a low profile"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_8",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_TalkToTheMatriach_8"
+   ],
+   "key": "1_Ann_TalkToTheMatriach_8",
+   "category": "dialog",
+   "masked": "He's giving me suspicious vibes"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_9",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_TalkToTheMatriach_9"
+   ],
+   "key": "1_Ann_TalkToTheMatriach_9",
+   "category": "dialog",
+   "masked": "From now on, holy water assignments will be posted on the __VAR_0__magnet on the fridge__VAR_1__"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_10",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_TalkToTheMatriach_10"
+   ],
+   "key": "1_Ann_TalkToTheMatriach_10",
+   "category": "dialog",
+   "masked": "Remember, I want only the highest quality. No slacking off. The ritual schedule cannot be altered"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_11",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_TalkToTheMatriach_11"
+   ],
+   "key": "1_Ann_TalkToTheMatriach_11",
+   "category": "dialog",
+   "masked": "Yes, Supreme Leader"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_DIY_0",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_DIY_0"
+   ],
+   "key": "1_Ann_DIY_0",
+   "category": "dialog",
+   "masked": "(Ann masturbating while rubbing against an Iori body pillow; sex scenes are not complete yet. This is a placeholder.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_DIY_1",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_DIY_1"
+   ],
+   "key": "1_Ann_DIY_1",
+   "category": "dialog",
+   "masked": "Mmh... Yaaaaa... Iori... This feels sooo good..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_DIY_2",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_DIY_2"
+   ],
+   "key": "1_Ann_DIY_2",
+   "category": "dialog",
+   "masked": "(Mention that this body pillow is her most treasured possession; we should probably add a keyword here.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_0",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_0"
+   ],
+   "key": "1_Ann_Bath_Talking_0",
+   "category": "dialog",
+   "masked": "Do we really need to be this careful?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_1",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_1"
+   ],
+   "key": "1_Ann_Bath_Talking_1",
+   "category": "dialog",
+   "masked": "We must heat up the Supreme Leader's notes to reveal their contents."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_2",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_2"
+   ],
+   "key": "1_Ann_Bath_Talking_2",
+   "category": "dialog",
+   "masked": "Let's see..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_3",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_3"
+   ],
+   "key": "1_Ann_Bath_Talking_3",
+   "category": "dialog",
+   "masked": "(Ann reading the note while bathing)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_4",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_4"
+   ],
+   "key": "1_Ann_Bath_Talking_4",
+   "category": "dialog",
+   "masked": "\"Password updated.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_5",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_5"
+   ],
+   "key": "1_Ann_Bath_Talking_5",
+   "category": "dialog",
+   "masked": "\"__VAR_0__Hold the elevator call button and enter 114514__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_6",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_6"
+   ],
+   "key": "1_Ann_Bath_Talking_6",
+   "category": "dialog",
+   "masked": "\"The Supreme Leader is way too obsessed with the freshness of holy water.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_7",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_7"
+   ],
+   "key": "1_Ann_Bath_Talking_7",
+   "category": "dialog",
+   "masked": "\"The moment we finish collecting it, we have to immediately perform the Blessed Gathering.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_8",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_8"
+   ],
+   "key": "1_Ann_Bath_Talking_8",
+   "category": "dialog",
+   "masked": "\"Iori and I don't get nearly enough rest.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_9",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_9"
+   ],
+   "key": "1_Ann_Bath_Talking_9",
+   "category": "dialog",
+   "masked": "\"Last time I even caught Iori secretly nodding off during prayer.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_10",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Bath_Talking_10"
+   ],
+   "key": "1_Ann_Bath_Talking_10",
+   "category": "dialog",
+   "masked": "\"So cute~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_0",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_0"
+   ],
+   "key": "1_FirstRitual_0",
+   "category": "dialog",
+   "masked": "I lie inside a ventilation shaft, cold metal pressed against my chest as I peer downward."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_1",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_1"
+   ],
+   "key": "1_FirstRitual_1",
+   "category": "dialog",
+   "masked": "The wooden walls of the confessional smell faintly of old wax and dust."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_2",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_2"
+   ],
+   "key": "1_FirstRitual_2",
+   "category": "dialog",
+   "masked": "A narrow grate faces directly toward the main hall."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_3",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_3"
+   ],
+   "key": "1_FirstRitual_3",
+   "category": "dialog",
+   "masked": "The gathering has already begun."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_4",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_4"
+   ],
+   "key": "1_FirstRitual_4",
+   "category": "dialog",
+   "masked": "The Sacred Sisters receive, and the faithful bear witness. Not just anyone can perform miracles"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_5",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_5"
+   ],
+   "key": "1_FirstRitual_5",
+   "category": "dialog",
+   "masked": "The White Maiden accepts your desires, and the Black Maiden strips away your sinful longing"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_6",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_6"
+   ],
+   "key": "1_FirstRitual_6",
+   "category": "dialog",
+   "masked": "Their prayers are not for taking, but for returning love to its rightful place"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_7",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_7"
+   ],
+   "key": "1_FirstRitual_7",
+   "category": "dialog",
+   "masked": "Iori and Ann kneel before the giant statue with overwhelming devotion."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_8",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_8"
+   ],
+   "key": "1_FirstRitual_8",
+   "category": "dialog",
+   "masked": "Though what they're wearing is not exactly what you would call \"pious.\" Those __VAR_0__outfits__VAR_1__ are clearly not designed for prayer."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_9",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_9"
+   ],
+   "key": "1_FirstRitual_9",
+   "category": "dialog",
+   "masked": "They were clearly designed to provoke desire in men as much as possible."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_10",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_10"
+   ],
+   "key": "1_FirstRitual_10",
+   "category": "dialog",
+   "masked": "The Sacred Sisters themselves are practically served up on a platter for the audience."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_11",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_11"
+   ],
+   "key": "1_FirstRitual_11",
+   "category": "dialog",
+   "masked": "It's as if they themselves are the Society of Sacred Sisters' holy communion."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_12",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_12"
+   ],
+   "key": "1_FirstRitual_12",
+   "category": "dialog",
+   "masked": "In fact, some members of the audience are already jerking off."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_13",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_13"
+   ],
+   "key": "1_FirstRitual_13",
+   "category": "dialog",
+   "masked": "No, not some..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_14",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_14"
+   ],
+   "key": "1_FirstRitual_14",
+   "category": "dialog",
+   "masked": "All of them! Every single one of them is jerking off!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_15",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_15"
+   ],
+   "key": "1_FirstRitual_15",
+   "category": "dialog",
+   "masked": "This space that should have been filled with silence and quiet prayer is instead saturated with the most lewd, lascivious sounds—"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_16",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_16"
+   ],
+   "key": "1_FirstRitual_16",
+   "category": "dialog",
+   "masked": "—wet slapping noises created by frantic hand movements and the accompanying precum."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_17",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_17"
+   ],
+   "key": "1_FirstRitual_17",
+   "category": "dialog",
+   "masked": "The sticky, obscene sounds are a debaucherous contrast with the flickering candlelight."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_18",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_18"
+   ],
+   "key": "1_FirstRitual_18",
+   "category": "dialog",
+   "masked": "A deep blush spreads across Iori's cheeks as her breathing grows uneven. Ann's shoulders tense up, and cold sweat forms on her forehead."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_19",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_19"
+   ],
+   "key": "1_FirstRitual_19",
+   "category": "dialog",
+   "masked": "The two of them look like helpless little rabbits placed on a platter, fully aware they're surrounded by starving wolves."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_20",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_20"
+   ],
+   "key": "1_FirstRitual_20",
+   "category": "dialog",
+   "masked": "And the only reason the wolves haven't completely lost control..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_21",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_21"
+   ],
+   "key": "1_FirstRitual_21",
+   "category": "dialog",
+   "masked": "...is the alpha standing on the stage."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_22",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_22"
+   ],
+   "key": "1_FirstRitual_22",
+   "category": "dialog",
+   "masked": "The chapel contains countless candles, and flames are flickering everywhere."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_23",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_23"
+   ],
+   "key": "1_FirstRitual_23",
+   "category": "dialog",
+   "masked": "Yet somehow, the area around the stage seems intentionally buried beneath heavy shadow."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_24",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_24"
+   ],
+   "key": "1_FirstRitual_24",
+   "category": "dialog",
+   "masked": "No matter how hard I strain my eyes, I can't make out who's standing there."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_25",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_25"
+   ],
+   "key": "1_FirstRitual_25",
+   "category": "dialog",
+   "masked": "An unnatural stillness fills the entire room, as though time itself has been forcibly frozen in place. Even breathing feels unnecessary."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_26",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_26"
+   ],
+   "key": "1_FirstRitual_26",
+   "category": "dialog",
+   "masked": "Then suddenly—the sound of a door bursting open shatters the eerie silence."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_27",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_27"
+   ],
+   "key": "1_FirstRitual_27",
+   "category": "dialog",
+   "masked": "For years, this poor disciple could not stand..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_28",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_28"
+   ],
+   "key": "1_FirstRitual_28",
+   "category": "dialog",
+   "masked": "But under the divine guidance of the Sacred Sisters, his love accumulated..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_29",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_29"
+   ],
+   "key": "1_FirstRitual_29",
+   "category": "dialog",
+   "masked": "Today, he will be baptized by you all..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_30",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_30"
+   ],
+   "key": "1_FirstRitual_30",
+   "category": "dialog",
+   "masked": "...and the ritual shall be complete!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_31",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_31"
+   ],
+   "key": "1_FirstRitual_31",
+   "category": "dialog",
+   "masked": "Before Venus, the Goddess of Love..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_32",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_32"
+   ],
+   "key": "1_FirstRitual_32",
+   "category": "dialog",
+   "masked": "...and by witness of the Sacred Sisters—"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_33",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_33",
+    "string_tables/0_001.json::1_FirstRitual_33_02"
+   ],
+   "key": "1_FirstRitual_33",
+   "category": "dialog",
+   "masked": "The miracle approaches! Love is eternal!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_34",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_34"
+   ],
+   "key": "1_FirstRitual_34",
+   "category": "dialog",
+   "masked": "The miracle approaches!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_35",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_35"
+   ],
+   "key": "1_FirstRitual_35",
+   "category": "dialog",
+   "masked": "Love is eternal!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_36",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_36"
+   ],
+   "key": "1_FirstRitual_36",
+   "category": "dialog",
+   "masked": "I am willing to sacrifice everything for the Sacred Sisters!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_37",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_37"
+   ],
+   "key": "1_FirstRitual_37",
+   "category": "dialog",
+   "masked": "With thine ass so divine!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_38",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_38"
+   ],
+   "key": "1_FirstRitual_38",
+   "category": "dialog",
+   "masked": "Step on my balls, Your Holiness!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_39",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_39"
+   ],
+   "key": "1_FirstRitual_39",
+   "category": "dialog",
+   "masked": "I shall devote my life to the Sacred Sisters! I fear not fire nor death, for I have them!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_40",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_40"
+   ],
+   "key": "1_FirstRitual_40",
+   "category": "dialog",
+   "masked": "Titties! Boobies! Milkers!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_41",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_41"
+   ],
+   "key": "1_FirstRitual_41",
+   "category": "dialog",
+   "masked": "May the Goddess of Love bless us!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_42",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_42"
+   ],
+   "key": "1_FirstRitual_42",
+   "category": "dialog",
+   "masked": "Honor and glory to the Society of Sacred Sisters!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_43",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_43"
+   ],
+   "key": "1_FirstRitual_43",
+   "category": "dialog",
+   "masked": "What the fuck am I even watching..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_44",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_44"
+   ],
+   "key": "1_FirstRitual_44",
+   "category": "dialog",
+   "masked": "The miracle has revealed itself before you all"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_45",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_45"
+   ],
+   "key": "1_FirstRitual_45",
+   "category": "dialog",
+   "masked": "You must continue accumulating the power of love to earn the right to baptism"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_46",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_46"
+   ],
+   "key": "1_FirstRitual_46",
+   "category": "dialog",
+   "masked": "And of course, purchasing the Sacred Sisters' holy water is one of the most fundamental forms of love"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_47",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_47"
+   ],
+   "key": "1_FirstRitual_47",
+   "category": "dialog",
+   "masked": "Today's stock is limited. Bidding will begin in ten minutes"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_48",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_48"
+   ],
+   "key": "1_FirstRitual_48",
+   "category": "dialog",
+   "masked": "\"I need some time to process what the fuck I'm seeing.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_temp",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_temp"
+   ],
+   "key": "1_FirstRitual_temp",
+   "category": "dialog",
+   "masked": "(Sacred Sisters kneeling in worship)\n (HCG assets not completed yet, placeholder)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_temp_2",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_temp_2"
+   ],
+   "key": "1_FirstRitual_temp_2",
+   "category": "dialog",
+   "masked": "(Need animation showing all the semen that remains)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_retreat_1",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_retreat_1"
+   ],
+   "key": "1_FirstRitual_retreat_1",
+   "category": "dialog",
+   "masked": "A crowd of people in bizarre outfits barges into the room. They do not look friendly, and I'm nearly caught."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_retreat_2",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_retreat_2"
+   ],
+   "key": "1_FirstRitual_retreat_2",
+   "category": "dialog",
+   "masked": "Next time, I'd better find a hiding spot inside, before the gathering starts."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_retreat_3",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_retreat_3"
+   ],
+   "key": "1_FirstRitual_retreat_3",
+   "category": "dialog",
+   "masked": "Or maybe..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_retreat_4",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_retreat_4"
+   ],
+   "key": "1_FirstRitual_retreat_4",
+   "category": "dialog",
+   "masked": "\"...there's some kind of secret passage around here that lets people spy on what's happening inside?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_retreat_5",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_retreat_5"
+   ],
+   "key": "1_FirstRitual_retreat_5",
+   "category": "dialog",
+   "masked": "\"A crowd of people in bizarre outfits floods the room. They do not look friendly... I better not just barge in there.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_confessional",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_confessional"
+   ],
+   "key": "1_FirstRitual_confessional",
+   "category": "dialog",
+   "masked": "\"Is this...a confessional booth? It looks pretty damn concealed. If I hide inside, nobody will find me.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_hide_title",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_hide_title"
+   ],
+   "key": "1_FirstRitual_hide_title",
+   "category": "dialog",
+   "masked": "Take Action"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_hide_check",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_hide_check"
+   ],
+   "key": "1_FirstRitual_hide_check",
+   "category": "dialog",
+   "masked": "Enter the confessional?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_getout_check",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_getout_check"
+   ],
+   "key": "1_FirstRitual_getout_check",
+   "category": "dialog",
+   "masked": "Leave the confessional?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_hide_duct",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_hide_duct"
+   ],
+   "key": "1_FirstRitual_hide_duct",
+   "category": "dialog",
+   "masked": "Try climbing into the ventilation shaft?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_duct_check",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_duct_check"
+   ],
+   "key": "1_FirstRitual_duct_check",
+   "category": "dialog",
+   "masked": "This ventilation shaft looks big enough for me to crawl through."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_duct_arrival",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_duct_arrival"
+   ],
+   "key": "1_FirstRitual_duct_arrival",
+   "category": "dialog",
+   "masked": "This spot is perfect. I can see everything happening inside."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_0",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_0"
+   ],
+   "key": "1_Iori_Ann_Fight_0",
+   "category": "dialog",
+   "masked": "\"What exactly are you trying to say?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_1",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_1"
+   ],
+   "key": "1_Iori_Ann_Fight_1",
+   "category": "dialog",
+   "masked": "\"Please don't get mad... The Supreme Leader said he wants us to perform the ritual during that period of time.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_2",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_2"
+   ],
+   "key": "1_Iori_Ann_Fight_2",
+   "category": "dialog",
+   "masked": "\"You know how important this day is to me. I go every week...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_3",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_3"
+   ],
+   "key": "1_Iori_Ann_Fight_3",
+   "category": "dialog",
+   "masked": "\"If I stop visiting my dad because of some ritual, doesn't that defeat the whole purpose?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_4",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_4"
+   ],
+   "key": "1_Iori_Ann_Fight_4",
+   "category": "dialog",
+   "masked": "\"But the Supreme Leader said...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_5",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_5"
+   ],
+   "key": "1_Iori_Ann_Fight_5",
+   "category": "dialog",
+   "masked": "\"Supreme Leader this, Supreme Leader that! You just repeat whatever he says. This ritual is weird as hell!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_5_1",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_5_1"
+   ],
+   "key": "1_Iori_Ann_Fight_5_1",
+   "category": "dialog",
+   "masked": "\"We've been doing this for how long now? Aside from the very first time, my dad's never woken up again.\""
+  }
+ ]
+}

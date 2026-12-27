@@ -1,0 +1,1811 @@
+{
+ "chunk": "c23",
+ "table": "Messenger",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Messenger.json::201124",
+   "ids": [
+    "string_tables/Messenger.json::201124"
+   ],
+   "key": "201124",
+   "category": "dialog",
+   "masked": "Hehe, I'll wear a super sexy swimsuit!"
+  },
+  {
+   "id": "string_tables/Messenger.json::201125",
+   "ids": [
+    "string_tables/Messenger.json::201125"
+   ],
+   "key": "201125",
+   "category": "dialog",
+   "masked": "...I'm sorry"
+  },
+  {
+   "id": "string_tables/Messenger.json::201126",
+   "ids": [
+    "string_tables/Messenger.json::201126"
+   ],
+   "key": "201126",
+   "category": "dialog",
+   "masked": "Wh-what? Did I do something wrong?"
+  },
+  {
+   "id": "string_tables/Messenger.json::201127",
+   "ids": [
+    "string_tables/Messenger.json::201127"
+   ],
+   "key": "201127",
+   "category": "dialog",
+   "masked": "Didn't we promise..."
+  },
+  {
+   "id": "string_tables/Messenger.json::201128",
+   "ids": [
+    "string_tables/Messenger.json::201128"
+   ],
+   "key": "201128",
+   "category": "dialog",
+   "masked": "It's already too late"
+  },
+  {
+   "id": "string_tables/Messenger.json::201130",
+   "ids": [
+    "string_tables/Messenger.json::201130"
+   ],
+   "key": "201130",
+   "category": "dialog",
+   "masked": "This isn't your fault... I'm genuinely happy for you"
+  },
+  {
+   "id": "string_tables/Messenger.json::201133",
+   "ids": [
+    "string_tables/Messenger.json::201133"
+   ],
+   "key": "201133",
+   "category": "dialog",
+   "masked": "But what?"
+  },
+  {
+   "id": "string_tables/Messenger.json::201134",
+   "ids": [
+    "string_tables/Messenger.json::201134"
+   ],
+   "key": "201134",
+   "category": "dialog",
+   "masked": "After waiting this long, my feelings have changed"
+  },
+  {
+   "id": "string_tables/Messenger.json::201136",
+   "ids": [
+    "string_tables/Messenger.json::201136"
+   ],
+   "key": "201136",
+   "category": "dialog",
+   "masked": "I decided to move on"
+  },
+  {
+   "id": "string_tables/Messenger.json::201137",
+   "ids": [
+    "string_tables/Messenger.json::201137"
+   ],
+   "key": "201137",
+   "category": "dialog",
+   "masked": "NO! Don't..."
+  },
+  {
+   "id": "string_tables/Messenger.json::201138",
+   "ids": [
+    "string_tables/Messenger.json::201138"
+   ],
+   "key": "201138",
+   "category": "dialog",
+   "masked": "Don't say stuff like that..."
+  },
+  {
+   "id": "string_tables/Messenger.json::201139",
+   "ids": [
+    "string_tables/Messenger.json::201139"
+   ],
+   "key": "201139",
+   "category": "dialog",
+   "masked": "I can make it up to you!"
+  },
+  {
+   "id": "string_tables/Messenger.json::201140",
+   "ids": [
+    "string_tables/Messenger.json::201140"
+   ],
+   "key": "201140",
+   "category": "dialog",
+   "masked": "That's not what I want"
+  },
+  {
+   "id": "string_tables/Messenger.json::201142",
+   "ids": [
+    "string_tables/Messenger.json::201142"
+   ],
+   "key": "201142",
+   "category": "dialog",
+   "masked": "I know this is my fault"
+  },
+  {
+   "id": "string_tables/Messenger.json::201143",
+   "ids": [
+    "string_tables/Messenger.json::201143"
+   ],
+   "key": "201143",
+   "category": "dialog",
+   "masked": "I want to be with you! To grow with you!"
+  },
+  {
+   "id": "string_tables/Messenger.json::201144",
+   "ids": [
+    "string_tables/Messenger.json::201144"
+   ],
+   "key": "201144",
+   "category": "dialog",
+   "masked": "I'll do anything you want!"
+  },
+  {
+   "id": "string_tables/Messenger.json::201145",
+   "ids": [
+    "string_tables/Messenger.json::201145"
+   ],
+   "key": "201145",
+   "category": "dialog",
+   "masked": "I can't promise you anything"
+  },
+  {
+   "id": "string_tables/Messenger.json::201147",
+   "ids": [
+    "string_tables/Messenger.json::201147"
+   ],
+   "key": "201147",
+   "category": "dialog",
+   "masked": "I know. That's okay"
+  },
+  {
+   "id": "string_tables/Messenger.json::201148",
+   "ids": [
+    "string_tables/Messenger.json::201148"
+   ],
+   "key": "201148",
+   "category": "dialog",
+   "masked": "I'm the one who pushed you away"
+  },
+  {
+   "id": "string_tables/Messenger.json::201149",
+   "ids": [
+    "string_tables/Messenger.json::201149"
+   ],
+   "key": "201149",
+   "category": "dialog",
+   "masked": "It's not gonna be easy"
+  },
+  {
+   "id": "string_tables/Messenger.json::201150",
+   "ids": [
+    "string_tables/Messenger.json::201150"
+   ],
+   "key": "201150",
+   "category": "dialog",
+   "masked": "I can handle it. I'm stronger than you think"
+  },
+  {
+   "id": "string_tables/Messenger.json::201151",
+   "ids": [
+    "string_tables/Messenger.json::201151"
+   ],
+   "key": "201151",
+   "category": "dialog",
+   "masked": "I once..."
+  },
+  {
+   "id": "string_tables/Messenger.json::201152",
+   "ids": [
+    "string_tables/Messenger.json::201152"
+   ],
+   "key": "201152",
+   "category": "dialog",
+   "masked": "...saw the darkest side of reality, and prayed for salvation"
+  },
+  {
+   "id": "string_tables/Messenger.json::201153",
+   "ids": [
+    "string_tables/Messenger.json::201153"
+   ],
+   "key": "201153",
+   "category": "dialog",
+   "masked": "Prayed?"
+  },
+  {
+   "id": "string_tables/Messenger.json::201154",
+   "ids": [
+    "string_tables/Messenger.json::201154"
+   ],
+   "key": "201154",
+   "category": "dialog",
+   "masked": "I prayed for one miracle. Just one, so that everything would change"
+  },
+  {
+   "id": "string_tables/Messenger.json::201155",
+   "ids": [
+    "string_tables/Messenger.json::201155"
+   ],
+   "key": "201155",
+   "category": "dialog",
+   "masked": "I might not be as good a person as you think I am"
+  },
+  {
+   "id": "string_tables/Messenger.json::201156",
+   "ids": [
+    "string_tables/Messenger.json::201156"
+   ],
+   "key": "201156",
+   "category": "dialog",
+   "masked": "Hehe, and maybe I'm not as weak as you think I am"
+  },
+  {
+   "id": "string_tables/Messenger.json::201157",
+   "ids": [
+    "string_tables/Messenger.json::201157"
+   ],
+   "key": "201157",
+   "category": "dialog",
+   "masked": "If you're willing to give me a chance, we can meet in the middle"
+  },
+  {
+   "id": "string_tables/Messenger.json::202030",
+   "ids": [
+    "string_tables/Messenger.json::202030"
+   ],
+   "key": "202030",
+   "category": "dialog",
+   "masked": "Congratulations, \"Supreme Leader.\""
+  },
+  {
+   "id": "string_tables/Messenger.json::202031",
+   "ids": [
+    "string_tables/Messenger.json::202031"
+   ],
+   "key": "202031",
+   "category": "dialog",
+   "masked": "And congratulations to you too, Sacred Sister"
+  },
+  {
+   "id": "string_tables/Messenger.json::202032",
+   "ids": [
+    "string_tables/Messenger.json::202032"
+   ],
+   "key": "202032",
+   "category": "dialog",
+   "masked": "Hmph. The Society of Sacred Sisters isn't going to hold any more gatherings"
+  },
+  {
+   "id": "string_tables/Messenger.json::202033",
+   "ids": [
+    "string_tables/Messenger.json::202033"
+   ],
+   "key": "202033",
+   "category": "dialog",
+   "masked": "You got everything you wanted. Even Iori"
+  },
+  {
+   "id": "string_tables/Messenger.json::202034",
+   "ids": [
+    "string_tables/Messenger.json::202034"
+   ],
+   "key": "202034",
+   "category": "dialog",
+   "masked": "I never said I wanted her"
+  },
+  {
+   "id": "string_tables/Messenger.json::202036",
+   "ids": [
+    "string_tables/Messenger.json::202036"
+   ],
+   "key": "202036",
+   "category": "dialog",
+   "masked": "Huh?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202037",
+   "ids": [
+    "string_tables/Messenger.json::202037"
+   ],
+   "key": "202037",
+   "category": "dialog",
+   "masked": "What are you talking about? You're all she thinks about now"
+  },
+  {
+   "id": "string_tables/Messenger.json::202038",
+   "ids": [
+    "string_tables/Messenger.json::202038"
+   ],
+   "key": "202038",
+   "category": "dialog",
+   "masked": "Isn't it more fun to reject her? Wahaha!"
+  },
+  {
+   "id": "string_tables/Messenger.json::202040",
+   "ids": [
+    "string_tables/Messenger.json::202040"
+   ],
+   "key": "202040",
+   "category": "dialog",
+   "masked": "Scumbag"
+  },
+  {
+   "id": "string_tables/Messenger.json::202041",
+   "ids": [
+    "string_tables/Messenger.json::202041"
+   ],
+   "key": "202041",
+   "category": "dialog",
+   "masked": "Thanks for the compliment"
+  },
+  {
+   "id": "string_tables/Messenger.json::202043",
+   "ids": [
+    "string_tables/Messenger.json::202043"
+   ],
+   "key": "202043",
+   "category": "dialog",
+   "masked": "But I'm doing this for you"
+  },
+  {
+   "id": "string_tables/Messenger.json::202045",
+   "ids": [
+    "string_tables/Messenger.json::202045"
+   ],
+   "key": "202045",
+   "category": "dialog",
+   "masked": "Without the need to collect holy water anymore, the only thing you have to get close to Iori's body...is me"
+  },
+  {
+   "id": "string_tables/Messenger.json::202046",
+   "ids": [
+    "string_tables/Messenger.json::202046"
+   ],
+   "key": "202046",
+   "category": "dialog",
+   "masked": "You've really played your cards perfectly, huh? Trying to have your cake and eat it, too?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202047",
+   "ids": [
+    "string_tables/Messenger.json::202047"
+   ],
+   "key": "202047",
+   "category": "dialog",
+   "masked": "Iori isn't that kind of girl"
+  },
+  {
+   "id": "string_tables/Messenger.json::202048",
+   "ids": [
+    "string_tables/Messenger.json::202048"
+   ],
+   "key": "202048",
+   "category": "dialog",
+   "masked": "What kind?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202049",
+   "ids": [
+    "string_tables/Messenger.json::202049"
+   ],
+   "key": "202049",
+   "category": "dialog",
+   "masked": "She literally said she'd do anything for me, you know"
+  },
+  {
+   "id": "string_tables/Messenger.json::202050",
+   "ids": [
+    "string_tables/Messenger.json::202050"
+   ],
+   "key": "202050",
+   "category": "dialog",
+   "masked": "What dumpster fire are you dragging us into?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202051",
+   "ids": [
+    "string_tables/Messenger.json::202051"
+   ],
+   "key": "202051",
+   "category": "dialog",
+   "masked": "Chill out. It's more like a nice, relaxing campfire"
+  },
+  {
+   "id": "string_tables/Messenger.json::202053",
+   "ids": [
+    "string_tables/Messenger.json::202053"
+   ],
+   "key": "202053",
+   "category": "dialog",
+   "masked": "Fine. I gave up on having her heart a long time ago. Just having her body gives me a reason to keep living"
+  },
+  {
+   "id": "string_tables/Messenger.json::202054",
+   "ids": [
+    "string_tables/Messenger.json::202054"
+   ],
+   "key": "202054",
+   "category": "dialog",
+   "masked": "I'll do whatever you want"
+  },
+  {
+   "id": "string_tables/Messenger.json::202055",
+   "ids": [
+    "string_tables/Messenger.json::202055"
+   ],
+   "key": "202055",
+   "category": "dialog",
+   "masked": "Even if you have to become my sex toy?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202056",
+   "ids": [
+    "string_tables/Messenger.json::202056"
+   ],
+   "key": "202056",
+   "category": "dialog",
+   "masked": "Even if I have to become your __VAR_0__sex toy__VAR_1__."
+  },
+  {
+   "id": "string_tables/Messenger.json::202057",
+   "ids": [
+    "string_tables/Messenger.json::202057"
+   ],
+   "key": "202057",
+   "category": "dialog",
+   "masked": "Ah. A friendly little warning"
+  },
+  {
+   "id": "string_tables/Messenger.json::202058",
+   "ids": [
+    "string_tables/Messenger.json::202058",
+    "string_tables/Messenger.json::204034"
+   ],
+   "key": "202058",
+   "category": "dialog",
+   "masked": "Oh?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202059",
+   "ids": [
+    "string_tables/Messenger.json::202059"
+   ],
+   "key": "202059",
+   "category": "dialog",
+   "masked": "You completely screwed up the Society of Sacred Sisters"
+  },
+  {
+   "id": "string_tables/Messenger.json::202060",
+   "ids": [
+    "string_tables/Messenger.json::202060"
+   ],
+   "key": "202060",
+   "category": "dialog",
+   "masked": "I seriously doubt the Supreme Leader's going to let you off that easily"
+  },
+  {
+   "id": "string_tables/Messenger.json::202061",
+   "ids": [
+    "string_tables/Messenger.json::202061"
+   ],
+   "key": "202061",
+   "category": "dialog",
+   "masked": "Who is he, anyway?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202062",
+   "ids": [
+    "string_tables/Messenger.json::202062"
+   ],
+   "key": "202062",
+   "category": "dialog",
+   "masked": "No idea. He wore a cloak and used a voice changer every time"
+  },
+  {
+   "id": "string_tables/Messenger.json::202063",
+   "ids": [
+    "string_tables/Messenger.json::202063"
+   ],
+   "key": "202063",
+   "category": "dialog",
+   "masked": "He's cautious, but ruthless"
+  },
+  {
+   "id": "string_tables/Messenger.json::202064",
+   "ids": [
+    "string_tables/Messenger.json::202064"
+   ],
+   "key": "202064",
+   "category": "dialog",
+   "masked": "We'll deal with that when it happens"
+  },
+  {
+   "id": "string_tables/Messenger.json::202065",
+   "ids": [
+    "string_tables/Messenger.json::202065"
+   ],
+   "key": "202065",
+   "category": "dialog",
+   "masked": "Hope you're still smiling when that time arrives"
+  },
+  {
+   "id": "string_tables/Messenger.json::204001",
+   "ids": [
+    "string_tables/Messenger.json::204001"
+   ],
+   "key": "204001",
+   "category": "dialog",
+   "masked": "As a newcomer, you need to understand that this team's all about performance"
+  },
+  {
+   "id": "string_tables/Messenger.json::204002",
+   "ids": [
+    "string_tables/Messenger.json::204002"
+   ],
+   "key": "204002",
+   "category": "dialog",
+   "masked": "Do the work you're supposed to do. Otherwise, next time, the one on the floor will be you"
+  },
+  {
+   "id": "string_tables/Messenger.json::204003",
+   "ids": [
+    "string_tables/Messenger.json::204003"
+   ],
+   "key": "204003",
+   "category": "dialog",
+   "masked": "Miss Nakano, I'm not really into that kinda thing"
+  },
+  {
+   "id": "string_tables/Messenger.json::204005",
+   "ids": [
+    "string_tables/Messenger.json::204005"
+   ],
+   "key": "204005",
+   "category": "dialog",
+   "masked": "I don't give a shit about your kinks!"
+  },
+  {
+   "id": "string_tables/Messenger.json::204007",
+   "ids": [
+    "string_tables/Messenger.json::204007"
+   ],
+   "key": "204007",
+   "category": "dialog",
+   "masked": "I bet you've never experienced the true power of the KPI—Kicking Penis Intentionally. Hm? How's that?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204009",
+   "ids": [
+    "string_tables/Messenger.json::204009"
+   ],
+   "key": "204009",
+   "category": "dialog",
+   "masked": "Thanks for the motivation. I'll keep working hard"
+  },
+  {
+   "id": "string_tables/Messenger.json::304001",
+   "ids": [
+    "string_tables/Messenger.json::304001"
+   ],
+   "key": "304001",
+   "category": "dialog",
+   "masked": "Congratulations. Starting today, you're the head of the team"
+  },
+  {
+   "id": "string_tables/Messenger.json::304002",
+   "ids": [
+    "string_tables/Messenger.json::304002"
+   ],
+   "key": "304002",
+   "category": "dialog",
+   "masked": "Thank you, boss"
+  },
+  {
+   "id": "string_tables/Messenger.json::304003",
+   "ids": [
+    "string_tables/Messenger.json::304003"
+   ],
+   "key": "304003",
+   "category": "dialog",
+   "masked": "It's rare seeing someone work this hard. Are you really that __VAR_0__desperate for money__VAR_1__?"
+  },
+  {
+   "id": "string_tables/Messenger.json::304004",
+   "ids": [
+    "string_tables/Messenger.json::304004"
+   ],
+   "key": "304004",
+   "category": "dialog",
+   "masked": "Yeah, kinda. Raising cats gets expensive"
+  },
+  {
+   "id": "string_tables/Messenger.json::304005",
+   "ids": [
+    "string_tables/Messenger.json::304005"
+   ],
+   "key": "304005",
+   "category": "dialog",
+   "masked": "With your salary, supporting a cat should be easy. Are you dealing with some other problem?"
+  },
+  {
+   "id": "string_tables/Messenger.json::304006",
+   "ids": [
+    "string_tables/Messenger.json::304006"
+   ],
+   "key": "304006",
+   "category": "dialog",
+   "masked": "Um... I'm fine, boss. As an employee, it's my duty to work hard"
+  },
+  {
+   "id": "string_tables/Messenger.json::304007",
+   "ids": [
+    "string_tables/Messenger.json::304007"
+   ],
+   "key": "304007",
+   "category": "dialog",
+   "masked": "Alright. If something's wrong, come talk to me. I have high expectations for you"
+  },
+  {
+   "id": "string_tables/Messenger.json::304008",
+   "ids": [
+    "string_tables/Messenger.json::304008"
+   ],
+   "key": "304008",
+   "category": "dialog",
+   "masked": "Thanks, boss"
+  },
+  {
+   "id": "string_tables/Messenger.json::306001",
+   "ids": [
+    "string_tables/Messenger.json::306001"
+   ],
+   "key": "306001",
+   "category": "dialog",
+   "masked": "I've received your payment. I can now activate the pet communication antenna"
+  },
+  {
+   "id": "string_tables/Messenger.json::306002",
+   "ids": [
+    "string_tables/Messenger.json::306002"
+   ],
+   "key": "306002",
+   "category": "dialog",
+   "masked": "Please... My cat's been missing for days. I checked the cloud backup from my pet camera, and after she jumped off the balcony, the signal just disappeared..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306003",
+   "ids": [
+    "string_tables/Messenger.json::306003"
+   ],
+   "key": "306003",
+   "category": "dialog",
+   "masked": "Hm... I see darkness..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306004",
+   "ids": [
+    "string_tables/Messenger.json::306004"
+   ],
+   "key": "306004",
+   "category": "dialog",
+   "masked": "Was it a black cat?"
+  },
+  {
+   "id": "string_tables/Messenger.json::306005",
+   "ids": [
+    "string_tables/Messenger.json::306005"
+   ],
+   "key": "306005",
+   "category": "dialog",
+   "masked": "Y-yes! You're incredible, Shifu!"
+  },
+  {
+   "id": "string_tables/Messenger.json::306006",
+   "ids": [
+    "string_tables/Messenger.json::306006"
+   ],
+   "key": "306006",
+   "category": "dialog",
+   "masked": "Let me try connecting to your cat"
+  },
+  {
+   "id": "string_tables/Messenger.json::306007",
+   "ids": [
+    "string_tables/Messenger.json::306007"
+   ],
+   "key": "306007",
+   "category": "dialog",
+   "masked": "It's... It's... Hm... I think you should prepare yourself for this"
+  },
+  {
+   "id": "string_tables/Messenger.json::306008",
+   "ids": [
+    "string_tables/Messenger.json::306008"
+   ],
+   "key": "306008",
+   "category": "dialog",
+   "masked": "Wh-what is it?"
+  },
+  {
+   "id": "string_tables/Messenger.json::306009",
+   "ids": [
+    "string_tables/Messenger.json::306009"
+   ],
+   "key": "306009",
+   "category": "dialog",
+   "masked": "It has already crossed into the __VAR_0__afterlife__VAR_1__. The signal is heavily distorted. I think some wandering spirits have gotten hold of your cat"
+  },
+  {
+   "id": "string_tables/Messenger.json::306010",
+   "ids": [
+    "string_tables/Messenger.json::306010"
+   ],
+   "key": "306010",
+   "category": "dialog",
+   "masked": "No!! How could this happen?!"
+  },
+  {
+   "id": "string_tables/Messenger.json::306011",
+   "ids": [
+    "string_tables/Messenger.json::306011"
+   ],
+   "key": "306011",
+   "category": "dialog",
+   "masked": "Black cats naturally attract dark energy. If they fail to reincarnate after death, it either means they still cling to the mortal world...or there is some other special reason"
+  },
+  {
+   "id": "string_tables/Messenger.json::306012",
+   "ids": [
+    "string_tables/Messenger.json::306012"
+   ],
+   "key": "306012",
+   "category": "dialog",
+   "masked": "But if they remain there too long, resentful spirits gather around them"
+  },
+  {
+   "id": "string_tables/Messenger.json::306013",
+   "ids": [
+    "string_tables/Messenger.json::306013"
+   ],
+   "key": "306013",
+   "category": "dialog",
+   "masked": "When your cat was with you, your presence balanced its yin and yang energy, allowing things to remain in harmony"
+  },
+  {
+   "id": "string_tables/Messenger.json::306014",
+   "ids": [
+    "string_tables/Messenger.json::306014"
+   ],
+   "key": "306014",
+   "category": "dialog",
+   "masked": "You haven't been home very often lately, have you?"
+  },
+  {
+   "id": "string_tables/Messenger.json::306015",
+   "ids": [
+    "string_tables/Messenger.json::306015"
+   ],
+   "key": "306015",
+   "category": "dialog",
+   "masked": "Y-yes... I've been working a lot of overtime lately, trying to improve my performance... I never thought..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306016",
+   "ids": [
+    "string_tables/Messenger.json::306016"
+   ],
+   "key": "306016",
+   "category": "dialog",
+   "masked": "*Sigh*... There's no use in saying this now"
+  },
+  {
+   "id": "string_tables/Messenger.json::306017",
+   "ids": [
+    "string_tables/Messenger.json::306017"
+   ],
+   "key": "306017",
+   "category": "dialog",
+   "masked": "Shifu, what can I do to help my wittle kitty overcome this?"
+  },
+  {
+   "id": "string_tables/Messenger.json::306018",
+   "ids": [
+    "string_tables/Messenger.json::306018"
+   ],
+   "key": "306018",
+   "category": "dialog",
+   "masked": "Hm... Interfering with the dead shortens one's lifespan. Unless..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306019",
+   "ids": [
+    "string_tables/Messenger.json::306019"
+   ],
+   "key": "306019",
+   "category": "dialog",
+   "masked": "Unless? Please, Shifu! I don't care how much it costs. I can't stand the thought of my wittle baby suffering like this"
+  },
+  {
+   "id": "string_tables/Messenger.json::306020",
+   "ids": [
+    "string_tables/Messenger.json::306020"
+   ],
+   "key": "306020",
+   "category": "dialog",
+   "masked": "I possess a sacred artifact known as Adam's Apple. If I alchemize it with my spiritual power, it can scare away the resentful spirits, allowing us to establish communication"
+  },
+  {
+   "id": "string_tables/Messenger.json::306021",
+   "ids": [
+    "string_tables/Messenger.json::306021"
+   ],
+   "key": "306021",
+   "category": "dialog",
+   "masked": "But this will consume enormous amounts of the artifact's power. The fee for this will be...two hundred thousand"
+  },
+  {
+   "id": "string_tables/Messenger.json::306022",
+   "ids": [
+    "string_tables/Messenger.json::306022"
+   ],
+   "key": "306022",
+   "category": "dialog",
+   "masked": "I'll pay by credit card right now, Shifu. I must know what wishes my precious baby has"
+  },
+  {
+   "id": "string_tables/Messenger.json::306023",
+   "ids": [
+    "string_tables/Messenger.json::306023"
+   ],
+   "key": "306023",
+   "category": "dialog",
+   "masked": "(Payment Image)"
+  },
+  {
+   "id": "string_tables/Messenger.json::306024",
+   "ids": [
+    "string_tables/Messenger.json::306024"
+   ],
+   "key": "306024",
+   "category": "dialog",
+   "masked": "Payment received"
+  },
+  {
+   "id": "string_tables/Messenger.json::306025",
+   "ids": [
+    "string_tables/Messenger.json::306025"
+   ],
+   "key": "306025",
+   "category": "dialog",
+   "masked": "Okay... Let us begin"
+  },
+  {
+   "id": "string_tables/Messenger.json::306026",
+   "ids": [
+    "string_tables/Messenger.json::306026"
+   ],
+   "key": "306026",
+   "category": "dialog",
+   "masked": "Yes... Yes... It's working. The resentful spirits have retreated"
+  },
+  {
+   "id": "string_tables/Messenger.json::306027",
+   "ids": [
+    "string_tables/Messenger.json::306027"
+   ],
+   "key": "306027",
+   "category": "dialog",
+   "masked": "Let me speak to her..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306028",
+   "ids": [
+    "string_tables/Messenger.json::306028"
+   ],
+   "key": "306028",
+   "category": "dialog",
+   "masked": "She says..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306029",
+   "ids": [
+    "string_tables/Messenger.json::306029"
+   ],
+   "key": "306029",
+   "category": "dialog",
+   "masked": "It's so lonely. It's dark there. It misses Mommy"
+  },
+  {
+   "id": "string_tables/Messenger.json::306030",
+   "ids": [
+    "string_tables/Messenger.json::306030"
+   ],
+   "key": "306030",
+   "category": "dialog",
+   "masked": "Waaaaaahhh!! I'm so sorry, sweetheart! This is all my fault!"
+  },
+  {
+   "id": "string_tables/Messenger.json::306031",
+   "ids": [
+    "string_tables/Messenger.json::306031"
+   ],
+   "key": "306031",
+   "category": "dialog",
+   "masked": "She loved when you took her to see all the fish in the sky. It wanted to go find fish, so it jumped from the balcony"
+  },
+  {
+   "id": "string_tables/Messenger.json::306032",
+   "ids": [
+    "string_tables/Messenger.json::306032"
+   ],
+   "key": "306032",
+   "category": "dialog",
+   "masked": "Fish in the sky? I just took her to the aquarium last week. Silly little thing, there aren't any fish in the sky"
+  },
+  {
+   "id": "string_tables/Messenger.json::306033",
+   "ids": [
+    "string_tables/Messenger.json::306033"
+   ],
+   "key": "306033",
+   "category": "dialog",
+   "masked": "Did she say why she hasn't reincarnated yet?"
+  },
+  {
+   "id": "string_tables/Messenger.json::306034",
+   "ids": [
+    "string_tables/Messenger.json::306034"
+   ],
+   "key": "306034",
+   "category": "dialog",
+   "masked": "Hm... Let me ask"
+  },
+  {
+   "id": "string_tables/Messenger.json::306035",
+   "ids": [
+    "string_tables/Messenger.json::306035"
+   ],
+   "key": "306035",
+   "category": "dialog",
+   "masked": "Ahh... Our connection was severed. The artifact's power has been depleted"
+  },
+  {
+   "id": "string_tables/Messenger.json::306036",
+   "ids": [
+    "string_tables/Messenger.json::306036"
+   ],
+   "key": "306036",
+   "category": "dialog",
+   "masked": "I'll need to replenish its energy again. As for how much that will cost—"
+  },
+  {
+   "id": "string_tables/Messenger.json::306037",
+   "ids": [
+    "string_tables/Messenger.json::306037"
+   ],
+   "key": "306037",
+   "category": "dialog",
+   "masked": "I-I don't have that much money on me right now. I'll f-find a way!"
+  },
+  {
+   "id": "string_tables/Messenger.json::306038",
+   "ids": [
+    "string_tables/Messenger.json::306038"
+   ],
+   "key": "306038",
+   "category": "dialog",
+   "masked": "Indeed. Then we shall stop here for today. Don't wait too long. If the resentful spirits find her again, they will surely continue tormenting her"
+  },
+  {
+   "id": "string_tables/Messenger.json::306039",
+   "ids": [
+    "string_tables/Messenger.json::306039"
+   ],
+   "key": "306039",
+   "category": "dialog",
+   "masked": "I understand. Thank you, Shifu"
+  },
+  {
+   "id": "string_tables/Messenger.json::305001",
+   "ids": [
+    "string_tables/Messenger.json::305001"
+   ],
+   "key": "305001",
+   "category": "dialog",
+   "masked": "You spent 200,000$ on 2025/04/13."
+  },
+  {
+   "id": "string_tables/Messenger.json::305002",
+   "ids": [
+    "string_tables/Messenger.json::305002"
+   ],
+   "key": "305002",
+   "category": "dialog",
+   "masked": "Dear customer, your previous statement still has an unpaid balance of 168,400$. Please pay as soon as possible to avoid additional interest charges."
+  },
+  {
+   "id": "string_tables/Messenger.json::307001",
+   "ids": [
+    "string_tables/Messenger.json::307001"
+   ],
+   "key": "307001",
+   "category": "dialog",
+   "masked": "Hello, I'd like to tattoo my cat's name on my __VAR_0__lower back__VAR_1__"
+  },
+  {
+   "id": "string_tables/Messenger.json::307002",
+   "ids": [
+    "string_tables/Messenger.json::307002"
+   ],
+   "key": "307002",
+   "category": "dialog",
+   "masked": "Certainly. Do you have a preferred style?"
+  },
+  {
+   "id": "string_tables/Messenger.json::307003",
+   "ids": [
+    "string_tables/Messenger.json::307003"
+   ],
+   "key": "307003",
+   "category": "dialog",
+   "masked": "Or you can visit the shop. We have many sample photos here"
+  },
+  {
+   "id": "string_tables/Messenger.json::307004",
+   "ids": [
+    "string_tables/Messenger.json::307004"
+   ],
+   "key": "307004",
+   "category": "dialog",
+   "masked": "Okay. I'll stop by sometime in the next couple days"
+  },
+  {
+   "id": "string_tables/Messenger.json::308001",
+   "ids": [
+    "string_tables/Messenger.json::308001"
+   ],
+   "key": "308001",
+   "category": "dialog",
+   "masked": "Payment for this shipment has been completed"
+  },
+  {
+   "id": "string_tables/Messenger.json::308002",
+   "ids": [
+    "string_tables/Messenger.json::308002"
+   ],
+   "key": "308002",
+   "category": "dialog",
+   "masked": "Thank you for your business!"
+  },
+  {
+   "id": "string_tables/Messenger.json::308003",
+   "ids": [
+    "string_tables/Messenger.json::308003"
+   ],
+   "key": "308003",
+   "category": "dialog",
+   "masked": "Please continue providing new products for the website"
+  },
+  {
+   "id": "string_tables/Messenger.json::308004",
+   "ids": [
+    "string_tables/Messenger.json::308004"
+   ],
+   "key": "308004",
+   "category": "dialog",
+   "masked": "No problem. Any special requests?"
+  },
+  {
+   "id": "string_tables/Messenger.json::308005",
+   "ids": [
+    "string_tables/Messenger.json::308005"
+   ],
+   "key": "308005",
+   "category": "dialog",
+   "masked": "The smell is still the most important thing. Please wear them as long as possible. Sweat or water helps the scent soak in deeper"
+  },
+  {
+   "id": "string_tables/Messenger.json::308006",
+   "ids": [
+    "string_tables/Messenger.json::308006"
+   ],
+   "key": "308006",
+   "category": "dialog",
+   "masked": "Naturally. I take pride in my professionalism"
+  },
+  {
+   "id": "string_tables/Messenger.json::204011",
+   "ids": [
+    "string_tables/Messenger.json::204011"
+   ],
+   "key": "204011",
+   "category": "dialog",
+   "masked": "Miss Nakano, there's something I think I should tell you. But, I'm not sure..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204012",
+   "ids": [
+    "string_tables/Messenger.json::204012"
+   ],
+   "key": "204012",
+   "category": "dialog",
+   "masked": "What is it? If you're asking to borrow money, I don't have any"
+  },
+  {
+   "id": "string_tables/Messenger.json::204013",
+   "ids": [
+    "string_tables/Messenger.json::204013"
+   ],
+   "key": "204013",
+   "category": "dialog",
+   "masked": "No, it's not that. I saw some of your earlier posts about pet psychics"
+  },
+  {
+   "id": "string_tables/Messenger.json::204014",
+   "ids": [
+    "string_tables/Messenger.json::204014"
+   ],
+   "key": "204014",
+   "category": "dialog",
+   "masked": "Actually...I've studied a little bit about pet communication myself"
+  },
+  {
+   "id": "string_tables/Messenger.json::204015",
+   "ids": [
+    "string_tables/Messenger.json::204015"
+   ],
+   "key": "204015",
+   "category": "dialog",
+   "masked": "Oh? Really?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204016",
+   "ids": [
+    "string_tables/Messenger.json::204016"
+   ],
+   "key": "204016",
+   "category": "dialog",
+   "masked": "Lately, a black cat keeps appearing before me"
+  },
+  {
+   "id": "string_tables/Messenger.json::204018",
+   "ids": [
+    "string_tables/Messenger.json::204018"
+   ],
+   "key": "204018",
+   "category": "dialog",
+   "masked": "Go on"
+  },
+  {
+   "id": "string_tables/Messenger.json::204019",
+   "ids": [
+    "string_tables/Messenger.json::204019"
+   ],
+   "key": "204019",
+   "category": "dialog",
+   "masked": "It wants me to pass a message to you"
+  },
+  {
+   "id": "string_tables/Messenger.json::204020",
+   "ids": [
+    "string_tables/Messenger.json::204020"
+   ],
+   "key": "204020",
+   "category": "dialog",
+   "masked": "Wait. Like I said earlier, I'm seriously broke. If this is some setup to sell your services..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204021",
+   "ids": [
+    "string_tables/Messenger.json::204021"
+   ],
+   "key": "204021",
+   "category": "dialog",
+   "masked": "I would never! You're the backbone of our team. You always take care of us. Why would I charge you money?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204022",
+   "ids": [
+    "string_tables/Messenger.json::204022"
+   ],
+   "key": "204022",
+   "category": "dialog",
+   "masked": "Just say a few nice things about me to upper management, hehe"
+  },
+  {
+   "id": "string_tables/Messenger.json::204023",
+   "ids": [
+    "string_tables/Messenger.json::204023"
+   ],
+   "key": "204023",
+   "category": "dialog",
+   "masked": "Hm... You know I can't just immediately trust your abilities"
+  },
+  {
+   "id": "string_tables/Messenger.json::204024",
+   "ids": [
+    "string_tables/Messenger.json::204024"
+   ],
+   "key": "204024",
+   "category": "dialog",
+   "masked": "Don't worry, I'm an urban shaman, so you know I'm extremely professional and ethical. No harm listening, right?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204025",
+   "ids": [
+    "string_tables/Messenger.json::204025"
+   ],
+   "key": "204025",
+   "category": "dialog",
+   "masked": "Fine. Go ahead"
+  },
+  {
+   "id": "string_tables/Messenger.json::204026",
+   "ids": [
+    "string_tables/Messenger.json::204026"
+   ],
+   "key": "204026",
+   "category": "dialog",
+   "masked": "This black cat told me it was chosen by God to become a divine pet, and that it must undergo several trials before gaining divinity"
+  },
+  {
+   "id": "string_tables/Messenger.json::204027",
+   "ids": [
+    "string_tables/Messenger.json::204027"
+   ],
+   "key": "204027",
+   "category": "dialog",
+   "masked": "The first trial is the Guidance of Light. She said she needs to let \"light shine on the place where she spent most of her life.\" Only then can she share her power with you"
+  },
+  {
+   "id": "string_tables/Messenger.json::204028",
+   "ids": [
+    "string_tables/Messenger.json::204028"
+   ],
+   "key": "204028",
+   "category": "dialog",
+   "masked": "My baby... I never imagined you'd still be thinking about me even over there..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204029",
+   "ids": [
+    "string_tables/Messenger.json::204029"
+   ],
+   "key": "204029",
+   "category": "dialog",
+   "masked": "Hm... I guess I really haven't __VAR_0__opened the curtains__VAR_1__ in a long time... Alright. I'll give it a try"
+  },
+  {
+   "id": "string_tables/Messenger.json::204032",
+   "ids": [
+    "string_tables/Messenger.json::204032",
+    "string_tables/Messenger.json::204052"
+   ],
+   "key": "204032",
+   "category": "dialog",
+   "masked": "Any updates?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204033",
+   "ids": [
+    "string_tables/Messenger.json::204033"
+   ],
+   "key": "204033",
+   "category": "dialog",
+   "masked": "Ah, yes. I received a new message"
+  },
+  {
+   "id": "string_tables/Messenger.json::204035",
+   "ids": [
+    "string_tables/Messenger.json::204035"
+   ],
+   "key": "204035",
+   "category": "dialog",
+   "masked": "She told me the second trial, the __VAR_0__Purification of Water__VAR_1__, must soon be undertaken"
+  },
+  {
+   "id": "string_tables/Messenger.json::204036",
+   "ids": [
+    "string_tables/Messenger.json::204036"
+   ],
+   "key": "204036",
+   "category": "dialog",
+   "masked": "What does that mean?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204037",
+   "ids": [
+    "string_tables/Messenger.json::204037"
+   ],
+   "key": "204037",
+   "category": "dialog",
+   "masked": "I'm not sure either. All I know is if you survive a water-related disaster, its soul can achieve spiritual purification"
+  },
+  {
+   "id": "string_tables/Messenger.json::204038",
+   "ids": [
+    "string_tables/Messenger.json::204038"
+   ],
+   "key": "204038",
+   "category": "dialog",
+   "masked": "The only time I touch water is when I shower. Am I to expect a disaster while I'm bathing? Ha. Are your predictions even accurate?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204039",
+   "ids": [
+    "string_tables/Messenger.json::204039"
+   ],
+   "key": "204039",
+   "category": "dialog",
+   "masked": "I told you, I still don't fully trust you"
+  },
+  {
+   "id": "string_tables/Messenger.json::204040",
+   "ids": [
+    "string_tables/Messenger.json::204040"
+   ],
+   "key": "204040",
+   "category": "dialog",
+   "masked": "Time will prove everything"
+  },
+  {
+   "id": "string_tables/Messenger.json::204043",
+   "ids": [
+    "string_tables/Messenger.json::204043"
+   ],
+   "key": "204043",
+   "category": "dialog",
+   "masked": "You...kn-knew that would happen?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204044",
+   "ids": [
+    "string_tables/Messenger.json::204044"
+   ],
+   "key": "204044",
+   "category": "dialog",
+   "masked": "What do you mean?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204045",
+   "ids": [
+    "string_tables/Messenger.json::204045"
+   ],
+   "key": "204045",
+   "category": "dialog",
+   "masked": "N-nothing"
+  },
+  {
+   "id": "string_tables/Messenger.json::204046",
+   "ids": [
+    "string_tables/Messenger.json::204046"
+   ],
+   "key": "204046",
+   "category": "dialog",
+   "masked": "I think...I passed the Purification of Water"
+  },
+  {
+   "id": "string_tables/Messenger.json::204047",
+   "ids": [
+    "string_tables/Messenger.json::204047"
+   ],
+   "key": "204047",
+   "category": "dialog",
+   "masked": "I knew you could do it, boss"
+  },
+  {
+   "id": "string_tables/Messenger.json::204049",
+   "ids": [
+    "string_tables/Messenger.json::204049"
+   ],
+   "key": "204049",
+   "category": "dialog",
+   "masked": "__VAR_0__I believe you now__VAR_1__. You have a true connection with animals. It's incredible"
+  },
+  {
+   "id": "string_tables/Messenger.json::204050",
+   "ids": [
+    "string_tables/Messenger.json::204050"
+   ],
+   "key": "204050",
+   "category": "dialog",
+   "masked": "Of course. I'm an urban shaman. You can trust me"
+  },
+  {
+   "id": "string_tables/Messenger.json::101015",
+   "ids": [
+    "string_tables/Messenger.json::101015"
+   ],
+   "key": "101015",
+   "category": "dialog",
+   "masked": "We're having a meeting __VAR_0__Friday__VAR_1__ afternoon"
+  },
+  {
+   "id": "string_tables/Messenger.json::101016",
+   "ids": [
+    "string_tables/Messenger.json::101016",
+    "string_tables/Messenger.json::101017",
+    "string_tables/Messenger.json::101018"
+   ],
+   "key": "101016",
+   "category": "dialog",
+   "masked": "Got it!"
+  },
+  {
+   "id": "string_tables/Messenger.json::204053",
+   "ids": [
+    "string_tables/Messenger.json::204053"
+   ],
+   "key": "204053",
+   "category": "dialog",
+   "masked": "Boss, there's new information"
+  },
+  {
+   "id": "string_tables/Messenger.json::204054",
+   "ids": [
+    "string_tables/Messenger.json::204054"
+   ],
+   "key": "204054",
+   "category": "dialog",
+   "masked": "Through the Guidance of Light, we located your cat's soul. After the Purification of Water, her soul was cleansed. Next, we must put her through the Trial of Fire to purify the remaining impurities within her soul"
+  },
+  {
+   "id": "string_tables/Messenger.json::204055",
+   "ids": [
+    "string_tables/Messenger.json::204055"
+   ],
+   "key": "204055",
+   "category": "dialog",
+   "masked": "So what am I supposed to do?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204056",
+   "ids": [
+    "string_tables/Messenger.json::204056"
+   ],
+   "key": "204056",
+   "category": "dialog",
+   "masked": "The secret lies within Ting Ting's tuna. Tuna belongs to fire, as they spend their lives in volcanic waters. Using it as a sacrifice should work"
+  },
+  {
+   "id": "string_tables/Messenger.json::204057",
+   "ids": [
+    "string_tables/Messenger.json::204057"
+   ],
+   "key": "204057",
+   "category": "dialog",
+   "masked": "Omega, my wittle queenie poo-poo, loved sashimi when she was alive..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204058",
+   "ids": [
+    "string_tables/Messenger.json::204058"
+   ],
+   "key": "204058",
+   "category": "dialog",
+   "masked": "But aren't you one of the judges? Can't you help me out a little?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204059",
+   "ids": [
+    "string_tables/Messenger.json::204059"
+   ],
+   "key": "204059",
+   "category": "dialog",
+   "masked": "If I could, I'd love to help you. But there are too many eyes watching... Besides, it's still a sales competition. Your sales numbers are up to you"
+  },
+  {
+   "id": "string_tables/Messenger.json::204060",
+   "ids": [
+    "string_tables/Messenger.json::204060"
+   ],
+   "key": "204060",
+   "category": "dialog",
+   "masked": "True... You're right. I have no choice but to unleash my ultimate move"
+  },
+  {
+   "id": "string_tables/Messenger.json::204061",
+   "ids": [
+    "string_tables/Messenger.json::204061"
+   ],
+   "key": "204061",
+   "category": "dialog",
+   "masked": "What're you thinking, boss?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204062",
+   "ids": [
+    "string_tables/Messenger.json::204062"
+   ],
+   "key": "204062",
+   "category": "dialog",
+   "masked": "Stop asking so many questions. You'll find out when the time comes. I'm going to crush this competition"
+  },
+  {
+   "id": "string_tables/Messenger.json::203010",
+   "ids": [
+    "string_tables/Messenger.json::203010"
+   ],
+   "key": "203010",
+   "category": "dialog",
+   "masked": "Bro, this is bad"
+  },
+  {
+   "id": "string_tables/Messenger.json::203011",
+   "ids": [
+    "string_tables/Messenger.json::203011"
+   ],
+   "key": "203011",
+   "category": "dialog",
+   "masked": "What happened?"
+  },
+  {
+   "id": "string_tables/Messenger.json::203012",
+   "ids": [
+    "string_tables/Messenger.json::203012"
+   ],
+   "key": "203012",
+   "category": "dialog",
+   "masked": "My button detector just picked up a new button!"
+  },
+  {
+   "id": "string_tables/Messenger.json::203013",
+   "ids": [
+    "string_tables/Messenger.json::203013"
+   ],
+   "key": "203013",
+   "category": "dialog",
+   "masked": "Inside the meeting room! Right now!"
+  },
+  {
+   "id": "string_tables/Messenger.json::203014",
+   "ids": [
+    "string_tables/Messenger.json::203014"
+   ],
+   "key": "203014",
+   "category": "dialog",
+   "masked": "Inside the __VAR_0__stomach__VAR_1__ of that weirdly colored tuna!"
+  },
+  {
+   "id": "string_tables/Messenger.json::203015",
+   "ids": [
+    "string_tables/Messenger.json::203015"
+   ],
+   "key": "203015",
+   "category": "dialog",
+   "masked": "We have to get that tuna"
+  },
+  {
+   "id": "string_tables/Messenger.json::203016",
+   "ids": [
+    "string_tables/Messenger.json::203016"
+   ],
+   "key": "203016",
+   "category": "dialog",
+   "masked": "But I'm a judge this time! Do you know how to sell? Or should I rig something for you?"
+  },
+  {
+   "id": "string_tables/Messenger.json::203017",
+   "ids": [
+    "string_tables/Messenger.json::203017"
+   ],
+   "key": "203017",
+   "category": "dialog",
+   "masked": "No can do"
+  },
+  {
+   "id": "string_tables/Messenger.json::203018",
+   "ids": [
+    "string_tables/Messenger.json::203018"
+   ],
+   "key": "203018",
+   "category": "dialog",
+   "masked": "Why?"
+  },
+  {
+   "id": "string_tables/Messenger.json::203019",
+   "ids": [
+    "string_tables/Messenger.json::203019"
+   ],
+   "key": "203019",
+   "category": "dialog",
+   "masked": "Last year's sales competition theme was \"lightbulbs.\" Everyone focused on how to sell lightbulbs"
+  },
+  {
+   "id": "string_tables/Messenger.json::203020",
+   "ids": [
+    "string_tables/Messenger.json::203020"
+   ],
+   "key": "203020",
+   "category": "dialog",
+   "masked": "But I went the opposite direction and opened a betting pool. Anyone who could put a lightbulb in their mouth and pull it back out would win a huge cash prize"
+  },
+  {
+   "id": "string_tables/Messenger.json::203021",
+   "ids": [
+    "string_tables/Messenger.json::203021"
+   ],
+   "key": "203021",
+   "category": "dialog",
+   "masked": "Over thirty employees ended up in the hospital with lightbulbs stuck in their mouths. I got banned from the competition for three years"
+  },
+  {
+   "id": "string_tables/Messenger.json::203022",
+   "ids": [
+    "string_tables/Messenger.json::203022"
+   ],
+   "key": "203022",
+   "category": "dialog",
+   "masked": "You really are a fucking genius"
+  },
+  {
+   "id": "string_tables/Messenger.json::203023",
+   "ids": [
+    "string_tables/Messenger.json::203023"
+   ],
+   "key": "203023",
+   "category": "dialog",
+   "masked": "Being a genius is the minimum requirement just to meet me. If demand doesn't exist, then create it. You should've seen how much money those people spent buying lubricant from me"
+  },
+  {
+   "id": "string_tables/Messenger.json::203024",
+   "ids": [
+    "string_tables/Messenger.json::203024"
+   ],
+   "key": "203024",
+   "category": "dialog",
+   "masked": "My sales numbers surpassed everyone else's combined. If I hadn't been banned, I would've won last year's competition"
+  },
+  {
+   "id": "string_tables/Messenger.json::203025",
+   "ids": [
+    "string_tables/Messenger.json::203025"
+   ],
+   "key": "203025",
+   "category": "dialog",
+   "masked": "The lube-selling legend!!!"
+  },
+  {
+   "id": "string_tables/Messenger.json::203026",
+   "ids": [
+    "string_tables/Messenger.json::203026"
+   ],
+   "key": "203026",
+   "category": "dialog",
+   "masked": "Got it. I'll figure out a way to get that tuna"
+  },
+  {
+   "id": "string_tables/Messenger.json::204064",
+   "ids": [
+    "string_tables/Messenger.json::204064"
+   ],
+   "key": "204064",
+   "category": "dialog",
+   "masked": "Nice work, boss. I knew you could do it"
+  },
+  {
+   "id": "string_tables/Messenger.json::204066",
+   "ids": [
+    "string_tables/Messenger.json::204066"
+   ],
+   "key": "204066",
+   "category": "dialog",
+   "masked": "Hmph. I can become the best at anything. It's just a question of whether I want to or not"
+  },
+  {
+   "id": "string_tables/Messenger.json::204067",
+   "ids": [
+    "string_tables/Messenger.json::204067"
+   ],
+   "key": "204067",
+   "category": "dialog",
+   "masked": "Ima-So-Oh-Faye-Ko~ Ah, yes... Your cat's soul is purified and has finally qualified to become a divine pet. I can now hear her voice more clearly"
+  },
+  {
+   "id": "string_tables/Messenger.json::204068",
+   "ids": [
+    "string_tables/Messenger.json::204068"
+   ],
+   "key": "204068",
+   "category": "dialog",
+   "masked": "Hm... Omega is saying, \"Thank you for the sashimi, Mommy. I wanna play hide and seek with Mommy. But this time I hid really well, so Mommy has to come find me.\""
+  },
+  {
+   "id": "string_tables/Messenger.json::204069",
+   "ids": [
+    "string_tables/Messenger.json::204069"
+   ],
+   "key": "204069",
+   "category": "dialog",
+   "masked": "Hide and seek? I wonder what that means..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204070",
+   "ids": [
+    "string_tables/Messenger.json::204070"
+   ],
+   "key": "204070",
+   "category": "dialog",
+   "masked": "*SOBBB*... That was our favorite game to play together..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204071",
+   "ids": [
+    "string_tables/Messenger.json::204071"
+   ],
+   "key": "204071",
+   "category": "dialog",
+   "masked": "Now that the purified soul has qualified to become a divine pet, the next trial is the Message of Wind. The voice of the gods shall travel through the wind to reach our ears"
+  },
+  {
+   "id": "string_tables/Messenger.json::204072",
+   "ids": [
+    "string_tables/Messenger.json::204072"
+   ],
+   "key": "204072",
+   "category": "dialog",
+   "masked": "I don't know the exact details of the trial, but it should be related to __VAR_0__blowing__VAR_1__"
+  },
+  {
+   "id": "string_tables/Messenger.json::204073",
+   "ids": [
+    "string_tables/Messenger.json::204073"
+   ],
+   "key": "204073",
+   "category": "dialog",
+   "masked": "From what I can tell, our best shot will be Friday afternoon"
+  },
+  {
+   "id": "string_tables/Messenger.json::204075",
+   "ids": [
+    "string_tables/Messenger.json::204075"
+   ],
+   "key": "204075",
+   "category": "dialog",
+   "masked": "Congratulations. You became a manager before me"
+  },
+  {
+   "id": "string_tables/Messenger.json::204076",
+   "ids": [
+    "string_tables/Messenger.json::204076"
+   ],
+   "key": "204076",
+   "category": "dialog",
+   "masked": "Boss! I should be congratulating you!"
+  },
+  {
+   "id": "string_tables/Messenger.json::204078",
+   "ids": [
+    "string_tables/Messenger.json::204078"
+   ],
+   "key": "204078",
+   "category": "dialog",
+   "masked": "Congratulating me? For what?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204079",
+   "ids": [
+    "string_tables/Messenger.json::204079"
+   ],
+   "key": "204079",
+   "category": "dialog",
+   "masked": "The gods have decided to transform Omega into a divine pet!"
+  },
+  {
+   "id": "string_tables/Messenger.json::204080",
+   "ids": [
+    "string_tables/Messenger.json::204080"
+   ],
+   "key": "204080",
+   "category": "dialog",
+   "masked": "All it has to do is pass the final trials, the Bonding Ritual and Proof of Love"
+  }
+ ]
+}

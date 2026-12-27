@@ -1,0 +1,1823 @@
+{
+ "chunk": "c30",
+ "table": "Rin",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_003",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_003"
+   ],
+   "key": "rin_elevatorH_003",
+   "category": "dialog",
+   "masked": "\"S-someone... Help me...please!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_004",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_004",
+    "string_tables/Rin.json::rin_elevatorH_010"
+   ],
+   "key": "rin_elevatorH_004",
+   "category": "dialog",
+   "masked": "\"W-wait...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_005",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_005"
+   ],
+   "key": "rin_elevatorH_005",
+   "category": "dialog",
+   "masked": "\"It feels like...someone's behind me...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_007",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_007"
+   ],
+   "key": "rin_elevatorH_007",
+   "category": "dialog",
+   "masked": "\"I can't believe you'd dare do something like this at the office...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_008",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_008"
+   ],
+   "key": "rin_elevatorH_008",
+   "category": "dialog",
+   "masked": "\"I-I'll...report you to HR...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_009",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_009",
+    "string_tables/Rin.json::rin_elevatorH_054"
+   ],
+   "key": "rin_elevatorH_009",
+   "category": "dialog",
+   "masked": "I ignore Rin's threat and yank her panties down."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_011",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_011"
+   ],
+   "key": "rin_elevatorH_011",
+   "category": "dialog",
+   "masked": "\"Y-you...mustn't!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_012",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_012"
+   ],
+   "key": "rin_elevatorH_012",
+   "category": "dialog",
+   "masked": "Her pleading only excites me more. My throbbing cock is swollen to its limit, and I can't hold back."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_013",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_013",
+    "string_tables/Rin.json::rin_elevatorH_058",
+    "string_tables/Rin.json::rin_elevatorH_063",
+    "string_tables/Rin.json::rin_breastH_023"
+   ],
+   "key": "rin_elevatorH_013",
+   "category": "dialog",
+   "masked": "\"*moooooan*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_014",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_014"
+   ],
+   "key": "rin_elevatorH_014",
+   "category": "dialog",
+   "masked": "\"You...bastard...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_015",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_015",
+    "string_tables/Rin.json::rin_elevatorH_060"
+   ],
+   "key": "rin_elevatorH_015",
+   "category": "dialog",
+   "masked": "\"Aaah... Nngh... Nnnh...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_016",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_016",
+    "string_tables/Rin.json::rin_elevatorH_061"
+   ],
+   "key": "rin_elevatorH_016",
+   "category": "dialog",
+   "masked": "\"You actually...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_017",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_017",
+    "string_tables/Rin.json::rin_elevatorH_062"
+   ],
+   "key": "rin_elevatorH_017",
+   "category": "dialog",
+   "masked": "\"You p-put it...inside me...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_018",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_018"
+   ],
+   "key": "rin_elevatorH_018",
+   "category": "dialog",
+   "masked": "\"*whimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_019",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_019"
+   ],
+   "key": "rin_elevatorH_019",
+   "category": "dialog",
+   "masked": "\"G-give...it to me...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_020",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_020"
+   ],
+   "key": "rin_elevatorH_020",
+   "category": "dialog",
+   "masked": "\"Pull it out...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_021",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_021",
+    "string_tables/Rin.json::rin_elevatorH_066"
+   ],
+   "key": "rin_elevatorH_021",
+   "category": "dialog",
+   "masked": "As I watch Rin's ass jiggle with every thrust, I can't resist giving it a hard slap."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_022",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_022"
+   ],
+   "key": "rin_elevatorH_022",
+   "category": "dialog",
+   "masked": "\"*gasp*... Nnnngh!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_023",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_023",
+    "string_tables/Rin.json::rin_elevatorH_068"
+   ],
+   "key": "rin_elevatorH_023",
+   "category": "dialog",
+   "masked": "\"Y-you can't d-do this... Nnngh... Gyah!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_024",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_024",
+    "string_tables/Rin.json::rin_elevatorH_069"
+   ],
+   "key": "rin_elevatorH_024",
+   "category": "dialog",
+   "masked": "\"You really think...you'll get away with this?!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_025",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_025"
+   ],
+   "key": "rin_elevatorH_025",
+   "category": "dialog",
+   "masked": "\"Ngh... Nnyaaah... Hyaaah... Aaaah...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_026",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_026"
+   ],
+   "key": "rin_elevatorH_026",
+   "category": "dialog",
+   "masked": "\"Hgyaaah... Nngh... Nyaaaah... Haaaah...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_027",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_027"
+   ],
+   "key": "rin_elevatorH_027",
+   "category": "dialog",
+   "masked": "\"Nyynnh... Gyaaaah... Nnngh... Nyaaah...!!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_028",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_028"
+   ],
+   "key": "rin_elevatorH_028",
+   "category": "dialog",
+   "masked": "\"S-stop...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_029",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_029"
+   ],
+   "key": "rin_elevatorH_029",
+   "category": "dialog",
+   "masked": "\"You're being a little loud...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_030",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_030"
+   ],
+   "key": "rin_elevatorH_030",
+   "category": "dialog",
+   "masked": "I summon a clone and use its cock to gag Rin's stubborn mouth."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_032",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_032"
+   ],
+   "key": "rin_elevatorH_032",
+   "category": "dialog",
+   "masked": "\"Gynnngh... Mmmph! Nnngh! Gluck! Mmmph...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_033",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_033"
+   ],
+   "key": "rin_elevatorH_033",
+   "category": "dialog",
+   "masked": "\"*sluuurp*!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_034",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_034"
+   ],
+   "key": "rin_elevatorH_034",
+   "category": "dialog",
+   "masked": "\"*slurp*... Mmph... Gluck! *sluuuurp*... Nynnnngh... Gluck! *gag*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_035",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_035"
+   ],
+   "key": "rin_elevatorH_035",
+   "category": "dialog",
+   "masked": "\"*moooan*... *sluuurp*... Hehee... Nggnngh... Gyah!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_036",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_036"
+   ],
+   "key": "rin_elevatorH_036",
+   "category": "dialog",
+   "masked": "\"Shlooorp... Gyuuungh... Mmmph... Gyah! *mooooan*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_037",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_037"
+   ],
+   "key": "rin_elevatorH_037",
+   "category": "dialog",
+   "masked": "\"Hyaaah... *gag*... Gluck... Hyaaah! *sluuurp*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_039",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_039"
+   ],
+   "key": "rin_elevatorH_039",
+   "category": "dialog",
+   "masked": "\"A stranger is...m-making me...cum...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_040",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_040"
+   ],
+   "key": "rin_elevatorH_040",
+   "category": "dialog",
+   "masked": "\"I'm cumming... I'm cumming... I-I'm...cumming!!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_041",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_041"
+   ],
+   "key": "rin_elevatorH_041",
+   "category": "dialog",
+   "masked": "A violent shudder runs through my body, and Rin's ass and mouth are both stained with the traces of my climax."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_042",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_042"
+   ],
+   "key": "rin_elevatorH_042",
+   "category": "dialog",
+   "masked": "\"*mooooooan*...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_043",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_043",
+    "string_tables/Rin.json::rin_elevatorH_082"
+   ],
+   "key": "rin_elevatorH_043",
+   "category": "dialog",
+   "masked": "\"Don't think you'll get away with this... I-I swear... I won't let you...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_047",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_047"
+   ],
+   "key": "rin_elevatorH_047",
+   "category": "dialog",
+   "masked": "\"S-seems like... I'm stuck...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_048",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_048"
+   ],
+   "key": "rin_elevatorH_048",
+   "category": "dialog",
+   "masked": "\"Can someone please...h-help me...?!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_050",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_050"
+   ],
+   "key": "rin_elevatorH_050",
+   "category": "dialog",
+   "masked": "\"I-is there...someone behind me...?!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_052",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_052"
+   ],
+   "key": "rin_elevatorH_052",
+   "category": "dialog",
+   "masked": "\"You'd dare do this at the office...?!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_053",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_053"
+   ],
+   "key": "rin_elevatorH_053",
+   "category": "dialog",
+   "masked": "\"I'll report you to HR...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_056",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_056"
+   ],
+   "key": "rin_elevatorH_056",
+   "category": "dialog",
+   "masked": "\"Y-you...can't...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_057",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_057"
+   ],
+   "key": "rin_elevatorH_057",
+   "category": "dialog",
+   "masked": "Her pleading only excites me more. My throbbing cock is swollen to its limit, and I can't hold back!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_059",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_059"
+   ],
+   "key": "rin_elevatorH_059",
+   "category": "dialog",
+   "masked": "\"Y-you bastard...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_064",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_064"
+   ],
+   "key": "rin_elevatorH_064",
+   "category": "dialog",
+   "masked": "\"G-give it to me... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_065",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_065"
+   ],
+   "key": "rin_elevatorH_065",
+   "category": "dialog",
+   "masked": "\"P-pull it out...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_067",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_067"
+   ],
+   "key": "rin_elevatorH_067",
+   "category": "dialog",
+   "masked": "\"Ngh! *gasp*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_070",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_070"
+   ],
+   "key": "rin_elevatorH_070",
+   "category": "dialog",
+   "masked": "\"Nnngh... Nyaaah... Hyaaah... Aaaah...! *mooooan*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_071",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_071"
+   ],
+   "key": "rin_elevatorH_071",
+   "category": "dialog",
+   "masked": "\"*gasp*... Hyaaah... Nnnngh... Aaah... Hyaaaah...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_072",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_072"
+   ],
+   "key": "rin_elevatorH_072",
+   "category": "dialog",
+   "masked": "\"Nynnngh... Gyaaaah... Nnngh... Nyaaah...!!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_073",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_073"
+   ],
+   "key": "rin_elevatorH_073",
+   "category": "dialog",
+   "masked": "\"Nyaaah... Nnnngh... Gyuuuh... Hyaaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_074",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_074"
+   ],
+   "key": "rin_elevatorH_074",
+   "category": "dialog",
+   "masked": "\"Nyuuuh... Hyaaaah... Nnngh... Gyaaah... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_075",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_075"
+   ],
+   "key": "rin_elevatorH_075",
+   "category": "dialog",
+   "masked": "\"Nnuuugh... Hyaaah... Gyaah... Gyuuuh...! *mooooooan*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_076",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_076"
+   ],
+   "key": "rin_elevatorH_076",
+   "category": "dialog",
+   "masked": "\"S-stop... Hyaaah... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_078",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_078"
+   ],
+   "key": "rin_elevatorH_078",
+   "category": "dialog",
+   "masked": "\"A stranger is...making me...cum...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_079",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_079"
+   ],
+   "key": "rin_elevatorH_079",
+   "category": "dialog",
+   "masked": "\"I-I'm cumming... I'm cumming... I'm cuuuuuummming!!! ❤❤❤\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_080",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_080"
+   ],
+   "key": "rin_elevatorH_080",
+   "category": "dialog",
+   "masked": "A violent shudder runs through my body, and Rin's ass and inner thighs are stained with the traces of my climax."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_elevatorH_081",
+   "ids": [
+    "string_tables/Rin.json::rin_elevatorH_081"
+   ],
+   "key": "rin_elevatorH_081",
+   "category": "dialog",
+   "masked": "\"*gasp*... *sigh*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_001",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_001"
+   ],
+   "key": "rin_footH_001",
+   "category": "dialog",
+   "masked": "Rin slips off her shoes and plants the sole of her foot directly on my cock."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_003",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_003"
+   ],
+   "key": "rin_footH_003",
+   "category": "dialog",
+   "masked": "\"Gyhhh... *moan*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_004",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_004"
+   ],
+   "key": "rin_footH_004",
+   "category": "dialog",
+   "masked": "\"Nngh... I-it's really hard...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_005",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_005"
+   ],
+   "key": "rin_footH_005",
+   "category": "dialog",
+   "masked": "\"Hyaaaah... *moannn*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_006",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_006"
+   ],
+   "key": "rin_footH_006",
+   "category": "dialog",
+   "masked": "\"Nnngh... Hyaaaah... Aaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_007",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_007"
+   ],
+   "key": "rin_footH_007",
+   "category": "dialog",
+   "masked": "\"Nngh... Nnngh... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_008",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_008"
+   ],
+   "key": "rin_footH_008",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Nnnyaaah... I-it's so hot and...sticky... Hmmmaah... *whiiiimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_009",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_009"
+   ],
+   "key": "rin_footH_009",
+   "category": "dialog",
+   "masked": "\"Hymmmph... D-does that feel good...?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_010",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_010"
+   ],
+   "key": "rin_footH_010",
+   "category": "dialog",
+   "masked": "\"Oooh... Nnngh...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_011",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_011"
+   ],
+   "key": "rin_footH_011",
+   "category": "dialog",
+   "masked": "\"Nnngh... Hyaaah... Hynnnngh...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_012",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_012"
+   ],
+   "key": "rin_footH_012",
+   "category": "dialog",
+   "masked": "\"Gyaah...! Nnnngh...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_013",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_013"
+   ],
+   "key": "rin_footH_013",
+   "category": "dialog",
+   "masked": "\"Mmmph... Gyaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_014",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_014"
+   ],
+   "key": "rin_footH_014",
+   "category": "dialog",
+   "masked": "\"Can you feel my toes...? Nnnyaaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_016",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_016"
+   ],
+   "key": "rin_footH_016",
+   "category": "dialog",
+   "masked": "\"When you can't hold back anymore... J-just...let it out!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_017",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_017"
+   ],
+   "key": "rin_footH_017",
+   "category": "dialog",
+   "masked": "\"Mmmmmnnngh...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_018",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_018"
+   ],
+   "key": "rin_footH_018",
+   "category": "dialog",
+   "masked": "A hot stream erupts from the head of my cock, spraying Rin all over her body, including her beautiful, sultry face."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_019",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_019"
+   ],
+   "key": "rin_footH_019",
+   "category": "dialog",
+   "masked": "\"Whoa... You came...so much!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_020",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_020"
+   ],
+   "key": "rin_footH_020",
+   "category": "dialog",
+   "masked": "\"Are you in heat, too...?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_021",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_021"
+   ],
+   "key": "rin_footH_021",
+   "category": "dialog",
+   "masked": "A hot stream erupts from the head of my cock and splatters Rin's stockings. The hot load of cum even seeps through the fabric until it oozes between her toes."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_022",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_022"
+   ],
+   "key": "rin_footH_022",
+   "category": "dialog",
+   "masked": "\"That's...so much!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_023",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_023"
+   ],
+   "key": "rin_footH_023",
+   "category": "dialog",
+   "masked": "\"My toes are all sticky now...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_024",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_024"
+   ],
+   "key": "rin_footH_024",
+   "category": "dialog",
+   "masked": "A hot stream erupts from the head of my cock. Rin presses down hard on the tip, catching every drop of cum with her stocking-clad foot."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_025",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_025"
+   ],
+   "key": "rin_footH_025",
+   "category": "dialog",
+   "masked": "\"Oh my...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_026",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_026"
+   ],
+   "key": "rin_footH_026",
+   "category": "dialog",
+   "masked": "Rin gently lifts her foot, my thick cum soaking her stocking. Countless silvery strands stretch between the fabric and the head of my cock."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_footH_027",
+   "ids": [
+    "string_tables/Rin.json::rin_footH_027"
+   ],
+   "key": "rin_footH_027",
+   "category": "dialog",
+   "masked": "\"These stockings might...fetch a pretty high price...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_001",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_001"
+   ],
+   "key": "rin_breastH_001",
+   "category": "dialog",
+   "masked": "Rin crouches between my legs and squeezes my cock tightly between her huge breasts."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_002",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_002"
+   ],
+   "key": "rin_breastH_002",
+   "category": "dialog",
+   "masked": "\"*gasp*... Hyaaah... Nnngh... S-so hard...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_003",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_003"
+   ],
+   "key": "rin_breastH_003",
+   "category": "dialog",
+   "masked": "\"Nnngh... L-let me...squeeze it tight...! Hyaaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_004",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_004"
+   ],
+   "key": "rin_breastH_004",
+   "category": "dialog",
+   "masked": "\"Nnyaaah... I-it's...spreading them all the way apart!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_005",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_005"
+   ],
+   "key": "rin_breastH_005",
+   "category": "dialog",
+   "masked": "\"Nngh... Aaah... It's so hot...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_006",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_006"
+   ],
+   "key": "rin_breastH_006",
+   "category": "dialog",
+   "masked": "\"Hyaaaah... Nnngh... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_007",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_007"
+   ],
+   "key": "rin_breastH_007",
+   "category": "dialog",
+   "masked": "\"My tits are wrapped soooo tight around your...whole cock!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_008",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_008"
+   ],
+   "key": "rin_breastH_008",
+   "category": "dialog",
+   "masked": "\"Mmmph... Nnnnngh...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_009",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_009"
+   ],
+   "key": "rin_breastH_009",
+   "category": "dialog",
+   "masked": "\"I need to rub here, too... Gyaaaah...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_010",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_010"
+   ],
+   "key": "rin_breastH_010",
+   "category": "dialog",
+   "masked": "\"Kynnngh... Gyah...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_011",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_011"
+   ],
+   "key": "rin_breastH_011",
+   "category": "dialog",
+   "masked": "\"Does...that feel good...?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_012",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_012"
+   ],
+   "key": "rin_breastH_012",
+   "category": "dialog",
+   "masked": "\"Ahhh...! Nnnngh... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_013",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_013"
+   ],
+   "key": "rin_breastH_013",
+   "category": "dialog",
+   "masked": "\"Gyuuuuh... *MOAN*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_014",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_014"
+   ],
+   "key": "rin_breastH_014",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Nnngh... S-so hot... Kyaangh...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_016",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_016"
+   ],
+   "key": "rin_breastH_016",
+   "category": "dialog",
+   "masked": "\"I-it's getting hard...again! Gyaah...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_017",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_017"
+   ],
+   "key": "rin_breastH_017",
+   "category": "dialog",
+   "masked": "\"Nnnngh... Hyaaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_018",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_018"
+   ],
+   "key": "rin_breastH_018",
+   "category": "dialog",
+   "masked": "\"It's getting all sticky...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_019",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_019"
+   ],
+   "key": "rin_breastH_019",
+   "category": "dialog",
+   "masked": "\"Nnnnh... Hynnnnngh!!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_020",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_020"
+   ],
+   "key": "rin_breastH_020",
+   "category": "dialog",
+   "masked": "\"*gasp*... I-it's...throbbing! Hyaaaaaah...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_021",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_021"
+   ],
+   "key": "rin_breastH_021",
+   "category": "dialog",
+   "masked": "\"D-do you want to...c-cum?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_022",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_022",
+    "string_tables/Rin.json::rin_breastH_029"
+   ],
+   "key": "rin_breastH_022",
+   "category": "dialog",
+   "masked": "\"Mmmmmph!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_024",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_024"
+   ],
+   "key": "rin_breastH_024",
+   "category": "dialog",
+   "masked": "\"My face is covered in your cum...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_025",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_025"
+   ],
+   "key": "rin_breastH_025",
+   "category": "dialog",
+   "masked": "Seeing that I'm about to lose control, Rin starts licking even faster."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_027",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_027"
+   ],
+   "key": "rin_breastH_027",
+   "category": "dialog",
+   "masked": "\"Now my baby can have an even better life...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_028",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_028"
+   ],
+   "key": "rin_breastH_028",
+   "category": "dialog",
+   "masked": "Seeing that I'm about to lose control, Rin starts sucking even faster."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_030",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_030"
+   ],
+   "key": "rin_breastH_030",
+   "category": "dialog",
+   "masked": "\"*gag*... Haaaah... Mmmph... My mouth can barely...hold it all!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_031",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_031"
+   ],
+   "key": "rin_breastH_031",
+   "category": "dialog",
+   "masked": "Rin spits the cum out of her mouth, and my life-giving essence mixed with her drool drips onto her enormous, full breasts."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_breastH_032",
+   "ids": [
+    "string_tables/Rin.json::rin_breastH_032"
+   ],
+   "key": "rin_breastH_032",
+   "category": "dialog",
+   "masked": "\"So much is spilling out...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_001",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_001"
+   ],
+   "key": "rin_trueH_001",
+   "category": "dialog",
+   "masked": "Rin straddles me, her pussy slowly swallowing my entire cock."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_002",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_002"
+   ],
+   "key": "rin_trueH_002",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Nnngh... I-it feels...so good!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_003",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_003"
+   ],
+   "key": "rin_trueH_003",
+   "category": "dialog",
+   "masked": "\"Nnnghaaah... Hyaaah!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_004",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_004"
+   ],
+   "key": "rin_trueH_004",
+   "category": "dialog",
+   "masked": "\"Nnngh... So hot... Haaaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_006",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_006"
+   ],
+   "key": "rin_trueH_006",
+   "category": "dialog",
+   "masked": "\"My pussy is being stretched open...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_007",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_007"
+   ],
+   "key": "rin_trueH_007",
+   "category": "dialog",
+   "masked": "\"Mmm... Gyaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_008",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_008"
+   ],
+   "key": "rin_trueH_008",
+   "category": "dialog",
+   "masked": "\"It's hitting...so deep inside!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_009",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_009"
+   ],
+   "key": "rin_trueH_009",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Nnnngh...! *whimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_010",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_010"
+   ],
+   "key": "rin_trueH_010",
+   "category": "dialog",
+   "masked": "\"Hyaaaah... Nnngh... Gyaaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_012",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_012"
+   ],
+   "key": "rin_trueH_012",
+   "category": "dialog",
+   "masked": "\"S-slower... Aaah!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_013",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_013"
+   ],
+   "key": "rin_trueH_013",
+   "category": "dialog",
+   "masked": "\"Hyaaaah... Nnngh!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_014",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_014"
+   ],
+   "key": "rin_trueH_014",
+   "category": "dialog",
+   "masked": "\"R-right there... It feels so good!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_015",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_015"
+   ],
+   "key": "rin_trueH_015",
+   "category": "dialog",
+   "masked": "\"Uuuunh... Nyuuungh...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_016",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_016"
+   ],
+   "key": "rin_trueH_016",
+   "category": "dialog",
+   "masked": "\"Mmmph... Hyaaaah... Aaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_017",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_017"
+   ],
+   "key": "rin_trueH_017",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Nnnngh... It feels so good...! M-more...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_018",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_018"
+   ],
+   "key": "rin_trueH_018",
+   "category": "dialog",
+   "masked": "\"S-so intense...! Hyaaaah... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_019",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_019"
+   ],
+   "key": "rin_trueH_019",
+   "category": "dialog",
+   "masked": "\"Gyaah...! Hyaaaah... I'm going to...c-cum!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_trueH_021",
+   "ids": [
+    "string_tables/Rin.json::rin_trueH_021"
+   ],
+   "key": "rin_trueH_021",
+   "category": "dialog",
+   "masked": "\"Jeez... Your c-cum is...overflowing!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_001"
+   ],
+   "key": "rin_sleepH_001",
+   "category": "dialog",
+   "masked": "I quietly enter Rin's room and find her asleep in a cat onesie."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_002"
+   ],
+   "key": "rin_sleepH_002",
+   "category": "dialog",
+   "masked": "\"Purrrr...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_003",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_003"
+   ],
+   "key": "rin_sleepH_003",
+   "category": "dialog",
+   "masked": "\"My usually cold, aloof supervisor turns into a kitty when she's asleep...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_004",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_004"
+   ],
+   "key": "rin_sleepH_004",
+   "category": "dialog",
+   "masked": "\"How am I supposed to resist...?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_005",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_005"
+   ],
+   "key": "rin_sleepH_005",
+   "category": "dialog",
+   "masked": "Unable to suppress the lust burning inside me, I quietly pull down Rin's panties."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_006",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_006"
+   ],
+   "key": "rin_sleepH_006",
+   "category": "dialog",
+   "masked": "\"Good... She didn't wake up...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_007",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_007"
+   ],
+   "key": "rin_sleepH_007",
+   "category": "dialog",
+   "masked": "\"In that case...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_009",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_009"
+   ],
+   "key": "rin_sleepH_009",
+   "category": "dialog",
+   "masked": "I pull out the \"cat toy\" between my legs and ram it deep into Rin's pussy."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_010",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_010",
+    "string_tables/Rin.json::rin_sleepH_020"
+   ],
+   "key": "rin_sleepH_010",
+   "category": "dialog",
+   "masked": "\"Meow...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_011",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_011"
+   ],
+   "key": "rin_sleepH_011",
+   "category": "dialog",
+   "masked": "Maybe it's just my imagination, but even her sleepy moans sound strangely...catlike."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_012",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_012"
+   ],
+   "key": "rin_sleepH_012",
+   "category": "dialog",
+   "masked": "\"Meowww...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_013",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_013"
+   ],
+   "key": "rin_sleepH_013",
+   "category": "dialog",
+   "masked": "\"Be gentle... Meooow...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_014",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_014"
+   ],
+   "key": "rin_sleepH_014",
+   "category": "dialog",
+   "masked": "\"My tail and ears are...sensitive... Meooow...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_015",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_015"
+   ],
+   "key": "rin_sleepH_015",
+   "category": "dialog",
+   "masked": "She seems to be dreaming that she's turned into a cat..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_016",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_016"
+   ],
+   "key": "rin_sleepH_016",
+   "category": "dialog",
+   "masked": "\"I'm not a...naughty little kitty...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_017",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_017"
+   ],
+   "key": "rin_sleepH_017",
+   "category": "dialog",
+   "masked": "\"I'm just...in heat! Meoooow...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_018",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_018"
+   ],
+   "key": "rin_sleepH_018",
+   "category": "dialog",
+   "masked": "\"This horny little kitten is trying to squeeze me with her pussy...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_019",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_019"
+   ],
+   "key": "rin_sleepH_019",
+   "category": "dialog",
+   "masked": "\"A kitty this shameless needs to be taught a proper lesson with my cat toy...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_021",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_021"
+   ],
+   "key": "rin_sleepH_021",
+   "category": "dialog",
+   "masked": "\"S-so...intense! Meow...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_022",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_022"
+   ],
+   "key": "rin_sleepH_022",
+   "category": "dialog",
+   "masked": "\"Doing something like this...in the park...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_023",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_023"
+   ],
+   "key": "rin_sleepH_023",
+   "category": "dialog",
+   "masked": "\"It's so...embarrassing! Meow...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_024",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_024"
+   ],
+   "key": "rin_sleepH_024",
+   "category": "dialog",
+   "masked": "Rin's cheeks gradually flush as more and more juices flood from her pussy."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_025",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_025"
+   ],
+   "key": "rin_sleepH_025",
+   "category": "dialog",
+   "masked": "\"Meow... Meooow...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_026",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_026"
+   ],
+   "key": "rin_sleepH_026",
+   "category": "dialog",
+   "masked": "\"Meooooow...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_027",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_027"
+   ],
+   "key": "rin_sleepH_027",
+   "category": "dialog",
+   "masked": "\"Purrrr... Meow...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_028",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_028"
+   ],
+   "key": "rin_sleepH_028",
+   "category": "dialog",
+   "masked": "\"Meeeeeoow... Nyaaah...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_029",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_029"
+   ],
+   "key": "rin_sleepH_029",
+   "category": "dialog",
+   "masked": "\"Meow... Nyaaah... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_030",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_030"
+   ],
+   "key": "rin_sleepH_030",
+   "category": "dialog",
+   "masked": "\"Kyaaah... Meooow...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_031",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_031"
+   ],
+   "key": "rin_sleepH_031",
+   "category": "dialog",
+   "masked": "\"It feels so good! Meow...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_032",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_032"
+   ],
+   "key": "rin_sleepH_032",
+   "category": "dialog",
+   "masked": "\"Hyaaaa-meow...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_033",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_033"
+   ],
+   "key": "rin_sleepH_033",
+   "category": "dialog",
+   "masked": "\"I think...I-I'm g-gonna...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_034",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_034"
+   ],
+   "key": "rin_sleepH_034",
+   "category": "dialog",
+   "masked": "\"I'm gonna cum! MEOOOOOW...!!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_035",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_035"
+   ],
+   "key": "rin_sleepH_035",
+   "category": "dialog",
+   "masked": "Though she's unconscious, her pussy instinctively clamps down around my cock, as if begging to be flooded with cum."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_036",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_036"
+   ],
+   "key": "rin_sleepH_036",
+   "category": "dialog",
+   "masked": "\"I just can't say no to you...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_037",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_037"
+   ],
+   "key": "rin_sleepH_037",
+   "category": "dialog",
+   "masked": "\"Since you want it so badly...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_038",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_038"
+   ],
+   "key": "rin_sleepH_038",
+   "category": "dialog",
+   "masked": "\"I'll give you an extra-big load...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_039",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_039"
+   ],
+   "key": "rin_sleepH_039",
+   "category": "dialog",
+   "masked": "\"Nnnnnnngh... Meow...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_040",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_040"
+   ],
+   "key": "rin_sleepH_040",
+   "category": "dialog",
+   "masked": "\"C-cum inside me...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_041",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_041"
+   ],
+   "key": "rin_sleepH_041",
+   "category": "dialog",
+   "masked": "\"Fill me up like a cream puff! Meoooow...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_042",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_042"
+   ],
+   "key": "rin_sleepH_042",
+   "category": "dialog",
+   "masked": "\"I'm cumming...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_043",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_043"
+   ],
+   "key": "rin_sleepH_043",
+   "category": "dialog",
+   "masked": "\"Meeeeeeooooooooow!!! ❤❤❤\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_044",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_044"
+   ],
+   "key": "rin_sleepH_044",
+   "category": "dialog",
+   "masked": "Milky-white cum gushes from Rin's pussy, leaving a sloppy mess pooling between her legs."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_045",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_045"
+   ],
+   "key": "rin_sleepH_045",
+   "category": "dialog",
+   "masked": "\"Meoooooowaaah...!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleepH_046",
+   "ids": [
+    "string_tables/Rin.json::rin_sleepH_046"
+   ],
+   "key": "rin_sleepH_046",
+   "category": "dialog",
+   "masked": "\"Pussy loves milk... You filled me all the way up! Meow! ❤~\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_check_curtain_on(old)",
+   "ids": [
+    "string_tables/Rin.json::rin_balcony_check_curtain_on(old)"
+   ],
+   "key": "rin_balcony_check_curtain_on(old)",
+   "category": "dialog",
+   "masked": "There's a row of buttons. I don't know what they're for, but if I had a laser pointer, I might be able to get the cat to press them."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_blocked_003",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_blocked_003"
+   ],
+   "key": "rin_frosted_glass_blocked_003",
+   "category": "dialog",
+   "masked": "Maybe there's some weird tip online that can make frosted glass clear again, and then I can try and convince Rin to try it..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_toy_talk_01",
+   "ids": [
+    "string_tables/Rin.json::rin_toy_talk_01"
+   ],
+   "key": "rin_toy_talk_01",
+   "category": "dialog",
+   "masked": "\"Let's keep going! Let's give Omega as much energy as we can!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_cat_01",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_cat_01"
+   ],
+   "key": "rin_roomcheck_cat_01",
+   "category": "dialog",
+   "masked": "\"Meow~\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_cat_02",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_cat_02"
+   ],
+   "key": "rin_roomcheck_cat_02",
+   "category": "dialog",
+   "masked": "It doesn't seem very interested in you."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_check",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Iori_check"
+   ],
+   "key": "rin_sale_competition_Iori_check",
+   "category": "dialog",
+   "masked": "The board reads \"Job Battle\" Challenge"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_vibrator_005",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_vibrator_005"
+   ],
+   "key": "rin_roomcheck_vibrator_005",
+   "category": "dialog",
+   "masked": "It's piled high with cat toys... Better not touch it, just in case."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_glass_talk_001",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_glass_talk_001"
+   ],
+   "key": "rin_roomcheck_glass_talk_001",
+   "category": "dialog",
+   "masked": "\"What's up?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_glass_talk_002",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_glass_talk_002"
+   ],
+   "key": "rin_roomcheck_glass_talk_002",
+   "category": "dialog",
+   "masked": "\"Nothing, Rin. I just wanted to come check on you...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_glass_talk_003",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_glass_talk_003"
+   ],
+   "key": "rin_roomcheck_glass_talk_003",
+   "category": "dialog",
+   "masked": "(I wonder if there's any way to deal with the frosted glass.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_unwife_cleanse_hint_001",
+   "ids": [
+    "string_tables/Rin.json::rin_water_unwife_cleanse_hint_001"
+   ],
+   "key": "rin_water_unwife_cleanse_hint_001",
+   "category": "dialog",
+   "masked": "I should give the room one last search while Rin's away..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_unknow_cleanse_hint_002",
+   "ids": [
+    "string_tables/Rin.json::rin_water_unknow_cleanse_hint_002"
+   ],
+   "key": "rin_water_unknow_cleanse_hint_002",
+   "category": "dialog",
+   "masked": "Oh, right! I remember now... The pet buttons in Rin's room are connected to the system, too."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_unknow_cleanse_hint_003",
+   "ids": [
+    "string_tables/Rin.json::rin_water_unknow_cleanse_hint_003",
+    "string_tables/Rin.json::rin_water_unknow_cleanse_002"
+   ],
+   "key": "rin_water_unknow_cleanse_hint_003",
+   "category": "dialog",
+   "masked": "Maybe I can do something..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_unknow_cleanse_001",
+   "ids": [
+    "string_tables/Rin.json::rin_water_unknow_cleanse_001"
+   ],
+   "key": "rin_water_unknow_cleanse_001",
+   "category": "dialog",
+   "masked": "Now I can control the Squirting Turtle with the pet buttons..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_UnReady_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_UnReady_001",
+    "string_tables/Rin.json::rin_sale_competition_Ready_001"
+   ],
+   "key": "rin_sale_competition_UnReady_001",
+   "category": "dialog",
+   "masked": "\"Ready?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_UnReady_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_UnReady_002"
+   ],
+   "key": "rin_sale_competition_UnReady_002",
+   "category": "dialog",
+   "masked": "\"Sorry, Ting Ting. Could you give me another minute?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ready_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ready_002"
+   ],
+   "key": "rin_sale_competition_Ready_002",
+   "category": "dialog",
+   "masked": "\"Yep! Good to go, Ting Ting!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_talk_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_talk_001"
+   ],
+   "key": "rin_sale_competition_talk_001",
+   "category": "dialog",
+   "masked": "\"This year's sales competition is pretty exciting, too.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_talk_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_talk_002"
+   ],
+   "key": "rin_sale_competition_talk_002",
+   "category": "dialog",
+   "masked": "\"Mm... It's part of the job, I guess.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_talk_003",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_talk_003"
+   ],
+   "key": "rin_sale_competition_talk_003",
+   "category": "dialog",
+   "masked": "\"Bro, I'm leaving the buttons to you.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_talk_004",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_talk_004"
+   ],
+   "key": "rin_sale_competition_talk_004",
+   "category": "dialog",
+   "masked": "\"Let's go check out what everyone's come up with.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_0151",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_0151"
+   ],
+   "key": "rin_sale_competition_Taren_0151",
+   "category": "dialog",
+   "masked": "\"Taren... Care to explain?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_0152",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_0152"
+   ],
+   "key": "rin_sale_competition_Taren_0152",
+   "category": "dialog",
+   "masked": "\"You gotta believe me! Everything was above board, from the moment the fish was shipped, all the way to the cutting board!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_0153",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_0153"
+   ],
+   "key": "rin_sale_competition_Taren_0153",
+   "category": "dialog",
+   "masked": "\"Totally safe and hygienic, every step of the way!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_0154",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_0154"
+   ],
+   "key": "rin_sale_competition_Taren_0154",
+   "category": "dialog",
+   "masked": "\"I even shaved every last hair off just this morning! If you don't believe me, check for yourself!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_0091",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_0091"
+   ],
+   "key": "rin_blowjob_0091",
+   "category": "dialog",
+   "masked": "\"The key to improving sales is solving problems. And if we want to solve problems we've got to find them first!\""
+  }
+ ]
+}

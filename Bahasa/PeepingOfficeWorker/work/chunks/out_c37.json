@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-enterprise",
+   "text": "Yorozumi Enterprise"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-slogan01",
+   "text": "Semua Teratur"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-slogan02",
+   "text": "Wawasan Rinci"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-recruitmentChannels",
+   "text": "Yorozumi Enterprise tidak punya saluran rekrutmen publik. Kami tidak menerima lamaran, tidak mengadakan wawancara, dan tidak memasang lowongan kerja."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-keyPoints",
+   "text": "Kalau kamu berbakat, kami yang akan mencarimu."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-termsService",
+   "text": "Ketentuan Layanan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-aboutUs",
+   "text": "Tentang Kami"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-reserved",
+   "text": "© 2026 Hak Cipta Dilindungi."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-SalesChampionship-subtitle",
+   "text": "Situs Resmi Wanjian Enterprise | Kilas Balik Kompetisi Penjualan 2025"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-SalesChampionship-content",
+   "text": "Demi memperkuat kemampuan penjualan dan kepekaan pasar rekan-rekan di semua departemen, Wanjian Enterprise menggelar __VAR_0__\"Kompetisi Penjualan\"__VAR_1__ tahunan tahun lalu, dengan format kompetitif untuk memperdalam latihan praktik. Acara ini mengangkat tema__VAR_2__ \"Jualan Lampu,\"__VAR_3__yang menuntut tim peserta menggali nilai inti produk yang terlihat biasa, memadukan penciptaan skenario, pengarahan kebutuhan, dan teknik closing untuk memamerkan alur penjualan yang utuh. Lewat kompetisi ini, rekan-rekan berhasil mengumpulkan pengalaman praktis—dari membaca kebutuhan sampai menutup transaksi—sebagai fondasi kokoh untuk pelatihan penjualan yang lebih lanjut tahun ini.\nSelain itu, terkait insiden medis yang terjadi saat kompetisi penjualan ini, Departemen Aktivitas sudah mengeluarkan sanksi terkait. Ke depannya, peserta diminta lebih memperhatikan aspek keselamatan dalam aktivitas penjualan. Pelanggaran ringan berujung diskualifikasi, sedangkan pelanggaran berat bisa berujung pemecatan dan pencoretan nama di depan umum."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-Rank-title",
+   "text": "Peramal Hewan Terbaik di Internet"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-Rank-mainTitle",
+   "text": "3 Peramal Hewan Terbaik di Internet 2026"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-subTitle",
+   "text": "Mendengar Suaramu — Komunikasi Hewan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-1st Place",
+   "text": "Juara 1 (Dukun Kota)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-Introduction_01",
+   "text": "Berasal dari budaya kuno, mereka memakai diri sendiri sebagai medium untuk bicara langsung dengan jiwa, bertindak sebagai penerjemah yang menembus batas antarspesies."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment",
+   "text": "Ulasan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_01",
+   "text": "\"Gak percaya! Kura-kurasku depresi gara-gara kalah lomba lari sama kelinci di kehidupan lampau. Aku kasih papan skate, langsung ceria lagi.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_02",
+   "text": "\"Tiap aku berak, anjingku ngikutin. Ternyata dia pikir aku lagi ngemil diam-diam di belakangnya!\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_03",
+   "text": "\"Tahu kan! Batu yang aku pelihara bilang dia mau terbang. Katanya aku harus beli ketapel!\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-2nd Place",
+   "text": "Juara 2 (Snow White)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-Introduction_02",
+   "text": "Katanya dia mengorbankan tujuh kurcaci untuk mendapat kemampuan bicara dengan hewan lewat nyanyian. Dia juga menerima Apple Pay."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_04",
+   "text": "\"Burung nuriku dulu cuma bisa bilang 'Ayam!' Sejak peramal hewan itu nyanyi untuknya, dia belajar bilang 'Diam!'\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_05",
+   "text": "\"Kelinciku gak nafsu makan sejak kalah lomba lari sama kura-kura. Ternyata dia mau pindah ke makanan kura-kura.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_06",
+   "text": "\"Babi peliharaanku suka merayap masuk tungku. Ternyata bukan karena mau jadi bacon, tapi karena takut sama Serigala Jahat.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-3rd Place",
+   "text": "Juara 3 (Shoal Tucker)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-Introduction_03",
+   "text": "Dia pernah jadi peramal hewan untuk lembaga nasional, dan menyelesaikan banyak kasus supranatural. Dijuluki \"Ibu Gadis Binatang\", katanya dia berhasil menciptakan gadis bertelinga binatang pertama yang bisa bicara dengan manusia. Dia punya tag eksklusif sendiri di Pixiv (P-station)."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_07",
+   "text": "\"Akhir-akhir ini aku diserang bebek terus, dan komunikatornya tanya apa aku pernah menolong rubah di pegunungan bersalju. Gila banget!\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_08",
+   "text": "\"Kecoa peliharaanku baru mati. Katanya kami saling bergantung, dan dia takut aku kesepian, jadi dia melahirkan satu sarang penuh di dalam lemari bajuku.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_09",
+   "text": "\"Lucu banget! Aku pikir pacarku yang bikinin sarapan. Ternyata tikus peliharaanku. Gak percaya aku pikir punya pacar!\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-reserved",
+   "text": "© 2026 Pet Communicator Hak Cipta Dilindungi."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-bookStore",
+   "text": "Toko E-Buku"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-discount",
+   "text": "Anggota Platinum: Diskon 10% Nasional"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-chineseBooks",
+   "text": "Buku Mandarin"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-productDescription",
+   "text": "Deskripsi Produk"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-bookTitle",
+   "text": "Membongkar Mitos Urban Kampus"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-bestSelling",
+   "text": "Juara terlaris, novel misteri kampus yang paling ramai dibicarakan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-suspenseNovel",
+   "text": "Novel Misteri"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-author",
+   "text": "Penulis:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-authorName",
+   "text": "Hanako"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-publicationDate",
+   "text": "Tanggal Terbit:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-language",
+   "text": "Bahasa:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-chinese",
+   "text": "Mandarin"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-promotionPeriod",
+   "text": "Periode Promo:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-synopsis",
+   "text": "Sinopsis:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-content",
+   "text": "Ditulis oleh penulis Hanako, yang turun langsung ke berbagai kampus untuk menyelidiki kebenaran di balik mitos urban yang lama beredar di kalangan mahasiswa. Apakah musik piano tengah malam benar-benar berasal dari ruang musik yang kosong? Apakah suara ketukan dari bilik ketiga toilet cuma gaungan pipa air yang menua? Lewat wawancara, pengamatan langsung, dan verifikasi data, Hanako membongkar satu per satu mitos urban kampus paling umum dan paling bikin merinding. Di balik banyak rumor, ternyata cuma kesalahpahaman, kebetulan, lelucon, atau gosip mahasiswa yang terdistorsi oleh waktu. Namun, saat satu demi satu mitos urban terbukti cuma kejadian biasa, Hanako mulai menyadari detail-detail yang tak terjelaskan. Membongkar Mitos Urban Kampus bukan sekadar novel investigasi yang mengungkap kebenaran di balik rumor. Ini buku yang memakai nalar untuk membongkar ketakutan, tapi juga membiarkan ketakutan merayap kembali lewat celah nalar itu. Apakah cerita yang dikira mahasiswa cuma mitos urban benar-benar cuma kesalahpahaman? Atau justru kesalahpahaman itulah cara mitos urban bersembunyi?"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-copyright©",
+   "text": "Hak Cipta © 2026 Book Shop"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-CIS",
+   "text": "TOKO\nBUKU"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-hot",
+   "text": "Hot"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-bookcontent",
+   "text": "Apakah musik piano tengah malam benar-benar datang dari ruang musik yang kosong?\n\nApakah ketukan di bilik toilet ketiga cuma gaungan dari pipa air yang menua?"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-classification:",
+   "text": "Klasifikasi:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-popular",
+   "text": "Populer"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-bookTitle",
+   "text": "Membongkar Mitos Urban Wanjian"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-subtitle",
+   "text": "Novel investigasi terbaru Membongkar Mitos Urban Mami karya Hanako, penulis Membongkar Mitos Urban Kampus"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-valueBundle",
+   "text": "Paket Hemat"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-discount",
+   "text": "Diskon 25%"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-disclaimer",
+   "text": "* Harga sebenarnya mengikuti saat checkout keranjang belanja"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-content",
+   "text": "Novel investigasi terbaru Membongkar Mitos Urban Mami karya Hanako, penulis Membongkar Mitos Urban Kampus. Kali ini, penulis bekerja sama dengan pria misterius untuk mengulik perusahaan misterius Mami Company. Mereka menyelidiki kejadian aneh yang dibisikkan di kalangan karyawan tapi tak pernah tercatat di dokumen resmi mana pun. Setapak demi setapak, mereka mengurai kejadian yang dikenal sebagai mitos urban. Sepanjang jalan, pertemuan seperti apa yang akan dialami penulis dengan pria misterius itu?"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-packagePrice",
+   "text": "Harga paket penawaran spesial:"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_author",
+   "text": "Aku"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_investigation",
+   "text": "Tujuh Misteri"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_inProgress",
+   "text": "Sedang Berjalan"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_highestOrder",
+   "text": "Ordo Tinggi"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_questions",
+   "text": "Tanya Jawab"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_answerAgain",
+   "text": "Jawab Lagi"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-name",
+   "text": "Agen Investigasi Tiga Kera Bijak"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-title",
+   "text": "Agen Detektif Terkuat - Tiga Kera Bijak"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-subtitle",
+   "text": "Kami punya tiga prinsip: tak melihat kejahatan, tak mendengar kejahatan, tak membicarakan kejahatan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-ad",
+   "text": "Tapi kalau bayar, prinsip gampang dipatahkan. Layanan berperingkat tinggi untuk menangkap tukang selingkuh, menguntit, dan menagih utang."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-slogan",
+   "text": "Tingkat Penyelesaian Kasus No.1 di Industri"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-inputBox",
+   "text": "Masukkan nomor pelat"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-No results found",
+   "text": "\"Hasil tidak ditemukan untuk __VAR_0__\"Shinagawa 403 90-88\"__VAR_1__.\nCoba cari dengan kata kunci lain."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-inputAds",
+   "text": "Masukkan Nomor Pelat / Masukkan pelat untuk langsung mengecek data pribadi target. Uji coba gratis tersedia sekarang!"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-driver",
+   "text": "【Pengemudi】"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-driverName",
+   "text": "__VAR_0__Kato Ting__VAR_1__"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-vehicleNumber",
+   "text": "__VAR_0__Shinagawa 403 90-77__VAR_1__"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-licenseIssuanceDate",
+   "text": "【Tanggal Terbit】"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-brand",
+   "text": "【Merek】"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-nissan",
+   "text": "Nissan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-vehicleType",
+   "text": "【Tipe】"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-commercialTruck",
+   "text": "Van Niaga"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-color",
+   "text": "【Warna】"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-white",
+   "text": "Putih"
+  },
+  {
+   "id": "string_tables/Web.json::GoddessWhoControlsTime_nobelPrizeInChemistry",
+   "text": "Hadiah Nobel Kimia"
+  },
+  {
+   "id": "string_tables/Web.json::GoddessWhoControlsTime_geniusScientistTitle",
+   "text": "Ilmuwan Jenius\nTsubasa Kato"
+  },
+  {
+   "id": "string_tables/Web.json::GoddessWhoControlsTime_title",
+   "text": "Kejatuhan \"Dewi Pengendali Waktu\" — Ilmuwan Jenius __VAR_0__Kato Ting__VAR_1__"
+  },
+  {
+   "id": "string_tables/Web.json::GoddessWhoControlsTime_hashtags",
+   "text": "#Kato Ting #WhiteningGate #GoddessWhoControlsTime"
+  },
+  {
+   "id": "string_tables/Web.json::GoddessWhoControlsTime_article",
+   "text": "Laporan Berita\nBaru-baru ini, menurut sumber yang dekat dengan permasalahan ini, __VAR_0__Kato Ting__VAR_1__, ilmuwan jenius yang memenangkan __VAR_2__Hadiah Nobel Kimia__VAR_3__ di awal usia dua puluhan, mengalami __VAR_4__kecelakaan laboratorium__VAR_5__ besar saat meneliti teknologi kosmetik revolusioner, __VAR_6__\"Gerbang Kecantikan\"__VAR_7__.\nKabar beredar bahwa \"Gerbang Kecantikan\" awalnya bertujuan menembus batas teknologi pemutihan saat ini, mewujudkan mimpi \"mengubah kulit dari dalam ke luar di tingkat molekuler.\" Namun, pada tahap akhir uji klinis manusia, terjadi kecelakaan yang memaksa proyek riset itu berhenti. Meski Kato Ting berhasil selamat, penampilannya menua cepat dalam semalam karena sebab yang belum diketahui. Yang dulu dijuluki \"Dewi Pengendali Waktu\" kini tak lagi dikenali, mengguncang dunia akademik dan industri kosmetik.\nLebih buruk lagi, perusahaan yang mengembangkan teknologi \"Gerbang Kecantikan\" tersingkap karena lama mencuri upah, menunda dana riset, dan memecat karyawan secara sepihak dengan berbagai dalih. Setelah teknologi intinya gagal dan investor menarik diri, operasi perusahaan merosot cepat. Kini ia menghadapi berbagai sengketa ketenagakerjaan dan gugatan. Perusahaan bintang yang dulu mengklaim akan mengubah masa depan umat manusia sekarang hanya menyisakan gerbang terkunci dan lantai bertabur surat pengunduran diri.\nSampai saat ini, Kato Ting sendiri belum muncul di depan publik, juga belum menanggapi rumor luar. Proyek \"Gerbang Kecantikan\" yang dulu melambangkan kemungkinan tanpa batas kini jadi tragedi ilmiah yang menyedihkan, menutup legenda penuh kontroversi ini dengan akhir yang mengusik pikiran."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-DMs",
+   "text": "Pesan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Collections",
+   "text": "Koleksi"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-AddCreditCard",
+   "text": "Tambah Kartu"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-OnlyfunUser",
+   "text": "Rin2899"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Bio",
+   "text": "Profil Rin2899"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-PurchaseGoods",
+   "text": "Beli Barang https:// onlyfuns.com/Rin2899"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Posts",
+   "text": "Postingan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Media",
+   "text": "Media"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-PostContent01",
+   "text": "Konten Postingan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Followers",
+   "text": "Pengikut"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-mazing01",
+   "text": "Keren banget!"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Dates01",
+   "text": "23 Sep"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Dates02",
+   "text": "Agu"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_POCE",
+   "text": "Laporan Uji No. POCE16072613BRE"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Subscribed",
+   "text": "Berlangganan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_PW",
+   "text": "__VAR_0__' OR '1'='1__VAR_1__"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Title",
+   "text": "Proyek Gerbang Kecantikan"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day1",
+   "text": "Hari 1 | Konsep Disetujui"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day1_content",
+   "text": "Hari ini, strategi riset untuk Gerbang Kecantikan resmi ditetapkan. Tujuannya membuat perangkat konversi energi yang bisa membalik hiperpigmentasi kulit dan penuaan. Teori awalnya menggabungkan spektrum frekuensi tinggi dengan medan bioelektrik untuk mendistribusikan ulang melanin dan mengintervensi sinyal penuaan sel, mengembalikan sel ke kondisi muda. Pemodelan menunjukkan kelayakan, tapi kestabilan energi tetap jadi variabel kunci."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day43",
+   "text": "Hari 43 | Desain Prototipe Selesai"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day43_content",
+   "text": "Perangkat Gerbang Kecantikan generasi pertama sudah dirakit. Intinya terdiri dari cincin spektral dan penstabil energi. Uji pada bahan anorganik menunjukkan pemudaran warna yang jelas tanpa merusak struktur permukaan. Semangat tim tinggi."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day117",
+   "text": "Hari 117 | Tahap Uji Hewan"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day117_content",
+   "text": "Pengujian sudah dilakukan pada mamalia kecil. Setelah paparan singkat, bulu mereka memutih merata, tanpa nekrosis jaringan atau respons peradangan yang jelas.\nNamun, pada batch eksperimen ketiga, beberapa subjek menunjukkan reaksi merugikan setelah kena beban energi berlebih. Bulu mereka menggelap dan jadi kasar, disertai tanda penuaan ringan. Penyebab paling mungkin adalah ketidakstabilan sel akibat fluktuasi energi."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day186",
+   "text": "Hari 186 | Uji Manusia (Relawan Eksternal)"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day186_content",
+   "text": "Uji coba manusia skala kecil sudah dimulai. Sebagian besar peserta mendapat hasil luar biasa dengan paparan intensitas rendah. Bukan cuma warna kulit mereka cerah dan merata, mereka juga merasakan gelora revitalisasi sel—seakan waktu sedang diputar balik.\n\nNamun, ada beberapa kasus terisolasi yang efeknya terbalik. Kulit jadi kusam, dan kerutan mendalam dengan cepat. Ini kemungkinan terjadi saat kebutuhan energi berfluktuasi, mendorong prosesnya keluar dari rentang energi stabil.\n\nTak ada penyangga, tak ada peringatan.\nHanya ada keberhasilan...atau harga yang harus dibayar."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day243",
+   "text": "Hari 243 | Rapat Investor"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day243_content",
+   "text": "Begitu datanya dirilis, dana mengalir deras. Di ruang rapat, orang membicarakan Hadiah Nobel. Aku digiring ke panggung dan dipuji sebagai \"Dewi Waktu.\"\n\nTepuk tangan lebih keras daripada risikonya. Mereka peduli soal skalabilitas, paten, dan potensi pasar. Mereka kurang peduli pada ambang energi yang goyah di bibir keruntuhan. Ngomong-ngomong, para investor tidak menatapku dengan ramah. Salah satu bahkan menyampaikan permintaan kurang ajar setelah rapat: \"Aku mau telurmu. Sebut harganya.\" Aku tahu aku menarik, tapi aku tak mau punya anak dengan orang bodoh."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day346",
+   "text": "Hari 346 | Keputusan Uji Coba pada Diri Sendiri"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day346_content",
+   "text": "Untuk mempercepat kemajuan, aku memutuskan masuk ke Gerbang Kecantikan sendiri untuk uji intensitas tinggi. Aku menyetel perangkat ke pengaturan optimal secara teori dan mencoba menstabilkan keluaran energi secara manual.\n\nKalau berhasil, aku jadi buktinya.\nKalau gagal, setidaknya aku tahu batasnya."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day412",
+   "text": "Hari 412 | Catatan Uji Coba Diri"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day412_content",
+   "text": "Saat dinyalakan, semuanya berjalan sesuai dugaan. Tubuhku terasa lebih ringan. Pandanganku memutih, seakan waktu sedang menghanyutkanku.\n\nDi detik ketiga puluh, energi jadi tak stabil.\nDi detik keempat puluh, fasenya tidak sinkron.\n\nPembalikan terjadi. Aku menatap cermin saat kulitku jadi kasar dan kusam tak wajar. Garis halus memecah wajahku dengan cepat, seakan waktu dipadatkan dan dipercepat.\nEnerginya tidak cukup untuk menuntaskan konversi, dan malah memicu respons degradasi."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day417",
+   "text": "Hari 417 | Penilaian Dampak"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day417_content",
+   "text": "Kondisi fisikku masih tidak stabil. Perubahan pada penampilanku belum sepenuhnya pulih. Aku bahkan menyadari lonjakan hasrat seksualku sendiri—sesuatu yang tak kumasukkan ke laporan, jadi aku harus menanganinya sendiri tiap malam.\n\nSemangat tim merosot tajam. Investor merespons dengan cepat. Baru kemarin kami membahas nominasi Hadiah Nobel. Hari ini cuma ada penilaian risiko. Tapi mereka tidak kecewa pada eksperimennya. Aku bisa lihat dari tatapan mata mereka. Mereka jijik pada wajahku."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day422",
+   "text": "Hari 422 | Surat Divestasi"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day422_content",
+   "text": "Dokumen resminya datang. Nadanya presisi dan dingin. Tak ada kata yang terbuang. Dulu, mereka bilang ini akan mengubah dunia. Sekarang, mereka bilang ini tidak cocok dengan model.\n\nTepuk tangan dan divestasi…\n\nCuma logika yang sama, dimainkan di titik waktu yang berbeda."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day443",
+   "text": "Hari 443 | Divestasi Selesai"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day443_content",
+   "text": "Semua dana resmi ditarik.\n\nKecepatan neraca menyentuh nol bahkan lebih mengesankan daripada kurva pertumbuhan awalnya. Mereka yang dulu membicarakan Hadiah Nobel di rapat kini berhemat kata bahkan saat membalas email. Ternyata kepercayaan adalah variabel yang paling gampang dioptimalkan oleh modal."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day489",
+   "text": "Hari 489 | Tim Dibubarkan"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day489_content",
+   "text": "Anggota inti pergi satu per satu. Ada yang dibajak perusahaan lebih besar, ada yang pindah peran, ada yang keluar total dari bidang ini. Itu bukan pengkhianatan. Mereka cuma kembali ke kenyataan. Yang tersisa hanyalah peralatan, data, dan satu kesalahan yang belum terselesaikan.\n\nLab jadi sunyi. Sesunyi itu sampai aku bisa mendengar dengung mesin. Seakan mengingatkanku bahwa aku belum menyerah."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day503",
+   "text": "Hari 503 | Catatan Kondisi Fisik"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day503_content",
+   "text": "Efek eksperimen pada diriku sendiri masih bertahan. Area yang terkena belum pulih sepenuhnya dan menunjukkan tanda menyebar; agitasi bahkan memperparah kondisinya. Aku masih butuh setidaknya tujuh orgasme sehari cuma untuk bisa tidur.\n\nUntuk sekarang, aku hanya bisa menekan respons sel abnormal dengan obat. Efeknya terbatas, dan biayanya sangat mahal. Tiap hari aku kehilangan uang hanya untuk memastikan keadaan tidak memburuk. Perasaan ini harganya lebih mahal daripada kegagalanku."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day517",
+   "text": "Hari 517 | Tamparan Realitas"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day517_content",
+   "text": "Menjaga status quo butuh uang.\n\nMemulihkan tubuhku butuh uang.\n\nMelanjutkan riset Gerbang Kecantikan butuh uang yang lebih banyak lagi."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day532",
+   "text": "Hari 532 | Keputusan"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day532_content",
+   "text": "Aku tidak akan menyerah pada Gerbang Kecantikan. Kalau dia bisa menghancurkanku, dia juga harus bisa memperbaikiku.\n\nPertanyaannya tidak pernah apakah gerbangnya harus ada, tapi siapa yang bisa bertahan sampai ujung."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day548",
+   "text": "Hari 548 | Surat Tak Biasa"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day548_content",
+   "text": "Hari ini, aku menerima surat dari Yorozumi.\n\nBaris perihalnya singkat:\n\"Pemberitahuan Rekrutan Khusus\"\nIsinya bahkan lebih sederhana:\nUndangan untuk bergabung,\ndengan satu syarat…\nLakukan apa pun yang aku mau.\nTak ada penyebutan risiko.\nTak ada penyebutan imbal hasil.\nBahkan tak ada penyebutan batasan.\nSyarat seperti ini lebih berbahaya daripada pengawasan.\nDan lebih mengungkap."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day550",
+   "text": "Hari 550 | Penilaian"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day550_content",
+   "text": "Mereka tahu soal Gerbang Kecantikan. Baik keberhasilannya maupun kegagalannya. Tapi mereka tidak menginginkan datanya. \n\nApakah itu kepercayaan?\nAtau mereka cuma tidak peduli?\nApa yang mereka inginkan?\n\nApa pun itu, aku tidak punya pilihan. Aku butuh kesempatan untuk membuktikan diri. Apa pun harganya."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist",
+   "text": "Rekrutan Khusus Yorozumi"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day1",
+   "text": "Hari 1 | Kedatangan"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day1_content",
+   "text": "Aku bergabung dengan Yorozumi.\nTak ada orientasi, tak ada perkenalan, bahkan tak ada formalitas berlebihan.\n\nSetelah aku check-in, Sistem otomatis memberitahuku:\n\"Perusahaan ini mendorong perolehan modal dengan cara apa pun, termasuk—tapi tidak terbatas pada—mengambil alih gaji orang lain.\"\n\nAturannya sangat sedikit. Atau lebih tepatnya, hanya satu aturan yang tersisa. Aku tiba-tiba sadar mereka ingin melihat apa yang bisa kulakukan.\n\nAyo."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day3",
+   "text": "Hari 3 | Mengamati Lingkungan"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day3_content",
+   "text": "\"Aneh\" adalah satu-satunya kata untuk menggambarkan perusahaan ini. Aku tak tahu apa yang dilakukan orang-orang di sini. Tak ada pola dalam perilaku siapa pun. Dulu ada masa investor memakai klausul kontrak untuk membatasi kerjaku. Di sini, mereka bahkan malas menuliskan aturannya."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day5",
+   "text": "Hari 5 | Penugasan"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day5_content",
+   "text": "Sistem memberiku peran.\nSekarang aku jadi juru masak kantin.\nTak ada ruang negosiasi.\nTak ada penjelasan.\nAda satu catatan tertempel:\n\"Kamu bebas memakai dapurnya.\"\nAku berdiri di depan ketel dan menatap uap yang naik.\nItu bukan bau makanan.\nItu bau kesempatan."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day22",
+   "text": "Hari 22 | Eksperimen Dimulai Lagi"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day22_content",
+   "text": "Aku mulai beberapa eksperimen skala kecil di dapur. Dengan peralatan seadanya, aku mengubah keluaran energinya. Aku pakai kompor gas untuk panas, dan wadah logam jadi ruang resonansi dadakan. Versi kecil Gerbang Kecantikan generasi pertama mulai terbentuk—tidak stabil, tapi tak asing.\n\nOrang-orang pikir aku sedang memasak. Dalam arti tertentu, mereka tidak salah. Bahannya cuma sedikit berbeda."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day30",
+   "text": "Hari 30 | Memahami Sistem"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day30_content",
+   "text": "Yorozumi tidak peduli pada hasil.\nYorozumi cuma menyediakan lingkungan.\nLingkungan yang menelanjangi sifat asli seseorang."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day82",
+   "text": "Hari 82 | Catatan Personel"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day82_content",
+   "text": "Tiap hari aku mengulangi rutinitas yang sama. Aku memasak, dan aku menyajikan makanan. Aku terus-menerus menguping gosip kantor. Orang-orang tampak lebih longgar bicara di sekitar persona \"juru masak kantin\" yang kupakai.\n\nIori lembut, polos, dan manis. Dia gampang goyah dan sangat dekat dengan ayahnya. Ann punya kepribadian berapi-api dan perasaan kuat pada Iori. Aku bisa memanfaatkan itu. Itsuki seorang manajer departemen. Aku pernah memergokinya memilih dan memakai pakaian dalam kotor yang ditinggalkan orang di ruang cuci. Mesum total. Beberapa waktu lalu, seorang investor menyebut sesuatu bernama \"Corpus Coast.\" Itu bisa jadi celah. Himari istri manajer sekaligus sekretaris. Dia datang ke daporku tiap hari untuk membuat bekal makan suaminya. Itu membuatku iri dan kesal. Rin seorang atasan departemen. Dia memelihara dua kucing di rumah dan kehilangan semua pertimbangan kalau soal kucing. Mungkin aku bisa mengarahkannya ke tujuanku dengan...cara yang tak biasa.\n\nAku belum sepenuhnya membaca rekan-rekan lain, tapi di kalangan pria ada omongan soal kelompok rahasia yang mereka sebut \"Klub Gentleman.\" Itu bisa jadi hambatan. Aku harus bereskan itu dulu."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day112",
+   "text": "Hari 112 | Mencuri Senyum"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day112_content",
+   "text": "Saat mengambil makanan, dua karyawan bertengkar gara-gara ada yang menyerobot antrean. Aku turun tangan dan akhirnya berhasil membuat mereka diam. Di luar dugaanku, mereka seperti melampiaskan amarahnya padaku dan mulai meledek tubuh serta usiaku...\n\nAh! Sepertinya aku masih punya __VAR_0__obat penenang otot__VAR_1__. Aku sudah lama mencari kesempatan untuk bereksperimen pada…subjek hidup. Betapa kebetulan..."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day277",
+   "text": "Hari 277 | Kompetisi Penjualan"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day277_content",
+   "text": "Hari ini, atas permintaan Sistem, aku menjadi tuan rumah kompetisi penjualan. Perusahaan memberiku bonus untuk itu. Jumlahnya lumayan besar. Acaranya berjalan lancar. Namun, ada insiden medis, jadi sebagian bonusku dipotong. Aku perlu lebih berhati-hati lain kali."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day326",
+   "text": "Hari 326 | CTO"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day326_content",
+   "text": "CTO-nya sangat cakap. Dia pria cabul, dan selalu ditemani anjingnya. Kalau bukan aku yang menghancurkannya, dia mungkin memegang posisi cukup terhormat di Klub Gentleman. Dengan keahliannya, kalau dia mau membantuku menulis model konsumsi, itu bisa sangat mengurangi kebutuhan energi Gerbang Kecantikan.\n\nUntuk pertama kalinya, aku menceritakan kondisi sebenarnya padanya. Aku berharap dapat simpati, tapi dia cuma tertarik memakai keahliannya untuk hal-hal seperti bantal tak terlihat. Bahkan usahaku merayunya dengan foto lama tak berhasil. Kalau dia bisa memulihkanku, apa pentingnya kalau tubuh dan jiwaku jadi taruhannya? Tapi kalau itu tak bisa kudapat, maka orang yang tahu rahasiaku sama sekali tak boleh dibiarkan hidup."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day433",
+   "text": "Hari 433 | Rekrutan Khusus"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day433_content",
+   "text": "Kudengar \"rekrutan khusus\" lain akan datang hari ini. Sebagai rekrutan khusus juga, aku paham artinya. Aku sudah di sini lebih dari setahun. Keadaan sudah tenang, dan rencanaku berjalan. Aku punya firasat buruk. Haruskah aku menyingkirkannya?"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day478",
+   "text": "Hari 478 | Suara Aneh"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day478_content",
+   "text": "Ada yang tidak beres. Semua rencana monetisasiku jadi kacau. Kalau cuma satu yang gagal, mungkin itu kebetulan, tapi kalau semuanya meleset, pasti ada yang mengurusnya."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day492",
+   "text": "Hari 492 | Mati"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day492_content",
+   "text": "MatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMatiMati\n\nBeraninya kamu menghalangi jalanku? Aku takkan berhenti cuma dengan membuatmu dipecat."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project",
+   "text": "Proyek Perkumpulan Suster Suci"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day1",
+   "text": "Hari 1 | Agama"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day1_content",
+   "text": "Klub Gentleman memberiku ide. Agama selalu jadi tempat berlindung spiritual. Kalau aku menghancurkan Klub Gentleman, tempat perlindungan mereka ikut lenyap. Libido adalah umpan yang kuat, dan itulah yang menghasilkan pemasukanku. Ann juga butuh jalan untuk memajukan hubungannya, dan aku bisa memberikannya."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day5",
+   "text": "Hari 5 | Perkumpulan Suster Suci"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day5_content",
+   "text": "Pemimpin agama yang baik butuh karisma. Aku sudah membuat situs web dan menulis semacam sejarah fiktif. Sebelum kuperlihatkan mukjizatku, aku perlu membuat orang-orang putus asa menantikannya."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day12",
+   "text": "Hari 12 | Ann"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day12_content",
+   "text": "Aku memakai jubah dan pengubah suara untuk menyelinap ke kamar Ann. Kamarnya redup dan berantakan, dengan foto Iori menempel di semua dinding. Sepertinya dia sudah lama menarik tali di balik layar. Aku sama sekali tidak keberatan.\n\nAnn sama sepertiku. Dia orang yang rela melakukan apa pun untuk mendapat yang diinginkannya. Ayah Iori pasti jadi korban ambisinya. Aku memberinya resep obat itu. Dia kaget, tapi setelah kujelaskan untung ruginya, dia langsung paham harus berbuat apa. Aku suka tatapan matanya saat itu."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day22",
+   "text": "Hari 22 | Perjamuan Berkah Pertama"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day22_content",
+   "text": "Perjamuan Berkah pertama sukses besar. Itu menarik lebih banyak orang dari dugaan. Ann terbukti asisten yang luar biasa. Dia mempromosikan acara itu diam-diam di dalam perusahaan. Orang-orang sangat suka jubah Perkumpulan Suster Suci-nya. Tapi satu Suster Suci takkan cukup kalau kita mau menjaga momentum ini. Aku juga berharap rencananya di rumah sakit berjalan lancar."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day45",
+   "text": "Hari 45 | Dua Suster Suci"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day45_content",
+   "text": "Sepertinya rencananya berhasil. Iori sudah bergabung ke jajaran Suster Suci. Punya Suster Suci hitam dan putih sekaligus jadi gimmick pemasaran yang luar biasa. Dengan \"air suci\" mereka, Perkumpulan Suster Suci bisa menghasilkan uang tunai terus-menerus, dan Ann bisa mendapat…imbalannya. Untung kedua belah pihak."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day92",
+   "text": "Hari 92 | Mukjizat"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day92_content",
+   "text": "Dalam tiga bulan singkat, Perkumpulan Suster Suci sudah menghasilkan untung besar. Tapi untuk mengunci kepercayaan orang, aku perlu melakukan beberapa mukjizat. Aku harus mementaskan sulap dengan perangkat teleportasi jarak dekat yang memenangkanku Hadiah Nobel, plus sedikit pertunjukan cahaya. Itu cukup untuk membuat semuanya tampak meyakinkan."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day125",
+   "text": "Hari 125 | Pasokan Air Suci Terputus"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day125_content",
+   "text": "Kenapa pasokan air suci terputus? Bahkan saat kutanya langsung, dia menolak memberitahuku."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day144",
+   "text": "Hari 144 | Ada yang Salah"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day144_content",
+   "text": "Ann sepertinya menggelar Perjamuan Berkah diam-diam di belakangku saat aku pergi. Apa sebenarnya yang dia lakukan?"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project",
+   "text": "Proyek Snow White"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day1",
+   "text": "Hari 1 | Rin Nakano"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day1_content",
+   "text": "Hari ini, aku berpapasan dengan Rin Nakano di jendela penyajian. Begitu dia masuk, orang-orang di sekitarnya langsung menyingkir. Itu bukan karena sopan santun, tapi kebiasaan. Aku menyapanya dengan senyum biasanya dan berkata, \"Semur hari ini enak.\" Dia meliriknya dan menjawab datar, \"Makan daging kebanyakan bikin gemuk. Aku tak mau jadi sepertimu.\"\n\nNadanya dingin. Seperti pisau mengiris sayur. Dia tanpa emosi. Aku tidak menjawab. Aku cuma menyajikan makanannya. Tapi komentar itu tertinggal di dasar panci. Mendidih pelan-pelan."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day4",
+   "text": "Hari 4 | Analisis Target"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day4_content",
+   "text": "Rin Nakano. Atasan.\n\nKebutuhan besar akan kendali dan rasa harga diri yang membengkak. Sesekali aku melihatnya \"menghukum\" rekan kerja pria. Meski perlakuannya tampak kasar, penerimanya tersenyum.\n\nObservasi:\nKe luar tampak mendominasi, tapi emosinya tertutup. Lemah pada kucing. Tekanan langsung tidak efektif. Aku harus mencari celah untuk dimanfaatkan. Makin sukses orang seperti ini di pekerjaan, makin rapuh dia di dalam."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day8",
+   "text": "Hari 8 | Menyiapkan Umpan"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day8_content",
+   "text": "Aku menemukan kucingnya sering berada di balkon. Sementara itu, proyek Perkumpulan Suster Suci berjalan lancar. Catnip yang ditemukan di kamar Iori luar biasa kuat. Uji menunjukkan itu jauh lebih efektif daripada alternatif yang ada di pasaran saat ini. Bahannya sudah siap. Celahnya sudah teridentifikasi."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day32",
+   "text": "Hari 32 | Eksekusi Rencana"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day32_content",
+   "text": "Aku mengarahkan mobil ke pintu masuk perusahaan, menyamar sebagai kurir. Aku parkir tepat di bawah balkon. Dari kursi pengemudi, aku mengendalikan drone dari jarak jauh dengan catnip terikat padanya. Seperti dugaan, kucingnya kontak dan mendarat aman di atap mobil. Aku segera kabur.\n\nSaat pemeriksaan berikutnya, aku menemukan kamera tersembunyi di dalam kalung kucingnya. Untungnya, siaran kameranya mati begitu keluar jangkauan sinyal. Setelah membongkar perangkatnya, aku melacak sinyalnya ke sumbernya. Aku berhasil mengakses siaran video dalam ruangan.\n\nIni kesempatan emas. Lanjut ke tahap berikutnya."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day35",
+   "text": "Hari 35 | Komunikator Hewan"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day35_content",
+   "text": "Aku membuat situs web untuk \"peramal hewan.\"\n\nAku buat tiga akun dan memakai bot untuk membanjiri sistem dengan ulasan dan menguasai peringkat. Tujuannya memastikan profil mana pun yang dipilih target, dia tetap berakhir padaku.\n\nMalam hari, saat tak ada orang, aku menyisipkan flashdisk berisi Trojan horse ke komputer pribadi target. Setiap iklan web yang muncul akan mengarah ke situs komunikator hewan buatanku. Supaya mereka tidak sekadar mencari alternatif, aku menaikkan visibilitas dan mengoptimalkan kata kunci agar rencanaku benar-benar anti gagal.\n\nMasalahnya, aku juga menerima pesan dari orang asing. Situs penipuan ini takkan bertahan selamanya. Langkah ini krusial. Dia baru akan percaya padaku kalau dia menemukanku atas kemauannya sendiri."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day45",
+   "text": "Hari 45 | Kucingnya"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day45_content",
+   "text": "Kucing hitam ini bernama Omega dan punya heterokromia yang indah. Selera namanya buruk.\n\nAku menyimpannya di dapur (labku), dan dia ternyata sangat penurut. Biasanya dia cuma makan sisa dan tak banyak berisik. Tapi danaku terbatas. Kalau keadaan tak sesuai rencana... Ya, jangan salahkan aku kalau aku harus menjualnya. Sebelum itu, sepertinya aku perlu membeli pasir kucing dan rumah kucing."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day55",
+   "text": "Hari 55 | Terpancing"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day55_content",
+   "text": "Akun Snow White menerima pesan dari Rin Nakano. Dengan memakai kucing hitam dan informasi pengawasan, aku cepat membangun kepercayaan. Tinggal satu hal: aku harus menceritakan sebuah kisah."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day66",
+   "text": "Hari 66 | Omega"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day66_content",
+   "text": "Aku cuma duduk di situ, kelelahan setelah eksperimen hari ini. Dia datang sendiri padaku.\n\n...\n\nAku mengelusnya. Hei, aku kan orang jahat yang menculikmu, ingat? Hmm... Makhluk mungil ini ternyata lumayan menyenangkan. Setelah semua yang kulewati, mungkin aku pun butuh sedikit hiburan jiwa. Mungkin aku tidak sekejam yang kubayangkan…"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day82",
+   "text": "Hari 82 | Vampir"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day82_content",
+   "text": "Rin Nakano mulai mencoba menawar. Sepertinya aku sudah menguras sebagian besar dananya. Aku memberinya sedikit saran jahat. Aku suruh dia buka akun OF. Dengan tubuhnya, dia takkan kesulitan mencari uang receh."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day102",
+   "text": "Hari 102 | OF"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day102_content",
+   "text": "Dalam dua puluh hari saja, jumlah pengikutnya melesat. Dia mengumpulkan banyak pengikut tanpa sekali pun menunjukkan wajahnya. Dia memosting foto kaki dan betisnya, bahkan menjual pakaian dalam dan kaus kaki bekas. Sepertinya dia rela melakukan apa pun, tanpa sadar semua uang itu akan berakhir di sakuku."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day130",
+   "text": "Hari 130 | Manajer"
+  }
+ ]
+}

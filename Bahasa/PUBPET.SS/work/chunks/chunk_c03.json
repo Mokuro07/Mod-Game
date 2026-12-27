@@ -1,0 +1,1995 @@
+{
+ "chunk": "c03",
+ "assets": [
+  "E_Alice_CG_04_1",
+  "E_Alice_CG_04_2",
+  "E_Alice_CG_04_3",
+  "E_Alice_CG_04_4",
+  "E_Alice_CG_05_1",
+  "E_Alice_CG_05_2",
+  "E_Alice_CG_05_3"
+ ],
+ "count": 180,
+ "items": [
+  {
+   "id": "E_Alice_CG_04_1::line_047",
+   "ids": [
+    "E_Alice_CG_04_1::line_047"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 47,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I threw open the tavern doors without letting her finish."
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_049",
+   "ids": [
+    "E_Alice_CG_04_1::line_049"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 49,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The patrons poured in, and naturally, every eye went straight to Alice."
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_051",
+   "ids": [
+    "E_Alice_CG_04_1::line_051"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 51,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Ooh, Alice! You're looking foxy today!\""
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_053",
+   "ids": [
+    "E_Alice_CG_04_1::line_053"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 53,
+   "token": "NPC_2",
+   "category": "dialog",
+   "masked": "\"We gettin' that kinda service today, eh?\""
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_055",
+   "ids": [
+    "E_Alice_CG_04_1::line_055"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 55,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"You bet you do.\""
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_057",
+   "ids": [
+    "E_Alice_CG_04_1::line_057"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 57,
+   "token": "Alice_04",
+   "category": "dialog",
+   "masked": "\"C-Captain! You can't just decide that on your own...!\""
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_059",
+   "ids": [
+    "E_Alice_CG_04_1::line_059"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 59,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Relax, relax, leave it to me.\""
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_061",
+   "ids": [
+    "E_Alice_CG_04_1::line_061"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 61,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Of course, every one of you will get your shot.\""
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_063",
+   "ids": [
+    "E_Alice_CG_04_1::line_063"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 63,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"On one condition: you have to beat Alice at a card game first.\""
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_065",
+   "ids": [
+    "E_Alice_CG_04_1::line_065"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 65,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Having you each play her one at a time would take too long, so I'll play Alice on everyone's behalf... Sound good?\""
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_067",
+   "ids": [
+    "E_Alice_CG_04_1::line_067"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 67,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The patrons nodded in agreement."
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_069",
+   "ids": [
+    "E_Alice_CG_04_1::line_069"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 69,
+   "token": "Alice_03",
+   "category": "dialog",
+   "masked": "\"You're doing this to protect Alice... right? Please go easy on me, Captain.\""
+  },
+  {
+   "id": "E_Alice_CG_04_1::line_071",
+   "ids": [
+    "E_Alice_CG_04_1::line_071"
+   ],
+   "asset": "E_Alice_CG_04_1",
+   "line": 71,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "If I were really thinking of Alice, I'd go easy on her... but I'm not running a charity here. I'm playing to win."
+  },
+  {
+   "id": "E_Alice_CG_04_2::line_001",
+   "ids": [
+    "E_Alice_CG_04_2::line_001"
+   ],
+   "asset": "E_Alice_CG_04_2",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The outcome was decided before long, and the atmosphere in the room shifted with it."
+  },
+  {
+   "id": "E_Alice_CG_04_2::line_003",
+   "ids": [
+    "E_Alice_CG_04_2::line_003"
+   ],
+   "asset": "E_Alice_CG_04_2",
+   "line": 3,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Every chip in front of Alice was swept away."
+  },
+  {
+   "id": "E_Alice_CG_04_2::line_005",
+   "ids": [
+    "E_Alice_CG_04_2::line_005"
+   ],
+   "asset": "E_Alice_CG_04_2",
+   "line": 5,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "One thing was unmistakably clear to everyone: she had lost."
+  },
+  {
+   "id": "E_Alice_CG_04_2::line_007",
+   "ids": [
+    "E_Alice_CG_04_2::line_007"
+   ],
+   "asset": "E_Alice_CG_04_2",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She couldn't argue nor undo the result."
+  },
+  {
+   "id": "E_Alice_CG_04_2::line_009",
+   "ids": [
+    "E_Alice_CG_04_2::line_009"
+   ],
+   "asset": "E_Alice_CG_04_2",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "And now, their gazes turned toward her as they drew closer, gathering all around."
+  },
+  {
+   "id": "E_Alice_CG_04_2::line_011",
+   "ids": [
+    "E_Alice_CG_04_2::line_011"
+   ],
+   "asset": "E_Alice_CG_04_2",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Their pent up desires quickly emerged, overruling their previous expressions."
+  },
+  {
+   "id": "E_Alice_CG_04_2::line_013",
+   "ids": [
+    "E_Alice_CG_04_2::line_013"
+   ],
+   "asset": "E_Alice_CG_04_2",
+   "line": 13,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "And yet, she didn't seem to realize what was in store for her."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_001",
+   "ids": [
+    "E_Alice_CG_04_3::line_001"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 1,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Alice still hadn't fully grasped the situation as she stood there surrounded."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_003",
+   "ids": [
+    "E_Alice_CG_04_3::line_003"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 3,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Eh...? Patrons...? Wh-what is the meaning of this...?\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_005",
+   "ids": [
+    "E_Alice_CG_04_3::line_005"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 5,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Why... ♥ are your big cocks all pointing at me... ♥?\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_007",
+   "ids": [
+    "E_Alice_CG_04_3::line_007"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 7,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"You're making me blush... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_009",
+   "ids": [
+    "E_Alice_CG_04_3::line_009"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 9,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "But her shy, flustered reaction only stoked the men's lust further."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_011",
+   "ids": [
+    "E_Alice_CG_04_3::line_011"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 11,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Perhaps overcome by the thick scent of their hard cocks, her lips curved into a sultry smile."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_013",
+   "ids": [
+    "E_Alice_CG_04_3::line_013"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 13,
+   "token": "Alice_CG_04_Loop_moan",
+   "category": "narasi",
+   "masked": "Her cheeks burned crimson, and quick, breathy moans began to escape her sweet mouth."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_015",
+   "ids": [
+    "E_Alice_CG_04_3::line_015"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 15,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Captain... ♥ You refuse to take me... to take my body... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_017",
+   "ids": [
+    "E_Alice_CG_04_3::line_017"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 17,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"All because of that girl... ♥Because of Anto... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_019",
+   "ids": [
+    "E_Alice_CG_04_3::line_019"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 19,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"What you all want... ♥ is her and her body... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_021",
+   "ids": [
+    "E_Alice_CG_04_3::line_021"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 21,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Alice arched her body in ecstatic pleasure when the first cock thrust into her from behind."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_023",
+   "ids": [
+    "E_Alice_CG_04_3::line_023"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 23,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Mmh... aaaaaaah ♥♥♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_025",
+   "ids": [
+    "E_Alice_CG_04_3::line_025"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 25,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Gaah...! Fuck, you're so fucking tight...!\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_027",
+   "ids": [
+    "E_Alice_CG_04_3::line_027"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 27,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Mmmm, your cock... it feels amazing inside me... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_029",
+   "ids": [
+    "E_Alice_CG_04_3::line_029"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 29,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"It came out of nowhere... ♥ but it's sooo deep inside... ah ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_031",
+   "ids": [
+    "E_Alice_CG_04_3::line_031"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 31,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Their cocks began to throb wildly, and they threw all restraint out the window."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_033",
+   "ids": [
+    "E_Alice_CG_04_3::line_033"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 33,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "The one already buried inside her started thrusting with mad fervor."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_035",
+   "ids": [
+    "E_Alice_CG_04_3::line_035"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 35,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The room burned hotter, yet they all kept going."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_037",
+   "ids": [
+    "E_Alice_CG_04_3::line_037"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 37,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Nn ♥ ah ♥ mmh ♥ mmm... ♥ It's okay, Captain... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_039",
+   "ids": [
+    "E_Alice_CG_04_3::line_039"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 39,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"I'll take it all from now on... ♥ Everyone's lust... ♥ Every last bit of it... nn ♥... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_041",
+   "ids": [
+    "E_Alice_CG_04_3::line_041"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 41,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Anto... ♥ no... your lover... ♥ I'll... ♥ protect her... ah ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_043",
+   "ids": [
+    "E_Alice_CG_04_3::line_043"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 43,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Alice was doing this for us, thinking of us, even as she was ravaged from behind."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_045",
+   "ids": [
+    "E_Alice_CG_04_3::line_045"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 45,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Another man, unable to bear it any longer, stepped up in front of her with his cock in her face."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_049",
+   "ids": [
+    "E_Alice_CG_04_3::line_049"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 49,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Nn... ♥ Your cock... ♥ it's huge... ♥ and the scent... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_051",
+   "ids": [
+    "E_Alice_CG_04_3::line_051"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 51,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"The cock of a real... ♥ adventurer... ♥ It's just what I need... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_053",
+   "ids": [
+    "E_Alice_CG_04_3::line_053"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 53,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Nothing at all like lordlings' cocks... ah ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_055",
+   "ids": [
+    "E_Alice_CG_04_3::line_055"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 55,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "And yet Alice wouldn't treat him differently because of his lower status."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_057",
+   "ids": [
+    "E_Alice_CG_04_3::line_057"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 57,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "She wrapped her hand around his shaft without hesitation and began stroking it wildly."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_059",
+   "ids": [
+    "E_Alice_CG_04_3::line_059"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 59,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Their eyes and heated breaths intermingled."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_061",
+   "ids": [
+    "E_Alice_CG_04_3::line_061"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 61,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Those I treated in the past... ♥ they used to call me... ♥ an angel... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_063",
+   "ids": [
+    "E_Alice_CG_04_3::line_063"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 63,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"But once I got the Lust Mark... ♥ they started calling me a bitch... ♥ a breeding sow... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_065",
+   "ids": [
+    "E_Alice_CG_04_3::line_065"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 65,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Everyone's willing to take me... ♥ Please, just surrender your bodies and desires to me... ah ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_067",
+   "ids": [
+    "E_Alice_CG_04_3::line_067"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 67,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Primal, unadulterated instinct overtook everyone in the room."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_069",
+   "ids": [
+    "E_Alice_CG_04_3::line_069"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 69,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Mmh... nggh... ♥ This cock I'm stroking... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_071",
+   "ids": [
+    "E_Alice_CG_04_3::line_071"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 71,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"It's throbbing, like it's about to... ♥ burst... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_073",
+   "ids": [
+    "E_Alice_CG_04_3::line_073"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 73,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Mmm... ♥ Don't hold back... ♥ Blow it all into my mouth... ah ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_075",
+   "ids": [
+    "E_Alice_CG_04_3::line_075"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 75,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "The man whose cock she was stroking reached the point of ecstasy."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_077",
+   "ids": [
+    "E_Alice_CG_04_3::line_077"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 77,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "He unleashed all his thick seed in a massive burst, right over her soft tongue."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_079",
+   "ids": [
+    "E_Alice_CG_04_3::line_079"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 79,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The earlier agreements about turn-taking were already forgotten."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_081",
+   "ids": [
+    "E_Alice_CG_04_3::line_081"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 81,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Nn, nngh... ♥ Mmm ♥ aaah ...♥ So thick and juicy... ♥ You've saved up so much... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_083",
+   "ids": [
+    "E_Alice_CG_04_3::line_083"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 83,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"You don't have to anymore... ♥ From now on, no holding back... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_085",
+   "ids": [
+    "E_Alice_CG_04_3::line_085"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 85,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Just like the daytime treatments... ♥ This service is free... so... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_087",
+   "ids": [
+    "E_Alice_CG_04_3::line_087"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 87,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The atmosphere in the room grew heavier, musky."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_089",
+   "ids": [
+    "E_Alice_CG_04_3::line_089"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 89,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Ngh-gulp... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_091",
+   "ids": [
+    "E_Alice_CG_04_3::line_091"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 91,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Alice swallowed every drop the man had just filled her mouth with."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_093",
+   "ids": [
+    "E_Alice_CG_04_3::line_093"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 93,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Nnah... ♥ Look... ♥ not a single drop gone to waste... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_095",
+   "ids": [
+    "E_Alice_CG_04_3::line_095"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 95,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Time began to blur. Only the endless flow of bodies continued."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_097",
+   "ids": [
+    "E_Alice_CG_04_3::line_097"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 97,
+   "token": "Alice_CG_03_Loop_Afterglow",
+   "category": "narasi",
+   "masked": "Her expression was a complex, intoxicating mix of shame and rising pleasure."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_099",
+   "ids": [
+    "E_Alice_CG_04_3::line_099"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 99,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Everyone... starting tonight... ♥ I'm your very own cum-bucket angel... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_101",
+   "ids": [
+    "E_Alice_CG_04_3::line_101"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 101,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Rough, hoarse voices rose in unison in reply."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_103",
+   "ids": [
+    "E_Alice_CG_04_3::line_103"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 103,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Men hard and erect formed a long line, each waiting with eager anticipation."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_105",
+   "ids": [
+    "E_Alice_CG_04_3::line_105"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 105,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Hours went by. Alice kept taking cock after cock without rest, but the line of men grew no shorter."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_107",
+   "ids": [
+    "E_Alice_CG_04_3::line_107"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 107,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Haa... ♥ haa... ♥ I still want more... cocks ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_109",
+   "ids": [
+    "E_Alice_CG_04_3::line_109"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 109,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Covered head to toe in semen, Alice was still craving the next one."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_111",
+   "ids": [
+    "E_Alice_CG_04_3::line_111"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 111,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Rumors spread like wildfire, and the shop soon flooded with pleasure-hungry patrons."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_113",
+   "ids": [
+    "E_Alice_CG_04_3::line_113"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 113,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "A single night would be far from enough to satiate their need."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_115",
+   "ids": [
+    "E_Alice_CG_04_3::line_115"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 115,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Whether she understood that or not—"
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_117",
+   "ids": [
+    "E_Alice_CG_04_3::line_117"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 117,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Alice kept taking more and more cocks without end."
+  },
+  {
+   "id": "E_Alice_CG_04_3::line_119",
+   "ids": [
+    "E_Alice_CG_04_3::line_119"
+   ],
+   "asset": "E_Alice_CG_04_3",
+   "line": 119,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Tonight, the tavern's usual smell of booze had given way to the thick scent of fresh semen."
+  },
+  {
+   "id": "E_Alice_CG_04_4::line_001",
+   "ids": [
+    "E_Alice_CG_04_4::line_001"
+   ],
+   "asset": "E_Alice_CG_04_4",
+   "line": 1,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "Disappointed groans and heavy sighs broke out across the tavern."
+  },
+  {
+   "id": "E_Alice_CG_04_4::line_003",
+   "ids": [
+    "E_Alice_CG_04_4::line_003"
+   ],
+   "asset": "E_Alice_CG_04_4",
+   "line": 3,
+   "token": "Alice_Lose",
+   "category": "narasi",
+   "masked": "\"...What a shame ♥ Maybe next time... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_4::line_005",
+   "ids": [
+    "E_Alice_CG_04_4::line_005"
+   ],
+   "asset": "E_Alice_CG_04_4",
+   "line": 5,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The patrons' shoulders slumped in defeat."
+  },
+  {
+   "id": "E_Alice_CG_04_4::line_007",
+   "ids": [
+    "E_Alice_CG_04_4::line_007"
+   ],
+   "asset": "E_Alice_CG_04_4",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Who could blame them, after being teased like that by such a knockout?"
+  },
+  {
+   "id": "E_Alice_CG_04_4::line_009",
+   "ids": [
+    "E_Alice_CG_04_4::line_009"
+   ],
+   "asset": "E_Alice_CG_04_4",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Alice leaned in close and whispered softly into my ear."
+  },
+  {
+   "id": "E_Alice_CG_04_4::line_011",
+   "ids": [
+    "E_Alice_CG_04_4::line_011"
+   ],
+   "asset": "E_Alice_CG_04_4",
+   "line": 11,
+   "token": "Alice_Lose",
+   "category": "narasi",
+   "masked": "\"Captain, you lost on purpose to protect Alice, didn't you? Thank you... You're so cool ♥\""
+  },
+  {
+   "id": "E_Alice_CG_04_4::line_013",
+   "ids": [
+    "E_Alice_CG_04_4::line_013"
+   ],
+   "asset": "E_Alice_CG_04_4",
+   "line": 13,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Y-Yeah... of course I did.\""
+  },
+  {
+   "id": "E_Alice_CG_04_4::line_015",
+   "ids": [
+    "E_Alice_CG_04_4::line_015"
+   ],
+   "asset": "E_Alice_CG_04_4",
+   "line": 15,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "There was no way I could admit I'd played to win and still lost."
+  },
+  {
+   "id": "E_Alice_CG_04_4::line_017",
+   "ids": [
+    "E_Alice_CG_04_4::line_017"
+   ],
+   "asset": "E_Alice_CG_04_4",
+   "line": 17,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Though, I decided to just play along and pretend that had been my intention all along."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_001",
+   "ids": [
+    "E_Alice_CG_05_1::line_001"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "No matter how much you practice or train, there are still some things in this world you just can't improve at."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_003",
+   "ids": [
+    "E_Alice_CG_05_1::line_003"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 3,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Holding your liquor is probably one of them."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_005",
+   "ids": [
+    "E_Alice_CG_05_1::line_005"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 5,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "It came with the job: patrons were always pushing drinks on her."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_007",
+   "ids": [
+    "E_Alice_CG_05_1::line_007"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She was a total lightweight and a single glass of beer was enough to make her face flush bright red."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_009",
+   "ids": [
+    "E_Alice_CG_05_1::line_009"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Whether they realized it or not, the patrons kept buying her drinks in a steady stream."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_011",
+   "ids": [
+    "E_Alice_CG_05_1::line_011"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She could have said no but never managed to, downing glass after glass..."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_013",
+   "ids": [
+    "E_Alice_CG_05_1::line_013"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 13,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "By the end, she was plainly, hopelessly plastered."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_015",
+   "ids": [
+    "E_Alice_CG_05_1::line_015"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 15,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Alice... you've had quite a lot to drink. You're drunk as a skunk.\""
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_017",
+   "ids": [
+    "E_Alice_CG_05_1::line_017"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 17,
+   "token": "Alice_06",
+   "category": "dialog",
+   "masked": "\"Ehh? I-I... I'm not drunk at *hic* all!\""
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_019",
+   "ids": [
+    "E_Alice_CG_05_1::line_019"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 19,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"That's what every drunk person says!\""
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_021",
+   "ids": [
+    "E_Alice_CG_05_1::line_021"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 21,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Even as we went through that cliché exchange, her gaze grew grown hazy and unfocused."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_023",
+   "ids": [
+    "E_Alice_CG_05_1::line_023"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 23,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "There was something sultry in her expression, and those flushed cheeks only stoked my lust further."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_025",
+   "ids": [
+    "E_Alice_CG_05_1::line_025"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 25,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"You're done for the day. Head on back and get some rest.\""
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_027",
+   "ids": [
+    "E_Alice_CG_05_1::line_027"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 27,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I was about to lead her to the parlor when the patrons closed in around her."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_029",
+   "ids": [
+    "E_Alice_CG_05_1::line_029"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 29,
+   "token": "Alice_04",
+   "category": "dialog",
+   "masked": "\"Huh? Whassamatter, ya shay? Haven't had enuff ta drink yet? Then c'mon, 'ave anotha drink wiv me!\""
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_031",
+   "ids": [
+    "E_Alice_CG_05_1::line_031"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 31,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Hey, you've had more than enough already.\""
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_033",
+   "ids": [
+    "E_Alice_CG_05_1::line_033"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 33,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Sorry folks, but I think she's hit her limit for tonight... You can drink with her again next time.\""
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_035",
+   "ids": [
+    "E_Alice_CG_05_1::line_035"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 35,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Hah, that won't do! She's always so caring! We just wanna return the favor.\""
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_037",
+   "ids": [
+    "E_Alice_CG_05_1::line_037"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 37,
+   "token": "Alice_07",
+   "category": "dialog",
+   "masked": "Eh? Return tha favor? ...Ev'ryone appreciates me that much?"
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_039",
+   "ids": [
+    "E_Alice_CG_05_1::line_039"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 39,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I wouldn't have stopped them if it were just a thank-you... but the mood in the room was clearly headed somewhere far less innocent."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_041",
+   "ids": [
+    "E_Alice_CG_05_1::line_041"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 41,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "It might have been fine if she were sober, but she was drunk as a skunk."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_043",
+   "ids": [
+    "E_Alice_CG_05_1::line_043"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 43,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She probably had no idea what was in store for her."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_045",
+   "ids": [
+    "E_Alice_CG_05_1::line_045"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 45,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Still, flat-out refusing a suggestion from our regulars would sour the mood."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_047",
+   "ids": [
+    "E_Alice_CG_05_1::line_047"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 47,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Good grief, Alice... what kind of mess have you gotten yourself into?"
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_049",
+   "ids": [
+    "E_Alice_CG_05_1::line_049"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 49,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Then again, finding a way out of this was my job."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_051",
+   "ids": [
+    "E_Alice_CG_05_1::line_051"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 51,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "A way to settle this smoothly without upsetting anyone would be..."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_053",
+   "ids": [
+    "E_Alice_CG_05_1::line_053"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 53,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"How about we settle this with a game?\""
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_055",
+   "ids": [
+    "E_Alice_CG_05_1::line_055"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 55,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Most of the patrons loved their card games, so my desperate ploy went over well enough."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_057",
+   "ids": [
+    "E_Alice_CG_05_1::line_057"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 57,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "If I won, they would get to show Alice their gratitude."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_059",
+   "ids": [
+    "E_Alice_CG_05_1::line_059"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 59,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "If I lost, their little favor would have to wait for another time."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_061",
+   "ids": [
+    "E_Alice_CG_05_1::line_061"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 61,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "In other words, everything depended on my ability to control the match."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_063",
+   "ids": [
+    "E_Alice_CG_05_1::line_063"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 63,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Too obvious and the whole thing would fall flat. Whether I could walk that fine line would decide if we got through this in one piece."
+  },
+  {
+   "id": "E_Alice_CG_05_1::line_065",
+   "ids": [
+    "E_Alice_CG_05_1::line_065"
+   ],
+   "asset": "E_Alice_CG_05_1",
+   "line": 65,
+   "token": "Alice_07",
+   "category": "dialog",
+   "masked": "\"So I'm up against the Captain, eh?! I ain't gonna lose!\""
+  },
+  {
+   "id": "E_Alice_CG_05_2::line_001",
+   "ids": [
+    "E_Alice_CG_05_2::line_001"
+   ],
+   "asset": "E_Alice_CG_05_2",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The outcome was settled, the game drawing to its end. Now, the tense atmosphere was almost electric."
+  },
+  {
+   "id": "E_Alice_CG_05_2::line_003",
+   "ids": [
+    "E_Alice_CG_05_2::line_003"
+   ],
+   "asset": "E_Alice_CG_05_2",
+   "line": 3,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The chips were swept away without a word."
+  },
+  {
+   "id": "E_Alice_CG_05_2::line_005",
+   "ids": [
+    "E_Alice_CG_05_2::line_005"
+   ],
+   "asset": "E_Alice_CG_05_2",
+   "line": 5,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "With it all put away, the only thing that remained... was the undeniable reality of her defeat."
+  },
+  {
+   "id": "E_Alice_CG_05_2::line_007",
+   "ids": [
+    "E_Alice_CG_05_2::line_007"
+   ],
+   "asset": "E_Alice_CG_05_2",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Not a soul spoke in the tavern. Each patron had watched with bated breath, eying every hand."
+  },
+  {
+   "id": "E_Alice_CG_05_2::line_009",
+   "ids": [
+    "E_Alice_CG_05_2::line_009"
+   ],
+   "asset": "E_Alice_CG_05_2",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "And now, their gazes turned instead toward her as they drew closer, gathering all around."
+  },
+  {
+   "id": "E_Alice_CG_05_2::line_011",
+   "ids": [
+    "E_Alice_CG_05_2::line_011"
+   ],
+   "asset": "E_Alice_CG_05_2",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Unspoken anticipation and raw lust weighed heavy in the air. It gravitated toward Alice, at the center of the room."
+  },
+  {
+   "id": "E_Alice_CG_05_2::line_013",
+   "ids": [
+    "E_Alice_CG_05_2::line_013"
+   ],
+   "asset": "E_Alice_CG_05_2",
+   "line": 13,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Yet she still hadn't fully grasped what was about to go down."
+  },
+  {
+   "id": "E_Alice_CG_05_2::line_015",
+   "ids": [
+    "E_Alice_CG_05_2::line_015"
+   ],
+   "asset": "E_Alice_CG_05_2",
+   "line": 15,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "This outcome meant one thing, and one thing only..."
+  },
+  {
+   "id": "E_Alice_CG_05_2::line_017",
+   "ids": [
+    "E_Alice_CG_05_2::line_017"
+   ],
+   "asset": "E_Alice_CG_05_2",
+   "line": 17,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "And the patrons encircled around her knew exactly what that was."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_001",
+   "ids": [
+    "E_Alice_CG_05_3::line_001"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 1,
+   "token": "Alice_CG_05_Loop_Tease",
+   "category": "narasi",
+   "masked": "Alice's voice was a little husky from drinking, yet somehow as sweet as ever. Her words seemed to melt away into breathy, broken whispers."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_003",
+   "ids": [
+    "E_Alice_CG_05_3::line_003"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 3,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"I'm touched, but... you needn't give me anything in return—*Hic!*—it's the thought that counts... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_005",
+   "ids": [
+    "E_Alice_CG_05_3::line_005"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 5,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"No, no, we'd like to show our gratitude. You're a fine server, and deserve a reward! We'll make sure you drink your \"fill,\" so to speak...\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_007",
+   "ids": [
+    "E_Alice_CG_05_3::line_007"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 7,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"But... I'd say I've already had more than enough to drink, no...? ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_009",
+   "ids": [
+    "E_Alice_CG_05_3::line_009"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 9,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "As they unbuttoned and revealed their cocks, Alice finally realized through a drunken haze what was about to happen."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_011",
+   "ids": [
+    "E_Alice_CG_05_3::line_011"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 11,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Her breath heaved as she stared at their shafts, already throbbing and hard."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_013",
+   "ids": [
+    "E_Alice_CG_05_3::line_013"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 13,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Oh...! ♥ *Hic!* This is how you want to thank me, then...? ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_015",
+   "ids": [
+    "E_Alice_CG_05_3::line_015"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 15,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"If you're sure... then...\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_017",
+   "ids": [
+    "E_Alice_CG_05_3::line_017"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 17,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"I accept your gifts! ♥ But... I won't hold back! Okay...?\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_019",
+   "ids": [
+    "E_Alice_CG_05_3::line_019"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 19,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Yet they didn't hold back either. Wasting no time, they set to tearing Alice's stockings roughly apart."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_021",
+   "ids": [
+    "E_Alice_CG_05_3::line_021"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 21,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Her exposed slit was already soaking wet beneath in pure betrayal of her eager anticipation."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_023",
+   "ids": [
+    "E_Alice_CG_05_3::line_023"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 23,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Ah... Apologies, Captain, I'm so wet already... ♥ I've made such a mess...♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_025",
+   "ids": [
+    "E_Alice_CG_05_3::line_025"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 25,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"But they're so eager to thank me for my service, so I... ♥ I can't turn them down now...\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_027",
+   "ids": [
+    "E_Alice_CG_05_3::line_027"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 27,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Alright... *Hic!* Let's get this party started, then... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_029",
+   "ids": [
+    "E_Alice_CG_05_3::line_029"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 29,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "One of the patrons swiftly stepped in front of Alice."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_031",
+   "ids": [
+    "E_Alice_CG_05_3::line_031"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 31,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Faced with the stiff member at attention before her, Alice propped a leg up onto a chair, almost instinctively."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_033",
+   "ids": [
+    "E_Alice_CG_05_3::line_033"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 33,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Her thighs parted to leave her completely exposed and ready to be taken."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_035",
+   "ids": [
+    "E_Alice_CG_05_3::line_035"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 35,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"So you'll be the first to... show me your gratitude... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_037",
+   "ids": [
+    "E_Alice_CG_05_3::line_037"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 37,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"You're rock hard... ♥ You must be ever so grateful, with an erection like that... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_039",
+   "ids": [
+    "E_Alice_CG_05_3::line_039"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 39,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Show me, then... *Hic!* Thank me... by thrusting it deep inside me! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_041",
+   "ids": [
+    "E_Alice_CG_05_3::line_041"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 41,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "As the thick shaft plunged into her, Alice's body arched instantly. She writhed and moaned in rhythm to each thrust."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_043",
+   "ids": [
+    "E_Alice_CG_05_3::line_043"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 43,
+   "token": "Alice_CG_05_Loop_moan",
+   "category": "narasi",
+   "masked": "Her now-disheveled bangs fell across her face, eyes emanating a raw and sultry, most intoxicating edge."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_045",
+   "ids": [
+    "E_Alice_CG_05_3::line_045"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 45,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Mmh, aaaaaah! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_047",
+   "ids": [
+    "E_Alice_CG_05_3::line_047"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 47,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Nngh, ahh...! ♥ Yes, that's it, right up to the hilt... Oh, it's so deep! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_049",
+   "ids": [
+    "E_Alice_CG_05_3::line_049"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 49,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"I'm... *Hic!* sorry, Captain...! Nnngh... ♥ I'm being ravished by... my own patrons... Oh, god, yes...! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_051",
+   "ids": [
+    "E_Alice_CG_05_3::line_051"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 51,
+   "token": "Alice_CG_05_Loop_moanLoud",
+   "category": "narasi",
+   "masked": "Pumping his hips with rising fervor, the man's thrusts reached a fever pitch. It wasn't long until he unleashed his load deep within Alice."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_053",
+   "ids": [
+    "E_Alice_CG_05_3::line_053"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 53,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Alice's eyes rolled back, vision flashing pure white as the sensation took over her mind. Her lips parted into a faint smile."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_055",
+   "ids": [
+    "E_Alice_CG_05_3::line_055"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 55,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"—Mmmgh...! ♥ Hahh, hahh, hahh...! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_057",
+   "ids": [
+    "E_Alice_CG_05_3::line_057"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 57,
+   "token": "Alice_CG_05_Loop_Afterglow",
+   "category": "narasi",
+   "masked": "Her own hips trembled, squirming involuntarily, as her pale skin flushed a hot red with a mix of ecstasy and shame."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_059",
+   "ids": [
+    "E_Alice_CG_05_3::line_059"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 59,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"You've come so much...! ♥ Thank you, thank you...! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_061",
+   "ids": [
+    "E_Alice_CG_05_3::line_061"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 61,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Oh, what's that in your mug, sir...? Is that *hic* a gift for me, too...? ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_063",
+   "ids": [
+    "E_Alice_CG_05_3::line_063"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 63,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"You're too kind... I won't waste a single drop! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_065",
+   "ids": [
+    "E_Alice_CG_05_3::line_065"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 65,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Alice threw back her head, tipped the mug filled with semen to her lips, and swallowed it in one go."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_067",
+   "ids": [
+    "E_Alice_CG_05_3::line_067"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 67,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"*Gulp*... Nn... *Gulp* Mmh...! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_069",
+   "ids": [
+    "E_Alice_CG_05_3::line_069"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 69,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Haahh...! So thick, and warm... ♥ I feel it sliding down my throat...! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_071",
+   "ids": [
+    "E_Alice_CG_05_3::line_071"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 71,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Yet the men's frenzied indulgence, framed under the guise of gratitude, was far from finished."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_073",
+   "ids": [
+    "E_Alice_CG_05_3::line_073"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 73,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Nn... ahh! Wait...! Please be gentle, sir, I... ah! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_075",
+   "ids": [
+    "E_Alice_CG_05_3::line_075"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 75,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Mmh...! ♥ I haven't even finished the last mug yet...!\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_077",
+   "ids": [
+    "E_Alice_CG_05_3::line_077"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 77,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Gahh... Nnngh! ♥ It's so much... it's spilling from my mouth...! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_079",
+   "ids": [
+    "E_Alice_CG_05_3::line_079"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 79,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Ravished and stripped down to nothing but pure instinct, her body greedily welcomed more, and more. The patrons held nothing back."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_081",
+   "ids": [
+    "E_Alice_CG_05_3::line_081"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 81,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Nn! ♥ Ahh! ♥ Mmmh, I'm sure... he'll...\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_083",
+   "ids": [
+    "E_Alice_CG_05_3::line_083"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 83,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"I'm sure... my Captain... will forgive me for all of this...! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_085",
+   "ids": [
+    "E_Alice_CG_05_3::line_085"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 85,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"So don't worry, fuck away! ♥ Please... cum as much as you want inside me...! ♥\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_087",
+   "ids": [
+    "E_Alice_CG_05_3::line_087"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 87,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The men didn't need to be told twice: they took her without so much of a hint of restraint."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_089",
+   "ids": [
+    "E_Alice_CG_05_3::line_089"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 89,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Countless customers had already enjoyed Alice's services, with almost every patron in the bar lustfully indulging in the party that unfolded."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_091",
+   "ids": [
+    "E_Alice_CG_05_3::line_091"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 91,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "With a grunt of gratitude and a thick load spurted inside her, one patron would pull out—only for the next cock to shove its way in, cramming inside her, again and again..."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_093",
+   "ids": [
+    "E_Alice_CG_05_3::line_093"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 93,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "She thought she might drown in those endless waves of pleasure. Alice's mind all but melted away entirely."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_095",
+   "ids": [
+    "E_Alice_CG_05_3::line_095"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 95,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "It was a hedonistic free-for-all. Nobody knew how long it had been going on for now, and most certainly not Alice."
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_097",
+   "ids": [
+    "E_Alice_CG_05_3::line_097"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 97,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Haahh, fuck...! ♥ Ohh... I p-promise...\""
+  },
+  {
+   "id": "E_Alice_CG_05_3::line_099",
+   "ids": [
+    "E_Alice_CG_05_3::line_099"
+   ],
+   "asset": "E_Alice_CG_05_3",
+   "line": 99,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"I promise that, tomorrow, I'll serve you all again...! ♥ Just like tonight...! ♥\""
+  }
+ ]
+}

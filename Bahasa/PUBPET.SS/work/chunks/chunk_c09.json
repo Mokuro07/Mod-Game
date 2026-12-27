@@ -1,0 +1,1996 @@
+{
+ "chunk": "c09",
+ "assets": [
+  "E_Anto_CG_04_2",
+  "E_Anto_CG_04_3",
+  "E_Anto_CG_04_4",
+  "E_Anto_CG_05_1",
+  "E_Anto_CG_05_2",
+  "E_Anto_CG_05_3"
+ ],
+ "count": 180,
+ "items": [
+  {
+   "id": "E_Anto_CG_04_2::line_031",
+   "ids": [
+    "E_Anto_CG_04_2::line_031"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 31,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "(slams the table and stands up)"
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_033",
+   "ids": [
+    "E_Anto_CG_04_2::line_033"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 33,
+   "token": "Anto_15",
+   "category": "dialog",
+   "masked": "\"(slam) That's not it at all!!\""
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_037",
+   "ids": [
+    "E_Anto_CG_04_2::line_037",
+    "E_Anto_CG_04_2::line_049"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 37,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "(sobbing)"
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_039",
+   "ids": [
+    "E_Anto_CG_04_2::line_039"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 39,
+   "token": "Anto_17",
+   "category": "dialog",
+   "masked": "\"I didn't do anything like that... I've been waiting for you, Boss, all this time... Why would you do something like this...?\""
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_041",
+   "ids": [
+    "E_Anto_CG_04_2::line_041"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 41,
+   "token": "Anto_15",
+   "category": "dialog",
+   "masked": "\"You never once looked at me like a woman... and then you just disappeared without saying a word...\""
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_043",
+   "ids": [
+    "E_Anto_CG_04_2::line_043"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 43,
+   "token": "Anto_15",
+   "category": "dialog",
+   "masked": "\"I've been looking for you for five whole years (sniffles)... but I couldn't find you, no matter how hard I tried...\""
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_045",
+   "ids": [
+    "E_Anto_CG_04_2::line_045"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 45,
+   "token": "Anto_15",
+   "category": "dialog",
+   "masked": "\"I know it was wrong of me to pull a stunt just to get your attention... but why... would you hand me over to other people...?\""
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_047",
+   "ids": [
+    "E_Anto_CG_04_2::line_047"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 47,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"It's just like...\""
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_051",
+   "ids": [
+    "E_Anto_CG_04_2::line_051"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 51,
+   "token": "Anto_15",
+   "category": "dialog",
+   "masked": "\"Shut up!\""
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_055",
+   "ids": [
+    "E_Anto_CG_04_2::line_055"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 55,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Look, I...\""
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_057",
+   "ids": [
+    "E_Anto_CG_04_2::line_057"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 57,
+   "token": "Anto_14",
+   "category": "dialog",
+   "masked": "\"(sniffles) You want to watch someone else take me away, Boss? Then you'd better look forward to tonight's show! Hmph!\""
+  },
+  {
+   "id": "E_Anto_CG_04_2::line_059",
+   "ids": [
+    "E_Anto_CG_04_2::line_059"
+   ],
+   "asset": "E_Anto_CG_04_2",
+   "line": 59,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "With that, she grabbed a package and stormed into the kitchen dressing room."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_001",
+   "ids": [
+    "E_Anto_CG_04_3::line_001"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 1,
+   "token": "Anto_CG_04_Loop_Tease",
+   "category": "narasi",
+   "masked": "It wasn't long before she opened the dressing room door, acting as if nothing had happened."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_003",
+   "ids": [
+    "E_Anto_CG_04_3::line_003"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 3,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"I put on this sexy lingerie just for you today! But if you thinks I'm too dirty for you, I guess I'll just show everyone else instead!\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_005",
+   "ids": [
+    "E_Anto_CG_04_3::line_005"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 5,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Ooooh! Fuck yeah, show us!\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_007",
+   "ids": [
+    "E_Anto_CG_04_3::line_007"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 7,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"You just walked out and you're soaking wet already, aren't you?\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_009",
+   "ids": [
+    "E_Anto_CG_04_3::line_009"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 9,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"You boys won't be put off by me like Boss is, will you? Hehe.\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_011",
+   "ids": [
+    "E_Anto_CG_04_3::line_011"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 11,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Hell no! I fantasize about you every single night, Anto!\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_013",
+   "ids": [
+    "E_Anto_CG_04_3::line_013"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 13,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Anto's tail quivered faintly with excitement as love juice dripped down her thighs from beneath her pantyless skirt."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_015",
+   "ids": [
+    "E_Anto_CG_04_3::line_015"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 15,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Ehehe... You don't have to just fantasize anymore, you know? My ass is right here in front of you all\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_017",
+   "ids": [
+    "E_Anto_CG_04_3::line_017"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 17,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Come on! Hurry up! Whip out your big cocks, everyone! I'm all ready for you!\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_019",
+   "ids": [
+    "E_Anto_CG_04_3::line_019"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 19,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"I'm begging you Everyone, please... gangbang me ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_021",
+   "ids": [
+    "E_Anto_CG_04_3::line_021"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 21,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "The patrons were just about to reach out and touch Anto when I couldn't help myself and stopped them."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_023",
+   "ids": [
+    "E_Anto_CG_04_3::line_023"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 23,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Huh?! What's wrong, Boss?\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_025",
+   "ids": [
+    "E_Anto_CG_04_3::line_025"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 25,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"What's the hold up? Come over here, hurry! Who's gonna make me cum today?\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_027",
+   "ids": [
+    "E_Anto_CG_04_3::line_027"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 27,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Then I'll never worry about Boss again and become that person's cum-bucket, okay? And if they call for me, I'll come running right away?\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_029",
+   "ids": [
+    "E_Anto_CG_04_3::line_029"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 29,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"You can even use me however you like, I won't mind at all!\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_031",
+   "ids": [
+    "E_Anto_CG_04_3::line_031"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 31,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Anto kept yelling for everyone to ravage her, like she'd given up on herself entirely."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_033",
+   "ids": [
+    "E_Anto_CG_04_3::line_033"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 33,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Everyone, go somewhere else.\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_035",
+   "ids": [
+    "E_Anto_CG_04_3::line_035"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 35,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Ah, alright.\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_037",
+   "ids": [
+    "E_Anto_CG_04_3::line_037"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 37,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "She swayed her hips on purpose, flaunting herself under the gaze of the patrons all around her."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_039",
+   "ids": [
+    "E_Anto_CG_04_3::line_039"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 39,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Eeeeeeeeh!? Why did everyone leave? Stupid Boss! Don't get in the way of my glorious hundred-man conquest!\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_041",
+   "ids": [
+    "E_Anto_CG_04_3::line_041"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 41,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"You won't fuck me yourself, and you won't let anyone else do it either... Idiot, idiot, idiot, idiot, idiot...\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_043",
+   "ids": [
+    "E_Anto_CG_04_3::line_043"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 43,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"You... don't push your luck.\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_045",
+   "ids": [
+    "E_Anto_CG_04_3::line_045"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 45,
+   "token": "Anto_CG_04_Loop_moan",
+   "category": "narasi",
+   "masked": "I put my hand on her ass, and she immediately started wiggling it as if to tempt me."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_047",
+   "ids": [
+    "E_Anto_CG_04_3::line_047"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 47,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"That tickles, Boss! Stop it! If you don't hurry up and let everyone ravage ravage my useless little pussy with their cocks...\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_049",
+   "ids": [
+    "E_Anto_CG_04_3::line_049"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 49,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Fine, you filthy slut... I'll take care of you myself.\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_051",
+   "ids": [
+    "E_Anto_CG_04_3::line_051"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 51,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"My pussy is really tight, you know It won't go in that easily?\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_053",
+   "ids": [
+    "E_Anto_CG_04_3::line_053"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 53,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The patrons reluctantly moved to other seats while Anto bit her lip in frustration, her tail drooping as she glared at the Boss."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_055",
+   "ids": [
+    "E_Anto_CG_04_3::line_055"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 55,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Woooaaahhhhh! No, no, no!! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_057",
+   "ids": [
+    "E_Anto_CG_04_3::line_057"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 57,
+   "token": "Anto_CG_04_Loop_moanFist",
+   "category": "narasi",
+   "masked": "Anto's pussy was soaked to the limit, and love juice ran down her thighs and pooled into a puddle on the floor."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_059",
+   "ids": [
+    "E_Anto_CG_04_3::line_059"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 59,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Aaaah... Saved it all this time just for you, Boss... My virgin pussy... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_061",
+   "ids": [
+    "E_Anto_CG_04_3::line_061"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 61,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"A mere bunny girl, talking back to me? Well, well... This is your punishment.\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_063",
+   "ids": [
+    "E_Anto_CG_04_3::line_063"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 63,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Nnh... ❤ Aahh! ❤ I'm sorry... I'm a slutty bunny girl! ❤ Please punish me in front of everyone, Boss! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_065",
+   "ids": [
+    "E_Anto_CG_04_3::line_065"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 65,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Hey, everyone wants to know why you weren't wearing panties in the first place.\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_067",
+   "ids": [
+    "E_Anto_CG_04_3::line_067"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 67,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Want to be punished? Then how about explaining yourself first?\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_069",
+   "ids": [
+    "E_Anto_CG_04_3::line_069",
+    "E_Anto_CG_04_3::line_107"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 69,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Anto's tail thrashed wildly each time the boss' hand kneaded her ass, and her pussy clenched and opened."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_071",
+   "ids": [
+    "E_Anto_CG_04_3::line_071"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 71,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Aah, nnahh ❤ Aaaah ❤ I'm sorry, I wanted to have sex so badly, but you weren't here...\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_073",
+   "ids": [
+    "E_Anto_CG_04_3::line_073"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 73,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Uuuuugh... ❤ That's why I flaunted my ass and my pussy... for everyone to see... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_075",
+   "ids": [
+    "E_Anto_CG_04_3::line_075"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 75,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Aaaaaah! nnngh ❤ Every night, I replay the way everyone ogled me ❤ and imagine being pinned down and gangbanged by you all in the most humiliating way... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_077",
+   "ids": [
+    "E_Anto_CG_04_3::line_077"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 77,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"And then I touch myself to the fantasy of how you'd react once you found out ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_079",
+   "ids": [
+    "E_Anto_CG_04_3::line_079"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 79,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Mmh... ❤ But I only thought it to myself... ❤ Because I... ❤ only love you, Boss. ❤ I only want to be used by you, Boss aaaaah! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_081",
+   "ids": [
+    "E_Anto_CG_04_3::line_081"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 81,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Oohh. ❤ So you're the only one I've ever wanted to seduce... Boss ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_083",
+   "ids": [
+    "E_Anto_CG_04_3::line_083"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 83,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Looks like you've still got enough breath to talk back.\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_085",
+   "ids": [
+    "E_Anto_CG_04_3::line_085"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 85,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Nnh... ❤ Uuuugh! ❤ I'm sorry, Boss... ❤ I've been teasing everyone and showing off like this every day... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_087",
+   "ids": [
+    "E_Anto_CG_04_3::line_087"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 87,
+   "token": "Anto_CG_04_Loop_moanFistLoud",
+   "category": "narasi",
+   "masked": "Her thighs trembled faintly as love juice trickled down the inside of each one."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_089",
+   "ids": [
+    "E_Anto_CG_04_3::line_089"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 89,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"So... please punish me even harder, Boss ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_091",
+   "ids": [
+    "E_Anto_CG_04_3::line_091"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 91,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Dammit! We were totally being used!\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_093",
+   "ids": [
+    "E_Anto_CG_04_3::line_093"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 93,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Nnh ❤ Uuu, ugh ❤ Your cock is incredible, way more intense than your fist. ❤ Ohhhhhh!!\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_095",
+   "ids": [
+    "E_Anto_CG_04_3::line_095"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 95,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"How about you come live at my place? You're my pet anyway, aren't you?\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_097",
+   "ids": [
+    "E_Anto_CG_04_3::line_097"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 97,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Haaah ❤ Mmph ❤ Mmn! I ❤ want to live with you, Boss ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_099",
+   "ids": [
+    "E_Anto_CG_04_3::line_099"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 99,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Then I'll go buy a collar and a doghouse tomorrow. You better bark to wake me up every morning, got it?\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_101",
+   "ids": [
+    "E_Anto_CG_04_3::line_101"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 101,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Nnh ❤ Uuu, uuu ❤ I don't wanna sleep in a doghouse, I want to sleep in your arms! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_103",
+   "ids": [
+    "E_Anto_CG_04_3::line_103"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 103,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"If I get to sleep in your arms then every morning... I'll wake you up with a blowjob, you know... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_105",
+   "ids": [
+    "E_Anto_CG_04_3::line_105"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 105,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Oooooh, I'm gonna cum! I'm... cummiiiing... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_109",
+   "ids": [
+    "E_Anto_CG_04_3::line_109"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 109,
+   "token": "Anto_CG_04_Loop_Afterglow",
+   "category": "narasi",
+   "masked": "She slumped completely limp, a blissful, dopey giggle escaping her lips."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_111",
+   "ids": [
+    "E_Anto_CG_04_3::line_111"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 111,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"—Aaaahhh... ❤ Haaah... ❤ Haaah... ❤ Haaah... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_113",
+   "ids": [
+    "E_Anto_CG_04_3::line_113"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 113,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Anto... I'm sorry I kept you waiting for five years.\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_115",
+   "ids": [
+    "E_Anto_CG_04_3::line_115"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 115,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Huff... ❤ Pant... ❤ Why are you saying that out of nowhere, Boss? ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_117",
+   "ids": [
+    "E_Anto_CG_04_3::line_117"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 117,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"I love you. Let's be together.\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_119",
+   "ids": [
+    "E_Anto_CG_04_3::line_119"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 119,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"No waaay... ❤ Boss... you said all those awful things to me! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_121",
+   "ids": [
+    "E_Anto_CG_04_3::line_121"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 121,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"You can't just smooth things over that easily with a few words ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_123",
+   "ids": [
+    "E_Anto_CG_04_3::line_123"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 123,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Just words aren't nearly enough... ❤ I need more, give me so much more... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_125",
+   "ids": [
+    "E_Anto_CG_04_3::line_125"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 125,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Tears welled in her eyes as she clung to the Boss for dear life."
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_127",
+   "ids": [
+    "E_Anto_CG_04_3::line_127"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 127,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Buuut Ehehe... If you cum inside me, I will forgive you, Boss. ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_129",
+   "ids": [
+    "E_Anto_CG_04_3::line_129"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 129,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Make my body... yours, Boss ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_131",
+   "ids": [
+    "E_Anto_CG_04_3::line_131"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 131,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Cum inside me... ❤ Mark me from the inside... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_133",
+   "ids": [
+    "E_Anto_CG_04_3::line_133"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 133,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Then give the most precious thing... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_135",
+   "ids": [
+    "E_Anto_CG_04_3::line_135"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 135,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"You should've given it to me ages ago, Boss... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_3::line_137",
+   "ids": [
+    "E_Anto_CG_04_3::line_137"
+   ],
+   "asset": "E_Anto_CG_04_3",
+   "line": 137,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Give me... \"love ❤\"... ohh... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_04_4::line_001",
+   "ids": [
+    "E_Anto_CG_04_4::line_001"
+   ],
+   "asset": "E_Anto_CG_04_4",
+   "line": 1,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "The patrons gradually thinned out, and a calm settled over the tavern."
+  },
+  {
+   "id": "E_Anto_CG_04_4::line_003",
+   "ids": [
+    "E_Anto_CG_04_4::line_003"
+   ],
+   "asset": "E_Anto_CG_04_4",
+   "line": 3,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "Losing was slowly becoming nothing out of the ordinary."
+  },
+  {
+   "id": "E_Anto_CG_04_4::line_005",
+   "ids": [
+    "E_Anto_CG_04_4::line_005"
+   ],
+   "asset": "E_Anto_CG_04_4",
+   "line": 5,
+   "token": "Anto_Lose",
+   "category": "narasi",
+   "masked": "\"I'm looking forward to our next game.\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_001",
+   "ids": [
+    "E_Anto_CG_05_1::line_001"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Anto had been waiting like an eager puppy for me to open up shop."
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_003",
+   "ids": [
+    "E_Anto_CG_05_1::line_003"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 3,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I patted her head after she downed her drink in one go, and she gave me a sweet, melty smile."
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_005",
+   "ids": [
+    "E_Anto_CG_05_1::line_005"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 5,
+   "token": "Anto_12",
+   "category": "dialog",
+   "masked": "\"Hehehe...\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_007",
+   "ids": [
+    "E_Anto_CG_05_1::line_007"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She headed upstairs for a bath afterward, and the tavern suddenly came alive. A regular came over to chat."
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_009",
+   "ids": [
+    "E_Anto_CG_05_1::line_009"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 9,
+   "token": "Andon",
+   "category": "dialog",
+   "masked": "\"Hey, Boss, did Miss Anto say anything about that shady quest tomorrow?\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_011",
+   "ids": [
+    "E_Anto_CG_05_1::line_011"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 11,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Shady? I haven't heard a word about it yet...?\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_013",
+   "ids": [
+    "E_Anto_CG_05_1::line_013"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 13,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Can you fill me in on the details?\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_015",
+   "ids": [
+    "E_Anto_CG_05_1::line_015"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 15,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"A month of free drinks should cover the info.\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_017",
+   "ids": [
+    "E_Anto_CG_05_1::line_017"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 17,
+   "token": "Andon",
+   "category": "dialog",
+   "masked": "\"...Hmm, well, in that case.\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_019",
+   "ids": [
+    "E_Anto_CG_05_1::line_019"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 19,
+   "token": "Andon",
+   "category": "dialog",
+   "masked": "\"Anto accepted a quest to take down a mutated Claw-Tongued Frog on the 108th floor. And word is she has to harvest its brain, too.\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_021",
+   "ids": [
+    "E_Anto_CG_05_1::line_021"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 21,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"A Claw-Tongued Frog? The 108th floor should be Needle Wasp territory. There's no way it could survive there.\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_023",
+   "ids": [
+    "E_Anto_CG_05_1::line_023"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 23,
+   "token": "Andon",
+   "category": "dialog",
+   "masked": "\"Right? Sketchy as hell. And who in their right mind would even need a Claw-Tongued Frog's brain anyway?\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_025",
+   "ids": [
+    "E_Anto_CG_05_1::line_025"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 25,
+   "token": "Andon",
+   "category": "dialog",
+   "masked": "\"The client's completely anonymous, and the reward is ridiculously high. Even if it's all about the coin, it stinks of trouble.\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_027",
+   "ids": [
+    "E_Anto_CG_05_1::line_027"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 27,
+   "token": "Anto_04",
+   "category": "dialog",
+   "masked": "\"...Geez, and here I was wondering what you two were talking about...\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_029",
+   "ids": [
+    "E_Anto_CG_05_1::line_029"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 29,
+   "token": "Anto_03",
+   "category": "dialog",
+   "masked": "\"This is such a bad habit of yours, Boss! You're definitely gonna nag my ear off again!\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_031",
+   "ids": [
+    "E_Anto_CG_05_1::line_031"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 31,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Sounds like you might have to deal with two of them at once. And whatever the client's after is suspicious as hell, too.\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_033",
+   "ids": [
+    "E_Anto_CG_05_1::line_033"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 33,
+   "token": "Anto_01",
+   "category": "dialog",
+   "masked": "\"I took on a similar quest before and came back in one piece, didn't I?\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_035",
+   "ids": [
+    "E_Anto_CG_05_1::line_035"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 35,
+   "token": "Anto_02",
+   "category": "dialog",
+   "masked": "\"Even if you try to hold me back, Boss, I can handle it just fine on my own.\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_037",
+   "ids": [
+    "E_Anto_CG_05_1::line_037"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 37,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Then let's settle it with one match. If I win, I'm coming with you on that quest.\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_039",
+   "ids": [
+    "E_Anto_CG_05_1::line_039"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 39,
+   "token": "Anto_12",
+   "category": "dialog",
+   "masked": "\"And if I win... you gotta make me the boss of this tavern!\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_041",
+   "ids": [
+    "E_Anto_CG_05_1::line_041"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 41,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...You're still on about that?\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_043",
+   "ids": [
+    "E_Anto_CG_05_1::line_043"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 43,
+   "token": "Anto_02",
+   "category": "dialog",
+   "masked": "\"You know, you can ask for something way more outrageous, Boss. No need to hold back.\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_045",
+   "ids": [
+    "E_Anto_CG_05_1::line_045"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 45,
+   "token": "Anto_06",
+   "category": "dialog",
+   "masked": "\"I wanna be the boss of this tavern! Then I'm gonna boss you around! Hehehe!\""
+  },
+  {
+   "id": "E_Anto_CG_05_1::line_047",
+   "ids": [
+    "E_Anto_CG_05_1::line_047"
+   ],
+   "asset": "E_Anto_CG_05_1",
+   "line": 47,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...Eh, whatever. Fine by me.\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_001",
+   "ids": [
+    "E_Anto_CG_05_2::line_001"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 1,
+   "token": "DungeonCorridor",
+   "category": "narasi",
+   "masked": "I'd won, so Anto reluctantly took me along to the quest site."
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_003",
+   "ids": [
+    "E_Anto_CG_05_2::line_003"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 3,
+   "token": "Anto_06",
+   "category": "dialog",
+   "masked": "\"Anton, deploy the bug-repellent lamp!\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_005",
+   "ids": [
+    "E_Anto_CG_05_2::line_005"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 5,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Things look bad! Fall back through that door to the 106th floor!\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_007",
+   "ids": [
+    "E_Anto_CG_05_2::line_007"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 7,
+   "token": "Andon",
+   "category": "dialog",
+   "masked": "\"Bug-repellent lamp set! We're safe within a ten-meter radius!\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_009",
+   "ids": [
+    "E_Anto_CG_05_2::line_009"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 9,
+   "token": "NPC_2",
+   "category": "dialog",
+   "masked": "\"Something's wrong! I'm picking up six Death Mountain signatures within twenty klicks! And they're headed straight for us!\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_011",
+   "ids": [
+    "E_Anto_CG_05_2::line_011"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 11,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Get back, everyone! Brace yourselves and don't take a direct hit!\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_013",
+   "ids": [
+    "E_Anto_CG_05_2::line_013"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 13,
+   "token": "NPC_2",
+   "category": "dialog",
+   "masked": "\"Waaaah—! ...Huh? The Death Mountain signatures stopped?\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_015",
+   "ids": [
+    "E_Anto_CG_05_2::line_015"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 15,
+   "token": "Andon",
+   "category": "dialog",
+   "masked": "\"Were they after this Claw-Tongued Frog? But still...\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_017",
+   "ids": [
+    "E_Anto_CG_05_2::line_017"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 17,
+   "token": "Anto_05",
+   "category": "dialog",
+   "masked": "\"The frog's head is... smashed to bits... Does that mean we failed the quest?\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_019",
+   "ids": [
+    "E_Anto_CG_05_2::line_019"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 19,
+   "token": "Enemy_1",
+   "category": "dialog",
+   "masked": "\"No... Its head may be crushed, but what we need is still in one piece.\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_021",
+   "ids": [
+    "E_Anto_CG_05_2::line_021"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 21,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Who are you?! ...Wait, are you the client?\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_023",
+   "ids": [
+    "E_Anto_CG_05_2::line_023"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 23,
+   "token": "Enemy_1",
+   "category": "dialog",
+   "masked": "\"Why, yes. ...Oh, by the way, the higher-ups want the small, cute type of merchandise too... Someone just like you.\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_025",
+   "ids": [
+    "E_Anto_CG_05_2::line_025"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 25,
+   "token": "Anto_04",
+   "category": "dialog",
+   "masked": "\"...!\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_027",
+   "ids": [
+    "E_Anto_CG_05_2::line_027"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 27,
+   "token": "DungeonCorridor",
+   "category": "narasi",
+   "masked": "Anto froze mid-motion. ...No, everyone except the client had lost control of their bodies."
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_029",
+   "ids": [
+    "E_Anto_CG_05_2::line_029"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 29,
+   "token": "Anto_17",
+   "category": "dialog",
+   "masked": "\"N-no... Why... why can't I move my body...?!\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_031",
+   "ids": [
+    "E_Anto_CG_05_2::line_031"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 31,
+   "token": "Enemy_2",
+   "category": "dialog",
+   "masked": "\"Hahaha, struggling won't do you any good. You'll all succumb to the power of this ring soon enough.\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_033",
+   "ids": [
+    "E_Anto_CG_05_2::line_033"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 33,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"It's the ring?! Dammit... you bastard...!\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_035",
+   "ids": [
+    "E_Anto_CG_05_2::line_035"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 35,
+   "token": "Enemy_2",
+   "category": "dialog",
+   "masked": "\"...What's with that glare? ...Ah, I get it. So you two are lovers.\""
+  },
+  {
+   "id": "E_Anto_CG_05_2::line_037",
+   "ids": [
+    "E_Anto_CG_05_2::line_037"
+   ],
+   "asset": "E_Anto_CG_05_2",
+   "line": 37,
+   "token": "Enemy_2",
+   "category": "dialog",
+   "masked": "\"You'll be far happier with us, though... Come now, your resistance should be breaking down any second.\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_001",
+   "ids": [
+    "E_Anto_CG_05_3::line_001"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 1,
+   "token": "Anto_CG_05_Loop_Tease",
+   "category": "narasi",
+   "masked": "Her legs quivered slightly as her sweet juices trickled down her inner thighs."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_003",
+   "ids": [
+    "E_Anto_CG_05_3::line_003"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 3,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Aahh... I give up... ❤ I want to go with you... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_005",
+   "ids": [
+    "E_Anto_CG_05_3::line_005"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 5,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Turn me into the lordlings' cum-bucket... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_007",
+   "ids": [
+    "E_Anto_CG_05_3::line_007"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 7,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Anto spread her legs wide in complete surrender."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_009",
+   "ids": [
+    "E_Anto_CG_05_3::line_009"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 9,
+   "token": "enemy",
+   "category": "dialog",
+   "masked": "\"Didn't expect you to be such a filthy slut. Saves me the trouble of training you.\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_011",
+   "ids": [
+    "E_Anto_CG_05_3::line_011"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 11,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "She began masturbating right in front of the client, even as he cursed her out."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_013",
+   "ids": [
+    "E_Anto_CG_05_3::line_013"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 13,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Haaah ❤ haaah ❤ That's not true... I've only ever slept with Boss... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_015",
+   "ids": [
+    "E_Anto_CG_05_3::line_015"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 15,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"But just one cock... ❤ is never enough for me... ngh ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_017",
+   "ids": [
+    "E_Anto_CG_05_3::line_017"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 17,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Every single day... I touch myself while fantasizing about getting gangbanged by all our party members ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_019",
+   "ids": [
+    "E_Anto_CG_05_3::line_019"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 19,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The client finally couldn't hold back any longer and whipped his cock out of his pants."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_021",
+   "ids": [
+    "E_Anto_CG_05_3::line_021"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 21,
+   "token": "enemy",
+   "category": "dialog",
+   "masked": "\"Very good... You seem to be enjoying yourself, so I'll turn you into a cum-bucket just like you asked.\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_023",
+   "ids": [
+    "E_Anto_CG_05_3::line_023"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 23,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Ehehe ❤ Boss, make sure you watch me closely ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_025",
+   "ids": [
+    "E_Anto_CG_05_3::line_025"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 25,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"From now on... I'm going to be you lordlings' personal cum-bucket! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_027",
+   "ids": [
+    "E_Anto_CG_05_3::line_027"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 27,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Aaah ❤ I wonder... what's going to be done to me next ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_029",
+   "ids": [
+    "E_Anto_CG_05_3::line_029"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 29,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"But I might never get to see you again, Boss ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_031",
+   "ids": [
+    "E_Anto_CG_05_3::line_031"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 31,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "\"(Sound of a blade cleaving a head clean off)\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_033",
+   "ids": [
+    "E_Anto_CG_05_3::line_033"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 33,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "I seized the split-second opening, slashed, and snatched the ring. Our bodies were free again right away."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_035",
+   "ids": [
+    "E_Anto_CG_05_3::line_035"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 35,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Sorry about that, Boss... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_037",
+   "ids": [
+    "E_Anto_CG_05_3::line_037"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 37,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"What I said just now was only... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_039",
+   "ids": [
+    "E_Anto_CG_05_3::line_039"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 39,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"I know.\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_041",
+   "ids": [
+    "E_Anto_CG_05_3::line_041"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 41,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "We took only the money from the client's corpse and got out of there fast."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_043",
+   "ids": [
+    "E_Anto_CG_05_3::line_043"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 43,
+   "token": "npc_2",
+   "category": "dialog",
+   "masked": "\"Aah... that was way too close.\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_045",
+   "ids": [
+    "E_Anto_CG_05_3::line_045"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 45,
+   "token": "npc_2",
+   "category": "dialog",
+   "masked": "\"Let's just head back for now... Goodbye, everyone.\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_047",
+   "ids": [
+    "E_Anto_CG_05_3::line_047"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 47,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Hounded by spears the entire damn time... That was easily the worst quest ever.\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_049",
+   "ids": [
+    "E_Anto_CG_05_3::line_049"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 49,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Let's take a quick breather. As long as we don't mess with Death Mountain, this floor's pretty safe.\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_051",
+   "ids": [
+    "E_Anto_CG_05_3::line_051"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 51,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Haa... ❤ haa... ❤ Yeah ❤ I'm beat too... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_053",
+   "ids": [
+    "E_Anto_CG_05_3::line_053"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 53,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"I really need to recharge with some proper nourishment ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_055",
+   "ids": [
+    "E_Anto_CG_05_3::line_055"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 55,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"...Nn-ah ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_057",
+   "ids": [
+    "E_Anto_CG_05_3::line_057"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 57,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "I whipped out my cock and slapped it across Anto's face."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_059",
+   "ids": [
+    "E_Anto_CG_05_3::line_059"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 59,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"The client said you didn't need any training... but I beg to differ.\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_061",
+   "ids": [
+    "E_Anto_CG_05_3::line_061"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 61,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Leaving a slut like you unchecked is just asking for trouble...\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_063",
+   "ids": [
+    "E_Anto_CG_05_3::line_063"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 63,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Ahahaha You're getting super horny, boss. ❤ Are you getting off on the thought of me turning into the lordlings' cum-bucket?\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_065",
+   "ids": [
+    "E_Anto_CG_05_3::line_065"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 65,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Calling me a slut when your own cock is this rock-hard, Boss... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_067",
+   "ids": [
+    "E_Anto_CG_05_3::line_067"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 67,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Her pussy twitched and pulsed, slick juices dripping down her thighs and onto the floor."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_069",
+   "ids": [
+    "E_Anto_CG_05_3::line_069"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 69,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Ehehehe, you're so dirty, Boss... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_071",
+   "ids": [
+    "E_Anto_CG_05_3::line_071"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 71,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"You're waiting for my cock while fantasizing about getting ravaged by the party's cocks, so who's the real pervert here, you filthy slut?\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_073",
+   "ids": [
+    "E_Anto_CG_05_3::line_073"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 73,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "She licked her lips and leaned in close, sniffing at my cock as if taking in its scent."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_075",
+   "ids": [
+    "E_Anto_CG_05_3::line_075"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 75,
+   "token": "Anto_CG_05_Loop_Feramoan",
+   "category": "narasi",
+   "masked": "Her pussy already glistened with honeyed juices, droplets trickling down her thighs onto the floor."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_077",
+   "ids": [
+    "E_Anto_CG_05_3::line_077"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 77,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Lick... slurp... chuu ❤ I'm sorry... ❤ I only did it... to get your attention, Boss... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_079",
+   "ids": [
+    "E_Anto_CG_05_3::line_079"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 79,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Gulp ❤ Schlup... sluuurp... ❤ I'd never do this for anyone but you, Boss ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_081",
+   "ids": [
+    "E_Anto_CG_05_3::line_081"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 81,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Damn it, this tongue work...! When the hell did you get this good at sucking cock...?!\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_083",
+   "ids": [
+    "E_Anto_CG_05_3::line_083"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 83,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Well... ❤ I'd never do this with anyone but you, Boss. ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_085",
+   "ids": [
+    "E_Anto_CG_05_3::line_085"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 85,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Lick... sluuurp ❤ Gulp... schluck... ❤ But honestly... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_087",
+   "ids": [
+    "E_Anto_CG_05_3::line_087"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 87,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Haa... ❤ haa... ❤ Glorp... schlick ❤ Sluuuurp... nnh ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_089",
+   "ids": [
+    "E_Anto_CG_05_3::line_089"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 89,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "At some point the other party members had started stroking their cocks, and she sent them a knowing look."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_091",
+   "ids": [
+    "E_Anto_CG_05_3::line_091"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 91,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Had this bitch been practicing on them...?! I rammed my cock deep down her throat to punish her."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_093",
+   "ids": [
+    "E_Anto_CG_05_3::line_093"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 93,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"If you want to tease me that badly, I'll give you exactly what you're begging for!\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_095",
+   "ids": [
+    "E_Anto_CG_05_3::line_095"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 95,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Mmmghh... ❤ N-no... ❤ I've only... been practicing on eggplants this whole time ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_097",
+   "ids": [
+    "E_Anto_CG_05_3::line_097"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 97,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Mmph-glk ❤ You're jealous even of eggplants... ❤ You're so petty, Boss ❤\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_099",
+   "ids": [
+    "E_Anto_CG_05_3::line_099"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 99,
+   "token": "Anto_CG_05_Loop_FeramoanLoud",
+   "category": "narasi",
+   "masked": "She trembled all over, her hair plastered to her face with sweat and her eyes glassy and vacant."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_101",
+   "ids": [
+    "E_Anto_CG_05_3::line_101"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 101,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Still got enough breath to talk back with a cock shoved down your throat, huh?\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_103",
+   "ids": [
+    "E_Anto_CG_05_3::line_103"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 103,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Looks like I'll have to spend a lot more time properly training you, you disobedient bitch.\""
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_105",
+   "ids": [
+    "E_Anto_CG_05_3::line_105"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 105,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "She wrapped her lips tightly around my shaft, strings of saliva dripping down her chin."
+  },
+  {
+   "id": "E_Anto_CG_05_3::line_107",
+   "ids": [
+    "E_Anto_CG_05_3::line_107"
+   ],
+   "asset": "E_Anto_CG_05_3",
+   "line": 107,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Slurp... gaggh... ❤ Who's the one who made me wait five whole years... glorp... all alone. ❤\""
+  }
+ ]
+}

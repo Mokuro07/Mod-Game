@@ -1,0 +1,1998 @@
+{
+ "chunk": "c13",
+ "assets": [
+  "E_Anto_CG_10_1",
+  "E_Anto_CG_10_2",
+  "E_Anto_CG_10_3",
+  "E_Anto_CG_10_4",
+  "E_Hetty_CG_01_1",
+  "E_Hetty_CG_01_2",
+  "E_Hetty_CG_01_3"
+ ],
+ "count": 180,
+ "items": [
+  {
+   "id": "E_Anto_CG_10_1::line_031",
+   "ids": [
+    "E_Anto_CG_10_1::line_031"
+   ],
+   "asset": "E_Anto_CG_10_1",
+   "line": 31,
+   "token": "Anto_02",
+   "category": "dialog",
+   "masked": "\"Ehehehe... The boss blow sthem out with me.\""
+  },
+  {
+   "id": "E_Anto_CG_10_1::line_033",
+   "ids": [
+    "E_Anto_CG_10_1::line_033"
+   ],
+   "asset": "E_Anto_CG_10_1",
+   "line": 33,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "With everyone watching, Anto and I blew out the candles together, and the tavern lights came back on."
+  },
+  {
+   "id": "E_Anto_CG_10_1::line_035",
+   "ids": [
+    "E_Anto_CG_10_1::line_035"
+   ],
+   "asset": "E_Anto_CG_10_1",
+   "line": 35,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Everyone had showered Anto with enough gifts to replace her entire set of gear—except for the red scarf I'd given her, which she still always wore."
+  },
+  {
+   "id": "E_Anto_CG_10_1::line_037",
+   "ids": [
+    "E_Anto_CG_10_1::line_037"
+   ],
+   "asset": "E_Anto_CG_10_1",
+   "line": 37,
+   "token": "Anto_01",
+   "category": "dialog",
+   "masked": "\"Boss...\""
+  },
+  {
+   "id": "E_Anto_CG_10_1::line_039",
+   "ids": [
+    "E_Anto_CG_10_1::line_039"
+   ],
+   "asset": "E_Anto_CG_10_1",
+   "line": 39,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...Care to make a bet?\""
+  },
+  {
+   "id": "E_Anto_CG_10_1::line_041",
+   "ids": [
+    "E_Anto_CG_10_1::line_041"
+   ],
+   "asset": "E_Anto_CG_10_1",
+   "line": 41,
+   "token": "Anto_12",
+   "category": "dialog",
+   "masked": "\"Whatever you want from me, Boss... anything goes! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_1::line_043",
+   "ids": [
+    "E_Anto_CG_10_1::line_043"
+   ],
+   "asset": "E_Anto_CG_10_1",
+   "line": 43,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The stakes of the wager were completely up in the air, but I didn't feel the slightest bit uneasy."
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_001",
+   "ids": [
+    "E_Anto_CG_10_2::line_001"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "A palpable tension hung in the air throughout the tavern."
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_003",
+   "ids": [
+    "E_Anto_CG_10_2::line_003"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 3,
+   "token": "Anto_15",
+   "category": "dialog",
+   "masked": "\"Today's my birthday, you know! You could've at least let me win just this once!!!!!\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_005",
+   "ids": [
+    "E_Anto_CG_10_2::line_005"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 5,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Sorry... but there was a reason I had to win, no matter what.\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_007",
+   "ids": [
+    "E_Anto_CG_10_2::line_007"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I took out the gift box I'd bought at the jeweler's earlier that day, right there in front of everyone. It was no bigger than half a fist, and inside lay a silver ring set with a tiny round amber stone—the exact color of Anto's eyes."
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_009",
+   "ids": [
+    "E_Anto_CG_10_2::line_009"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 9,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Oooohhhhhh!!!!!!!!!!!!\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_011",
+   "ids": [
+    "E_Anto_CG_10_2::line_011"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 11,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Hey, quit pouting and take a good look.\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_013",
+   "ids": [
+    "E_Anto_CG_10_2::line_013"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 13,
+   "token": "Anto_14",
+   "category": "dialog",
+   "masked": "I'm not pouting!"
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_015",
+   "ids": [
+    "E_Anto_CG_10_2::line_015"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 15,
+   "token": "Anto_16",
+   "category": "dialog",
+   "masked": "\"...Huh? What is this...?\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_017",
+   "ids": [
+    "E_Anto_CG_10_2::line_017"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 17,
+   "token": "Anto_13",
+   "category": "dialog",
+   "masked": "\"D-don't tell me it's a vibrating egg... You're trying to embarrass me again, Boss!!!\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_019",
+   "ids": [
+    "E_Anto_CG_10_2::line_019"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 19,
+   "token": "Anto_10",
+   "category": "dialog",
+   "masked": "\"Or maybe... gold coins? Ooh... ehehehe I do love money...\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_021",
+   "ids": [
+    "E_Anto_CG_10_2::line_021"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 21,
+   "token": "Anto_16",
+   "category": "dialog",
+   "masked": "\"Uuu... Why is everyone being so quiet...? You guys aren't in cahoots to prank me, are you...?\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_023",
+   "ids": [
+    "E_Anto_CG_10_2::line_023"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 23,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I opened the box, and under the tavern lights the ring gave off a golden glow that lit up the tears gathering at the corners of Anto's eyes."
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_025",
+   "ids": [
+    "E_Anto_CG_10_2::line_025"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 25,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Anto... will you marry me?\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_027",
+   "ids": [
+    "E_Anto_CG_10_2::line_027"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 27,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Ever since I first laid eyes on you back at the orphanage... and throughout all our adventures together, just the two of us, I've been in love with you...\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_029",
+   "ids": [
+    "E_Anto_CG_10_2::line_029"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 29,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Will you be my wife?\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_031",
+   "ids": [
+    "E_Anto_CG_10_2::line_031"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 31,
+   "token": "Anto_17",
+   "category": "dialog",
+   "masked": "\"I... I... Waaaaah...\""
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_033",
+   "ids": [
+    "E_Anto_CG_10_2::line_033"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 33,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Anto threw herself into my arms, clinging to me tight, and a small box tumbled out from inside her scarf."
+  },
+  {
+   "id": "E_Anto_CG_10_2::line_035",
+   "ids": [
+    "E_Anto_CG_10_2::line_035"
+   ],
+   "asset": "E_Anto_CG_10_2",
+   "line": 35,
+   "token": "Anto_18",
+   "category": "dialog",
+   "masked": "\"I will! Of course I will...\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_001",
+   "ids": [
+    "E_Anto_CG_10_3::line_001"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 1,
+   "token": "Anto_CG_10_Loop_Tease",
+   "category": "narasi",
+   "masked": "The tavern was going to be a wedding venue today."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_003",
+   "ids": [
+    "E_Anto_CG_10_3::line_003"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 3,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Mmm... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_005",
+   "ids": [
+    "E_Anto_CG_10_3::line_005"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 5,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Heh.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_007",
+   "ids": [
+    "E_Anto_CG_10_3::line_007"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 7,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"...Never thought I'd live to see a wedding this depraved.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_009",
+   "ids": [
+    "E_Anto_CG_10_3::line_009"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 9,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "The wedding dress I'd personally designed was practically erotic lingerie now, leaving all her most sensitive parts on full display."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_011",
+   "ids": [
+    "E_Anto_CG_10_3::line_011"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 11,
+   "token": "godfather",
+   "category": "dialog",
+   "masked": "\"Now, bride and groom, please exchange rings.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_013",
+   "ids": [
+    "E_Anto_CG_10_3::line_013"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 13,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "I took Anto's hand and slipped the ring onto her ring finger."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_015",
+   "ids": [
+    "E_Anto_CG_10_3::line_015"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 15,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Boss... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_017",
+   "ids": [
+    "E_Anto_CG_10_3::line_017"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 17,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Your turn.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_019",
+   "ids": [
+    "E_Anto_CG_10_3::line_019"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 19,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Anto smiled seductively and stuck out her tongue, a damp ring the same color as her eyes resting on it."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_021",
+   "ids": [
+    "E_Anto_CG_10_3::line_021"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 21,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Her pure white wedding dress was already in disarray, her nipples poking out and her pussy glistening with her juices."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_023",
+   "ids": [
+    "E_Anto_CG_10_3::line_023"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 23,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Mmm... ❤ Mm-haah... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_025",
+   "ids": [
+    "E_Anto_CG_10_3::line_025"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 25,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "I slid my ring and middle finger into Anto's mouth and felt her tongue and the ring intertwine."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_027",
+   "ids": [
+    "E_Anto_CG_10_3::line_027"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 27,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Mmm-nnh ❤ Come on, Boss, be a little gentler...\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_029",
+   "ids": [
+    "E_Anto_CG_10_3::line_029"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 29,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Are you trying to put the ring on, or do you just want to suck my finger?\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_031",
+   "ids": [
+    "E_Anto_CG_10_3::line_031"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 31,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Mmh... Slurp It's only taking so long 'cause you keep messing with me, Boss! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_033",
+   "ids": [
+    "E_Anto_CG_10_3::line_033"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 33,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Slurp. ❤ As for everyone else... mmm they can just watch!\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_035",
+   "ids": [
+    "E_Anto_CG_10_3::line_035"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 35,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"You'd even turn your own wedding into late-night jerk-off material?\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_037",
+   "ids": [
+    "E_Anto_CG_10_3::line_037"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 37,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"You really are a hopeless slut.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_039",
+   "ids": [
+    "E_Anto_CG_10_3::line_039"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 39,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Her lips sealed tightly around my finger, stringy threads of saliva dripping down every time her tongue worked the ring against it."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_041",
+   "ids": [
+    "E_Anto_CG_10_3::line_041"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 41,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Mmm-nnh! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_043",
+   "ids": [
+    "E_Anto_CG_10_3::line_043"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 43,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"You've got one hell of a mouth.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_045",
+   "ids": [
+    "E_Anto_CG_10_3::line_045"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 45,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Where'd you get all that practice?\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_047",
+   "ids": [
+    "E_Anto_CG_10_3::line_047"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 47,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Slurp, Mmh! ❤ Because... I suck your dick every single morning, Boss...\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_049",
+   "ids": [
+    "E_Anto_CG_10_3::line_049"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 49,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Sweat and slick juices began to soil her pure white wedding dress, her belly rising and falling faintly in anticipation."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_051",
+   "ids": [
+    "E_Anto_CG_10_3::line_051"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 51,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Ehehehe... ❤ Darling... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_053",
+   "ids": [
+    "E_Anto_CG_10_3::line_053"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 53,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Anto finally let go of my finger."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_055",
+   "ids": [
+    "E_Anto_CG_10_3::line_055"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 55,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"...Look at that expression...\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_057",
+   "ids": [
+    "E_Anto_CG_10_3::line_057"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 57,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Heh... You look quite silly.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_059",
+   "ids": [
+    "E_Anto_CG_10_3::line_059"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 59,
+   "token": "godfather",
+   "category": "dialog",
+   "masked": "\"...With your family and friends as witnesses, and your hearts bound in covenant, I now pronounce you husband and wife.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_061",
+   "ids": [
+    "E_Anto_CG_10_3::line_061"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 61,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "The priest turned to the side and traced the sign of the cross in blessing."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_063",
+   "ids": [
+    "E_Anto_CG_10_3::line_063"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 63,
+   "token": "godfather",
+   "category": "dialog",
+   "masked": "\"Family and friends, please come forward one by one to offer the bride and groom your blessings!\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_065",
+   "ids": [
+    "E_Anto_CG_10_3::line_065"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 65,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Hehe Darling... ❤ Put a baby inside me! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_067",
+   "ids": [
+    "E_Anto_CG_10_3::line_067"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 67,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The crowd below the stage began lining up as Anto and I started our baby-making."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_069",
+   "ids": [
+    "E_Anto_CG_10_3::line_069"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 69,
+   "token": "Anto_CG_10_Loop_moan",
+   "category": "narasi",
+   "masked": "Her pure white wedding dress was completely disheveled, her breasts bouncing wildly as sweat splattered across the camera lens."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_071",
+   "ids": [
+    "E_Anto_CG_10_3::line_071"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 71,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Ahhh... ❤ Mnn-aah... Your cock is harder than ever today, Boss!\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_073",
+   "ids": [
+    "E_Anto_CG_10_3::line_073"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 73,
+   "token": "thor",
+   "category": "dialog",
+   "masked": "\"Boss, Anto! May you grow old together and make some babies real soon!\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_075",
+   "ids": [
+    "E_Anto_CG_10_3::line_075"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 75,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Thank youuu! Ahhh... ❤ Let's stay together forever. Ehehehe... We definitely will! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_077",
+   "ids": [
+    "E_Anto_CG_10_3::line_077"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 77,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Don't rush us! We're working on it right now!\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_079",
+   "ids": [
+    "E_Anto_CG_10_3::line_079"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 79,
+   "token": "Anto_CG_10_Loop_moanLoud",
+   "category": "narasi",
+   "masked": "Anto's eyes glistened seductively as the grin ❤ on the bride's face twisted into something lewd."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_081",
+   "ids": [
+    "E_Anto_CG_10_3::line_081"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 81,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Aaaah... ❤ So deep... Aaaaah, you're slamming deep into my pussy! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_083",
+   "ids": [
+    "E_Anto_CG_10_3::line_083"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 83,
+   "token": "thor",
+   "category": "dialog",
+   "masked": "\"Anto! Boss! Wishing you a huge, thriving family! Pop out a whole bunch of healthy, cute baby boys!\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_085",
+   "ids": [
+    "E_Anto_CG_10_3::line_085"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 85,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Strands of sweat-soaked hair clung messily to her face, and her eyes were now those of a thoroughly depraved bitch."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_087",
+   "ids": [
+    "E_Anto_CG_10_3::line_087"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 87,
+   "token": "Anto_CG_10_Loop_moanScream",
+   "category": "narasi",
+   "masked": "Her hips lifted on their own, and lewd, wet squelching echoed through the wedding venue."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_089",
+   "ids": [
+    "E_Anto_CG_10_3::line_089"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 89,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Ehehehe... Thank youuu!\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_091",
+   "ids": [
+    "E_Anto_CG_10_3::line_091"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 91,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Boss! ❤ Someone over there is looking at me kinda funny?\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_095",
+   "ids": [
+    "E_Anto_CG_10_3::line_095"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 95,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"...Good grief. So what do you want to do next?\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_097",
+   "ids": [
+    "E_Anto_CG_10_3::line_097",
+    "E_Anto_CG_10_3::line_137"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 97,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Filthy, breathless panting"
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_099",
+   "ids": [
+    "E_Anto_CG_10_3::line_099",
+    "E_Anto_CG_10_3::line_133"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 99,
+   "token": "Anto_CG_10_Loop_Afterglow",
+   "category": "narasi",
+   "masked": "She was still spasming softly, overflowing semen trickling down her thighs and onto the floor."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_101",
+   "ids": [
+    "E_Anto_CG_10_3::line_101"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 101,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Anto signaled me to stop. I guided my right hand down to her pussy and gently rubbed her folds back and forth."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_103",
+   "ids": [
+    "E_Anto_CG_10_3::line_103"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 103,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Haaah!!! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_105",
+   "ids": [
+    "E_Anto_CG_10_3::line_105"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 105,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Wanna give everyone a little peek?...\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_107",
+   "ids": [
+    "E_Anto_CG_10_3::line_107"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 107,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Darling, how have you been using me lately? ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_109",
+   "ids": [
+    "E_Anto_CG_10_3::line_109"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 109,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"You filthy pervert.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_111",
+   "ids": [
+    "E_Anto_CG_10_3::line_111"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 111,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Her pussy latched onto my fist like an octopus' sucker as I pushed it in."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_113",
+   "ids": [
+    "E_Anto_CG_10_3::line_113"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 113,
+   "token": "Anto_CG_10_Loop_moanFist",
+   "category": "narasi",
+   "masked": "Her back arched, her thighs convulsing violently and she let out a ragged gasp that bordered on a scream."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_115",
+   "ids": [
+    "E_Anto_CG_10_3::line_115"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 115,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Haaah! ❤ Aaaahhh!\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_117",
+   "ids": [
+    "E_Anto_CG_10_3::line_117"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 117,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"So what do you actually like better—my cock or my fist?\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_119",
+   "ids": [
+    "E_Anto_CG_10_3::line_119"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 119,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Nnnh! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_121",
+   "ids": [
+    "E_Anto_CG_10_3::line_121"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 121,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Everything about you, Boss... ❤ I love them both! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_123",
+   "ids": [
+    "E_Anto_CG_10_3::line_123"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 123,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"...Still, looks like you prefer the fist, huh?\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_125",
+   "ids": [
+    "E_Anto_CG_10_3::line_125"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 125,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Ahhh!! Because... ❤ because the virginity I was saving for your cock... haaah!! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_127",
+   "ids": [
+    "E_Anto_CG_10_3::line_127"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 127,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Got taken by your fist! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_129",
+   "ids": [
+    "E_Anto_CG_10_3::line_129"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 129,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"So... if your cock doesn't work a little harder, Boss, it's never gonna win my pussy back from that fist. ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_131",
+   "ids": [
+    "E_Anto_CG_10_3::line_131"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 131,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "We fucked nonstop until nightfall, and I'd lost count of how many times I comed inside her."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_135",
+   "ids": [
+    "E_Anto_CG_10_3::line_135"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 135,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "I'd probably already knocked her up."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_139",
+   "ids": [
+    "E_Anto_CG_10_3::line_139"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 139,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Aaaahh!\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_141",
+   "ids": [
+    "E_Anto_CG_10_3::line_141"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 141,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"So amazing! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_143",
+   "ids": [
+    "E_Anto_CG_10_3::line_143"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 143,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"My pussy... it's filled with your cum, Boss... ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_145",
+   "ids": [
+    "E_Anto_CG_10_3::line_145"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 145,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Your cock snatched my pussy right back from that fist, Boss. ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_147",
+   "ids": [
+    "E_Anto_CG_10_3::line_147"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 147,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "The mischievous patrons had covered Anto's cum-drenched body with all kinds of scribbled congratulations."
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_149",
+   "ids": [
+    "E_Anto_CG_10_3::line_149"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 149,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"That's to make sure you're properly knocked up.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_151",
+   "ids": [
+    "E_Anto_CG_10_3::line_151"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 151,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Now that you're pregnant, you'd better behave yourself.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_153",
+   "ids": [
+    "E_Anto_CG_10_3::line_153"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 153,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Ehehehe... mmm.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_155",
+   "ids": [
+    "E_Anto_CG_10_3::line_155"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 155,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"I'll be a good little wife, you'll see.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_157",
+   "ids": [
+    "E_Anto_CG_10_3::line_157"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 157,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"So to make sure I stay a good wifey.\""
+  },
+  {
+   "id": "E_Anto_CG_10_3::line_159",
+   "ids": [
+    "E_Anto_CG_10_3::line_159"
+   ],
+   "asset": "E_Anto_CG_10_3",
+   "line": 159,
+   "token": "anto",
+   "category": "dialog",
+   "masked": "\"Boss, you'd better keep me knocked up forever. ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_001",
+   "ids": [
+    "E_Anto_CG_10_4::line_001"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "With the lights dimmed low, a heavy quiet sealed the tavern off from the world."
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_003",
+   "ids": [
+    "E_Anto_CG_10_4::line_003"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 3,
+   "token": "Anto_02",
+   "category": "dialog",
+   "masked": "\"I wooooon! Aaaaaahhhh!\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_005",
+   "ids": [
+    "E_Anto_CG_10_4::line_005"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 5,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Haah... All right, what's your wish?\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_007",
+   "ids": [
+    "E_Anto_CG_10_4::line_007"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 7,
+   "token": "Anto_01",
+   "category": "dialog",
+   "masked": "\"Do you remember what I told you I wanted when you first came back, Boss?\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_009",
+   "ids": [
+    "E_Anto_CG_10_4::line_009"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 9,
+   "token": "Anto_01",
+   "category": "dialog",
+   "masked": "\"I wanted to be the boss of this tavern. ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_011",
+   "ids": [
+    "E_Anto_CG_10_4::line_011"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Anto pulled a small box out from her scarf, holding it up high and presenting it to me."
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_013",
+   "ids": [
+    "E_Anto_CG_10_4::line_013"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 13,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I opened the box to find a silver ring inside."
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_015",
+   "ids": [
+    "E_Anto_CG_10_4::line_015"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 15,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Set into the band was a small, round turquoise gem—the exact shade of my eyes."
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_017",
+   "ids": [
+    "E_Anto_CG_10_4::line_017"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 17,
+   "token": "Anto_01",
+   "category": "dialog",
+   "masked": "\"Since you helped me blow out an extra candle, you have to take responsibility and make my wish come true!\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_019",
+   "ids": [
+    "E_Anto_CG_10_4::line_019"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 19,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Huh? Was this... a proposal?"
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_021",
+   "ids": [
+    "E_Anto_CG_10_4::line_021"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 21,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "...Something this important, and I let her be the one to say it!"
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_023",
+   "ids": [
+    "E_Anto_CG_10_4::line_023"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 23,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Anto! I love you!\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_025",
+   "ids": [
+    "E_Anto_CG_10_4::line_025"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 25,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"I want to be with you forever... till death do us part.\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_027",
+   "ids": [
+    "E_Anto_CG_10_4::line_027"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 27,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I ran over to her, dropped to one knee, and pulled out the gift box I'd bought at the jeweler's earlier that day."
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_029",
+   "ids": [
+    "E_Anto_CG_10_4::line_029"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 29,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The box was about half the size of a fist, and inside lay a silver ring set with a tiny round amber stone—the exact color of Anto's eyes."
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_031",
+   "ids": [
+    "E_Anto_CG_10_4::line_031"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 31,
+   "token": "Anto_02",
+   "category": "dialog",
+   "masked": "\"You didn't stalk me just so you could get a matching couple's ring, did you?\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_033",
+   "ids": [
+    "E_Anto_CG_10_4::line_033"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 33,
+   "token": "Anto_07",
+   "category": "dialog",
+   "masked": "\"...Heheh ❤, you perverted stalker. ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_035",
+   "ids": [
+    "E_Anto_CG_10_4::line_035"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 35,
+   "token": "Anto_07",
+   "category": "dialog",
+   "masked": "\"I'd love nothing more! ❤\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_037",
+   "ids": [
+    "E_Anto_CG_10_4::line_037",
+    "E_Hetty_CG_05_3::line_135"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 37,
+   "token": "Black",
+   "category": "narasi",
+   "masked": "..."
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_039",
+   "ids": [
+    "E_Anto_CG_10_4::line_039"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 39,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "We snuggled close as we answered the priest's long-winded vows."
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_041",
+   "ids": [
+    "E_Anto_CG_10_4::line_041"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 41,
+   "token": "Anto_10",
+   "category": "dialog",
+   "masked": "\"I do.\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_043",
+   "ids": [
+    "E_Anto_CG_10_4::line_043"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 43,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Yes, I do.\""
+  },
+  {
+   "id": "E_Anto_CG_10_4::line_045",
+   "ids": [
+    "E_Anto_CG_10_4::line_045"
+   ],
+   "asset": "E_Anto_CG_10_4",
+   "line": 45,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "This tavern was going to be a wedding venue today."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_001",
+   "ids": [
+    "E_Hetty_CG_01_1::line_001"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Tavern was fully packed, just like always. The moment the doors opened a wave of people poured in and it never slowed down."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_003",
+   "ids": [
+    "E_Hetty_CG_01_1::line_003"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 3,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Lone travelers, loud groups of adventurers, every kind of patron you could think of filled the place until there wasn't a single free seat left."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_005",
+   "ids": [
+    "E_Hetty_CG_01_1::line_005"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 5,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "We'd run out of chairs so badly that some were just sitting on the floor with their drinks."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_007",
+   "ids": [
+    "E_Hetty_CG_01_1::line_007"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Busy was better than empty, sure, but I was hopelessly short-handed."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_009",
+   "ids": [
+    "E_Hetty_CG_01_1::line_009"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "High traffic is fine until the service slows to a crawl and the complaints start piling up."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_011",
+   "ids": [
+    "E_Hetty_CG_01_1::line_011"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "In this business, keeping people happy matters just as much as how good the food and drink taste. Leave them waiting and they never come back."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_013",
+   "ids": [
+    "E_Hetty_CG_01_1::line_013"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 13,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "And today I was completely alone, running around like a maniac trying to keep up."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_015",
+   "ids": [
+    "E_Hetty_CG_01_1::line_015"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 15,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Prepping food, pouring drinks, taking orders shouted from every direction—I barely had a second to breathe."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_017",
+   "ids": [
+    "E_Hetty_CG_01_1::line_017"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 17,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Trying to run the whole place by myself felt about as smart as charging naked onto a battlefield."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_019",
+   "ids": [
+    "E_Hetty_CG_01_1::line_019"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 19,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Hey, Hetty, think you could give me a hand?\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_021",
+   "ids": [
+    "E_Hetty_CG_01_1::line_021"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 21,
+   "token": "Hetty_06",
+   "category": "dialog",
+   "masked": "\"My, my. Putting paying customers to work? What an extraordinary establishment you run.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_023",
+   "ids": [
+    "E_Hetty_CG_01_1::line_023"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 23,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Please, look at this place. I'm drowning. I wouldn't ask if I had any other choice.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_025",
+   "ids": [
+    "E_Hetty_CG_01_1::line_025"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 25,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Hey, where's our ale?! We've been waiting forever over here!\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_027",
+   "ids": [
+    "E_Hetty_CG_01_1::line_027"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 27,
+   "token": "NPC_2",
+   "category": "dialog",
+   "masked": "\"Our order went in first! Serve our table already!\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_029",
+   "ids": [
+    "E_Hetty_CG_01_1::line_029"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 29,
+   "token": "NPC_3",
+   "category": "dialog",
+   "masked": "\"What'd you say? You lookin' for a fight, eh?!\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_031",
+   "ids": [
+    "E_Hetty_CG_01_1::line_031"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 31,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The longer the drinks took, the more restless the crowd got."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_033",
+   "ids": [
+    "E_Hetty_CG_01_1::line_033"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 33,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "At this rate a full brawl was about to break out, and with men this size nobody was walking away without broken bones."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_035",
+   "ids": [
+    "E_Hetty_CG_01_1::line_035"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 35,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The second blood hit the floor this place's reputation would be finished. I had to stop that from happening."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_037",
+   "ids": [
+    "E_Hetty_CG_01_1::line_037"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 37,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Come on, please. I'm literally begging you here.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_039",
+   "ids": [
+    "E_Hetty_CG_01_1::line_039"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 39,
+   "token": "Hetty_06",
+   "category": "dialog",
+   "masked": "\"And what good is that to me? It's not as if your begging is of any value to me.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_041",
+   "ids": [
+    "E_Hetty_CG_01_1::line_041"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 41,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She knew exactly how cornered I was and still took her sweet time teasing me."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_043",
+   "ids": [
+    "E_Hetty_CG_01_1::line_043"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 43,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Or more accurately, she was waiting to see what I'd offer in return."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_045",
+   "ids": [
+    "E_Hetty_CG_01_1::line_045"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 45,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"I'll pay you, of course. Double the usual rate... no, triple!\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_047",
+   "ids": [
+    "E_Hetty_CG_01_1::line_047"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 47,
+   "token": "Hetty_06",
+   "category": "dialog",
+   "masked": "\"I'm afraid coin isn't something I particularly lack.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_049",
+   "ids": [
+    "E_Hetty_CG_01_1::line_049"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 49,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...What about all the free drinks you want for a month?\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_051",
+   "ids": [
+    "E_Hetty_CG_01_1::line_051"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 51,
+   "token": "Hetty_06",
+   "category": "dialog",
+   "masked": "\"I'm afraid I don't care much for drinks. Not a very tempting offer, really.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_053",
+   "ids": [
+    "E_Hetty_CG_01_1::line_053"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 53,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...Then what will it take? Just name it. Anything.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_055",
+   "ids": [
+    "E_Hetty_CG_01_1::line_055"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 55,
+   "token": "Hetty_06",
+   "category": "dialog",
+   "masked": "\"...Who knows? There really isn't anything in particular I'd want from you.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_057",
+   "ids": [
+    "E_Hetty_CG_01_1::line_057"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 57,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She was just enjoying watching me squirm. That was the whole point."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_059",
+   "ids": [
+    "E_Hetty_CG_01_1::line_059"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 59,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "No matter how good a deal I threw at her, she wasn't going to say yes."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_061",
+   "ids": [
+    "E_Hetty_CG_01_1::line_061"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 61,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Turning me down had become the game itself."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_063",
+   "ids": [
+    "E_Hetty_CG_01_1::line_063"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 63,
+   "token": "NPC_4",
+   "category": "dialog",
+   "masked": "\"Hey! How much longer are you gonna keep us waiting?! Have you run out of ale or what?!\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_065",
+   "ids": [
+    "E_Hetty_CG_01_1::line_065"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 65,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Anger was spreading fast. A riot felt seconds away, and there was no way I could just throw everyone out."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_067",
+   "ids": [
+    "E_Hetty_CG_01_1::line_067"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 67,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "And there was no way I could just kick everyone out like this."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_069",
+   "ids": [
+    "E_Hetty_CG_01_1::line_069"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 69,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "That was when I noticed Hetty hadn't touched her glass in a while. Instead she was casually turning a card over between her fingers."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_071",
+   "ids": [
+    "E_Hetty_CG_01_1::line_071"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 71,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I'd never seen her gamble before, but maybe she was actually itching to play."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_073",
+   "ids": [
+    "E_Hetty_CG_01_1::line_073"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 73,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Clinging to that last scrap of hope, I threw out one final offer."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_075",
+   "ids": [
+    "E_Hetty_CG_01_1::line_075"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 75,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Hetty... how about a little wager?\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_077",
+   "ids": [
+    "E_Hetty_CG_01_1::line_077"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 77,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The look in her eyes changed instantly. That sharp, hungry glint was the mark of a gambler."
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_079",
+   "ids": [
+    "E_Hetty_CG_01_1::line_079"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 79,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"Well now, that sounds more like it... So, what are the stakes?\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_081",
+   "ids": [
+    "E_Hetty_CG_01_1::line_081"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 81,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"If I win, you help out around the tavern. I'll pay you proper wages, of course. And if you win... what do you want from me?\""
+  },
+  {
+   "id": "E_Hetty_CG_01_1::line_083",
+   "ids": [
+    "E_Hetty_CG_01_1::line_083"
+   ],
+   "asset": "E_Hetty_CG_01_1",
+   "line": 83,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"Hmm... I'll decide once I've won.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_2::line_001",
+   "ids": [
+    "E_Hetty_CG_01_2::line_001"
+   ],
+   "asset": "E_Hetty_CG_01_2",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I'd only just managed to rope in a temporary waitress when trouble started brewing."
+  },
+  {
+   "id": "E_Hetty_CG_01_2::line_003",
+   "ids": [
+    "E_Hetty_CG_01_2::line_003"
+   ],
+   "asset": "E_Hetty_CG_01_2",
+   "line": 3,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I moved to step in, but Hetty caught my eye with a clear and walked straight over to the noisy corner."
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_001",
+   "ids": [
+    "E_Hetty_CG_01_3::line_001"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 1,
+   "token": "Hetty_CG_01_Loop_Tease",
+   "category": "narasi",
+   "masked": "A group of men in the dim back of the tavern were deep into their cups, loudly dragging up old stories."
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_003",
+   "ids": [
+    "E_Hetty_CG_01_3::line_003"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 3,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"...Well now. Look who decided to show her face. You remember us, don't you?\""
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_005",
+   "ids": [
+    "E_Hetty_CG_01_3::line_005"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 5,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"That body of yours... I still think about it every single night.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_007",
+   "ids": [
+    "E_Hetty_CG_01_3::line_007"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 7,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Their arguing stopped cold the second she drew near."
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_009",
+   "ids": [
+    "E_Hetty_CG_01_3::line_009"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 9,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"That's ancient history. I'm a married woman these days, and my memory's gotten a little fuzzy.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_011",
+   "ids": [
+    "E_Hetty_CG_01_3::line_011"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 11,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"So... why don't you help me remember?\""
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_013",
+   "ids": [
+    "E_Hetty_CG_01_3::line_013"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 13,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "A slow bead of sweat rolled from her collarbone and traced the heavy curve of her breast."
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_015",
+   "ids": [
+    "E_Hetty_CG_01_3::line_015"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 15,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Whoa, you serious? You just said you're married.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_017",
+   "ids": [
+    "E_Hetty_CG_01_3::line_017"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 17,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"You must be lonely, thinking about me every night.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_019",
+   "ids": [
+    "E_Hetty_CG_01_3::line_019"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 19,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Let's pretend we're back in the old days, just for today.\""
+  },
+  {
+   "id": "E_Hetty_CG_01_3::line_021",
+   "ids": [
+    "E_Hetty_CG_01_3::line_021"
+   ],
+   "asset": "E_Hetty_CG_01_3",
+   "line": 21,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"You used to love putting your hands all over me, remember? ...Go on. I'll let you ♥\""
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+[dialog|eirik] E_Anto_CG_07_3::line_137
+  EN: '"Nooooo!!!!! Bust!!!!"'
+  ID: '"Nggaaaaak!!!!! Bust!!!!"'
+
+[dialog|Me] E_Anto_CG_10_4::line_023
+  EN: '"Anto! I love you!"'
+  ID: '"Anto! Gue cinta sama lo!"'
+
+[dialog|hetty] E_Hetty_CG_09_3::line_027
+  EN: '"You never knew, did you...? ♥ Each one of them were chosen for their size and stamina ♥"'
+  ID: '"Kamu nggak pernah tahu, kan...? ♥ Tiap dari mereka dipilih karena ukuran dan staminanya ♥"'
+
+[dialog|Me] E_Anto_CG_08_1::line_045
+  EN: '"I named him after a character from a novel I was reading at the time."'
+  ID: '"Gue kasih nama dari tokoh novel yang lagi gue baca waktu itu."'
+
+[dialog|anto] E_Anto_CG_07_3::line_133
+  EN: '"It feels so good... ❤ Ah! Ah! Ah! Aaaah ❤ I\'m... gonna cum again, mnnnhhhh ❤❤❤"'
+  ID: '"Enak banget... ❤ Ah! Ah! Ah! Aaaah ❤ Gue... mau keluar lagi, mnnnhhhh ❤❤❤"'
+
+[dialog|anto] E_Anto_CG_09_3::line_009
+  EN: '"Ahhh... I\'m so sorry, everyone in the guild. ❤"'
+  ID: '"Ahhh... Maaf banget, semua anggota guild. ❤"'
+
+[narasi|Hetty_Lose] E_Hetty_CG_01_4::line_003
+  EN: '"Oh my, what a pity. Good luck handling them all on your own."'
+  ID: '"Yah, sayang banget. Semoga beruntung ngurusin mereka semua sendirian."'
+
+[narasi|BG] E_Alice_CG_08_1::line_041
+  EN: "That faith wasn't enough to hold back a nagging anxiety at the back of my mind, though."
+  ID: 'Tapi kepercayaan itu nggak cukup buat nahan rasa cemas yang nyangkut di belakang pikiran gue.'
+
+[narasi|BG_Black] E_Alice_CG_07_4::line_015
+  EN: "Well, then I'd just have to get Alice to squeeze into it once again. And she'd be marched up and down the streets all over again."
+  ID: 'Ya udah, berarti gue harus bikin Alice masukin badan ke baju itu lagi. Dan dia bakal digiring naik-turun jalanan sekali lagi.'
+
+[narasi|BG] E_Hetty_CG_10_2::line_013
+  EN: 'She let out a slow, breathy sigh and ran her tongue lightly across her lips.'
+  ID: 'Dia ngeluarin helaan napas pelan yang berembus, terus nyeret lidahnya pelan di bibirnya.'
+
+[narasi|CG] E_Anto_CG_09_3::line_041
+  EN: "I yanked Anto's tail out hard, and after holding back for so long, she squirted on the spot."
+  ID: 'Gue nyentak ekor Anto kuat-kuat, dan abis nahan lama, dia muncrat di tempat.'
+
+[dialog|anto] E_Anto_CG_08_3::line_039
+  EN: '"Ooooohh, fuck!!"'
+  ID: '"Ooooohh, ngentot!!"'
+
+[narasi|--------------------NEXT--------------------] E_Hetty_CG_03_3::line_087
+  EN: 'Cheeks flushed, eyes growing hazy, she kept a soft smile and flicked her tongue out to tease them.'
+  ID: 'Pipinya memerah, matanya mulai berkabut, dia tetep senyum lembut dan julurin lidahnya buat ngeledek mereka.'
+
+[narasi|BG] E_Hetty_CG_03_1::line_007
+  EN: 'A better description would be that I was a stubborn bastard who simply refused to quit.'
+  ID: 'Lebih tepatnya gue ini bangsat keras kepala yang nggak mau nyerah.'
+
+[narasi|Hetty_Lose] E_Hetty_CG_09_4::line_009
+  EN: '"Won\'t you share it with me? That secret you\'ve never told another living soul..."'
+  ID: '"Mau cerita ke aku? Rahasia yang belum pernah kamu ceritain ke siapa pun itu..."'
+
+[narasi|BG] E_Alice_CG_08_1::line_011
+  EN: 'As I tried to realize that dream, I found the first challenge in the drinks themselves.'
+  ID: 'Waktu gue mulai wujudin impian itu, tantangan pertama justru ada di minumannya sendiri.'
+
+[narasi|--------------------NEXT--------------------] E_Alice_CG_04_3::line_011
+  EN: 'Perhaps overcome by the thick scent of their hard cocks, her lips curved into a sultry smile.'
+  ID: 'Mungkin karena wangi kontol mereka yang ngaceng bikin dia pusing, bibirnya nglengkung jadi senyum menggoda.'
+
+[narasi|--------------------NEXT--------------------] E_Anto_CG_07_3::line_091
+  EN: 'Her breasts heaved with every breath, sweat pooling in her cleavage.'
+  ID: 'Toketnya naik turun tiap tarikan napas, keringat numpuk di belahan dadanya.'
+

@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Messenger.json::201124",
+   "text": "Hehe, aku bakal pakai baju renang super seksi!"
+  },
+  {
+   "id": "string_tables/Messenger.json::201125",
+   "text": "...Maaf"
+  },
+  {
+   "id": "string_tables/Messenger.json::201126",
+   "text": "A-apa? Aku salah apa?"
+  },
+  {
+   "id": "string_tables/Messenger.json::201127",
+   "text": "Bukannya kita janji..."
+  },
+  {
+   "id": "string_tables/Messenger.json::201128",
+   "text": "Ini sudah terlambat"
+  },
+  {
+   "id": "string_tables/Messenger.json::201130",
+   "text": "Ini bukan salahmu... Aku benar-benar senang buat kamu"
+  },
+  {
+   "id": "string_tables/Messenger.json::201133",
+   "text": "Tapi apa?"
+  },
+  {
+   "id": "string_tables/Messenger.json::201134",
+   "text": "Setelah nunggu selama ini, perasaanku sudah berubah"
+  },
+  {
+   "id": "string_tables/Messenger.json::201136",
+   "text": "Aku memutuskan untuk melangkah"
+  },
+  {
+   "id": "string_tables/Messenger.json::201137",
+   "text": "JANGAN! Jangan..."
+  },
+  {
+   "id": "string_tables/Messenger.json::201138",
+   "text": "Jangan ngomong gitu..."
+  },
+  {
+   "id": "string_tables/Messenger.json::201139",
+   "text": "Aku bisa menebusnya!"
+  },
+  {
+   "id": "string_tables/Messenger.json::201140",
+   "text": "Bukan itu yang aku mau"
+  },
+  {
+   "id": "string_tables/Messenger.json::201142",
+   "text": "Aku tahu ini salahku"
+  },
+  {
+   "id": "string_tables/Messenger.json::201143",
+   "text": "Aku mau bareng kamu! Tumbuh bareng kamu!"
+  },
+  {
+   "id": "string_tables/Messenger.json::201144",
+   "text": "Aku akan lakukan apa saja yang kamu mau!"
+  },
+  {
+   "id": "string_tables/Messenger.json::201145",
+   "text": "Aku nggak bisa janji apa-apa"
+  },
+  {
+   "id": "string_tables/Messenger.json::201147",
+   "text": "Aku tahu. Nggak apa-apa"
+  },
+  {
+   "id": "string_tables/Messenger.json::201148",
+   "text": "Akulah yang mendorongmu menjauh"
+  },
+  {
+   "id": "string_tables/Messenger.json::201149",
+   "text": "Ini nggak akan mudah"
+  },
+  {
+   "id": "string_tables/Messenger.json::201150",
+   "text": "Aku bisa. Aku lebih kuat dari yang kamu kira"
+  },
+  {
+   "id": "string_tables/Messenger.json::201151",
+   "text": "Aku pernah..."
+  },
+  {
+   "id": "string_tables/Messenger.json::201152",
+   "text": "...melihat sisi tergelap kenyataan, dan berdoa minta keselamatan"
+  },
+  {
+   "id": "string_tables/Messenger.json::201153",
+   "text": "Berdoa?"
+  },
+  {
+   "id": "string_tables/Messenger.json::201154",
+   "text": "Aku berdoa minta satu keajaiban. Satu saja, biar semuanya berubah"
+  },
+  {
+   "id": "string_tables/Messenger.json::201155",
+   "text": "Aku mungkin nggak sebaik yang kamu kira"
+  },
+  {
+   "id": "string_tables/Messenger.json::201156",
+   "text": "Hehe, dan mungkin aku nggak selemah yang kamu kira"
+  },
+  {
+   "id": "string_tables/Messenger.json::201157",
+   "text": "Kalau kamu mau kasih aku kesempatan, kita bisa ketemu di tengah"
+  },
+  {
+   "id": "string_tables/Messenger.json::202030",
+   "text": "Selamat, \"Pemimpin Tertinggi.\""
+  },
+  {
+   "id": "string_tables/Messenger.json::202031",
+   "text": "Dan selamat juga buatmu, Suster Suci"
+  },
+  {
+   "id": "string_tables/Messenger.json::202032",
+   "text": "Hmph. Perkumpulan Suster Suci nggak akan ngadain pertemuan lagi"
+  },
+  {
+   "id": "string_tables/Messenger.json::202033",
+   "text": "Kamu dapat semua yang kamu mau. Bahkan Iori"
+  },
+  {
+   "id": "string_tables/Messenger.json::202034",
+   "text": "Aku nggak pernah bilang mau dia"
+  },
+  {
+   "id": "string_tables/Messenger.json::202036",
+   "text": "Hah?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202037",
+   "text": "Apa maksudmu? Sekarang cuma kamu yang ada di pikirannya"
+  },
+  {
+   "id": "string_tables/Messenger.json::202038",
+   "text": "Bukannya lebih seru kalau kamu nolak dia? Wahaha!"
+  },
+  {
+   "id": "string_tables/Messenger.json::202040",
+   "text": "Keparat"
+  },
+  {
+   "id": "string_tables/Messenger.json::202041",
+   "text": "Makasih atas pujiannya"
+  },
+  {
+   "id": "string_tables/Messenger.json::202043",
+   "text": "Tapi aku ngelakuin ini buat kamu"
+  },
+  {
+   "id": "string_tables/Messenger.json::202045",
+   "text": "Tanpa perlu ngumpulin air suci lagi, satu-satunya yang harus dekat dengan tubuh Iori... adalah aku"
+  },
+  {
+   "id": "string_tables/Messenger.json::202046",
+   "text": "Kartumu dimainkan sempurna banget, ya? Mau dapat dua-duanya sekaligus?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202047",
+   "text": "Iori bukan cewek kayak gitu"
+  },
+  {
+   "id": "string_tables/Messenger.json::202048",
+   "text": "Kayak gimana?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202049",
+   "text": "Dia bilang sendiri mau ngelakuin apa saja buat aku, lho"
+  },
+  {
+   "id": "string_tables/Messenger.json::202050",
+   "text": "Kamu mau nyeret kita ke kekacauan apa lagi?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202051",
+   "text": "Santai. Lebih kayak api unggun yang asik dan tenang"
+  },
+  {
+   "id": "string_tables/Messenger.json::202053",
+   "text": "Baiklah. Aku udah lama nyerah buat dapat hatinya. Cuma dapat tubuhnya aja udah cukup jadi alasan buat terus hidup"
+  },
+  {
+   "id": "string_tables/Messenger.json::202054",
+   "text": "Aku akan lakukan apa pun yang kamu mau"
+  },
+  {
+   "id": "string_tables/Messenger.json::202055",
+   "text": "Bahkan kalau kamu harus jadi mainan seksku?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202056",
+   "text": "Bahkan kalau aku harus jadi __VAR_0__mainan seks__VAR_1__mu."
+  },
+  {
+   "id": "string_tables/Messenger.json::202057",
+   "text": "Ah. Peringatan kecil yang ramah"
+  },
+  {
+   "id": "string_tables/Messenger.json::202058",
+   "text": "Oh?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202059",
+   "text": "Kamu bikin Perkumpulan Suster Suci hancur total"
+  },
+  {
+   "id": "string_tables/Messenger.json::202060",
+   "text": "Aku ragu Pemimpin Tertinggi bakal membiarkanmu lepas segampang itu"
+  },
+  {
+   "id": "string_tables/Messenger.json::202061",
+   "text": "Dia siapa sebenarnya?"
+  },
+  {
+   "id": "string_tables/Messenger.json::202062",
+   "text": "Nggak tahu. Dia selalu pakai jubah dan pengubah suara"
+  },
+  {
+   "id": "string_tables/Messenger.json::202063",
+   "text": "Dia hati-hati, tapi kejam"
+  },
+  {
+   "id": "string_tables/Messenger.json::202064",
+   "text": "Kita hadapi nanti kalau kejadian"
+  },
+  {
+   "id": "string_tables/Messenger.json::202065",
+   "text": "Semoga kamu masih senyum pas waktunya tiba"
+  },
+  {
+   "id": "string_tables/Messenger.json::204001",
+   "text": "Sebagai orang baru, kamu harus paham tim ini semuanya soal performa"
+  },
+  {
+   "id": "string_tables/Messenger.json::204002",
+   "text": "Kerjain tugasmu. Kalau nggak, lain kali yang tergeletak di lantai itu kamu"
+  },
+  {
+   "id": "string_tables/Messenger.json::204003",
+   "text": "Bu Nakano, aku nggak terlalu suka hal kayak gitu"
+  },
+  {
+   "id": "string_tables/Messenger.json::204005",
+   "text": "Aku nggak peduli sama fetish-mu!"
+  },
+  {
+   "id": "string_tables/Messenger.json::204007",
+   "text": "Kamu pasti belum pernah ngerasain kekuatan sebenarnya KPI—Kicking Penis Intentionally. Hm? Gimana?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204009",
+   "text": "Makasih motivasinya. Aku akan terus kerja keras"
+  },
+  {
+   "id": "string_tables/Messenger.json::304001",
+   "text": "Selamat. Mulai hari ini, kamu ketua tim"
+  },
+  {
+   "id": "string_tables/Messenger.json::304002",
+   "text": "Makasih, bos"
+  },
+  {
+   "id": "string_tables/Messenger.json::304003",
+   "text": "Jarang lihat orang kerja sekeras ini. Kamu benar-benar __VAR_0__kepepet butuh uang__VAR_1__?"
+  },
+  {
+   "id": "string_tables/Messenger.json::304004",
+   "text": "Iya, agak. Pelihara kucing mahal"
+  },
+  {
+   "id": "string_tables/Messenger.json::304005",
+   "text": "Dengan gajimu, biaya kucing harusnya gampang. Ada masalah lain?"
+  },
+  {
+   "id": "string_tables/Messenger.json::304006",
+   "text": "Um... Aku baik-baik saja, bos. Sebagai karyawan, kerja keras itu kewajibanku"
+  },
+  {
+   "id": "string_tables/Messenger.json::304007",
+   "text": "Baiklah. Kalau ada masalah, datang ngobrol sama aku. Aku punya ekspektasi tinggi buat kamu"
+  },
+  {
+   "id": "string_tables/Messenger.json::304008",
+   "text": "Makasih, bos"
+  },
+  {
+   "id": "string_tables/Messenger.json::306001",
+   "text": "Pembayaranmu sudah diterima. Sekarang aku bisa aktifkan antena komunikasi hewan"
+  },
+  {
+   "id": "string_tables/Messenger.json::306002",
+   "text": "Tolong... Kucingku udah hilang beberapa hari. Aku cek backup cloud dari kamera hewanku, dan setelah dia lompat dari balkon, sinyalnya langsung hilang..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306003",
+   "text": "Hm... Aku melihat kegelapan..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306004",
+   "text": "Kucing hitam, ya?"
+  },
+  {
+   "id": "string_tables/Messenger.json::306005",
+   "text": "I-ya! Kamu luar biasa, Shifu!"
+  },
+  {
+   "id": "string_tables/Messenger.json::306006",
+   "text": "Coba aku sambungkan ke kucingmu"
+  },
+  {
+   "id": "string_tables/Messenger.json::306007",
+   "text": "Ini... Ini... Hm... Kayaknya kamu harus siap-siap dengar ini"
+  },
+  {
+   "id": "string_tables/Messenger.json::306008",
+   "text": "A-apa itu?"
+  },
+  {
+   "id": "string_tables/Messenger.json::306009",
+   "text": "Dia sudah menyeberang ke __VAR_0__alam baka__VAR_1__. Sinyalnya terdistorsi parah. Kayaknya ada roh gentayangan yang megang kucingmu"
+  },
+  {
+   "id": "string_tables/Messenger.json::306010",
+   "text": "Tidak!! Kok bisa?!"
+  },
+  {
+   "id": "string_tables/Messenger.json::306011",
+   "text": "Kucing hitam secara alami menarik energi gelap. Kalau mereka gagal reinkarnasi setelah mati, itu berarti mereka masih terikat ke dunia manusia...atau ada alasan khusus lain"
+  },
+  {
+   "id": "string_tables/Messenger.json::306012",
+   "text": "Tapi kalau terlalu lama di sana, roh-roh penuh dendam akan berkumpul di sekitarnya"
+  },
+  {
+   "id": "string_tables/Messenger.json::306013",
+   "text": "Waktu kucingmu masih bersamamu, kehadiranmu menyeimbangkan energi yin dan yang-nya, jadi semuanya harmonis"
+  },
+  {
+   "id": "string_tables/Messenger.json::306014",
+   "text": "Akhir-akhir ini kamu jarang di rumah, ya?"
+  },
+  {
+   "id": "string_tables/Messenger.json::306015",
+   "text": "I-ya... Aku banyak lembur akhir-akhir ini, buat ningkatin performaku... Aku nggak pernah nyangka..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306016",
+   "text": "*Hah*... Nggak ada gunanya bahas ini sekarang"
+  },
+  {
+   "id": "string_tables/Messenger.json::306017",
+   "text": "Shifu, aku harus gimana biar kucing kecilku bisa lewat ini?"
+  },
+  {
+   "id": "string_tables/Messenger.json::306018",
+   "text": "Hm... Ikut campur urusan orang mati memperpendek umur. Kecuali..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306019",
+   "text": "Kecuali apa? Tolong, Shifu! Aku nggak peduli berapa biayanya. Aku nggak tahan mikirin bayiku menderita kayak gitu"
+  },
+  {
+   "id": "string_tables/Messenger.json::306020",
+   "text": "Aku punya artefak suci bernama Adam's Apple. Kalau aku alkimia pakai kekuatan spiritualku, artefak itu bisa mengusir roh-roh dendam, jadi kita bisa menjalin komunikasi"
+  },
+  {
+   "id": "string_tables/Messenger.json::306021",
+   "text": "Tapi ini akan menghabiskan tenaga artefak dalam jumlah besar. Biayanya... dua ratus ribu"
+  },
+  {
+   "id": "string_tables/Messenger.json::306022",
+   "text": "Aku bayar pakai kartu kredit sekarang, Shifu. Aku harus tahu apa keinginan bayiku"
+  },
+  {
+   "id": "string_tables/Messenger.json::306023",
+   "text": "(Gambar Pembayaran)"
+  },
+  {
+   "id": "string_tables/Messenger.json::306024",
+   "text": "Pembayaran diterima"
+  },
+  {
+   "id": "string_tables/Messenger.json::306025",
+   "text": "Oke... Ayo mulai"
+  },
+  {
+   "id": "string_tables/Messenger.json::306026",
+   "text": "Ya... Ya... Berhasil. Roh-roh dendam itu mundur"
+  },
+  {
+   "id": "string_tables/Messenger.json::306027",
+   "text": "Biar aku bicara dengannya..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306028",
+   "text": "Dia bilang..."
+  },
+  {
+   "id": "string_tables/Messenger.json::306029",
+   "text": "Sepi banget. Gelap di sana. Dia kangen Ibu"
+  },
+  {
+   "id": "string_tables/Messenger.json::306030",
+   "text": "Waaaaaahhh!! Maafkan aku, sayang! Ini semua salahku!"
+  },
+  {
+   "id": "string_tables/Messenger.json::306031",
+   "text": "Dia suka waktu kamu ajak dia lihat ikan-ikan di langit. Dia mau cari ikan, jadi dia lompat dari balkon"
+  },
+  {
+   "id": "string_tables/Messenger.json::306032",
+   "text": "Ikan di langit? Aku cuma ajak dia ke akuarium minggu lalu. Dasar bodoh, nggak ada ikan di langit"
+  },
+  {
+   "id": "string_tables/Messenger.json::306033",
+   "text": "Dia bilang kenapa dia belum reinkarnasi?"
+  },
+  {
+   "id": "string_tables/Messenger.json::306034",
+   "text": "Hm... Biar aku tanya"
+  },
+  {
+   "id": "string_tables/Messenger.json::306035",
+   "text": "Ahh... Sambungan kita putus. Tenaga artefaknya habis"
+  },
+  {
+   "id": "string_tables/Messenger.json::306036",
+   "text": "Aku harus isi ulang energinya. Soal berapa biayanya—"
+  },
+  {
+   "id": "string_tables/Messenger.json::306037",
+   "text": "A-aku nggak punya uang sebanyak itu sekarang. A-aku akan cari cara!"
+  },
+  {
+   "id": "string_tables/Messenger.json::306038",
+   "text": "Baiklah. Kalau gitu kita hentikan sampai di sini. Jangan nunggu terlalu lama. Kalau roh-roh dendam itu menemukannya lagi, mereka pasti akan terus menyiksanya"
+  },
+  {
+   "id": "string_tables/Messenger.json::306039",
+   "text": "Aku paham. Makasih, Shifu"
+  },
+  {
+   "id": "string_tables/Messenger.json::305001",
+   "text": "Kamu menghabiskan 200,000$ pada 2025/04/13."
+  },
+  {
+   "id": "string_tables/Messenger.json::305002",
+   "text": "Pelanggan yang terhormat, tagihan sebelumnya masih punya sisa belum dibayar 168,400$. Mohon segera bayar agar tidak kena bunga tambahan."
+  },
+  {
+   "id": "string_tables/Messenger.json::307001",
+   "text": "Halo, aku mau tato nama kucingku di __VAR_0__punggung bawah__VAR_1__"
+  },
+  {
+   "id": "string_tables/Messenger.json::307002",
+   "text": "Tentu. Ada gaya yang kamu mau?"
+  },
+  {
+   "id": "string_tables/Messenger.json::307003",
+   "text": "Atau kamu bisa datang ke tokonya. Banyak contoh fotonya di sini"
+  },
+  {
+   "id": "string_tables/Messenger.json::307004",
+   "text": "Oke. Aku mampir dalam beberapa hari ke depan"
+  },
+  {
+   "id": "string_tables/Messenger.json::308001",
+   "text": "Pembayaran untuk pengiriman ini sudah selesai"
+  },
+  {
+   "id": "string_tables/Messenger.json::308002",
+   "text": "Terima kasih atas kerja samanya!"
+  },
+  {
+   "id": "string_tables/Messenger.json::308003",
+   "text": "Mohon terus sediakan produk baru untuk situsnya"
+  },
+  {
+   "id": "string_tables/Messenger.json::308004",
+   "text": "Siap. Ada permintaan khusus?"
+  },
+  {
+   "id": "string_tables/Messenger.json::308005",
+   "text": "Yang paling penting tetap baunya. Tolong pakai selama mungkin. Keringat atau air bikin baunya meresap lebih dalam"
+  },
+  {
+   "id": "string_tables/Messenger.json::308006",
+   "text": "Tentu. Aku bangga sama profesionalismeku"
+  },
+  {
+   "id": "string_tables/Messenger.json::204011",
+   "text": "Bu Nakano, ada sesuatu yang kayaknya harus aku bilang. Tapi, aku nggak yakin..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204012",
+   "text": "Apa? Kalau mau pinjam uang, aku nggak punya"
+  },
+  {
+   "id": "string_tables/Messenger.json::204013",
+   "text": "Bukan itu. Aku lihat beberapa postinganmu soal psikik hewan"
+  },
+  {
+   "id": "string_tables/Messenger.json::204014",
+   "text": "Sebenarnya... aku juga pernah belajar sedikit soal komunikasi hewan"
+  },
+  {
+   "id": "string_tables/Messenger.json::204015",
+   "text": "Oh? Serius?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204016",
+   "text": "Akhir-akhir ini, ada kucing hitam yang terus muncul di depanku"
+  },
+  {
+   "id": "string_tables/Messenger.json::204018",
+   "text": "Lanjut"
+  },
+  {
+   "id": "string_tables/Messenger.json::204019",
+   "text": "Dia mau aku menyampaikan pesan buatmu"
+  },
+  {
+   "id": "string_tables/Messenger.json::204020",
+   "text": "Tunggu. Kayak yang kubilang tadi, aku bokek. Kalau ini cuma akal-akalan buat jual jasa..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204021",
+   "text": "Nggak mungkin! Kamu tulang punggung tim kita. Kamu selalu jagain kita. Kenapa aku mau nagih uang?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204022",
+   "text": "Bilang beberapa hal bagus soal aku ke atasan, hehe"
+  },
+  {
+   "id": "string_tables/Messenger.json::204023",
+   "text": "Hm... Kamu tahu aku nggak bisa langsung percaya kemampuanmu"
+  },
+  {
+   "id": "string_tables/Messenger.json::204024",
+   "text": "Tenang, aku dukun kota, jadi kamu tahu aku sangat profesional dan etis. Nggak ada salahnya dengar, kan?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204025",
+   "text": "Baiklah. Silakan"
+  },
+  {
+   "id": "string_tables/Messenger.json::204026",
+   "text": "Kucing hitam ini bilang dia dipilih Tuhan buat jadi hewan suci, dan harus melewati beberapa ujian sebelum mendapat kesucian"
+  },
+  {
+   "id": "string_tables/Messenger.json::204027",
+   "text": "Ujian pertama adalah Bimbingan Cahaya. Dia bilang dia harus \"membiarkan cahaya menyinari tempat dia menghabiskan sebagian besar hidupnya.\" Baru setelah itu dia bisa membagi kekuatannya denganmu"
+  },
+  {
+   "id": "string_tables/Messenger.json::204028",
+   "text": "Bayiku... Aku nggak pernah nyangka kamu masih mikirin aku bahkan di sana..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204029",
+   "text": "Hm... Kayaknya aku memang sudah lama nggak __VAR_0__membuka tirai__VAR_1__... Baiklah. Aku coba"
+  },
+  {
+   "id": "string_tables/Messenger.json::204032",
+   "text": "Ada kabar baru?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204033",
+   "text": "Ah, iya. Aku dapat pesan baru"
+  },
+  {
+   "id": "string_tables/Messenger.json::204035",
+   "text": "Dia bilang ujian kedua, __VAR_0__Pemurnian Air__VAR_1__, harus segera dijalani"
+  },
+  {
+   "id": "string_tables/Messenger.json::204036",
+   "text": "Apa artinya?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204037",
+   "text": "Aku juga nggak yakin. Yang aku tahu, kalau kamu selamat dari bencana yang berhubungan dengan air, jiwanya bisa mencapai pemurnian spiritual"
+  },
+  {
+   "id": "string_tables/Messenger.json::204038",
+   "text": "Aku cuma kena air waktu mandi. Aku harus nunggu bencana pas mandi? Ha. Ramalanmu akurat nggak sih?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204039",
+   "text": "Udah kubilang, aku belum percaya penuh sama kamu"
+  },
+  {
+   "id": "string_tables/Messenger.json::204040",
+   "text": "Waktu yang akan membuktikan semuanya"
+  },
+  {
+   "id": "string_tables/Messenger.json::204043",
+   "text": "Kamu...u-udah tahu itu bakal terjadi?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204044",
+   "text": "Maksudmu apa?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204045",
+   "text": "N-nggak apa-apa"
+  },
+  {
+   "id": "string_tables/Messenger.json::204046",
+   "text": "Kayaknya...aku lulus Pemurnian Air"
+  },
+  {
+   "id": "string_tables/Messenger.json::204047",
+   "text": "Aku tahu kamu bisa, bos"
+  },
+  {
+   "id": "string_tables/Messenger.json::204049",
+   "text": "__VAR_0__Sekarang aku percaya__VAR_1__. Kamu benar-benar punya koneksi dengan hewan. Luar biasa"
+  },
+  {
+   "id": "string_tables/Messenger.json::204050",
+   "text": "Tentu. Aku dukun kota. Kamu bisa percaya"
+  },
+  {
+   "id": "string_tables/Messenger.json::101015",
+   "text": "Kita rapat __VAR_0__Jumat__VAR_1__ siang"
+  },
+  {
+   "id": "string_tables/Messenger.json::101016",
+   "text": "Siap!"
+  },
+  {
+   "id": "string_tables/Messenger.json::204053",
+   "text": "Bos, ada info baru"
+  },
+  {
+   "id": "string_tables/Messenger.json::204054",
+   "text": "Lewat Bimbingan Cahaya, kami menemukan jiwa kucingmu. Setelah Pemurnian Air, jiwanya bersih. Berikutnya, kami harus melewati Ujian Api buat memurnikan sisa kotoran di jiwanya"
+  },
+  {
+   "id": "string_tables/Messenger.json::204055",
+   "text": "Jadi aku harus ngapain?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204056",
+   "text": "Rahasia ada di tuna milik Ting Ting. Tuna termasuk elemen api, karena mereka hidup di perairan vulkanik. Pakai itu sebagai sesajen seharusnya berhasil"
+  },
+  {
+   "id": "string_tables/Messenger.json::204057",
+   "text": "Omega, ratu mungilku, suka banget sashimi waktu masih hidup..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204058",
+   "text": "Tapi bukannya kamu salah satu juri? Nggak bisa bantu sedikit?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204059",
+   "text": "Kalau bisa, aku mau bantu. Tapi terlalu banyak mata yang mengawasi... Lagian ini tetap kompetisi penjualan. Angka penjualanmu tergantung kamu"
+  },
+  {
+   "id": "string_tables/Messenger.json::204060",
+   "text": "Benar... Kamu benar. Aku nggak punya pilihan selain mengeluarkan jurus pamungkas"
+  },
+  {
+   "id": "string_tables/Messenger.json::204061",
+   "text": "Mau apa, bos?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204062",
+   "text": "Jangan banyak tanya. Nanti kamu tahu kalau waktunya tiba. Aku akan menghancurkan kompetisi ini"
+  },
+  {
+   "id": "string_tables/Messenger.json::203010",
+   "text": "Bro, ini gawat"
+  },
+  {
+   "id": "string_tables/Messenger.json::203011",
+   "text": "Kenapa?"
+  },
+  {
+   "id": "string_tables/Messenger.json::203012",
+   "text": "Detektor tombolku baru saja menangkap tombol baru!"
+  },
+  {
+   "id": "string_tables/Messenger.json::203013",
+   "text": "Di dalam ruang rapat! Sekarang juga!"
+  },
+  {
+   "id": "string_tables/Messenger.json::203014",
+   "text": "Di dalam __VAR_0__perut__VAR_1__ tuna yang warnanya aneh itu!"
+  },
+  {
+   "id": "string_tables/Messenger.json::203015",
+   "text": "Kita harus dapat tuna itu"
+  },
+  {
+   "id": "string_tables/Messenger.json::203016",
+   "text": "Tapi kali ini aku juri! Kamu tahu cara jualan? Atau aku akalin sesuatu buat kamu?"
+  },
+  {
+   "id": "string_tables/Messenger.json::203017",
+   "text": "Nggak bisa"
+  },
+  {
+   "id": "string_tables/Messenger.json::203018",
+   "text": "Kenapa?"
+  },
+  {
+   "id": "string_tables/Messenger.json::203019",
+   "text": "Tema kompetisi penjualan tahun lalu \"lampu.\" Semua orang fokus gimana cara jual lampu"
+  },
+  {
+   "id": "string_tables/Messenger.json::203020",
+   "text": "Tapi aku ambil arah sebaliknya dan buka taruhan. Siapa pun yang bisa masukin lampu ke mulut lalu keluarin lagi bakal dapat hadiah uang besar"
+  },
+  {
+   "id": "string_tables/Messenger.json::203021",
+   "text": "Lebih dari tiga puluh karyawan berakhir di rumah sakit dengan lampu nyangkut di mulut. Aku dilarang ikut kompetisi tiga tahun"
+  },
+  {
+   "id": "string_tables/Messenger.json::203022",
+   "text": "Kamu beneran jenius, ngentot"
+  },
+  {
+   "id": "string_tables/Messenger.json::203023",
+   "text": "Jadi jenius itu syarat minimum buat ketemu aku. Kalau permintaan nggak ada, ya ciptakan. Kamu harus lihat berapa banyak uang yang mereka habiskan buat beli pelumas dariku"
+  },
+  {
+   "id": "string_tables/Messenger.json::203024",
+   "text": "Angka penjualanku melampaui gabungan semua orang. Kalau aku nggak dilarang, aku menang kompetisi tahun lalu"
+  },
+  {
+   "id": "string_tables/Messenger.json::203025",
+   "text": "Legenda penjual pelumas!!!"
+  },
+  {
+   "id": "string_tables/Messenger.json::203026",
+   "text": "Paham. Aku akan cari cara buat dapat tuna itu"
+  },
+  {
+   "id": "string_tables/Messenger.json::204064",
+   "text": "Kerja bagus, bos. Aku tahu kamu bisa"
+  },
+  {
+   "id": "string_tables/Messenger.json::204066",
+   "text": "Hmph. Aku bisa jadi yang terbaik di apa saja. Cuma soal mau atau nggak"
+  },
+  {
+   "id": "string_tables/Messenger.json::204067",
+   "text": "Ima-So-Oh-Faye-Ko~ Ah, iya... Jiwa kucingmu sudah murni dan akhirnya memenuhi syarat jadi hewan suci. Sekarang aku bisa dengar suaranya lebih jelas"
+  },
+  {
+   "id": "string_tables/Messenger.json::204068",
+   "text": "Hm... Omega bilang, \"Makasih sashiminya, Ibu. Aku mau main petak umpet sama Ibu. Tapi kali ini aku sembunyi baik banget, jadi Ibu harus cari aku.\""
+  },
+  {
+   "id": "string_tables/Messenger.json::204069",
+   "text": "Petak umpet? Apa ya maksudnya..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204070",
+   "text": "*SOBBB*... Itu game favorit kita berdua..."
+  },
+  {
+   "id": "string_tables/Messenger.json::204071",
+   "text": "Sekarang jiwanya sudah murni dan memenuhi syarat jadi hewan suci, ujian berikutnya adalah Pesan Angin. Suara para dewa akan berjalan lewat angin sampai ke telinga kita"
+  },
+  {
+   "id": "string_tables/Messenger.json::204072",
+   "text": "Aku nggak tahu detail persis ujiannya, tapi seharusnya berhubungan dengan __VAR_0__meniup__VAR_1__"
+  },
+  {
+   "id": "string_tables/Messenger.json::204073",
+   "text": "Setahuku, kesempatan terbaik kita Jumat siang"
+  },
+  {
+   "id": "string_tables/Messenger.json::204075",
+   "text": "Selamat. Kamu jadi manajer sebelum aku"
+  },
+  {
+   "id": "string_tables/Messenger.json::204076",
+   "text": "Bos! Seharusnya aku yang ngucapin selamat!"
+  },
+  {
+   "id": "string_tables/Messenger.json::204078",
+   "text": "Ngucapin selamat? Untuk apa?"
+  },
+  {
+   "id": "string_tables/Messenger.json::204079",
+   "text": "Para dewa memutuskan buat mengubah Omega jadi hewan suci!"
+  },
+  {
+   "id": "string_tables/Messenger.json::204080",
+   "text": "Dia cuma harus lulus ujian terakhir, Ritual Ikatan dan Bukti Cinta"
+  }
+ ]
+}

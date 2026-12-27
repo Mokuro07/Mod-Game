@@ -1,0 +1,187 @@
+{
+ "chunk": "c25",
+ "table": "PromotionParty",
+ "count": 20,
+ "items": [
+  {
+   "id": "string_tables/PromotionParty.json::promotion_010",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_010"
+   ],
+   "key": "promotion_010",
+   "category": "dialog",
+   "masked": "\"To celebrate __VAR_0__'s promotion, Ting Ting prepared all this food herself, and the department budget is covering every penny!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_016",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_016"
+   ],
+   "key": "promotion_016",
+   "category": "dialog",
+   "masked": "\"Let me say a few words. __VAR_0__ earned a promotion in record time and has set an example for us all. Keep working hard, everyone! If you keep at it, promotions, raises, and bonuses await!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_000",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_000"
+   ],
+   "key": "promotion_000",
+   "category": "dialog",
+   "masked": "Promotion Party"
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_001",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_001"
+   ],
+   "key": "promotion_001",
+   "category": "dialog",
+   "masked": "Rin Nakano suddenly gets all mysterious and tells me to put on a blindfold before leading me somewhere."
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_002",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_002"
+   ],
+   "key": "promotion_002",
+   "category": "dialog",
+   "masked": "Did they find out about all the bad things I've done?"
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_003",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_003"
+   ],
+   "key": "promotion_003",
+   "category": "dialog",
+   "masked": "After taking off the blindfold, my eyes take a moment to adjust."
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_004",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_004"
+   ],
+   "key": "promotion_004",
+   "category": "dialog",
+   "masked": "\"Surprise!!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_005",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_005"
+   ],
+   "key": "promotion_005",
+   "category": "dialog",
+   "masked": "\"Congratulations on your promotion!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_006",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_006"
+   ],
+   "key": "promotion_006",
+   "category": "dialog",
+   "masked": "\"As expected of someone on my team.\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_007",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_007"
+   ],
+   "key": "promotion_007",
+   "category": "dialog",
+   "masked": "\"Did you break my record?\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_008",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_008"
+   ],
+   "key": "promotion_008",
+   "category": "dialog",
+   "masked": "I'm still trying to figure out what's going on, but at the very least I don't think I'm in any danger..."
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_009",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_009"
+   ],
+   "key": "promotion_009",
+   "category": "dialog",
+   "masked": "\"Thank you, everyone. I couldn't have done it without all your support.\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_011",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_011"
+   ],
+   "key": "promotion_011",
+   "category": "dialog",
+   "masked": "\"There's hungry, and then there's 'Ting Ting thinks you're hungry!' Haha... Dig in!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_012",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_012"
+   ],
+   "key": "promotion_012",
+   "category": "dialog",
+   "masked": "\"Yay!!!! Ting Ting's food is soooo good!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_013",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_013"
+   ],
+   "key": "promotion_013",
+   "category": "dialog",
+   "masked": "\"Iori! This dessert is almost as cute as you!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_014",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_014"
+   ],
+   "key": "promotion_014",
+   "category": "dialog",
+   "masked": "\"Whoaaaa! Gamer fuel!!! This is divine ichor for peons like me!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_015",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_015"
+   ],
+   "key": "promotion_015",
+   "category": "dialog",
+   "masked": "\"Wow... Ting Ting, could you teach me a few cooking tricks?\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_017",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_017"
+   ],
+   "key": "promotion_017",
+   "category": "dialog",
+   "masked": "\"Pfft, enough with the corporate pep talk! We're trying to party!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_018",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_018"
+   ],
+   "key": "promotion_018",
+   "category": "dialog",
+   "masked": "\"Alright, alright. Dig in while it's still hot.\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_019",
+   "ids": [
+    "string_tables/PromotionParty.json::promotion_019"
+   ],
+   "key": "promotion_019",
+   "category": "dialog",
+   "masked": "(Everyone enjoys some lovely afternoon tea and desserts together.)"
+  }
+ ]
+}

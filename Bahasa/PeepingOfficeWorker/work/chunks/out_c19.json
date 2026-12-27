@@ -1,0 +1,588 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Item.json::item_has",
+   "text": "Dimiliki: __VAR_0__"
+  },
+  {
+   "id": "string_tables/Item.json::item_condition",
+   "text": "Posisi Dibutuhkan: __VAR_0__"
+  },
+  {
+   "id": "string_tables/Item.json::item_story_condition",
+   "text": "Syarat cerita belum terpenuhi"
+  },
+  {
+   "id": "string_tables/Item.json::item_monitor",
+   "text": "Kamera"
+  },
+  {
+   "id": "string_tables/Item.json::item_monitor_desc",
+   "text": "Bisa dipakai buat mengawasi."
+  },
+  {
+   "id": "string_tables/Item.json::item_monitor_advanced",
+   "text": "Kamera Canggih"
+  },
+  {
+   "id": "string_tables/Item.json::item_monitor_advanced_desc",
+   "text": "Bisa dipakai buat memantau lokasi yang nggak bisa dipasang kamera biasa."
+  },
+  {
+   "id": "string_tables/Item.json::item_waterpump",
+   "text": "Pompa Air"
+  },
+  {
+   "id": "string_tables/Item.json::item_waterpump_desc",
+   "text": "Mengatur tekanan air."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriKey",
+   "text": "Kartu identitas Iori."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriKey_desc",
+   "text": "Kunci kamar Iori ditempel di belakangnya."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriKey_duplicated",
+   "text": "Salinan Kunci Kamar Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriKey_duplicated_desc",
+   "text": "Bisa buat membuka kunci kamar Iori."
+  },
+  {
+   "id": "string_tables/Item.json::item_keyCuttingTool",
+   "text": "Kit Pembuat Kunci"
+  },
+  {
+   "id": "string_tables/Item.json::item_keyCuttingTool_desc",
+   "text": "Bisa dipakai buat menggandakan kunci."
+  },
+  {
+   "id": "string_tables/Item.json::item_Button",
+   "text": "Tombol Misterius"
+  },
+  {
+   "id": "string_tables/Item.json::item_invisiblecushion",
+   "text": "Bantal Tak Terlihat"
+  },
+  {
+   "id": "string_tables/Item.json::item_blueshroom",
+   "text": "Jamur Biru"
+  },
+  {
+   "id": "string_tables/Item.json::item_blueshroom_desc",
+   "text": "Jamur yang bisa dimakan. Buang bintik-bintiknya sebelum dimasak, kalau nggak bikin kamu ngantuk berat."
+  },
+  {
+   "id": "string_tables/Item.json::item_godmeat",
+   "text": "Daging Para Dewa"
+  },
+  {
+   "id": "string_tables/Item.json::item_godmeat_desc",
+   "text": "Efeknya bisa berupa tekanan darah naik, detak jantung cepat, pupil melebar, ereksi terus-menerus, penglihatan berubah, dan lain-lain."
+  },
+  {
+   "id": "string_tables/Item.json::item_yardshroom",
+   "text": "Jamur Halaman"
+  },
+  {
+   "id": "string_tables/Item.json::item_yardshroom_desc",
+   "text": "Dijuluki \"dewa diare\" sebagai lelucon. Dalam sepuluh menit kamu bakal terkurung di kamar mandi."
+  },
+  {
+   "id": "string_tables/Item.json::item_cheatingproof",
+   "text": "Bukti Perselingkuhan"
+  },
+  {
+   "id": "string_tables/Item.json::item_cheatingproof_desc",
+   "text": "Salinan pesan yang membuktikan perselingkuhan Itsuki Kimura."
+  },
+  {
+   "id": "string_tables/Item.json::item_tape_lab",
+   "text": "Lakban Lab"
+  },
+  {
+   "id": "string_tables/Item.json::item_tape_lab_desc",
+   "text": "Ditemukan di samping menara kucing kardus. Perekatnya kuat banget."
+  },
+  {
+   "id": "string_tables/Item.json::item_butter_sandswitch",
+   "text": "Roti Tawar Mentega"
+  },
+  {
+   "id": "string_tables/Item.json::item_butter_sandswitch_desc",
+   "text": "Roti mentega yang ditemukan di kulkas. Kalau jatuh, pasti sisi menteganya yang kena lantai."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear1",
+   "text": "Celana Dalam Merah Muda"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear2",
+   "text": "Celana Dalam Ekor Hewan"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear3",
+   "text": "Celana Dalam Bergaris"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear4",
+   "text": "Celana Dalam Tali Imut"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear5",
+   "text": "Celana Dalam Hati"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear6",
+   "text": "Celana Dalam Renda"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear7",
+   "text": "Celana Dalam Pita"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear8",
+   "text": "Celana Dalam Persik"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear9",
+   "text": "Celana Dalam Polkadot"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear10",
+   "text": "Celana Dalam Pelayan"
+  },
+  {
+   "id": "string_tables/Item.json::item_Button_desc",
+   "text": "Tombol yang kabarnya ditinggalkan CTO sebelumnya. Griefer Nolife sedang mengumpulkannya."
+  },
+  {
+   "id": "string_tables/Item.json::item_invisiblecushion_desc",
+   "text": "Sambungkan ke printer buat memindai dan mencetak foto pantat penggunanya saat duduk."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear1_desc",
+   "text": "Celana Dalam Merah Muda Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear2_desc",
+   "text": "Celana Dalam Ekor Hewan Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear3_desc",
+   "text": "Celana Dalam Bergaris Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear4_desc",
+   "text": "Celana Dalam Tali Imut Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear5_desc",
+   "text": "Celana Dalam Hati Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear6_desc",
+   "text": "Celana Dalam Renda Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear7_desc",
+   "text": "Celana Dalam Pita Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear8_desc",
+   "text": "Celana Dalam Persik Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear9_desc",
+   "text": "Celana Dalam Polkadot Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear10_desc",
+   "text": "Celana Dalam Pelayan Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_run",
+   "text": "Sepatu Lari Cepat"
+  },
+  {
+   "id": "string_tables/Item.json::item_run_desc",
+   "text": "Meningkatkan kecepatan gerak protagonis."
+  },
+  {
+   "id": "string_tables/Item.json::item_UV_flashlight",
+   "text": "Senter UV"
+  },
+  {
+   "id": "string_tables/Item.json::item_UV_flashlight_desc",
+   "text": "Bisa memperlihatkan sidik jari."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriKey_photocopied",
+   "text": "Cetakan Salinan Kunci Kamar Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_tape",
+   "text": "Lakban"
+  },
+  {
+   "id": "string_tables/Item.json::item_laserpen",
+   "text": "Penunjuk Laser"
+  },
+  {
+   "id": "string_tables/Item.json::item_petcamhack",
+   "text": "USB Peretas Kamera Hewan"
+  },
+  {
+   "id": "string_tables/Item.json::item_cultistrobe",
+   "text": "Jubah Pemimpin Tertinggi"
+  },
+  {
+   "id": "string_tables/Item.json::item_voicemod",
+   "text": "Pengubah Suara"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriCultistRobe",
+   "text": "Jubah Suci Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_AnnCultistRobe",
+   "text": "Jubah Suci Ann"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinButtPic",
+   "text": "Foto Celana Dalam Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinKey",
+   "text": "Gantungan Kunci Cadangan Kamar Rin Nakano"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinKey_desc",
+   "text": "Bisa buat masuk ke kamar Rin Nakano."
+  },
+  {
+   "id": "string_tables/Item.json::item_RinStockings",
+   "text": "Stoking Rin Nakano"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinStockings_desc",
+   "text": "Stoking Rin Nakano, masih hangat kalau disentuh."
+  },
+  {
+   "id": "string_tables/Item.json::item_diplicated_cat",
+   "text": "Klon Omega"
+  },
+  {
+   "id": "string_tables/Item.json::item_diplicated_cat_desc",
+   "text": "Klon Omega yang dibuat pakai alat kloning"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear1",
+   "text": "Lingerie Renda Terbuka"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear2",
+   "text": "Lingerie Seksi Silang"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear3",
+   "text": "Lingerie Tali Silang"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear4",
+   "text": "Lingerie Renda Bertali"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear5",
+   "text": "Lingerie Tali Pengangkat Payudara"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear6",
+   "text": "Lingerie Corak Macan Tutul"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear7",
+   "text": "Lingerie Korset Prancis"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear8",
+   "text": "Lingerie Berhias Renda"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear9",
+   "text": "Lingerie Erotis"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear10",
+   "text": "Penutup Mata Renda"
+  },
+  {
+   "id": "string_tables/Item.json::item_tape_desc",
+   "text": "Lakban bening dengan perekat kuat. Bisa nempel di apa aja."
+  },
+  {
+   "id": "string_tables/Item.json::item_laserpen_desc",
+   "text": "Bisa dipakai buat ngisengin kucing."
+  },
+  {
+   "id": "string_tables/Item.json::item_petcamhack_desc",
+   "text": "Bisa dipasang di kamera hewan."
+  },
+  {
+   "id": "string_tables/Item.json::item_cultistrobe_desc",
+   "text": "Pakaian yang bisa kamu kenakan."
+  },
+  {
+   "id": "string_tables/Item.json::item_voicemod_desc",
+   "text": "Alat yang bisa mengubah suaramu."
+  },
+  {
+   "id": "string_tables/Item.json::item_RinButtPic_desc",
+   "text": "Foto celana dalam Rin. Tentu ada beberapa gentleman yang pengen banget dapetin ini."
+  },
+  {
+   "id": "string_tables/Item.json::item_MirrorRemoteControl",
+   "text": "Pengendali Cermin Dua Arah"
+  },
+  {
+   "id": "string_tables/Item.json::item_boost_remote",
+   "text": "Remote Peningkat Kecepatan"
+  },
+  {
+   "id": "string_tables/Item.json::item_elevator_hacking_device",
+   "text": "Perangkat Peretasan Lift"
+  },
+  {
+   "id": "string_tables/Item.json::item_player_clone",
+   "text": "Alat Kloning Kuantum"
+  },
+  {
+   "id": "string_tables/Item.json::item_noise_cancelling_shoes",
+   "text": "Sepatu Peredam Suara Aktif"
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_mouth",
+   "text": "Item Pembuka Blowjob & Titjob"
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_foot",
+   "text": "Item Pembuka Footjob"
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_double",
+   "text": "Item Pembuka Threesome"
+  },
+  {
+   "id": "string_tables/Item.json::item_boost_remote_desc",
+   "text": "Bisa memindahkanmu dengan cepat ke area publik lain."
+  },
+  {
+   "id": "string_tables/Item.json::item_elevator_hacking_device_desc",
+   "text": "Bisa mengutak-atik lift di lantai tiga."
+  },
+  {
+   "id": "string_tables/Item.json::item_player_clone_desc",
+   "text": "Membuat klon kuantum sementara dari makhluk hidup."
+  },
+  {
+   "id": "string_tables/Item.json::item_noise_cancelling_shoes_desc",
+   "text": "Bisa melancarkan serangan malam tanpa suara."
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_mouth_desc",
+   "text": "Membuka pilihan dialog blowjob dan titjob setelah dibeli."
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_foot_desc",
+   "text": "Membuka pilihan dialog footjob setelah dibeli."
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_double_desc",
+   "text": "Membuka pilihan dialog threesome setelah dibeli."
+  },
+  {
+   "id": "string_tables/Item.json::item_intel_SQLInjection",
+   "text": "Intel Kerentanan Keamanan"
+  },
+  {
+   "id": "string_tables/Item.json::item_intel_SQLInjection_desc",
+   "text": "Griefer Nolife memberimu intel soal beberapa risiko keamanan."
+  },
+  {
+   "id": "string_tables/Item.json::item_ElevatorControl",
+   "text": "Pengendali Lift"
+  },
+  {
+   "id": "string_tables/Item.json::item_ElevatorControl_desc",
+   "text": "Bisa membuka dan menutup pintu lift dari jauh."
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks1",
+   "text": "Stoking Tinggi Merah Ungu"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks2",
+   "text": "Stoking Tinggi Putih"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks3",
+   "text": "Stoking Jaring"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks4",
+   "text": "Stoking Renda"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks5",
+   "text": "Stoking Tali Merah"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks6",
+   "text": "Stoking Pita"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks7",
+   "text": "Stoking Polkadot"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks8",
+   "text": "Stoking Penyangga"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks9",
+   "text": "Stoking Tinggi Kucing"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks10",
+   "text": "Stoking Tinggi Kulit Mengkilap"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks1_desc",
+   "text": "Stoking Tinggi Merah Ungu Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks2_desc",
+   "text": "Stoking Tinggi Putih Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks3_desc",
+   "text": "Stoking Jaring Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks4_desc",
+   "text": "Stoking Renda Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks5_desc",
+   "text": "Stoking Tali Merah Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks6_desc",
+   "text": "Stoking Pita Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks7_desc",
+   "text": "Stoking Polkadot Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks8_desc",
+   "text": "Stoking Penyangga Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks9_desc",
+   "text": "Stoking Tinggi Kucing Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks10_desc",
+   "text": "Stoking Tinggi Kulit Mengkilap Rin"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear1_desc",
+   "text": "Lingerie Renda Terbuka Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear2_desc",
+   "text": "Lingerie Seksi Silang Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear3_desc",
+   "text": "Lingerie Tali Silang Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear4_desc",
+   "text": "Lingerie Renda Bertali Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear5_desc",
+   "text": "Lingerie Tali Pengangkat Payudara Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear6_desc",
+   "text": "Lingerie Corak Macan Tutul Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear7_desc",
+   "text": "Lingerie Korset Prancis Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear8_desc",
+   "text": "Lingerie Berhias Renda Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear9_desc",
+   "text": "Lingerie Erotis Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear10_desc",
+   "text": "Penutup Mata Renda Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriClothes",
+   "text": "Pakaian dari Laci Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriClothes_desc",
+   "text": "Pakaian dari laci Iori."
+  },
+  {
+   "id": "string_tables/Item.json::item_diplicated_cat_desc(old)",
+   "text": "Klon Omega yang dibuat pakai teknik kloning."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriButtPic",
+   "text": "Foto Celana Dalam Iori"
+  },
+  {
+   "id": "string_tables/Item.json::item_AnnButtPic",
+   "text": "Foto Celana Dalam Ann"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariButtPic",
+   "text": "Foto Celana Dalam Himari"
+  },
+  {
+   "id": "string_tables/Item.json::item_ItsukiUnderWear",
+   "text": "Lingerie Misterius?"
+  },
+  {
+   "id": "string_tables/Item.json::item_ItsukiUnderWear_desc",
+   "text": "Set lingerie dengan wangi samar."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriButtPic_desc",
+   "text": "Foto celana dalam Iori. Tentu ada beberapa gentleman yang pengen banget dapetin ini."
+  },
+  {
+   "id": "string_tables/Item.json::item_AnnButtPic_desc",
+   "text": "Foto celana dalam Ann. Tentu ada beberapa gentleman yang pengen banget dapetin ini."
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariButtPic_desc",
+   "text": "Foto celana dalam Himari. Tentu ada beberapa gentleman yang pengen banget dapetin ini."
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/X.json::X_Iori_Post_0",
+   "text": "Sejak mulai kerja di sini, kunci kamarku hilang beberapa kali... Sebaiknya aku __VAR_0__simpan kunci di balik tempat kartu identitasku__VAR_1__"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_1",
+   "text": "Hari ini aku lagi merawat kebun kecilku, tiba-tiba hujan turun deras banget. Setidaknya aku nggak perlu menyiram tanaman, tapi aku basah kuyup. Untung aku menyimpan __VAR_0__seragam cadangan di laci__VAR_1__"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_6",
+   "text": "Kami sekolah bersama, lulus bersama, bahkan masuk perusahaan yang sama. Dan sekarang kami masih bisa jalan-jalan dan mendaki bersama!\n\nTernyata menua itu cukup melelahkan"
+  },
+  {
+   "id": "string_tables/X.json::X_Hint_NotCollected",
+   "text": "Rasanya ada yang terlewat... Aku periksa lagi."
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_2",
+   "text": "Naik pangkat jadi __VAR_0__Karyawan Tetap__VAR_1__. Akhirnya, nggak tidur dalam kantong tidur lagi!"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_3",
+   "text": "Hari ini ulang tahunku, dan aku berendam di pemandian air panas bareng sahabatku, __VAR_0__Ann__VAR_1__!"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_4",
+   "text": "Ayah kelihatannya agak kurusan. Aku akan terus mendoakannya, dan aku akan lakukan apa pun supaya keajaiban terjadi!"
+  },
+  {
+   "id": "string_tables/X.json::__id_18066363158355970",
+   "text": "\"Piama baruku lucu banget!\""
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_6",
+   "text": "Sebagian orang... baru kelihatan aslinya di saat paling akhir"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_7",
+   "text": "Ayahku akhirnya sadar! Syukurlah, lega banget rasanya!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_0",
+   "text": "Iori lucu banget!"
+  },
+  {
+   "id": "string_tables/X.json::__id_18066363158355974",
+   "text": "\"Aku dapat piama kembar bareng Iori!\""
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_2",
+   "text": "Jangan abaikan aku... kumohon...😢"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_3",
+   "text": "Aku sudah diselamatkan... tapi waktu aku bangun, kamu sudah pergi"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_4",
+   "text": "Meski keadaannya seperti ini, aku mau lepas apa pun asal bisa tetap bersamamu"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_0",
+   "text": "__VAR_0__Angelmon__VAR_1__ sudah belajar pakai __VAR_2__tombol hewan__VAR_3__! Pintar banget! Dengan menghubungkannya ke asisten rumah pintar \"__VAR_4__Soli__VAR_5__\" lewat Bluetooth, dia bisa mengeluarkan makanannya sendiri!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_1",
+   "text": "__VAR_0__Psikik hewan__VAR_1__ benar-benar luar biasa!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_2",
+   "text": "__VAR_0__Kucing Hilang__VAR_1__: __VAR_2__Kucing hitam__VAR_3__, 3 tahun, matanya beda warna. Hilang dari balkon Rabu sore lalu. __VAR_4__Kamera tubuh hewan__VAR_5__ juga rusak."
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_3",
+   "text": "Bayiku manja banget! Setiap kali aku mandi, dia ikut masuk dan jadi __VAR_0__basah kuyup__VAR_1__"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_4",
+   "text": "Aku juara pertama di kompetisi penjualan! Senang banget rasanya!"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_0",
+   "text": "Gue nggak ngerti lagi, pemeriksa paten itu ngerti nggak sih kerjanya? Ini teknologi canggih yang setidaknya tiga puluh tahun lebih maju dari zamannya! Jadi apa kalau baju lu jadi agak kotor?"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_1",
+   "text": "Mount baruku sudah jadi! Gue namai dia __VAR_0__CyberWheel Ultra__VAR_1__"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_2",
+   "text": "Nggak ada yang ngalahin kantor pas tengah malam"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_3",
+   "text": "Bangsat, cewek itu! Gue nggak percaya dia bohong sama gue!"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_4",
+   "text": "Hadiah utama kontes penjualan tahun ini gila sih!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_0",
+   "text": "Cincin zamrud melambangkan cinta abadi"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_1",
+   "text": "Suamiku tampak begitu tampan saat rapat!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_2",
+   "text": "Hari ini aku bikin lagi bento \"__VAR_0__Rasio Emas__VAR_1__\" istri penyayang buat suamiku~ Punya suami obsesif memang merepotkan"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_0",
+   "text": "Perusahaan kami meraup untung besar tahun ini!"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_1",
+   "text": "__VAR_0__Di balik__VAR_1__ setiap pria hebat ada wanita penyayang yang mendukungnya"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_2",
+   "text": "Hari ini aku berangkat kerja ke pulau kecil di Karibia"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_3",
+   "text": "Tes MBTI bilang aku __VAR_0__ESTJ__VAR_1__. Jujur, cukup akurat"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_0_1",
+   "text": "Dasar konyol"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_3_1",
+   "text": "Serunyaaa banget!"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_3_2",
+   "text": "Aku pengin jadi monyet itu"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_3_2_1",
+   "text": "Dasar cabul! Pergi sana..."
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_4_1",
+   "text": "Dia pasti membaik. Peluk"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_4_2",
+   "text": "Mendoakan ayahmu"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_4_3",
+   "text": "Dengan sepenuh hati berharap dia bisa melewati ini"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_6_1",
+   "text": "Kamu baru __VAR_0__23__VAR_1__! Kita seumuran!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_6_2",
+   "text": "Sekarang pinggangku sudah kayak Ting-Ting"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_0_1",
+   "text": "Pintar banget!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_0_2",
+   "text": "Aww! Lucunya!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_2_1",
+   "text": "Aku minta orang buat menyelidikinya!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_2_2",
+   "text": "Kalau butuh bantuan, lapor ke perusahaan"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_2_3",
+   "text": "Kamu sudah cek rekaman pengawasan?"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_5",
+   "text": "Hari ini aku ajak dua anakku ke akuarium. Benar-benar memukau! Dunia biru yang luas di dalam tangki itu terasa seperti mimpi"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_5_1",
+   "text": "Aku suruh suamiku mengajakku!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_5_1_1",
+   "text": "Nggak masalah!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_5_1_2",
+   "text": "Kalian berdua, ini halamanku... Bisa berhenti merayu di sini?"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_0_1",
+   "text": "Mereka pasti terima suap!"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_0_2",
+   "text": "Mereka nggak tahu apa yang bisa dilakukan ketua guild!"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_0_3",
+   "text": "Ketua guild, hari ini raid dungeon?"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_1_1",
+   "text": "Ini layak dapat penghargaan!"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_1_2",
+   "text": "Bisa pakai celana dulu nggak?"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_0_1",
+   "text": "Aku cinta kamu, sayang"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_0_2",
+   "text": "Bos, dibikin buta sama PDA itu masuk cedera kerja nggak?"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_2_1",
+   "text": "Menu seimbang itu penting!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_2_1_2",
+   "text": "Kalau gitu, berhenti gemetar waktu menyajikan makanannya!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_3",
+   "text": "Ulang tahunku jadi alasan buatmu memanjakanku. Rasanya dicintai banget"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_3_1",
+   "text": "Aku pengin kekasih seperti punya Himari!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_3_2",
+   "text": "Semuanya cuma soal uang"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_3_2_1",
+   "text": "Masalahmu apa sih, bangsat?"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_0_1",
+   "text": "Itu semua berkat bimbingan manajer"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_0_2",
+   "text": "Kasih kami kenaikan gaji!"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_1_1",
+   "text": "Pasangan yang serasi banget!"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_1_1_1",
+   "text": "Iori, aku juga senang berada di belakangmu!"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_2_1",
+   "text": "Istrimu mana?"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_2_1_1",
+   "text": "Lain kali pasti kubawa kamu!"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_2_2",
+   "text": "Ada yang bakal kena masalah"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_0",
+   "text": "Berenang melawan arus 20 km/jam di hari liburku terasa luar biasa!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_0",
+   "text": "Terima kasih atas dukungan kalian semua! \"__VAR_0__Mengungkap Misteri Sekolah__VAR_1__\" habis total, dan kami menunggu penerbit memulai cetakan keempat!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_0_1",
+   "text": "Kamu terbaik!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_0_2",
+   "text": "Sudah beli! Hampir aja pipis di celana!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_1",
+   "text": "Karyawan baru mulai hari ini. Rutinitas yang gitu-gitu aja mulai bikin bosan"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_2",
+   "text": "Kayaknya karyawan baru ini lebih cakap dari dugaan"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_3",
+   "text": "\"Mengungkap Tujuh Misteri Yorozumi\" resmi dijual!\n\nBeli bareng judul sebelumnya, \"Mengungkap Misteri Sekolah,\" dan dapat diskon 25% untuk bundelnya!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_3_1",
+   "text": "Laris banget!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_3_2",
+   "text": "Hanako-sensei luar biasa!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_4",
+   "text": "Semua pria sama saja..."
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_4",
+   "text": "Hal sekecil ini nggak akan merusak hubungan kita"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_4_1",
+   "text": "Bro, kapan mau datang lagi?"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_4_1_1",
+   "text": "Aku nggak tahu apa yang kamu bicarakan"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_1",
+   "text": "Kemenangan ini milikku!"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_2",
+   "text": "Rupanya nggak semua orang sanggup menghadapi Yin-Yang Delta-ku"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_2_1",
+   "text": "Bro, kapan aku bisa pesan makan?"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_2_1_1",
+   "text": "Hei, kompetisi penjualan sudah selesai seminggu lalu, dan aku masih di rumah sakit"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_2_1_2",
+   "text": "Level Memasak: India"
+  }
+ ]
+}

@@ -1,0 +1,1840 @@
+{
+ "chunk": "c04",
+ "table": "0_001",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_49",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_49"
+   ],
+   "key": "1_fake_ceremony_49",
+   "category": "dialog",
+   "masked": "\"I can't keep waiting anymore. I need this miracle.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_50",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_50"
+   ],
+   "key": "1_fake_ceremony_50",
+   "category": "dialog",
+   "masked": "Ann's eyes widen."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_51",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_51"
+   ],
+   "key": "1_fake_ceremony_51",
+   "category": "dialog",
+   "masked": "She understands the person Iori is referring to is standing on the stage, looking down at them."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_52",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_52"
+   ],
+   "key": "1_fake_ceremony_52",
+   "category": "dialog",
+   "masked": "All this time, Ann believed that I was the one who stole Iori from her."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_53",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_53"
+   ],
+   "key": "1_fake_ceremony_53",
+   "category": "dialog",
+   "masked": "Only now does she realize she was simply being left out."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_54",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_54"
+   ],
+   "key": "1_fake_ceremony_54",
+   "category": "dialog",
+   "masked": "There's nothing more isolating than not being loved."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_55",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_55"
+   ],
+   "key": "1_fake_ceremony_55",
+   "category": "dialog",
+   "masked": "Whatever bargaining power Ann had is now completely gone."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_56",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_56"
+   ],
+   "key": "1_fake_ceremony_56",
+   "category": "dialog",
+   "masked": "\"Please help me, Ann.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_57",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_57"
+   ],
+   "key": "1_fake_ceremony_57",
+   "category": "dialog",
+   "masked": "The light fades from Ann's eyes as her body begins trembling."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_58",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_58"
+   ],
+   "key": "1_fake_ceremony_58",
+   "category": "dialog",
+   "masked": "She knows more than anyone how fake this ridiculous ritual is."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_59",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_59"
+   ],
+   "key": "1_fake_ceremony_59",
+   "category": "dialog",
+   "masked": "The Society of Sacred Sisters is a scam."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_60",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_60"
+   ],
+   "key": "1_fake_ceremony_60",
+   "category": "dialog",
+   "masked": "Even their so-called \"Supreme Leader\" is now a big, fat phony."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_61",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_61"
+   ],
+   "key": "1_fake_ceremony_61",
+   "category": "dialog",
+   "masked": "The moment they stop drugging Iori's father, he could wake up at any time."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_62",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_62"
+   ],
+   "key": "1_fake_ceremony_62",
+   "category": "dialog",
+   "masked": "But she also understands something else—"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_63",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_63"
+   ],
+   "key": "1_fake_ceremony_63",
+   "category": "dialog",
+   "masked": "Iori's heart no longer belongs to her."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_64",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_64"
+   ],
+   "key": "1_fake_ceremony_64",
+   "category": "dialog",
+   "masked": "She knows if she's no longer useful, the distance between them will only continue growing."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_65",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_65"
+   ],
+   "key": "1_fake_ceremony_65",
+   "category": "dialog",
+   "masked": "No. Iori is her entire world."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_66",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_66"
+   ],
+   "key": "1_fake_ceremony_66",
+   "category": "dialog",
+   "masked": "According to __VAR_0__Maslow's Hierarchy of Needs__VAR_1__, for her, Iori occupies the same level as basic physiological necessities."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_67",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_67"
+   ],
+   "key": "1_fake_ceremony_67",
+   "category": "dialog",
+   "masked": "Like air and water. Iori is something she absolutely cannot lose."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_68",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_68"
+   ],
+   "key": "1_fake_ceremony_68",
+   "category": "dialog",
+   "masked": "Sharing her with someone else? Losing her dignity? Even offering up her own body?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_69",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_69"
+   ],
+   "key": "1_fake_ceremony_69",
+   "category": "dialog",
+   "masked": "None of that matters. As long as Iori is willing to be physically intimate with her, she'll remain the happiest person in the world."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_70",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_70"
+   ],
+   "key": "1_fake_ceremony_70",
+   "category": "dialog",
+   "masked": "Slowly, Ann raises her head and looks toward the stage."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_71",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_71"
+   ],
+   "key": "1_fake_ceremony_71",
+   "category": "dialog",
+   "masked": "Her look is one of surrender."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_72",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_72"
+   ],
+   "key": "1_fake_ceremony_72",
+   "category": "dialog",
+   "masked": "She understands that \"the time has come.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_73",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_73"
+   ],
+   "key": "1_fake_ceremony_73",
+   "category": "dialog",
+   "masked": "\"I accept the baptism.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_74",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_74"
+   ],
+   "key": "1_fake_ceremony_74",
+   "category": "dialog",
+   "masked": "She turns toward Iori and gives her a smile...one that looks like it might shatter at any moment."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_75",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_75"
+   ],
+   "key": "1_fake_ceremony_75",
+   "category": "dialog",
+   "masked": "Then, I slowly begin to nod."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_76",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_76"
+   ],
+   "key": "1_fake_ceremony_76",
+   "category": "dialog",
+   "masked": "\"Your devotion shall be remembered.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_77",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_77"
+   ],
+   "key": "1_fake_ceremony_77",
+   "category": "dialog",
+   "masked": "I know that from this moment on, the three of us will never return to what we once were."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_78",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_78"
+   ],
+   "key": "1_fake_ceremony_78",
+   "category": "dialog",
+   "masked": "(Transition to sex scene)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_79",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_79"
+   ],
+   "key": "1_fake_ceremony_79",
+   "category": "dialog",
+   "masked": "(Describe the baptism)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_80",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_80"
+   ],
+   "key": "1_fake_ceremony_80",
+   "category": "dialog",
+   "masked": "(Both girls are penetrated. In the end, climax inside Iori.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_81",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_81"
+   ],
+   "key": "1_fake_ceremony_81",
+   "category": "dialog",
+   "masked": "(Iori says this means her father will wake up, and now she can finally be together with the protagonist. She lies there weakly.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_82",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_82"
+   ],
+   "key": "1_fake_ceremony_82",
+   "category": "dialog",
+   "masked": "(Quietly tell Ann she no longer has to continue drugging Iori's father. Ann nods weakly.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_83",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_83"
+   ],
+   "key": "1_fake_ceremony_83",
+   "category": "dialog",
+   "masked": "(Iori thanks Ann with all her heart.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_84",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_84"
+   ],
+   "key": "1_fake_ceremony_84",
+   "category": "dialog",
+   "masked": "(Ritual ends.)"
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_msg_block",
+   "ids": [
+    "string_tables/0_001.json::0_TaskSystem_msg_block"
+   ],
+   "key": "0_TaskSystem_msg_block",
+   "category": "dialog",
+   "masked": "\"You haven't finished reading your messages yet.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_12",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_12"
+   ],
+   "key": "0_first_club_12",
+   "category": "dialog",
+   "masked": "\"Go speak with the man sitting on the sofa first, then I'll answer your questions.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_13",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_13"
+   ],
+   "key": "0_first_club_13",
+   "category": "dialog",
+   "masked": "\"Go speak with Dr. Wang at the round table, then I'll answer your questions.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Move_magnet_to_timeslot_0",
+   "ids": [
+    "string_tables/0_001.json::1_Move_magnet_to_timeslot_0"
+   ],
+   "key": "1_Move_magnet_to_timeslot_0",
+   "category": "dialog",
+   "masked": "That means the ritual will overlap with the time that Iori is visiting her father."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Move_magnet_to_timeslot_1",
+   "ids": [
+    "string_tables/0_001.json::1_Move_magnet_to_timeslot_1"
+   ],
+   "key": "1_Move_magnet_to_timeslot_1",
+   "category": "dialog",
+   "masked": "I can't wait to see what happens on Wednesday afternoon..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Secure_0",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Secure_0"
+   ],
+   "key": "1_Ann_Secure_0",
+   "category": "dialog",
+   "masked": "Critical Condition Countdown"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Secure_1",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Secure_1"
+   ],
+   "key": "1_Ann_Secure_1",
+   "category": "dialog",
+   "masked": "...No."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Secure_2",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Secure_2"
+   ],
+   "key": "1_Ann_Secure_2",
+   "category": "dialog",
+   "masked": "I need to save Ann as soon as possible."
+  },
+  {
+   "id": "string_tables/0_001.json::ceremony_ready_0",
+   "ids": [
+    "string_tables/0_001.json::ceremony_ready_0"
+   ],
+   "key": "ceremony_ready_0",
+   "category": "dialog",
+   "masked": "\"Now that the final ritual has been prepared, we must head to the church!\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_toy_01",
+   "ids": [
+    "string_tables/0_001.json::iori_toy_01"
+   ],
+   "key": "iori_toy_01",
+   "category": "dialog",
+   "masked": "Iori Sato has become your __VAR_0__toy__VAR_1__."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_toy_01",
+   "ids": [
+    "string_tables/0_001.json::ann_toy_01"
+   ],
+   "key": "ann_toy_01",
+   "category": "dialog",
+   "masked": "Ann Shimizu has become your toy."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_104",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_104"
+   ],
+   "key": "iori_hospital_sex_104",
+   "category": "dialog",
+   "masked": "Iori's face burns red as she absentmindedly caresses her own body, still unsatisfied."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_105",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_105"
+   ],
+   "key": "iori_hospital_sex_105",
+   "category": "dialog",
+   "masked": "The sound of the heart monitor gradually returns to a steady rhythm, and silence once again settles over the hospital room."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_0",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_0"
+   ],
+   "key": "ann_hospital_sex_0",
+   "category": "dialog",
+   "masked": "\"What are you standing around for?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_1",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_1"
+   ],
+   "key": "ann_hospital_sex_1",
+   "category": "dialog",
+   "masked": "\"Aren't you the one who said you wanted to do this?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_2",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_2"
+   ],
+   "key": "ann_hospital_sex_2",
+   "category": "dialog",
+   "masked": "Ann gives me a look of futile resistance, all while raising her plump ass toward me."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_3",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_3"
+   ],
+   "key": "ann_hospital_sex_3",
+   "category": "dialog",
+   "masked": "Even though her expression is full of disgust, her body is clearly inviting my cock to slide inside."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_4",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_4"
+   ],
+   "key": "ann_hospital_sex_4",
+   "category": "dialog",
+   "masked": "That contrast only makes me want to tease her even more."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_5",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_5"
+   ],
+   "key": "ann_hospital_sex_5",
+   "category": "dialog",
+   "masked": "\"No rush.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_6",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_6"
+   ],
+   "key": "ann_hospital_sex_6",
+   "category": "dialog",
+   "masked": "\"We've got plenty of time.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_7",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_7"
+   ],
+   "key": "ann_hospital_sex_7",
+   "category": "dialog",
+   "masked": "I rub the tip of my cock along her sweaty ass cheeks, teasing her sensitive nerves."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_8",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_8"
+   ],
+   "key": "ann_hospital_sex_8",
+   "category": "dialog",
+   "masked": "\"You...b-bastard...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_9",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_9"
+   ],
+   "key": "ann_hospital_sex_9",
+   "category": "dialog",
+   "masked": "\"Don't...*moan*...push your luck...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_10",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_10"
+   ],
+   "key": "ann_hospital_sex_10",
+   "category": "dialog",
+   "masked": "Even though she tries to sound tough, the moans slipping out between her words betray her."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_11",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_11"
+   ],
+   "key": "ann_hospital_sex_11",
+   "category": "dialog",
+   "masked": "\"That's not the attitude of someone asking for a favor.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_12",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_12"
+   ],
+   "key": "ann_hospital_sex_12",
+   "category": "dialog",
+   "masked": "\"Or do you not want to make up with Iori anymore?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_13",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_13"
+   ],
+   "key": "ann_hospital_sex_13",
+   "category": "dialog",
+   "masked": "The moment she hears Iori's name, Ann's expression wavers, and my cock can clearly feel a slight tightening around the entrance of her pussy."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_14",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_14"
+   ],
+   "key": "ann_hospital_sex_14",
+   "category": "dialog",
+   "masked": "\"Tch... Y-you're gonna fucking pay...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_15",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_15"
+   ],
+   "key": "ann_hospital_sex_15",
+   "category": "dialog",
+   "masked": "\"What was that?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_16",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_16"
+   ],
+   "key": "ann_hospital_sex_16",
+   "category": "dialog",
+   "masked": "\"N-nothing...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_17",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_17"
+   ],
+   "key": "ann_hospital_sex_17",
+   "category": "dialog",
+   "masked": "\"If you're gonna do it, then hurry up...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_18",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_18"
+   ],
+   "key": "ann_hospital_sex_18",
+   "category": "dialog",
+   "masked": "A faint blush spreads across Ann's cheeks, and the entrance to her pussy grows red and swollen from arousal."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_19",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_19"
+   ],
+   "key": "ann_hospital_sex_19",
+   "category": "dialog",
+   "masked": "\"Well, since you insist...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_20",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_20"
+   ],
+   "key": "ann_hospital_sex_20",
+   "category": "dialog",
+   "masked": "Before Ann can react, I thrust my cock deep inside her sloppy pussy in one swift motion."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_21",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_21"
+   ],
+   "key": "ann_hospital_sex_21",
+   "category": "dialog",
+   "masked": "\"G-gah!\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_22",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_22"
+   ],
+   "key": "ann_hospital_sex_22",
+   "category": "dialog",
+   "masked": "\"It's all...inside...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_23",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_23"
+   ],
+   "key": "ann_hospital_sex_23",
+   "category": "dialog",
+   "masked": "Without giving her a moment to recover, I immediately start thrusting."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_24",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_24"
+   ],
+   "key": "ann_hospital_sex_24",
+   "category": "dialog",
+   "masked": "\"Haaah... You asshole...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_25",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_25"
+   ],
+   "key": "ann_hospital_sex_25",
+   "category": "dialog",
+   "masked": "\"Be...*gasp*...gentler...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_26",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_26"
+   ],
+   "key": "ann_hospital_sex_26",
+   "category": "dialog",
+   "masked": "\"Don't you know how to treat a woman...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_27",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_27"
+   ],
+   "key": "ann_hospital_sex_27",
+   "category": "dialog",
+   "masked": "\"Haaa...*moan*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_28",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_28"
+   ],
+   "key": "ann_hospital_sex_28",
+   "category": "dialog",
+   "masked": "I slow down my thrusts, letting my cock slide in and out of Ann's sensitive pussy while savoring the sensation of her inner walls wrapping around my rod."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_29",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_29"
+   ],
+   "key": "ann_hospital_sex_29",
+   "category": "dialog",
+   "masked": "\"So how does your first time feel?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_30",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_30"
+   ],
+   "key": "ann_hospital_sex_30",
+   "category": "dialog",
+   "masked": "\"It's...not as bad...as I imagined...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_31",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_31"
+   ],
+   "key": "ann_hospital_sex_31",
+   "category": "dialog",
+   "masked": "\"If it feels good, then just say so.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_32",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_32"
+   ],
+   "key": "ann_hospital_sex_32",
+   "category": "dialog",
+   "masked": "\"You're still being stubborn. That means you haven't been punished enough.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_33",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_33"
+   ],
+   "key": "ann_hospital_sex_33",
+   "category": "dialog",
+   "masked": "I keep my thrusts slow, but increase the force and depth of every stroke."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_34",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_34"
+   ],
+   "key": "ann_hospital_sex_34",
+   "category": "dialog",
+   "masked": "It feels like my cock is literally hammering against her cervix. The heavy slaps are making her ass cheeks clap loudly."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_35",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_35"
+   ],
+   "key": "ann_hospital_sex_35",
+   "category": "dialog",
+   "masked": "\"Oof! Ohhh!! W-wait... I c-can't...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_36",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_36"
+   ],
+   "key": "ann_hospital_sex_36",
+   "category": "dialog",
+   "masked": "\"I—told—you—t-to stop! *MOAN*\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_37",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_37"
+   ],
+   "key": "ann_hospital_sex_37",
+   "category": "dialog",
+   "masked": "Fountains of love juice splash from our genitals, dripping down the narrow space between Ann's thighs."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_38",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_38"
+   ],
+   "key": "ann_hospital_sex_38",
+   "category": "dialog",
+   "masked": "\"You're soaking wet and still trying to act tough?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_39",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_39"
+   ],
+   "key": "ann_hospital_sex_39",
+   "category": "dialog",
+   "masked": "\"You've never felt this good having sex with a girl before, have you?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_40",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_40",
+    "string_tables/0_001.json::fake_ceremony_sex_023"
+   ],
+   "key": "ann_hospital_sex_40",
+   "category": "dialog",
+   "masked": "\"Sh-shut up...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_41",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_41"
+   ],
+   "key": "ann_hospital_sex_41",
+   "category": "dialog",
+   "masked": "\"Don't talk so much in b-bed...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_42",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_42"
+   ],
+   "key": "ann_hospital_sex_42",
+   "category": "dialog",
+   "masked": "\"I told you. You're much too impatient...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_43",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_43"
+   ],
+   "key": "ann_hospital_sex_43",
+   "category": "dialog",
+   "masked": "\"Slow and steady wins the race, Ann...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_44",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_44"
+   ],
+   "key": "ann_hospital_sex_44",
+   "category": "dialog",
+   "masked": "I grin mischievously and deliberately lighten my thrusts, rubbing gently against the front part of her pussy."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_45",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_45"
+   ],
+   "key": "ann_hospital_sex_45",
+   "category": "dialog",
+   "masked": "The moment the pleasure weakens, Ann starts moving her hips on her own, swaying her ass back and forth."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_46",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_46"
+   ],
+   "key": "ann_hospital_sex_46",
+   "category": "dialog",
+   "masked": "\"Haaah... S-so annoying...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_47",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_47"
+   ],
+   "key": "ann_hospital_sex_47",
+   "category": "dialog",
+   "masked": "\"You actually...*gasp*...stopped halfway...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_48",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_48"
+   ],
+   "key": "ann_hospital_sex_48",
+   "category": "dialog",
+   "masked": "\"Aahhh... Y-you bastard... What exactly do you want...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_49",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_49"
+   ],
+   "key": "ann_hospital_sex_49",
+   "category": "dialog",
+   "masked": "\"The way you're begging for it now is way cuter than before.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_50",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_50"
+   ],
+   "key": "ann_hospital_sex_50",
+   "category": "dialog",
+   "masked": "\"You're like a bitch in heat, desperately craving cock.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_51",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_51"
+   ],
+   "key": "ann_hospital_sex_51",
+   "category": "dialog",
+   "masked": "\"Who are you calling...a b-bitch...*moan*\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_52",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_52"
+   ],
+   "key": "ann_hospital_sex_52",
+   "category": "dialog",
+   "masked": "Even though she denies it, my cock can clearly feel her excited walls tightening around me."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_53",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_53"
+   ],
+   "key": "ann_hospital_sex_53",
+   "category": "dialog",
+   "masked": "The hot sensation wrapping around my cock pushes my pleasure to the limit."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_54",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_54"
+   ],
+   "key": "ann_hospital_sex_54",
+   "category": "dialog",
+   "masked": "\"A filthy little bitch like you deserves to get fucked senseless.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_55",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_55"
+   ],
+   "key": "ann_hospital_sex_55",
+   "category": "dialog",
+   "masked": "I start thrusting even rougher than before."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_56",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_56"
+   ],
+   "key": "ann_hospital_sex_56",
+   "category": "dialog",
+   "masked": "\"Gaah! *MOAN*\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_57",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_57"
+   ],
+   "key": "ann_hospital_sex_57",
+   "category": "dialog",
+   "masked": "\"Right there! It's s-so sensitive...*MOANNN*\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_58",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_58"
+   ],
+   "key": "ann_hospital_sex_58",
+   "category": "dialog",
+   "masked": "Ann silently matches my movements, adjusting the angle of her hips so my cock can reach the most sensitive places deep inside her."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_59",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_59"
+   ],
+   "key": "ann_hospital_sex_59",
+   "category": "dialog",
+   "masked": "\"Gynghhh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_60",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_60"
+   ],
+   "key": "ann_hospital_sex_60",
+   "category": "dialog",
+   "masked": "\"Ohhhh! Ohhhh... AH!!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_61",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_61",
+    "string_tables/0_001.json::fake_ceremony_sex_073",
+    "string_tables/0_001.json::iori_sleepH_026",
+    "string_tables/0_001.json::ann_sleepH_028"
+   ],
+   "key": "ann_hospital_sex_61",
+   "category": "dialog",
+   "masked": "\"Hnggg...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_62",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_62"
+   ],
+   "key": "ann_hospital_sex_62",
+   "category": "dialog",
+   "masked": "\"Haaaaaaa... Oooo...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_63",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_63"
+   ],
+   "key": "ann_hospital_sex_63",
+   "category": "dialog",
+   "masked": "\"*MOAN*\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_64",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_64"
+   ],
+   "key": "ann_hospital_sex_64",
+   "category": "dialog",
+   "masked": "\"Gughh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_65",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_65"
+   ],
+   "key": "ann_hospital_sex_65",
+   "category": "dialog",
+   "masked": "As my thrusts grow harder and rougher, Ann's moans become increasingly incoherent."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_66",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_66"
+   ],
+   "key": "ann_hospital_sex_66",
+   "category": "dialog",
+   "masked": "\"Aw, yeah... Your pussy feels even tighter than before.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_67",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_67"
+   ],
+   "key": "ann_hospital_sex_67",
+   "category": "dialog",
+   "masked": "\"Don't tell me...you're about to cum?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_68",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_68"
+   ],
+   "key": "ann_hospital_sex_68",
+   "category": "dialog",
+   "masked": "\"*huff*... As if...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_69",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_69"
+   ],
+   "key": "ann_hospital_sex_69",
+   "category": "dialog",
+   "masked": "\"Just from this? You could...*moan*...never satisfy me...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_70",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_70"
+   ],
+   "key": "ann_hospital_sex_70",
+   "category": "dialog",
+   "masked": "Ann's tone is full of contempt, but her trembling breaths make her words completely unconvincing."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_71",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_71"
+   ],
+   "key": "ann_hospital_sex_71",
+   "category": "dialog",
+   "masked": "\"So just hurry up and cum already...and end this bullshit...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_72",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_72",
+    "string_tables/0_001.json::ann_pillow_sex_34"
+   ],
+   "key": "ann_hospital_sex_72",
+   "category": "dialog",
+   "masked": "\"*gasp*...*moan*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_73",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_73"
+   ],
+   "key": "ann_hospital_sex_73",
+   "category": "dialog",
+   "masked": "\"Alright... If that's what you want...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_74",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_74"
+   ],
+   "key": "ann_hospital_sex_74",
+   "category": "dialog",
+   "masked": "\"Open up that womb and take all my cum.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_75",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_75"
+   ],
+   "key": "ann_hospital_sex_75",
+   "category": "dialog",
+   "masked": "\"W-wait!\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_76",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_76"
+   ],
+   "key": "ann_hospital_sex_76",
+   "category": "dialog",
+   "masked": "\"Who said you could...*MOAN*...cum inside me...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_77",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_77"
+   ],
+   "key": "ann_hospital_sex_77",
+   "category": "dialog",
+   "masked": "Ann is obviously panicking, but at the same time, her pussy tightens desperately around my cock, pushing me straight over the edge."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_78",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_78"
+   ],
+   "key": "ann_hospital_sex_78",
+   "category": "dialog",
+   "masked": "\"F-fuh, I'm cumming!\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_79",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_79"
+   ],
+   "key": "ann_hospital_sex_79",
+   "category": "dialog",
+   "masked": "\"Nooo! N-not inside! ❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_80",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_80"
+   ],
+   "key": "ann_hospital_sex_80",
+   "category": "dialog",
+   "masked": "\"Gaaaaaaaaah—!!! ❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_81",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_81"
+   ],
+   "key": "ann_hospital_sex_81",
+   "category": "dialog",
+   "masked": "The sudden stimulation makes me lose control, and my cock explodes all over Ann's cervix."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_82",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_82"
+   ],
+   "key": "ann_hospital_sex_82",
+   "category": "dialog",
+   "masked": "Thick white semen floods her womb, and the force of the ejaculation sends Ann into an instant orgasm."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_83",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_83"
+   ],
+   "key": "ann_hospital_sex_83",
+   "category": "dialog",
+   "masked": "\"F-fuckkk! *MOANNN*... Haaaa...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_84",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_84"
+   ],
+   "key": "ann_hospital_sex_84",
+   "category": "dialog",
+   "masked": "\"I can't believe a shithead like you came inside me...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_85",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_85"
+   ],
+   "key": "ann_hospital_sex_85",
+   "category": "dialog",
+   "masked": "\"And...it felt so good I came too...*gasp*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_86",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_86"
+   ],
+   "key": "ann_hospital_sex_86",
+   "category": "dialog",
+   "masked": "Ann stares blankly at the jizz overflowing from her pussy while her body continues convulsing from the aftershocks of her climax."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_87",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_87"
+   ],
+   "key": "ann_hospital_sex_87",
+   "category": "dialog",
+   "masked": "\"So hot and thick...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_88",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_88"
+   ],
+   "key": "ann_hospital_sex_88",
+   "category": "dialog",
+   "masked": "\"I can feel it moving inside my womb...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_89",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_89"
+   ],
+   "key": "ann_hospital_sex_89",
+   "category": "dialog",
+   "masked": "Ann collapses weakly onto Iori's body pillow. The pleasure is so overwhelming that she's unable to keep herself up."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_90",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_90"
+   ],
+   "key": "ann_hospital_sex_90",
+   "category": "dialog",
+   "masked": "\"So I took your V-card, Ann. At least with a guy.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_91",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_91"
+   ],
+   "key": "ann_hospital_sex_91",
+   "category": "dialog",
+   "masked": "I put my pants back on and start cleaning up the mess."
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_92",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_92"
+   ],
+   "key": "ann_hospital_sex_92",
+   "category": "dialog",
+   "masked": "\"Wait...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_93",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_93"
+   ],
+   "key": "ann_hospital_sex_93",
+   "category": "dialog",
+   "masked": "\"Didn't you say you'd help me make up with Iori?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_94",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_94"
+   ],
+   "key": "ann_hospital_sex_94",
+   "category": "dialog",
+   "masked": "\"Don't tell me...you're backing out?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_95",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_95"
+   ],
+   "key": "ann_hospital_sex_95",
+   "category": "dialog",
+   "masked": "\"Oh, that?\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_96",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_96"
+   ],
+   "key": "ann_hospital_sex_96",
+   "category": "dialog",
+   "masked": "\"The time has yet to come.\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_97",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_97"
+   ],
+   "key": "ann_hospital_sex_97",
+   "category": "dialog",
+   "masked": "\"You bastard...\""
+  },
+  {
+   "id": "string_tables/0_001.json::ann_hospital_sex_98",
+   "ids": [
+    "string_tables/0_001.json::ann_hospital_sex_98"
+   ],
+   "key": "ann_hospital_sex_98",
+   "category": "dialog",
+   "masked": "Ann tries to get up and argue, but her body still hasn't recovered from the climax. She has no choice but to helplessly watch me walk away."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_0",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_0"
+   ],
+   "key": "iori_hospital_sex_0",
+   "category": "dialog",
+   "masked": "After closing our eyes, the first thing I feel is the soft sensation pressing against my lips."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_1",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_1"
+   ],
+   "key": "iori_hospital_sex_1",
+   "category": "dialog",
+   "masked": "\"Mmh... Gynghh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_2",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_2"
+   ],
+   "key": "iori_hospital_sex_2",
+   "category": "dialog",
+   "masked": "Inside the quiet hospital room, the only sounds are the steady beeping of Iori's father's heart monitor and the lewd noises of us exchanging saliva."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_3",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_3"
+   ],
+   "key": "iori_hospital_sex_3",
+   "category": "dialog",
+   "masked": "\"*mwah*... Mmm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_4",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_4"
+   ],
+   "key": "iori_hospital_sex_4",
+   "category": "dialog",
+   "masked": "After who knows how long, we reluctantly pull apart."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_5",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_5"
+   ],
+   "key": "iori_hospital_sex_5",
+   "category": "dialog",
+   "masked": "I gently push her down onto the hospital bed while carefully tearing open her stockings."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_6",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_6"
+   ],
+   "key": "iori_hospital_sex_6",
+   "category": "dialog",
+   "masked": "\"Haaah... Th-that tickles...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_7",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_7"
+   ],
+   "key": "iori_hospital_sex_7",
+   "category": "dialog",
+   "masked": "Her body squirms slightly, though her eyes repeatedly sneak glances at my expression."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_8",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_8"
+   ],
+   "key": "iori_hospital_sex_8",
+   "category": "dialog",
+   "masked": "\"Your breasts are so beautiful...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_9",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_9"
+   ],
+   "key": "iori_hospital_sex_9",
+   "category": "dialog",
+   "masked": "\"Waaaah... I'm so shy...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_10",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_10"
+   ],
+   "key": "iori_hospital_sex_10",
+   "category": "dialog",
+   "masked": "The heart monitor continues its steady beeping, but my own heartbeat keeps speeding up."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_11",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_11",
+    "string_tables/0_001.json::fake_ceremony_sex_082",
+    "string_tables/0_001.json::ann_sleepH_023",
+    "string_tables/0_001.json::iori_doubleH_084"
+   ],
+   "key": "iori_hospital_sex_11",
+   "category": "dialog",
+   "masked": "\"Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_12",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_12"
+   ],
+   "key": "iori_hospital_sex_12",
+   "category": "dialog",
+   "masked": "\"It's so big...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_13",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_13"
+   ],
+   "key": "iori_hospital_sex_13",
+   "category": "dialog",
+   "masked": "\"Will it...r-really fit inside?\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_14",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_14"
+   ],
+   "key": "iori_hospital_sex_14",
+   "category": "dialog",
+   "masked": "\"Don't worry. I'll go slowly.\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_15",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_15"
+   ],
+   "key": "iori_hospital_sex_15",
+   "category": "dialog",
+   "masked": "After calming her down, I slowly move my hips and gradually slide my cock deeper into her honey pot."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_16",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_16"
+   ],
+   "key": "iori_hospital_sex_16",
+   "category": "dialog",
+   "masked": "\"It's...g-going in...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_17",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_17"
+   ],
+   "key": "iori_hospital_sex_17",
+   "category": "dialog",
+   "masked": "\"It's warm... You're in so deep...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_18",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_18",
+    "string_tables/0_001.json::iori_hospital_sex_26",
+    "string_tables/0_001.json::iori_sleepH_010",
+    "string_tables/0_001.json::iori_elevatorH_021",
+    "string_tables/0_001.json::iori_elevatorH_046",
+    "string_tables/Himari.json::himari_two_sleepH_010",
+    "string_tables/Himari.json::himari_two_sleepH_018",
+    "string_tables/Himari.json::himari_two_sleepH_038",
+    "string_tables/Himari.json::himari_two_sleepH_044",
+    "string_tables/Himari.json::himari_two_sleepH_048",
+    "string_tables/Himari.json::himari_sleepH_057",
+    "string_tables/Himari.json::himari_sleepH_065",
+    "string_tables/Himari.json::himari_sleepH_084",
+    "string_tables/Himari.json::himari_sleepH_090",
+    "string_tables/Himari.json::himari_sleepH_094",
+    "string_tables/Himari.json::himari_elevatorH_015",
+    "string_tables/Himari.json::himari_elevatorH_019",
+    "string_tables/Himari.json::himari_elevatorH_038",
+    "string_tables/Himari.json::himari_elevatorH_056",
+    "string_tables/Himari.json::himari_elevatorH_060",
+    "string_tables/Himari.json::himari_elevatorH_077",
+    "string_tables/Himari.json::himari_footH_017",
+    "string_tables/Himari.json::blind_h_bed_001",
+    "string_tables/Himari.json::blind_h_bed_053",
+    "string_tables/Himari.json::himari_DIY_001"
+   ],
+   "key": "iori_hospital_sex_18",
+   "category": "dialog",
+   "masked": "\"Haaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_19",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_19"
+   ],
+   "key": "iori_hospital_sex_19",
+   "category": "dialog",
+   "masked": "\"It feels completely different from when I was with Ann...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_20",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_20"
+   ],
+   "key": "iori_hospital_sex_20",
+   "category": "dialog",
+   "masked": "Iori bites down on her lower lip, still trying to adjust to the feeling of being penetrated."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_21",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_21"
+   ],
+   "key": "iori_hospital_sex_21",
+   "category": "dialog",
+   "masked": "Meanwhile, I continue thrusting deeper while savoring the hot sensation wrapped around my rod."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_22",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_22",
+    "string_tables/Ichika.json::Ichika_level_5_15"
+   ],
+   "key": "iori_hospital_sex_22",
+   "category": "dialog",
+   "masked": "\"Damn... So tight...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_23",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_23"
+   ],
+   "key": "iori_hospital_sex_23",
+   "category": "dialog",
+   "masked": "\"As expected from a pussy that's never been properly opened up before...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_24",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_24"
+   ],
+   "key": "iori_hospital_sex_24",
+   "category": "dialog",
+   "masked": "\"I can feel it inside me...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_25",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_25"
+   ],
+   "key": "iori_hospital_sex_25",
+   "category": "dialog",
+   "masked": "\"It's sooo hot... Bouncing around...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_27",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_27"
+   ],
+   "key": "iori_hospital_sex_27",
+   "category": "dialog",
+   "masked": "\"Don't...m-move too fast yet...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_28",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_28"
+   ],
+   "key": "iori_hospital_sex_28",
+   "category": "dialog",
+   "masked": "\"It still...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_29",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_29"
+   ],
+   "key": "iori_hospital_sex_29",
+   "category": "dialog",
+   "masked": "\"...kinda hurts...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_30",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_30"
+   ],
+   "key": "iori_hospital_sex_30",
+   "category": "dialog",
+   "masked": "The tight sensation of her pussy clinging around my cock is so addictive that I unconsciously speed up."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_31",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_31"
+   ],
+   "key": "iori_hospital_sex_31",
+   "category": "dialog",
+   "masked": "\"Haaaa...*moannn*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_32",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_32"
+   ],
+   "key": "iori_hospital_sex_32",
+   "category": "dialog",
+   "masked": "\"What is this feeling?\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_33",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_33"
+   ],
+   "key": "iori_hospital_sex_33",
+   "category": "dialog",
+   "masked": "\"Even though it hurts a little... Ahhhh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_34",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_34"
+   ],
+   "key": "iori_hospital_sex_34",
+   "category": "dialog",
+   "masked": "\"I still...don't want it to stop...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_35",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_35"
+   ],
+   "key": "iori_hospital_sex_35",
+   "category": "dialog",
+   "masked": "\"So this is what sex feels like...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_36",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_36"
+   ],
+   "key": "iori_hospital_sex_36",
+   "category": "dialog",
+   "masked": "\"It feels good, right?\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_37",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_37"
+   ],
+   "key": "iori_hospital_sex_37",
+   "category": "dialog",
+   "masked": "\"When I did things with Ann before...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_38",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_38"
+   ],
+   "key": "iori_hospital_sex_38",
+   "category": "dialog",
+   "masked": "\"We only ever...*moan*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_39",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_39"
+   ],
+   "key": "iori_hospital_sex_39",
+   "category": "dialog",
+   "masked": "\"...rubbed against each other...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_40",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_40"
+   ],
+   "key": "iori_hospital_sex_40",
+   "category": "dialog",
+   "masked": "\"This is the first time...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_41",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_41"
+   ],
+   "key": "iori_hospital_sex_41",
+   "category": "dialog",
+   "masked": "\"Something's gone this deep inside me...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_42",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_42"
+   ],
+   "key": "iori_hospital_sex_42",
+   "category": "dialog",
+   "masked": "As the thrusting gradually gets faster, Iori slowly grows accustomed to being penetrated."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_43",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_43"
+   ],
+   "key": "iori_hospital_sex_43",
+   "category": "dialog",
+   "masked": "Her expression relaxes, and her breathing starts to sound like heated moans."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_44",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_44"
+   ],
+   "key": "iori_hospital_sex_44",
+   "category": "dialog",
+   "masked": "\"It feels like...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_45",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_45"
+   ],
+   "key": "iori_hospital_sex_45",
+   "category": "dialog",
+   "masked": "\"...a numb tingling inside me... Haaaa...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_46",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_46"
+   ],
+   "key": "iori_hospital_sex_46",
+   "category": "dialog",
+   "masked": "\"It s-starts down there...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_47",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_47"
+   ],
+   "key": "iori_hospital_sex_47",
+   "category": "dialog",
+   "masked": "\"...then slowly spreads through my whole body...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_48",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_48"
+   ],
+   "key": "iori_hospital_sex_48",
+   "category": "dialog",
+   "masked": "\"Ahh... Nggnh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_49",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_49"
+   ],
+   "key": "iori_hospital_sex_49",
+   "category": "dialog",
+   "masked": "\"Right there...*groan*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_50",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_50"
+   ],
+   "key": "iori_hospital_sex_50",
+   "category": "dialog",
+   "masked": "\"It feels so weird...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_51",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_51"
+   ],
+   "key": "iori_hospital_sex_51",
+   "category": "dialog",
+   "masked": "\"It feels wayyy better than I imagined...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_hospital_sex_52",
+   "ids": [
+    "string_tables/0_001.json::iori_hospital_sex_52"
+   ],
+   "key": "iori_hospital_sex_52",
+   "category": "dialog",
+   "masked": "\"Ahhh...*moan*...\""
+  }
+ ]
+}

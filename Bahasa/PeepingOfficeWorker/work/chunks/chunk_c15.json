@@ -1,0 +1,1817 @@
+{
+ "chunk": "c15",
+ "table": "Ichika",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_0",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_0"
+   ],
+   "key": "Ichika_Intro_0",
+   "category": "dialog",
+   "masked": "\"Oh? So you're back, rookie.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_1",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_1"
+   ],
+   "key": "Ichika_Intro_1",
+   "category": "dialog",
+   "masked": "\"Are you starting to feel the culture shock from working here yet?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_2",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_2"
+   ],
+   "key": "Ichika_Intro_2",
+   "category": "dialog",
+   "masked": "\"I actually did see someone getting 'shocked' earlier.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_3",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_3"
+   ],
+   "key": "Ichika_Intro_3",
+   "category": "dialog",
+   "masked": "\"What the hell is wrong with this company?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_4",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_4"
+   ],
+   "key": "Ichika_Intro_4",
+   "category": "dialog",
+   "masked": "\"To this company, you saying that is a compliment.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_5",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_5"
+   ],
+   "key": "Ichika_Intro_5",
+   "category": "dialog",
+   "masked": "\"As our CEO says, 'The singularity is where the money happens!'\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_6",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_6"
+   ],
+   "key": "Ichika_Intro_6",
+   "category": "dialog",
+   "masked": "\"That's probably why this place is full of weirdos.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_7",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_7"
+   ],
+   "key": "Ichika_Intro_7",
+   "category": "dialog",
+   "masked": "\"So, are...you one of those weirdos, too?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_8",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_8"
+   ],
+   "key": "Ichika_Intro_8",
+   "category": "dialog",
+   "masked": "\"If you weren't weird, how would you have gotten in here?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_9",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_9"
+   ],
+   "key": "Ichika_Intro_9",
+   "category": "dialog",
+   "masked": "\"Fair point...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_10",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_10"
+   ],
+   "key": "Ichika_Intro_10",
+   "category": "dialog",
+   "masked": "\"But you're usually in here all by yourself. Don't you get bored?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_11",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_11"
+   ],
+   "key": "Ichika_Intro_11",
+   "category": "dialog",
+   "masked": "\"Huh? You know that I'm the receptionist, right?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_12",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_12"
+   ],
+   "key": "Ichika_Intro_12",
+   "category": "dialog",
+   "masked": "\"I always have the inside scoop on fresh company gossip... I'm like an intelligence operative!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_13",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_13"
+   ],
+   "key": "Ichika_Intro_13",
+   "category": "dialog",
+   "masked": "\"Who's working overtime... Who's clocking out early... Who's...fucking who...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_14",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_14"
+   ],
+   "key": "Ichika_Intro_14",
+   "category": "dialog",
+   "masked": "\"Nothing gets past me!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_15",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_15"
+   ],
+   "key": "Ichika_Intro_15",
+   "category": "dialog",
+   "masked": "\"Working at the front desk, it's basically my job to watch people!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_16",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_16"
+   ],
+   "key": "Ichika_Intro_16",
+   "category": "dialog",
+   "masked": "\"But you know what interests me more than these petty human dramas? Things that...aren't human.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_17",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_17"
+   ],
+   "key": "Ichika_Intro_17",
+   "category": "dialog",
+   "masked": "\"Things that aren't human...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_18",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_18"
+   ],
+   "key": "Ichika_Intro_18",
+   "category": "dialog",
+   "masked": "\"Do you know about Yorozumi's __VAR_0__'Seven Mysteries'__VAR_1__?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_19",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_19"
+   ],
+   "key": "Ichika_Intro_19",
+   "category": "dialog",
+   "masked": "\"Ma'am, I'm new around here...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_20",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_20"
+   ],
+   "key": "Ichika_Intro_20",
+   "category": "dialog",
+   "masked": "\"Well, as I said, there are many strange people at Yorozumi...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_21",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_21"
+   ],
+   "key": "Ichika_Intro_21",
+   "category": "dialog",
+   "masked": "\"But the real mysteries are the...supernatural incidents.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_22",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_22"
+   ],
+   "key": "Ichika_Intro_22",
+   "category": "dialog",
+   "masked": "\"You make it sound so ominous.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_23",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_23"
+   ],
+   "key": "Ichika_Intro_23",
+   "category": "dialog",
+   "masked": "\"Actually, I spend every free minute I get at the front desk writing my book about it!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_24",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_24"
+   ],
+   "key": "Ichika_Intro_24",
+   "category": "dialog",
+   "masked": "\"My book, 'Cracking Campus Mysteries', is actually sold out at bookstores!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_25",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_25"
+   ],
+   "key": "Ichika_Intro_25",
+   "category": "dialog",
+   "masked": "\"Cracking...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_26",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_26"
+   ],
+   "key": "Ichika_Intro_26",
+   "category": "dialog",
+   "masked": "\"That's right. I believe every mystery has an underlying principle that can be identified.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_27",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_27"
+   ],
+   "key": "Ichika_Intro_27",
+   "category": "dialog",
+   "masked": "\"And if it doesn't...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_28",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_28"
+   ],
+   "key": "Ichika_Intro_28",
+   "category": "dialog",
+   "masked": "\"Then it's even more interesting! Heheheee!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_29",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_29"
+   ],
+   "key": "Ichika_Intro_29",
+   "category": "dialog",
+   "masked": "\"But I've hit a bit of a dead end...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_30",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_30"
+   ],
+   "key": "Ichika_Intro_30",
+   "category": "dialog",
+   "masked": "\"I'm not getting anywhere with my next book, 'Cracking Yorozumi's Mysteries'...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_31",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_31"
+   ],
+   "key": "Ichika_Intro_31",
+   "category": "dialog",
+   "masked": "\"This company is just too weird...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_32",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_32"
+   ],
+   "key": "Ichika_Intro_32",
+   "category": "dialog",
+   "masked": "\"So...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_33",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_33"
+   ],
+   "key": "Ichika_Intro_33",
+   "category": "dialog",
+   "masked": "\"So...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_34",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_34"
+   ],
+   "key": "Ichika_Intro_34",
+   "category": "dialog",
+   "masked": "\"What if you helped me investigate?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_35",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_35"
+   ],
+   "key": "Ichika_Intro_35",
+   "category": "dialog",
+   "masked": "\"It'd really help me out... Consider it supporting the creative arts!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_36",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_36"
+   ],
+   "key": "Ichika_Intro_36",
+   "category": "dialog",
+   "masked": "\"What's in it for me?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_37",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_37"
+   ],
+   "key": "Ichika_Intro_37",
+   "category": "dialog",
+   "masked": "\"Hmm... Of course I'd never ask you to work for free!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_38",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_38"
+   ],
+   "key": "Ichika_Intro_38",
+   "category": "dialog",
+   "masked": "\"I can give you some...special rewards...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_39",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_39"
+   ],
+   "key": "Ichika_Intro_39",
+   "category": "dialog",
+   "masked": "\"Isn't this workplace sexual harassment?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_40",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_40"
+   ],
+   "key": "Ichika_Intro_40",
+   "category": "dialog",
+   "masked": "\"Consider it a special employee benefit package, okay?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_41",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_41"
+   ],
+   "key": "Ichika_Intro_41",
+   "category": "dialog",
+   "masked": "\"Yorozumi places a premium on talent.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_42",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_42"
+   ],
+   "key": "Ichika_Intro_42",
+   "category": "dialog",
+   "masked": "\"If you pay in bananas, you can only afford monkeys.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_43",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_43"
+   ],
+   "key": "Ichika_Intro_43",
+   "category": "dialog",
+   "masked": "\"I know that much...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_44",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_44"
+   ],
+   "key": "Ichika_Intro_44",
+   "category": "dialog",
+   "masked": "\"Hmm... Well, as a rookie, I guess getting to know the company is part of the job. Count me in.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_45",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_Intro_45"
+   ],
+   "key": "Ichika_Intro_45",
+   "category": "dialog",
+   "masked": "\"Great! It's a deal, then!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_0",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_1_0"
+   ],
+   "key": "Ichika_level_1_0",
+   "category": "dialog",
+   "masked": "\"Honestly, I didn't actually think you'd be able to find anything...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_1",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_1_1"
+   ],
+   "key": "Ichika_level_1_1",
+   "category": "dialog",
+   "masked": "\"But...a deal is a deal!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_2",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_1_2"
+   ],
+   "key": "Ichika_level_1_2",
+   "category": "dialog",
+   "masked": "(I investigate the secret mysteries for her, and in return, she reveals a secret to me. CG shows her skirt.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_3",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_1_3"
+   ],
+   "key": "Ichika_level_1_3",
+   "category": "dialog",
+   "masked": "(She lifts her skirt, revealing a remote control and a vibrator inside her panties.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_4",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_1_4"
+   ],
+   "key": "Ichika_level_1_4",
+   "category": "dialog",
+   "masked": "(I am surprised she's wearing it at work. I pretend to be oblivious and press the acceleration button on the remote, causing Ichika to twitch.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_5",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_1_5"
+   ],
+   "key": "Ichika_level_1_5",
+   "category": "dialog",
+   "masked": "(I push her panties aside for a better look. Ichika reaches climax, shaking violently.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_6",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_1_6"
+   ],
+   "key": "Ichika_level_1_6",
+   "category": "dialog",
+   "masked": "(I help Ichika pull the vibrator out. Later, I go to the bathroom to jerk off.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_2_0",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_2_0"
+   ],
+   "key": "Ichika_level_2_0",
+   "category": "dialog",
+   "masked": "\"You're sharper than I thought. Impressive.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_2_1",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_2_1"
+   ],
+   "key": "Ichika_level_2_1",
+   "category": "dialog",
+   "masked": "\"So, about that reward...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_2_2",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_2_2"
+   ],
+   "key": "Ichika_level_2_2",
+   "category": "dialog",
+   "masked": "(CG shows her shirt opening to reveal her breasts. She has nipple rings. She mentions noticing how hard I was last time, and that I had to go jerk off alone. She tells me that this time I can touch them. She notes how huge I am.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_2_3",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_2_3"
+   ],
+   "key": "Ichika_level_2_3",
+   "category": "dialog",
+   "masked": "(Player interaction: Control the action. After pressing the ejaculation button, player cums onto her chest.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_0",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_3_0"
+   ],
+   "key": "Ichika_level_3_0",
+   "category": "dialog",
+   "masked": "\"My book is really coming along, thanks to your help.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_1",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_3_1"
+   ],
+   "key": "Ichika_level_3_1",
+   "category": "dialog",
+   "masked": "\"I've started looking forward to your visits to the front desk...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_2",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_3_2",
+    "string_tables/Ichika.json::Ichika_footjob_2"
+   ],
+   "key": "Ichika_level_3_2",
+   "category": "dialog",
+   "masked": "\"It used to be just coffee, surveillance cameras, and overtime workers who looked like zombies.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_3",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_3_3"
+   ],
+   "key": "Ichika_level_3_3",
+   "category": "dialog",
+   "masked": "\"Now, at least there's someone to talk to... I love chatting about the mysteries with you!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_4",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_3_4"
+   ],
+   "key": "Ichika_level_3_4",
+   "category": "dialog",
+   "masked": "\"And I haven't forgotten about...the reward...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_5",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_3_5"
+   ],
+   "key": "Ichika_level_3_5",
+   "category": "dialog",
+   "masked": "(She steps on my cock with her shoes, then takes them off to continue rubbing it. She unzips my pants, my cock pops out, and she begins a footjob.)\n\n1. Step on and tease it through the pants while wearing shoes.\n2. Take off the shoes, unzip the pants > the penis springs out.\n3. Footjob with stockings.\n4. Ejaculation."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_0",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_4_0"
+   ],
+   "key": "Ichika_level_4_0",
+   "category": "dialog",
+   "masked": "\"You know, I was rejected by a lot of companies because of the way I dress. They said I was too...alternative.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_1",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_4_1"
+   ],
+   "key": "Ichika_level_4_1",
+   "category": "dialog",
+   "masked": "\"Yorozumi took a chance on me. I'll always cherish them for that...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_2",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_4_2"
+   ],
+   "key": "Ichika_level_4_2",
+   "category": "dialog",
+   "masked": "\"And of course, since you've helped me so much, I cherish you too!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_3",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_4_3"
+   ],
+   "key": "Ichika_level_4_3",
+   "category": "dialog",
+   "masked": "\"Now, if I tell you a little secret, you're not allowed to hate me...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_4",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_4_4"
+   ],
+   "key": "Ichika_level_4_4",
+   "category": "dialog",
+   "masked": "(Oral sex CG: She takes off her mask, opening her mouth to reveal a split tongue.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_5",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_4_5"
+   ],
+   "key": "Ichika_level_4_5",
+   "category": "dialog",
+   "masked": "(She asks if it's scary, explaining that an interviewer was frightened by it, which is why she wears a mask now. I tell her it's hot and I love it.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_6",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_4_6"
+   ],
+   "key": "Ichika_level_4_6",
+   "category": "dialog",
+   "masked": "(I say I can't hold it anymore; my cock approaches. Free H mode: licking or sucking.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_7",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_4_7"
+   ],
+   "key": "Ichika_level_4_7",
+   "category": "dialog",
+   "masked": "(Regardless of the choice, after clicking ejaculation, she takes it deep, with cum flowing down from her split tongue.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_5_0",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_5_0"
+   ],
+   "key": "Ichika_level_5_0",
+   "category": "dialog",
+   "masked": "\"Actually, I've asked others for help before, but they never took me seriously.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_5_1",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_5_1"
+   ],
+   "key": "Ichika_level_5_1",
+   "category": "dialog",
+   "masked": "\"You're the only one who ever earnestly tried to help me...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_5_2",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_5_2"
+   ],
+   "key": "Ichika_level_5_2",
+   "category": "dialog",
+   "masked": "\"So today I'll...be a little nicer to you.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_6_0",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_6_0"
+   ],
+   "key": "Ichika_level_6_0",
+   "category": "dialog",
+   "masked": "\"You know, people around the company have been talking about us lately...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_6_1",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_6_1"
+   ],
+   "key": "Ichika_level_6_1",
+   "category": "dialog",
+   "masked": "\"They're saying the front desk girl has been in a good mood lately.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_6_2",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_6_2"
+   ],
+   "key": "Ichika_level_6_2",
+   "category": "dialog",
+   "masked": "\"They're trying to figure out if you're my boyfriend...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_6_3",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_6_3"
+   ],
+   "key": "Ichika_level_6_3",
+   "category": "dialog",
+   "masked": "\"But I don't mind a little misunderstanding like that!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_6_4",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_6_4"
+   ],
+   "key": "Ichika_level_6_4",
+   "category": "dialog",
+   "masked": "\"You're different than the others... There's something special about you!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_0",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_7_0"
+   ],
+   "key": "Ichika_level_7_0",
+   "category": "dialog",
+   "masked": "\"Congratulations!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_1",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_7_1"
+   ],
+   "key": "Ichika_level_7_1",
+   "category": "dialog",
+   "masked": "\"We've cracked all seven of the Yorozumi mysteries!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_2",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_7_2"
+   ],
+   "key": "Ichika_level_7_2",
+   "category": "dialog",
+   "masked": "\"Now I can finish my book...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_3",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_7_3"
+   ],
+   "key": "Ichika_level_7_3",
+   "category": "dialog",
+   "masked": "\"How should I put this...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_4",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_7_4"
+   ],
+   "key": "Ichika_level_7_4",
+   "category": "dialog",
+   "masked": "\"I feel a little lonely...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_5",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_7_5"
+   ],
+   "key": "Ichika_level_7_5",
+   "category": "dialog",
+   "masked": "\"You won't need to come down here anymore...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_6",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_7_6"
+   ],
+   "key": "Ichika_level_7_6",
+   "category": "dialog",
+   "masked": "\"This will be...your final reward...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_7",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_level_7_7"
+   ],
+   "key": "Ichika_level_7_7",
+   "category": "dialog",
+   "masked": "Ichika slowly slips out of her clothes and gently straddles me."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_0",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_0"
+   ],
+   "key": "Ichika_vibrator_0",
+   "category": "dialog",
+   "masked": "\"Since you helped me uncover that secret...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_1",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_1"
+   ],
+   "key": "Ichika_vibrator_1",
+   "category": "dialog",
+   "masked": "\"I'll tell you a secret, too...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_2",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_2"
+   ],
+   "key": "Ichika_vibrator_2",
+   "category": "dialog",
+   "masked": "Ichika smiles and slowly lifts the hem of her skirt."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_3",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_3"
+   ],
+   "key": "Ichika_vibrator_3",
+   "category": "dialog",
+   "masked": "\"You've...had that vibrator inside you this whole time? At work?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_4",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_4"
+   ],
+   "key": "Ichika_vibrator_4",
+   "category": "dialog",
+   "masked": "\"Aren't you afraid someone will find out?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_6",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_6"
+   ],
+   "key": "Ichika_vibrator_6",
+   "category": "dialog",
+   "masked": "\"Well, I find it...inspiring\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_7",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_7"
+   ],
+   "key": "Ichika_vibrator_7",
+   "category": "dialog",
+   "masked": "\"You're staring so intensely...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_8",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_8"
+   ],
+   "key": "Ichika_vibrator_8",
+   "category": "dialog",
+   "masked": "\"Is this your first time seeing a beautiful girl with a...vibrator in her pussy?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_9",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_9"
+   ],
+   "key": "Ichika_vibrator_9",
+   "category": "dialog",
+   "masked": "\"Y-yeah... It's amazing...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_10",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_10"
+   ],
+   "key": "Ichika_vibrator_10",
+   "category": "dialog",
+   "masked": "\"Hmm? What does this button do?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_11",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_11",
+    "string_tables/Ichika.json::Ichika_vibrator_16"
+   ],
+   "key": "Ichika_vibrator_11",
+   "category": "dialog",
+   "masked": "\"Uhhnnnn...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_12",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_12"
+   ],
+   "key": "Ichika_vibrator_12",
+   "category": "dialog",
+   "masked": "As I turn up the speed, Ichika twitches and lets out an adorable, involuntary gasp."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_13",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_13"
+   ],
+   "key": "Ichika_vibrator_13",
+   "category": "dialog",
+   "masked": "\"Strange...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_14",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_14"
+   ],
+   "key": "Ichika_vibrator_14",
+   "category": "dialog",
+   "masked": "\"Nothing happened...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_17",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_17"
+   ],
+   "key": "Ichika_vibrator_17",
+   "category": "dialog",
+   "masked": "Ignoring Ichika's protests, I repeatedly press the buttons on the remote."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_18",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_18",
+    "string_tables/Ichika.json::Ichika_handjob_28"
+   ],
+   "key": "Ichika_vibrator_18",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Nyaaangh!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_19",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_19"
+   ],
+   "key": "Ichika_vibrator_19",
+   "category": "dialog",
+   "masked": "\"You're...doing this on purpose, aren't you...?!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_20",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_20"
+   ],
+   "key": "Ichika_vibrator_20",
+   "category": "dialog",
+   "masked": "\"Gyaaah... Hyaaah!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_21",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_21"
+   ],
+   "key": "Ichika_vibrator_21",
+   "category": "dialog",
+   "masked": "\"What are you talking about?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_22",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_22"
+   ],
+   "key": "Ichika_vibrator_22",
+   "category": "dialog",
+   "masked": "\"I haven't even figured out how this remote works yet...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_23",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_23"
+   ],
+   "key": "Ichika_vibrator_23",
+   "category": "dialog",
+   "masked": "Before Ichika can react, I crank the vibrator up to the maximum setting!"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_24",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_24"
+   ],
+   "key": "Ichika_vibrator_24",
+   "category": "dialog",
+   "masked": "\"*moooan*... Gyaaaah...! Hynnnghh! Nyaahhh...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_25",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_25"
+   ],
+   "key": "Ichika_vibrator_25",
+   "category": "dialog",
+   "masked": "\"Gyaaaanngh... Hya! HYA! Y-you...dumbass...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_26",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_26"
+   ],
+   "key": "Ichika_vibrator_26",
+   "category": "dialog",
+   "masked": "\"L-look... Nyaaang...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_27",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_27"
+   ],
+   "key": "Ichika_vibrator_27",
+   "category": "dialog",
+   "masked": "\"M-my pussy...is already... Hyaaangh!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_28",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_28"
+   ],
+   "key": "Ichika_vibrator_28",
+   "category": "dialog",
+   "masked": "\"I-it's sooo wet...b-because of...you! *whimper*...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_29",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_29",
+    "string_tables/Ichika.json::Ichika_handjob_42",
+    "string_tables/Ichika.json::Ichika_handjob_59"
+   ],
+   "key": "Ichika_vibrator_29",
+   "category": "dialog",
+   "masked": "\"Hehe... *whimper*... Mmmph... Hyaaahhh...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_30",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_30"
+   ],
+   "key": "Ichika_vibrator_30",
+   "category": "dialog",
+   "masked": "Ichika slowly pushes aside her soaked panties with her fingers, revealing her hungry, pink pussy."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_31",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_31"
+   ],
+   "key": "Ichika_vibrator_31",
+   "category": "dialog",
+   "masked": "\"Such a beautiful shade of pink...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_32",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_32"
+   ],
+   "key": "Ichika_vibrator_32",
+   "category": "dialog",
+   "masked": "\"Heh... You're so at ease...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_33",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_33"
+   ],
+   "key": "Ichika_vibrator_33",
+   "category": "dialog",
+   "masked": "\"But you're...staring at me so intently...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_34",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_34"
+   ],
+   "key": "Ichika_vibrator_34",
+   "category": "dialog",
+   "masked": "As Ichika's voice loses control, the mound in the crotch of my pants begins to grow."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_35",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_35"
+   ],
+   "key": "Ichika_vibrator_35",
+   "category": "dialog",
+   "masked": "\"Hehe... Looks like you're quite worked up, too... Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_36",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_36"
+   ],
+   "key": "Ichika_vibrator_36",
+   "category": "dialog",
+   "masked": "Ichika's eyes drift toward my crotch every so often, and she gives me a coy smile."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_37",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_37"
+   ],
+   "key": "Ichika_vibrator_37",
+   "category": "dialog",
+   "masked": "\"It feels... Mmmph... Gyaaah... It feels so strange...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_38",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_38"
+   ],
+   "key": "Ichika_vibrator_38",
+   "category": "dialog",
+   "masked": "\"D-damn... Hyaah...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_40",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_40"
+   ],
+   "key": "Ichika_vibrator_40",
+   "category": "dialog",
+   "masked": "\"Uhhnnnngh...! Mmmph... Aaaah!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_41",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_41"
+   ],
+   "key": "Ichika_vibrator_41",
+   "category": "dialog",
+   "masked": "With a dazed, lustful cry, Ichika's body begins to tremble."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_42",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_42"
+   ],
+   "key": "Ichika_vibrator_42",
+   "category": "dialog",
+   "masked": "\"Gyuuuh... Nyaaaagh!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_43",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_43"
+   ],
+   "key": "Ichika_vibrator_43",
+   "category": "dialog",
+   "masked": "\"This is all your fault... You set it to the max...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_44",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_44"
+   ],
+   "key": "Ichika_vibrator_44",
+   "category": "dialog",
+   "masked": "\"I couldn't help but cum...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_45",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_45"
+   ],
+   "key": "Ichika_vibrator_45",
+   "category": "dialog",
+   "masked": "Ichika looks at me with hazy eyes before flashing a wicked smirk."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_46",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_46"
+   ],
+   "key": "Ichika_vibrator_46",
+   "category": "dialog",
+   "masked": "\"Don't just...stand there watching...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_47",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_47"
+   ],
+   "key": "Ichika_vibrator_47",
+   "category": "dialog",
+   "masked": "\"I just came... I feel so weak now! You drained me...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_48",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_48"
+   ],
+   "key": "Ichika_vibrator_48",
+   "category": "dialog",
+   "masked": "\"Can you help me pull the vibrator out?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_49",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_49"
+   ],
+   "key": "Ichika_vibrator_49",
+   "category": "dialog",
+   "masked": "\"Well, since you asked so nicely...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_50",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_50"
+   ],
+   "key": "Ichika_vibrator_50",
+   "category": "dialog",
+   "masked": "\"Gyah!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_52",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_52"
+   ],
+   "key": "Ichika_vibrator_52",
+   "category": "dialog",
+   "masked": "\"So, that was your reward... This time...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_53",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_53"
+   ],
+   "key": "Ichika_vibrator_53",
+   "category": "dialog",
+   "masked": "\"I'm off to work on my deadline now. I'll have to ask for your help again next time\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_54",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_54"
+   ],
+   "key": "Ichika_vibrator_54",
+   "category": "dialog",
+   "masked": "\"If you find any more exciting mysteries, maybe there'll be even more exciting rewards...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_55",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_vibrator_55",
+    "string_tables/Ichika.json::Ichika_handjob_87",
+    "string_tables/Ichika.json::Ichika_footjob_72",
+    "string_tables/Ichika.json::Ichika_licking_5",
+    "string_tables/Ichika.json::Ichika_level_7_26"
+   ],
+   "key": "Ichika_vibrator_55",
+   "category": "dialog",
+   "masked": "\"Hehehe...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_0",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_0"
+   ],
+   "key": "Ichika_handjob_0",
+   "category": "dialog",
+   "masked": "\"You're sharper than I thought. I'm impressed.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_1",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_1"
+   ],
+   "key": "Ichika_handjob_1",
+   "category": "dialog",
+   "masked": "\"So, as for your reward...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_2",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_2"
+   ],
+   "key": "Ichika_handjob_2",
+   "category": "dialog",
+   "masked": "Ichika slowly unties the ribbon at her collar and begins slowly opening her shirt, button by button."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_3",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_3"
+   ],
+   "key": "Ichika_handjob_3",
+   "category": "dialog",
+   "masked": "\"Hehehe... You know what you're doing, don't you?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_4",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_4"
+   ],
+   "key": "Ichika_handjob_4",
+   "category": "dialog",
+   "masked": "With the last button undone, a pair of full, voluptuous breasts spill out from her open shirt."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_5",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_5"
+   ],
+   "key": "Ichika_handjob_5",
+   "category": "dialog",
+   "masked": "\"Your eyes... So full of...lust...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_6",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_6"
+   ],
+   "key": "Ichika_handjob_6",
+   "category": "dialog",
+   "masked": "\"You really like my huge breasts that much...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_7",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_7"
+   ],
+   "key": "Ichika_handjob_7",
+   "category": "dialog",
+   "masked": "Perky pink nipples sit atop her pillowy, radiantly white breasts. Both are pierced through with a dainty metal ring."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_8",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_8"
+   ],
+   "key": "Ichika_handjob_8",
+   "category": "dialog",
+   "masked": "\"Are those...nipple rings?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_9",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_9"
+   ],
+   "key": "Ichika_handjob_9",
+   "category": "dialog",
+   "masked": "\"Yeah... Pretty hot, right?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_10",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_10"
+   ],
+   "key": "Ichika_handjob_10",
+   "category": "dialog",
+   "masked": "\"Wanna touch?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_11",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_11"
+   ],
+   "key": "Ichika_handjob_11",
+   "category": "dialog",
+   "masked": "\"Who wouldn't...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_12",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_12"
+   ],
+   "key": "Ichika_handjob_12",
+   "category": "dialog",
+   "masked": "\"Hehehe... Look at you... You're almost drooling!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_13",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_13"
+   ],
+   "key": "Ichika_handjob_13",
+   "category": "dialog",
+   "masked": "\"So go ahead...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_14",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_14"
+   ],
+   "key": "Ichika_handjob_14",
+   "category": "dialog",
+   "masked": "\"This is your reward!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_15",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_15"
+   ],
+   "key": "Ichika_handjob_15",
+   "category": "dialog",
+   "masked": "\"But... Just touching doesn't seem like enough...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_16",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_16"
+   ],
+   "key": "Ichika_handjob_16",
+   "category": "dialog",
+   "masked": "\"You're...already so hard!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_17",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_17"
+   ],
+   "key": "Ichika_handjob_17",
+   "category": "dialog",
+   "masked": "Ichika reaches for my crotch and unzips my pants in one swift motion."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_18",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_18"
+   ],
+   "key": "Ichika_handjob_18",
+   "category": "dialog",
+   "masked": "\"Whoa...*gasp*...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_19",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_19"
+   ],
+   "key": "Ichika_handjob_19",
+   "category": "dialog",
+   "masked": "\"It's even bigger...than I ever thought possible...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_20",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_20"
+   ],
+   "key": "Ichika_handjob_20",
+   "category": "dialog",
+   "masked": "Seeing my solid, bulging cock, Ichika's face glows with excitement."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_21",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_21"
+   ],
+   "key": "Ichika_handjob_21",
+   "category": "dialog",
+   "masked": "\"Last time I was watching you play with that vibrator, my cock was throbbing so hard it almost hurt...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_22",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_22"
+   ],
+   "key": "Ichika_handjob_22",
+   "category": "dialog",
+   "masked": "\"I really have to savor this properly this time...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_23",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_23"
+   ],
+   "key": "Ichika_handjob_23",
+   "category": "dialog",
+   "masked": "\"Heheee... *whimper*...S-sounds good...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_24",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_24"
+   ],
+   "key": "Ichika_handjob_24",
+   "category": "dialog",
+   "masked": "\"You were suffering quite a lot last time, weren't you...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_25",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_25"
+   ],
+   "key": "Ichika_handjob_25",
+   "category": "dialog",
+   "masked": "\"This time, why don't I make you feel good...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_27",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_27"
+   ],
+   "key": "Ichika_handjob_27",
+   "category": "dialog",
+   "masked": "\"Rub them however you want!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_29",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_29"
+   ],
+   "key": "Ichika_handjob_29",
+   "category": "dialog",
+   "masked": "\"You're fucking my tits so hard...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_30",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_30"
+   ],
+   "key": "Ichika_handjob_30",
+   "category": "dialog",
+   "masked": "\"Hmmm... Nyaaah!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_31",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_31"
+   ],
+   "key": "Ichika_handjob_31",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Gyugh...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_32",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_32"
+   ],
+   "key": "Ichika_handjob_32",
+   "category": "dialog",
+   "masked": "The warmth of her breasts spreads through my palms, making me want to sink my cock deeper and deeper into her soft flesh."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_33",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_33"
+   ],
+   "key": "Ichika_handjob_33",
+   "category": "dialog",
+   "masked": "\"Th-the way you touch me... Hyaaagh!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_34",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_34"
+   ],
+   "key": "Ichika_handjob_34",
+   "category": "dialog",
+   "masked": "\"It's s-so...naughty!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_35",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_35"
+   ],
+   "key": "Ichika_handjob_35",
+   "category": "dialog",
+   "masked": "\"Hyaaah... You're only...playing with my tits!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_36",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_36"
+   ],
+   "key": "Ichika_handjob_36",
+   "category": "dialog",
+   "masked": "\"H-how can it...hynnngh...f-feel so good?!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_37",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_37"
+   ],
+   "key": "Ichika_handjob_37",
+   "category": "dialog",
+   "masked": "\"Hyaah... Mmmm! Ah! Gyah!!!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_38",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_38"
+   ],
+   "key": "Ichika_handjob_38",
+   "category": "dialog",
+   "masked": "\"Y-your cock... It's overflowing with heat!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_39",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_39"
+   ],
+   "key": "Ichika_handjob_39",
+   "category": "dialog",
+   "masked": "\"Hyaaah... I feel it... I can feel it in my tits!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_40",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_40"
+   ],
+   "key": "Ichika_handjob_40",
+   "category": "dialog",
+   "masked": "\"Hehehe... It's so hot...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_41",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_41"
+   ],
+   "key": "Ichika_handjob_41",
+   "category": "dialog",
+   "masked": "\"Mmmh... Aaah... Men really can't resist the temptation of huge boobs like these, huh?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_43",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_43"
+   ],
+   "key": "Ichika_handjob_43",
+   "category": "dialog",
+   "masked": "\"Y-you can be a bit rougher...if you want... Mmmph...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_45",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_45"
+   ],
+   "key": "Ichika_handjob_45",
+   "category": "dialog",
+   "masked": "As the pleasure gradually builds up, I gradually increase the pressure of my fingers."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_46",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_46"
+   ],
+   "key": "Ichika_handjob_46",
+   "category": "dialog",
+   "masked": "\"Uuugh... Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_47",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_47"
+   ],
+   "key": "Ichika_handjob_47",
+   "category": "dialog",
+   "masked": "\"It feels so good... Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_48",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_48"
+   ],
+   "key": "Ichika_handjob_48",
+   "category": "dialog",
+   "masked": "\"I feel... Hynngh... I feel so inspired!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_49",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_49"
+   ],
+   "key": "Ichika_handjob_49",
+   "category": "dialog",
+   "masked": "\"Wh-when you're done... Hnnnngyh!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_50",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_50"
+   ],
+   "key": "Ichika_handjob_50",
+   "category": "dialog",
+   "masked": "\"I-I'll definitely be able to write! Gyaaah! *whimper*...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_51",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_51"
+   ],
+   "key": "Ichika_handjob_51",
+   "category": "dialog",
+   "masked": "\"You've given me an idea for a...great outline!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_52",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_52"
+   ],
+   "key": "Ichika_handjob_52",
+   "category": "dialog",
+   "masked": "As her breasts jiggle violently, the metal nipple rings make a slight clinking sound."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_53",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_53"
+   ],
+   "key": "Ichika_handjob_53",
+   "category": "dialog",
+   "masked": "Out of curiosity, I reach for the nipple rings."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_54",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_54"
+   ],
+   "key": "Ichika_handjob_54",
+   "category": "dialog",
+   "masked": "\"Gyaaah...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_55",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_55",
+    "string_tables/Ichika.json::Ichika_footjob_63"
+   ],
+   "key": "Ichika_handjob_55",
+   "category": "dialog",
+   "masked": "\"Oh?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_56",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_56"
+   ],
+   "key": "Ichika_handjob_56",
+   "category": "dialog",
+   "masked": "\"They make such a cute sound...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_57",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_57"
+   ],
+   "key": "Ichika_handjob_57",
+   "category": "dialog",
+   "masked": "\"S-so sudden... Hyaaah... Wh-why did you suddenly pull on my rings...?!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_58",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_58"
+   ],
+   "key": "Ichika_handjob_58",
+   "category": "dialog",
+   "masked": "\"You don't like it?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_60",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_60"
+   ],
+   "key": "Ichika_handjob_60",
+   "category": "dialog",
+   "masked": "\"It's not that I...don't like it...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_61",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_61"
+   ],
+   "key": "Ichika_handjob_61",
+   "category": "dialog",
+   "masked": "\"Mmmh... But at least...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_62",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_62"
+   ],
+   "key": "Ichika_handjob_62",
+   "category": "dialog",
+   "masked": "\"Hyaaah... G-give me some time to...warm up!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_63",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_63"
+   ],
+   "key": "Ichika_handjob_63",
+   "category": "dialog",
+   "masked": "\"Mmmyaaaagh...! Gyuuuugh...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_64",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_64"
+   ],
+   "key": "Ichika_handjob_64",
+   "category": "dialog",
+   "masked": "\"You sound even more turned on than you did before...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_65",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_65"
+   ],
+   "key": "Ichika_handjob_65",
+   "category": "dialog",
+   "masked": "\"Could it be...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_66",
+   "ids": [
+    "string_tables/Ichika.json::Ichika_handjob_66"
+   ],
+   "key": "Ichika_handjob_66",
+   "category": "dialog",
+   "masked": "\"Are your nipples really that sensitive?\""
+  }
+ ]
+}

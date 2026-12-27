@@ -1,0 +1,51 @@
+{
+ "project": "PUBPET.SS",
+ "aturan": "Semua nama di daftar ini WAJIB tetap Inggris walau muncul di dalam kalimat yang diterjemahkan. Honorifik -san/-kun/-chan/senpai juga jangan diubah.",
+ "nama_karakter_keep": [
+  "Alice",
+  "Anto",
+  "Hetty",
+  "Anton",
+  "Eirik",
+  "Eric",
+  "Thor",
+  "Sol",
+  "Chris",
+  "Hades",
+  "Andon",
+  "Doll",
+  "Doll3",
+  "MimicHades"
+ ],
+ "tempat_keep": [
+  "Drunken Dog"
+ ],
+ "gelar_keep": [
+  "Lord",
+  "Lord Anton"
+ ],
+ "istilah_rpg_keep": [
+  "guild",
+  "rogue",
+  "dungeon",
+  "quest",
+  "slime",
+  "mimic",
+  "goblin",
+  "blackjack",
+  "poker",
+  "creampie",
+  "blowjob",
+  "bra",
+  "lingerie"
+ ],
+ "sapaan_diterjemahkan": {
+  "Boss": "Bos",
+  "Captain": "Kapten",
+  "Miss": "Nona"
+ },
+ "bukan_menu": "Game ini tidak punya tabel menu terpisah di extracted_strings.json; teks yang diekstrak cuma skrip cerita E_* (3.400 baris teks). 3.399 baris token (BG, CG, anto, NEXT, pose, dsb.) TIDAK boleh disentuh.",
+ "token_jangan_disentuh": "Baris token/penanda (token_lines di extracted_strings.json) bukan teks terjemahan; jangan ubah, jangan hapus, jangan geser.",
+ "placeholder": "0 placeholder/tag di teks PUBPET.SS (semua teks naratif bersih). Simbol ♥ … — ~ ! ? adalah bagian gaya bahasa, PERTAHANKAN.",
+ "newline": "Teks tidak boleh berisi newline baru; 1 string = 1 baris."
+}

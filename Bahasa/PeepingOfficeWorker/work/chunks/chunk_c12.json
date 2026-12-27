@@ -1,0 +1,1817 @@
+{
+ "chunk": "c12",
+ "table": "Himari",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Himari.json::promoted_gift_002",
+   "ids": [
+    "string_tables/Himari.json::promoted_gift_002"
+   ],
+   "key": "promoted_gift_002",
+   "category": "dialog",
+   "masked": "The note says:"
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_003",
+   "ids": [
+    "string_tables/Himari.json::promoted_gift_003"
+   ],
+   "key": "promoted_gift_003",
+   "category": "dialog",
+   "masked": "\"Congratulations! In view of your outstanding contributions and excellent performance for the company, you are hereby officially promoted to the position of Department Manager.\""
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_004",
+   "ids": [
+    "string_tables/Himari.json::promoted_gift_004"
+   ],
+   "key": "promoted_gift_004",
+   "category": "dialog",
+   "masked": "\"To express the company's recognition and congratulations, we have gifted you the 'Two-Way Mirror Controller'. We hope you will use it well, continue to utilize your professional skills, and lead your team to even greater achievements.\""
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_005",
+   "ids": [
+    "string_tables/Himari.json::promoted_gift_005"
+   ],
+   "key": "promoted_gift_005",
+   "category": "dialog",
+   "masked": "\"We look forward to your continued contribution to the growth and development of the company.\n—Yorozumi\""
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_006",
+   "ids": [
+    "string_tables/Himari.json::promoted_gift_006"
+   ],
+   "key": "promoted_gift_006",
+   "category": "dialog",
+   "masked": "\"Holy crap! I knew there was more to this company than meets the eye... I'm being watched, aren't I?\""
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_007",
+   "ids": [
+    "string_tables/Himari.json::promoted_gift_007"
+   ],
+   "key": "promoted_gift_007",
+   "category": "dialog",
+   "masked": "\"But the company seems happy to go along with it, so I won't stand on ceremony.\""
+  },
+  {
+   "id": "string_tables/Himari.json::react_to_Himari_mag_001",
+   "ids": [
+    "string_tables/Himari.json::react_to_Himari_mag_001"
+   ],
+   "key": "react_to_Himari_mag_001",
+   "category": "dialog",
+   "masked": "\"Sure enough, having gone so long without a man, she can't help herself...\""
+  },
+  {
+   "id": "string_tables/Himari.json::react_to_Himari_mag_002",
+   "ids": [
+    "string_tables/Himari.json::react_to_Himari_mag_002"
+   ],
+   "key": "react_to_Himari_mag_002",
+   "category": "dialog",
+   "masked": "\"What a rare opportunity. It's time to let the manager know the truth.\""
+  },
+  {
+   "id": "string_tables/Himari.json::itsuki_talk_passage_001",
+   "ids": [
+    "string_tables/Himari.json::itsuki_talk_passage_001"
+   ],
+   "key": "itsuki_talk_passage_001",
+   "category": "dialog",
+   "masked": "\"Why did you ask me to come here?\""
+  },
+  {
+   "id": "string_tables/Himari.json::itsuki_talk_passage_002",
+   "ids": [
+    "string_tables/Himari.json::itsuki_talk_passage_002"
+   ],
+   "key": "itsuki_talk_passage_002",
+   "category": "dialog",
+   "masked": "\"Just wait and see. No more nonsense.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Ask_Itsuki_to_tunnel_001",
+   "ids": [
+    "string_tables/Himari.json::Ask_Itsuki_to_tunnel_001"
+   ],
+   "key": "Ask_Itsuki_to_tunnel_001",
+   "category": "dialog",
+   "masked": "\"Seeing Ms. Himari alone is so dull... Why don't I invite the manager over?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Disable_Itsuki_access_001",
+   "ids": [
+    "string_tables/Himari.json::Disable_Itsuki_access_001"
+   ],
+   "key": "Disable_Itsuki_access_001",
+   "category": "dialog",
+   "masked": "\"It would ruin everything if the manager barged in here...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Disable_Itsuki_access_002",
+   "ids": [
+    "string_tables/Himari.json::Disable_Itsuki_access_002"
+   ],
+   "key": "Disable_Itsuki_access_002",
+   "category": "dialog",
+   "masked": "\"Before we start, let's use the system to revoke his access privileges...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Double_Sex_001",
+   "ids": [
+    "string_tables/Himari.json::Himari_Double_Sex_001"
+   ],
+   "key": "Himari_Double_Sex_001",
+   "category": "dialog",
+   "masked": "Do you want to enter the room?"
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Double_Sex_002",
+   "ids": [
+    "string_tables/Himari.json::Himari_Double_Sex_002"
+   ],
+   "key": "Himari_Double_Sex_002",
+   "category": "dialog",
+   "masked": "\"Why did you come empty-handed? Didn't I tell you to bring a bottle of wine?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Double_Sex_003",
+   "ids": [
+    "string_tables/Himari.json::Himari_Double_Sex_003"
+   ],
+   "key": "Himari_Double_Sex_003",
+   "category": "dialog",
+   "masked": "\"Don't play dumb. We're both adults... We don't need an excuse.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Double_Sex_004",
+   "ids": [
+    "string_tables/Himari.json::Himari_Double_Sex_004"
+   ],
+   "key": "Himari_Double_Sex_004",
+   "category": "dialog",
+   "masked": "\"Hmm... You're right.\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_001",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_001"
+   ],
+   "key": "two_way_mirror_001",
+   "category": "dialog",
+   "masked": "Himari spreads her jiggling ass cheeks as I ready myself to thrust my cock inside her."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_003",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_003"
+   ],
+   "key": "two_way_mirror_003",
+   "category": "dialog",
+   "masked": "\"Don't be so impatient...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_004",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_004",
+    "string_tables/Ichika.json::Ichika_footjob_12"
+   ],
+   "key": "two_way_mirror_004",
+   "category": "dialog",
+   "masked": "\"You say that...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_005",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_005"
+   ],
+   "key": "two_way_mirror_005",
+   "category": "dialog",
+   "masked": "\"But your slutty little pussy is already dripping wet...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_006",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_006",
+    "string_tables/Rin.json::water_cleanse_019"
+   ],
+   "key": "two_way_mirror_006",
+   "category": "dialog",
+   "masked": "\"*GASP*... Haaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_007",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_007"
+   ],
+   "key": "two_way_mirror_007",
+   "category": "dialog",
+   "masked": "\"I've held back for...s-so long...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_008",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_008"
+   ],
+   "key": "two_way_mirror_008",
+   "category": "dialog",
+   "masked": "\"I've really...missed this cock!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_010",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_010"
+   ],
+   "key": "two_way_mirror_010",
+   "category": "dialog",
+   "masked": "\"It feels...so good!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_011",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_011"
+   ],
+   "key": "two_way_mirror_011",
+   "category": "dialog",
+   "masked": "Himari moans like a whore, the sound echoing through the room, loud enough to spill through the walls."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_012",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_012"
+   ],
+   "key": "two_way_mirror_012",
+   "category": "dialog",
+   "masked": "(I bet the manager can hear her...)"
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_013",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_013"
+   ],
+   "key": "two_way_mirror_013",
+   "category": "dialog",
+   "masked": "I feel the mirror shake slightly, but it's not because of Himari or me."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_014",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_014"
+   ],
+   "key": "two_way_mirror_014",
+   "category": "dialog",
+   "masked": "I guess the manager heard Himari's voice..."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_015",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_015"
+   ],
+   "key": "two_way_mirror_015",
+   "category": "dialog",
+   "masked": "I can use the remote to open the mirror."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_016",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_016",
+    "string_tables/Rin.json::water_cleanse_035"
+   ],
+   "key": "two_way_mirror_016",
+   "category": "dialog",
+   "masked": "\"What the...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_017",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_017"
+   ],
+   "key": "two_way_mirror_017",
+   "category": "dialog",
+   "masked": "\"H-Honey... I-is that you?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_018",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_018"
+   ],
+   "key": "two_way_mirror_018",
+   "category": "dialog",
+   "masked": "The mirror swings open, revealing the manager on the other side wearing a mask of unbridled rage."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_019",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_019"
+   ],
+   "key": "two_way_mirror_019",
+   "category": "dialog",
+   "masked": "He bangs on the glass in a fit of fury, but it's completely useless. He can only yell insults at me."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_020",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_020"
+   ],
+   "key": "two_way_mirror_020",
+   "category": "dialog",
+   "masked": "\"Y-you bastard... How could you do this to Himari...?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_021",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_021"
+   ],
+   "key": "two_way_mirror_021",
+   "category": "dialog",
+   "masked": "\"H-Honey...? Just wait a second...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_023",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_023"
+   ],
+   "key": "two_way_mirror_023",
+   "category": "dialog",
+   "masked": "The manager rushes toward the exit."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_032",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_032"
+   ],
+   "key": "two_way_mirror_032",
+   "category": "dialog",
+   "masked": "\"Nyuuungh! Mmmmmph...! Hyaaahhh...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_033",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_033"
+   ],
+   "key": "two_way_mirror_033",
+   "category": "dialog",
+   "masked": "\"You're hitting somewhere...w-waaay deeper than my husband ever did...*whimper*\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_036",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_036"
+   ],
+   "key": "two_way_mirror_036",
+   "category": "dialog",
+   "masked": "\"My...wife...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_037",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_037"
+   ],
+   "key": "two_way_mirror_037",
+   "category": "dialog",
+   "masked": "\"Why does she look so...happy...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_038",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_038"
+   ],
+   "key": "two_way_mirror_038",
+   "category": "dialog",
+   "masked": "\"Is he really...fucking her better than I ever did?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_039",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_039"
+   ],
+   "key": "two_way_mirror_039",
+   "category": "dialog",
+   "masked": "\"S-so good...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_040",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_040"
+   ],
+   "key": "two_way_mirror_040",
+   "category": "dialog",
+   "masked": "\"It really feels...so good!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_041",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_041"
+   ],
+   "key": "two_way_mirror_041",
+   "category": "dialog",
+   "masked": "\"When I do it with my husband...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_042",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_042"
+   ],
+   "key": "two_way_mirror_042",
+   "category": "dialog",
+   "masked": "\"It never felt like...this...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_043",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_043"
+   ],
+   "key": "two_way_mirror_043",
+   "category": "dialog",
+   "masked": "\"You should be able to understand, right...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_044",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_044"
+   ],
+   "key": "two_way_mirror_044",
+   "category": "dialog",
+   "masked": "\"Fucking someone else...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_045",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_045"
+   ],
+   "key": "two_way_mirror_045",
+   "category": "dialog",
+   "masked": "\"That feeling...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_046",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_046"
+   ],
+   "key": "two_way_mirror_046",
+   "category": "dialog",
+   "masked": "\"Once you've felt it, you...can't go back...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_047",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_047"
+   ],
+   "key": "two_way_mirror_047",
+   "category": "dialog",
+   "masked": "\"I don't care about your affairs... Sleep with other women...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_048",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_048"
+   ],
+   "key": "two_way_mirror_048",
+   "category": "dialog",
+   "masked": "\"L-let's just...play our own games...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_049",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_049"
+   ],
+   "key": "two_way_mirror_049",
+   "category": "dialog",
+   "masked": "\"Hyaaaahhhh... It's better for everyone...like this...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_050",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_050"
+   ],
+   "key": "two_way_mirror_050",
+   "category": "dialog",
+   "masked": "\"Y-you've...got it all wrong...*sigh*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_051",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_051"
+   ],
+   "key": "two_way_mirror_051",
+   "category": "dialog",
+   "masked": "\"I wasn't having an affair...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_052",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_052"
+   ],
+   "key": "two_way_mirror_052",
+   "category": "dialog",
+   "masked": "\"I was just...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_053",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_053"
+   ],
+   "key": "two_way_mirror_053",
+   "category": "dialog",
+   "masked": "The manager's face sinks into a look of despair. Tears well up in his eyes."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_054",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_054"
+   ],
+   "key": "two_way_mirror_054",
+   "category": "dialog",
+   "masked": "\"I just like...cross-dressing!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_055",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_055"
+   ],
+   "key": "two_way_mirror_055",
+   "category": "dialog",
+   "masked": "Suddenly, the manager strips off all his clothes, revealing the women's lingerie hidden beneath his suit."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_056",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_056"
+   ],
+   "key": "two_way_mirror_056",
+   "category": "dialog",
+   "masked": "Although the manager's face is grim, his hard, throbbing cock, peeking out from his underwear, betrays his excitement."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_057",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_057"
+   ],
+   "key": "two_way_mirror_057",
+   "category": "dialog",
+   "masked": "Unable to restrain his twisted desires, the manager starts to furiously jerk his little cock."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_058",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_058"
+   ],
+   "key": "two_way_mirror_058",
+   "category": "dialog",
+   "masked": "\"You have to believe me... My dear wife...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_060",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_060"
+   ],
+   "key": "two_way_mirror_060",
+   "category": "dialog",
+   "masked": "\"I never realized...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_061",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_061"
+   ],
+   "key": "two_way_mirror_061",
+   "category": "dialog",
+   "masked": "\"You're so...perverted...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_062",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_062"
+   ],
+   "key": "two_way_mirror_062",
+   "category": "dialog",
+   "masked": "\"I really misjudged you...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_063",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_063"
+   ],
+   "key": "two_way_mirror_063",
+   "category": "dialog",
+   "masked": "Himari's tone is full of disappointment. She looks at the manager like he's trash."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_064",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_064"
+   ],
+   "key": "two_way_mirror_064",
+   "category": "dialog",
+   "masked": "\"I thought you were just...unfaithful...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_065",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_065"
+   ],
+   "key": "two_way_mirror_065",
+   "category": "dialog",
+   "masked": "\"I never thought you'd...cast aside your dignity as a man!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_066",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_066",
+    "string_tables/Rin.json::water_cleanse_042"
+   ],
+   "key": "two_way_mirror_066",
+   "category": "dialog",
+   "masked": "\"*GASP*... Haaah....\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_067",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_067"
+   ],
+   "key": "two_way_mirror_067",
+   "category": "dialog",
+   "masked": "\"H-Honey... D-don't be like that...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_068",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_068"
+   ],
+   "key": "two_way_mirror_068",
+   "category": "dialog",
+   "masked": "The manager cries as he begs Himari, meanwhile pumping his cock even faster."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_069",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_069"
+   ],
+   "key": "two_way_mirror_069",
+   "category": "dialog",
+   "masked": "\"Watching your wife get fucked by another man...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_070",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_070"
+   ],
+   "key": "two_way_mirror_070",
+   "category": "dialog",
+   "masked": "\"To be so...turned on...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_071",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_071"
+   ],
+   "key": "two_way_mirror_071",
+   "category": "dialog",
+   "masked": "\"You're really disgusting...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_073",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_073"
+   ],
+   "key": "two_way_mirror_073",
+   "category": "dialog",
+   "masked": "Although he looks miserable, the manager's hand never stops stroking his pathetic dick."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_074",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_074"
+   ],
+   "key": "two_way_mirror_074",
+   "category": "dialog",
+   "masked": "\"Mmmph... Forget about this loser!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_075",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_075"
+   ],
+   "key": "two_way_mirror_075",
+   "category": "dialog",
+   "masked": "\"Now... Fuck me harder! Gyuuungh! Hyaaaah!!!  *MOOOOAN!*\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_076",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_076"
+   ],
+   "key": "two_way_mirror_076",
+   "category": "dialog",
+   "masked": "\"Don't go easy on me... D-destroy my pussy!\" "
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_077",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_077"
+   ],
+   "key": "two_way_mirror_077",
+   "category": "dialog",
+   "masked": "\"Well... Since you're asking for it...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_078",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_078",
+    "string_tables/Rin.json::life_connection_050"
+   ],
+   "key": "two_way_mirror_078",
+   "category": "dialog",
+   "masked": "\"Haaahhhh... Y-yessss...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_079",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_079"
+   ],
+   "key": "two_way_mirror_079",
+   "category": "dialog",
+   "masked": "\"Nuuuungh... Nyaaaah! Ah! Aah! Aaaaaah!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_080",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_080"
+   ],
+   "key": "two_way_mirror_080",
+   "category": "dialog",
+   "masked": "\"Gyuuuh... Hyuuungh! Mmmmmph... GYOOOH!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_081",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_081"
+   ],
+   "key": "two_way_mirror_081",
+   "category": "dialog",
+   "masked": "\"Ooooh! Hyyynnngh...! OOOOH! *MOOOOAN!*\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_082",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_082",
+    "string_tables/Rin.json::life_connection_067"
+   ],
+   "key": "two_way_mirror_082",
+   "category": "dialog",
+   "masked": "\"Haaaa... Aw, yeahhhh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_083",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_083"
+   ],
+   "key": "two_way_mirror_083",
+   "category": "dialog",
+   "masked": "\"*whimper*... Gyuuuh... Hyaaah... Hmmmmnygh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_084",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_084"
+   ],
+   "key": "two_way_mirror_084",
+   "category": "dialog",
+   "masked": "\"I want...more...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_085",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_085"
+   ],
+   "key": "two_way_mirror_085",
+   "category": "dialog",
+   "masked": "\"Hurry... G-give it to me... Nnnnyaaannngh...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_086",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_086"
+   ],
+   "key": "two_way_mirror_086",
+   "category": "dialog",
+   "masked": "\"S-so your face can look this happy... Such pure joy...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_087",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_087"
+   ],
+   "key": "two_way_mirror_087",
+   "category": "dialog",
+   "masked": "\"I've never seen you look so...horny...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_088",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_088"
+   ],
+   "key": "two_way_mirror_088",
+   "category": "dialog",
+   "masked": "\"*sigh*... I'm sorry I...couldn't satisfy you...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_089",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_089"
+   ],
+   "key": "two_way_mirror_089",
+   "category": "dialog",
+   "masked": "With tears streaming down his face, the manager cries out his apologies. Himari, utterly consumed by pleasure, is entirely deaf to his cries."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_090",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_090",
+    "string_tables/Rin.json::life_connection_019"
+   ],
+   "key": "two_way_mirror_090",
+   "category": "dialog",
+   "masked": "\"I love it...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_091",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_091"
+   ],
+   "key": "two_way_mirror_091",
+   "category": "dialog",
+   "masked": "\"M-my pussy... It's already...memorized the shape of your cock!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_093",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_093",
+    "string_tables/Ichika.json::Ichika_vibrator_39"
+   ],
+   "key": "two_way_mirror_093",
+   "category": "dialog",
+   "masked": "\"It feels like... I'm about to...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_094",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_094"
+   ],
+   "key": "two_way_mirror_094",
+   "category": "dialog",
+   "masked": "\"Hyaaahhh... Haa... Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_095",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_095"
+   ],
+   "key": "two_way_mirror_095",
+   "category": "dialog",
+   "masked": "Himari's pussy quivers, and her body starts to shake uncontrollably."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_096",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_096"
+   ],
+   "key": "two_way_mirror_096",
+   "category": "dialog",
+   "masked": "Seizing the opportunity, I speed up my thrusts."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_097",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_097"
+   ],
+   "key": "two_way_mirror_097",
+   "category": "dialog",
+   "masked": "\"Nyuh! Gyuh! Gyuh! Gyuuuh! Nyaaaah! AH!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_098",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_098"
+   ],
+   "key": "two_way_mirror_098",
+   "category": "dialog",
+   "masked": "\"Hyyynnngh... Gyah! Ooh! Oooooh! OH!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_099",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_099"
+   ],
+   "key": "two_way_mirror_099",
+   "category": "dialog",
+   "masked": "\"Every single thrust...is hitting...the best spot!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_100",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_100"
+   ],
+   "key": "two_way_mirror_100",
+   "category": "dialog",
+   "masked": "As Himari is pounded until she is incoherent, the manager tugs on his sad dick with growing intensity, his face slowly warping from utter humiliation into twisted enjoyment."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_101",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_101"
+   ],
+   "key": "two_way_mirror_101",
+   "category": "dialog",
+   "masked": "\"I can't... I'm... I'm going to cum...!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_102",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_102"
+   ],
+   "key": "two_way_mirror_102",
+   "category": "dialog",
+   "masked": "\"Honey... Honey!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_103",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_103"
+   ],
+   "key": "two_way_mirror_103",
+   "category": "dialog",
+   "masked": "\"I'm cumming... I'm cumming... I'M CUMMING!!! *MOOOOOAN!!!*\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_104",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_104"
+   ],
+   "key": "two_way_mirror_104",
+   "category": "dialog",
+   "masked": "As Himari's body spasms, warm cum gushes deep into her womb. The powerful heat forces her to let out a piercing cry of pleasure."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_105",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_105",
+    "string_tables/Rin.json::meeting_room_bj_086"
+   ],
+   "key": "two_way_mirror_105",
+   "category": "dialog",
+   "masked": "\"Uh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_106",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_106"
+   ],
+   "key": "two_way_mirror_106",
+   "category": "dialog",
+   "masked": "As I finish inside Himari, the manager erupts as well. His feeble, milky white load hits the cold mirror, clinging to the surface for a moment before beginning its lonely, sluggish descent down the glass."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_108",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_108"
+   ],
+   "key": "two_way_mirror_108",
+   "category": "dialog",
+   "masked": "\"The feeling of...being filled up and stretched open...until I cum...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_109",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_109"
+   ],
+   "key": "two_way_mirror_109",
+   "category": "dialog",
+   "masked": "\"I'll never get over it...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_110",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_110"
+   ],
+   "key": "two_way_mirror_110",
+   "category": "dialog",
+   "masked": "Lost in the afterglow of her climax, Himari stares blankly at her reflection in the mirror."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_111",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_111"
+   ],
+   "key": "two_way_mirror_111",
+   "category": "dialog",
+   "masked": "\"Honey... I'm sorry...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_112",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_112"
+   ],
+   "key": "two_way_mirror_112",
+   "category": "dialog",
+   "masked": "\"I should have told you sooner... I shouldn't have hidden it from you... This is...all my fault!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_114",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_114"
+   ],
+   "key": "two_way_mirror_114",
+   "category": "dialog",
+   "masked": "\"It doesn't matter anymore...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_115",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_115"
+   ],
+   "key": "two_way_mirror_115",
+   "category": "dialog",
+   "masked": "\"How... How can you say that...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_116",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_116"
+   ],
+   "key": "two_way_mirror_116",
+   "category": "dialog",
+   "masked": "\"Give me another chance... I'll treat you right!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_117",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_117"
+   ],
+   "key": "two_way_mirror_117",
+   "category": "dialog",
+   "masked": "\"Don't worry about it...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_118",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_118"
+   ],
+   "key": "two_way_mirror_118",
+   "category": "dialog",
+   "masked": "\"Like I said... You make me sick...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_119",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_119"
+   ],
+   "key": "two_way_mirror_119",
+   "category": "dialog",
+   "masked": "\"Starting today, I...never want to see you or your worthless little cock again...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_120",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_120"
+   ],
+   "key": "two_way_mirror_120",
+   "category": "dialog",
+   "masked": "Himari's voice sounds limp, but her tone is cold with disgust."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_121",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_121"
+   ],
+   "key": "two_way_mirror_121",
+   "category": "dialog",
+   "masked": "Realizing that Himari's mind is made up, the manager stops crying. The other side of the mirror falls completely silent."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_122",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_122"
+   ],
+   "key": "two_way_mirror_122",
+   "category": "dialog",
+   "masked": "\"Hey Himari... The work is really starting to pile up after my recent promotion. I could really use a secretary. Since you've ditched your husband, how about you come work for me? We can discuss your salary.\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_123",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_123"
+   ],
+   "key": "two_way_mirror_123",
+   "category": "dialog",
+   "masked": "\"Of course! I'd love to... As for the salary...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_124",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_124"
+   ],
+   "key": "two_way_mirror_124",
+   "category": "dialog",
+   "masked": "\"Why don't you pay me with that cock... Hehe!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_125",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_125"
+   ],
+   "key": "two_way_mirror_125",
+   "category": "dialog",
+   "masked": "Since then, Himari Kimura has become my __VAR_0__plaything__VAR_1__, and the manager has __VAR_2__resigned__VAR_3__."
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Daily_010",
+   "ids": [
+    "string_tables/Himari.json::Himari_Daily_010"
+   ],
+   "key": "Himari_Daily_010",
+   "category": "dialog",
+   "masked": "\"Unbelievable... They're actually using secret code words! Something is definitely up...\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_001",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_001"
+   ],
+   "key": "double_mirror_peeping_001",
+   "category": "dialog",
+   "masked": "Honey, why don't you shower with me anymore?"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_002",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_002"
+   ],
+   "key": "double_mirror_peeping_002",
+   "category": "dialog",
+   "masked": "I... I just need a little space"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_003",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_003"
+   ],
+   "key": "double_mirror_peeping_003",
+   "category": "dialog",
+   "masked": "Hmph... What are you hiding? Has some other woman left her mark on you?"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_004",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_004"
+   ],
+   "key": "double_mirror_peeping_004",
+   "category": "dialog",
+   "masked": "Don't be ridiculous. What do you take me for?!"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_005",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_005"
+   ],
+   "key": "double_mirror_peeping_005",
+   "category": "dialog",
+   "masked": "Himari is easily visible through the two-way mirror. She's wearing skimpy lingerie"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_006",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_006"
+   ],
+   "key": "double_mirror_peeping_006",
+   "category": "dialog",
+   "masked": "Completely unaware of anyone's presence, she goes ahead and starts applying lotion to her snowy white breasts"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_007",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_007"
+   ],
+   "key": "double_mirror_peeping_007",
+   "category": "dialog",
+   "masked": "Just then, the phone on the table rings"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_008",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_008"
+   ],
+   "key": "double_mirror_peeping_008",
+   "category": "dialog",
+   "masked": "\"Honey! Someone texted you!\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_009",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_009"
+   ],
+   "key": "double_mirror_peeping_009",
+   "category": "dialog",
+   "masked": "\"Check the message for me! The password is your __VAR_0__birthday__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_010",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_010"
+   ],
+   "key": "double_mirror_peeping_010",
+   "category": "dialog",
+   "masked": "\"Is it sunny...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_011",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_011"
+   ],
+   "key": "double_mirror_peeping_011",
+   "category": "dialog",
+   "masked": "\"What does that mean?\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_012",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_012"
+   ],
+   "key": "double_mirror_peeping_012",
+   "category": "dialog",
+   "masked": "\"Huh? Maybe they texted the wrong person...\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_013",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_013"
+   ],
+   "key": "double_mirror_peeping_013",
+   "category": "dialog",
+   "masked": "\"Do you think I'm an idiot?\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_014",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_014"
+   ],
+   "key": "double_mirror_peeping_014",
+   "category": "dialog",
+   "masked": "\"What kind of __VAR_0__code__VAR_1__ is this?\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_015",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_015"
+   ],
+   "key": "double_mirror_peeping_015",
+   "category": "dialog",
+   "masked": "\"Who is this person?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_016",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_016"
+   ],
+   "key": "double_mirror_peeping_016",
+   "category": "dialog",
+   "masked": "\"Honey! Listen to me! I really have no idea!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Grifer_security_issue_001",
+   "ids": [
+    "string_tables/Himari.json::Grifer_security_issue_001"
+   ],
+   "key": "Grifer_security_issue_001",
+   "category": "dialog",
+   "masked": "\"I knew I was right about you... Another new button!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Grifer_security_issue_002",
+   "ids": [
+    "string_tables/Himari.json::Grifer_security_issue_002"
+   ],
+   "key": "Grifer_security_issue_002",
+   "category": "dialog",
+   "masked": "\"Hm? You want to log in to the Secret Gate system, right?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Grifer_security_issue_003",
+   "ids": [
+    "string_tables/Himari.json::Grifer_security_issue_003"
+   ],
+   "key": "Grifer_security_issue_003",
+   "category": "dialog",
+   "masked": "\"All I can say is that their backend system is absolutely pathetic!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Grifer_security_issue_004",
+   "ids": [
+    "string_tables/Himari.json::Grifer_security_issue_004"
+   ],
+   "key": "Grifer_security_issue_004",
+   "category": "dialog",
+   "masked": "\"Yeah, everyone around here knows what a joke their previous system was...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Grifer_security_issue_005",
+   "ids": [
+    "string_tables/Himari.json::Grifer_security_issue_005"
+   ],
+   "key": "Grifer_security_issue_005",
+   "category": "dialog",
+   "masked": "\"Go look up '__VAR_0__SQL Injection__VAR_1__' and you'll understand.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_013_01",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_013_01"
+   ],
+   "key": "Himari_commission_013_01",
+   "category": "dialog",
+   "masked": "\"Because of how unusual this company is, I can’t even hire a __VAR_0__private investigator__VAR_1__ to look into it.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_013_02",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_013_02"
+   ],
+   "key": "Himari_commission_013_02",
+   "category": "dialog",
+   "masked": "\"I've heard that, as a special recruit, you have certain privileges that make it easier for you to move around.\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_017",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_017"
+   ],
+   "key": "double_mirror_peeping_017",
+   "category": "dialog",
+   "masked": "\"Oh? So you do know what you did wrong, huh? You'd better remember my birthday from now on, okay?\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_018",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_018"
+   ],
+   "key": "double_mirror_peeping_018",
+   "category": "dialog",
+   "masked": "\"Of course... __VAR_0__For every day I forget, I owe you a ring__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_019",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_019"
+   ],
+   "key": "double_mirror_peeping_019",
+   "category": "dialog",
+   "masked": "\"A few more days and I'd be living on instant ramen.\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_020",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_020"
+   ],
+   "key": "double_mirror_peeping_020",
+   "category": "dialog",
+   "masked": "\"Then don't forget!\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_021",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_021"
+   ],
+   "key": "double_mirror_peeping_021",
+   "category": "dialog",
+   "masked": "\"Let's see...\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_999",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_peeping_999"
+   ],
+   "key": "double_mirror_peeping_999",
+   "category": "dialog",
+   "masked": "__VAR_0__To My Love G 3.00 ct __VAR_1__"
+  },
+  {
+   "id": "string_tables/Himari.json::room_intro_02",
+   "ids": [
+    "string_tables/Himari.json::room_intro_02"
+   ],
+   "key": "room_intro_02",
+   "category": "dialog",
+   "masked": "\"I didn't expect there to be a __VAR_0__hidden space__VAR_1__ like this behind the wardrobe.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Sleep_001",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Sleep_001"
+   ],
+   "key": "Itsuki_Sleep_001",
+   "category": "dialog",
+   "masked": "\"Zzz... Zzz...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Daily_003",
+   "ids": [
+    "string_tables/Himari.json::Himari_Daily_003"
+   ],
+   "key": "Himari_Daily_003",
+   "category": "dialog",
+   "masked": "\"He usually eats lunch in the __VAR_0__afternoon__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Daily_004",
+   "ids": [
+    "string_tables/Himari.json::Himari_Daily_004"
+   ],
+   "key": "Himari_Daily_004",
+   "category": "dialog",
+   "masked": "\"Men are all the same. I'll just eat this bento alone...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_001",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_001"
+   ],
+   "key": "Himaru_toy_taak_001",
+   "category": "dialog",
+   "masked": "\"Did you know I enjoy cooking?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_002",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_002"
+   ],
+   "key": "Himaru_toy_taak_002",
+   "category": "dialog",
+   "masked": "\"I made something special for you today.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_003",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_003"
+   ],
+   "key": "Himaru_toy_taak_003",
+   "category": "dialog",
+   "masked": "\"What do we have here?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_004",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_004"
+   ],
+   "key": "Himaru_toy_taak_004",
+   "category": "dialog",
+   "masked": "\"White rice...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_005",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_005"
+   ],
+   "key": "Himaru_toy_taak_005",
+   "category": "dialog",
+   "masked": "\"It's just a little culinary experiment!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_006",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_006"
+   ],
+   "key": "Himaru_toy_taak_006",
+   "category": "dialog",
+   "masked": "Himari takes out a silver spoon and gently prods the \"balls\" of the cock she's sculpted from rice."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_007",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_007"
+   ],
+   "key": "Himaru_toy_taak_007",
+   "category": "dialog",
+   "masked": "A load of curry gushes from the white tip, filling the air with its rich aroma."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_008",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_008"
+   ],
+   "key": "Himaru_toy_taak_008",
+   "category": "dialog",
+   "masked": "\"O-oh... It's curry and rice.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_009",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_009"
+   ],
+   "key": "Himaru_toy_taak_009",
+   "category": "dialog",
+   "masked": "My mouth starts to water, even though the sight turns my stomach."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_010",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_010"
+   ],
+   "key": "Himaru_toy_taak_010",
+   "category": "dialog",
+   "masked": "\"That's...a lot of curry.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_011",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_011"
+   ],
+   "key": "Himaru_toy_taak_011",
+   "category": "dialog",
+   "masked": "\"Yep. Reminds me of someone I know. Heehee.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_012",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_012"
+   ],
+   "key": "Himaru_toy_taak_012",
+   "category": "dialog",
+   "masked": "\"There's always this much...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_013",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_013"
+   ],
+   "key": "Himaru_toy_taak_013",
+   "category": "dialog",
+   "masked": "\"You must be hungry!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_014",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_014"
+   ],
+   "key": "Himaru_toy_taak_014",
+   "category": "dialog",
+   "masked": "\"Come on now! Say aaaaaah~!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_015",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_015"
+   ],
+   "key": "Himaru_toy_taak_015",
+   "category": "dialog",
+   "masked": "Himari brings the spoon to my lips."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_017",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_017"
+   ],
+   "key": "Himaru_toy_taak_017",
+   "category": "dialog",
+   "masked": "The curry is creamy and perfectly warm. The rice has soaked up the rich sauce, and the spoonful goes down surprisingly easily."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_018",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_018"
+   ],
+   "key": "Himaru_toy_taak_018",
+   "category": "dialog",
+   "masked": "\"Wow. It's better than I thought...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_019",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_019"
+   ],
+   "key": "Himaru_toy_taak_019",
+   "category": "dialog",
+   "masked": "\"You really can't go wrong with curry and rice!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_020",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_020"
+   ],
+   "key": "Himaru_toy_taak_020",
+   "category": "dialog",
+   "masked": "\"This is delicious! I can tell you're an experienced chef.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_021",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_021",
+    "string_tables/Rin.json::life_connection_041"
+   ],
+   "key": "Himaru_toy_taak_021",
+   "category": "dialog",
+   "masked": "\"Really?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_022",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_022"
+   ],
+   "key": "Himaru_toy_taak_022",
+   "category": "dialog",
+   "masked": "\"Really.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_023",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_023"
+   ],
+   "key": "Himaru_toy_taak_023",
+   "category": "dialog",
+   "masked": "\"Y-you're sure you're not just being nice? I know it looks a little weird...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_024",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_024"
+   ],
+   "key": "Himaru_toy_taak_024",
+   "category": "dialog",
+   "masked": "\"Yeah... It looks pretty weird.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_025",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_025"
+   ],
+   "key": "Himaru_toy_taak_025",
+   "category": "dialog",
+   "masked": "\"Hey!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_026",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_026"
+   ],
+   "key": "Himaru_toy_taak_026",
+   "category": "dialog",
+   "masked": "\"B-but it tastes amazing!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_027",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_027"
+   ],
+   "key": "Himaru_toy_taak_027",
+   "category": "dialog",
+   "masked": "\"And...knowing you made it just for me makes it even better!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_028",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_028"
+   ],
+   "key": "Himaru_toy_taak_028",
+   "category": "dialog",
+   "masked": "\"I'm glad you like it... S-so... What do you want me to make next?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_029",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_029"
+   ],
+   "key": "Himaru_toy_taak_029",
+   "category": "dialog",
+   "masked": "\"Omurice? A pork cutlet bowl?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_030",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_030"
+   ],
+   "key": "Himaru_toy_taak_030",
+   "category": "dialog",
+   "masked": "\"Or maybe...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_031",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_031"
+   ],
+   "key": "Himaru_toy_taak_031",
+   "category": "dialog",
+   "masked": "Himari draws out that last word, almost singing it. She pushes her face a little closer to mine, a sweet, mischievous look sparkling in her eyes."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_032",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_032"
+   ],
+   "key": "Himaru_toy_taak_032",
+   "category": "dialog",
+   "masked": "\"You want to eat...me!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_033",
+   "ids": [
+    "string_tables/Himari.json::Himaru_toy_taak_033"
+   ],
+   "key": "Himaru_toy_taak_033",
+   "category": "dialog",
+   "masked": "You spend a few delicious hours with Himari."
+  },
+  {
+   "id": "string_tables/Himari.json::check_SecurityLoophole_001",
+   "ids": [
+    "string_tables/Himari.json::check_SecurityLoophole_001"
+   ],
+   "key": "check_SecurityLoophole_001",
+   "category": "dialog",
+   "masked": "\"He's using cracked software? Guess the manager isn't such a stickler for the rules after all...\""
+  },
+  {
+   "id": "string_tables/Himari.json::check_SecurityLoophole_002",
+   "ids": [
+    "string_tables/Himari.json::check_SecurityLoophole_002"
+   ],
+   "key": "check_SecurityLoophole_002",
+   "category": "dialog",
+   "masked": "\"I wonder if I can make this work to my advantage?\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_UnderWear_001",
+   "ids": [
+    "string_tables/Himari.json::1_Itsuki_UnderWear_001"
+   ],
+   "key": "1_Itsuki_UnderWear_001",
+   "category": "dialog",
+   "masked": "\"Why is there a pair of women's panties in the manager's office?\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_UnderWear_002",
+   "ids": [
+    "string_tables/Himari.json::1_Itsuki_UnderWear_002"
+   ],
+   "key": "1_Itsuki_UnderWear_002",
+   "category": "dialog",
+   "masked": "\"They smell so good...\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_UnderWear_003",
+   "ids": [
+    "string_tables/Himari.json::1_Itsuki_UnderWear_003"
+   ],
+   "key": "1_Itsuki_UnderWear_003",
+   "category": "dialog",
+   "masked": "\"Maybe I can let Dr. Wang have a quick whiff...\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_QuestTip_001",
+   "ids": [
+    "string_tables/Himari.json::1_Itsuki_QuestTip_001"
+   ],
+   "key": "1_Itsuki_QuestTip_001",
+   "category": "dialog",
+   "masked": "\"God! What the hell did you make me smell?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_QuestTip_002",
+   "ids": [
+    "string_tables/Himari.json::1_Itsuki_QuestTip_002"
+   ],
+   "key": "1_Itsuki_QuestTip_002",
+   "category": "dialog",
+   "masked": "\"A guy wore this __VAR_0__underwear__VAR_1__, didn't he?! And it was Kimura, of all people...\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_QuestTip_003",
+   "ids": [
+    "string_tables/Himari.json::1_Itsuki_QuestTip_003"
+   ],
+   "key": "1_Itsuki_QuestTip_003",
+   "category": "dialog",
+   "masked": "\"Even if a woman did wear them at some point... Nothing could overpower the stench of that arrogant dick's dick!\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_QuestTip_004",
+   "ids": [
+    "string_tables/Himari.json::1_Itsuki_QuestTip_004"
+   ],
+   "key": "1_Itsuki_QuestTip_004",
+   "category": "dialog",
+   "masked": "\"I don't care what you've got against him. Don't bring my nose into it!\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_QuestTip_005",
+   "ids": [
+    "string_tables/Himari.json::1_Itsuki_QuestTip_005"
+   ],
+   "key": "1_Itsuki_QuestTip_005",
+   "category": "dialog",
+   "masked": "\"These belong to the manager?! Well, that's an interesting little secret...\""
+  }
+ ]
+}

@@ -1,0 +1,1814 @@
+{
+ "chunk": "c28",
+ "table": "Rin",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_014",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_014"
+   ],
+   "key": "rin_sale_competitionfinal_014",
+   "category": "dialog",
+   "masked": "\"Is this a coincidence? Or a twist of fate that both competitors chose '__VAR_0__body sushi__VAR_1__'?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_015",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_015"
+   ],
+   "key": "rin_sale_competitionfinal_015",
+   "category": "dialog",
+   "masked": "\"Let's take a look at the player on the left first.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_017",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_017"
+   ],
+   "key": "rin_sale_competitionfinal_017",
+   "category": "dialog",
+   "masked": "\"I was already aware of that.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_018",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_018"
+   ],
+   "key": "rin_sale_competitionfinal_018",
+   "category": "dialog",
+   "masked": "\"the most important thing in a sales competition is grabbing everyone's attention as quickly as possible.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_019",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_019"
+   ],
+   "key": "rin_sale_competitionfinal_019",
+   "category": "dialog",
+   "masked": "\"That's when I realized that the countless hours I put into training my muscles were all leading to this moment.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_020",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_020"
+   ],
+   "key": "rin_sale_competitionfinal_020",
+   "category": "dialog",
+   "masked": "Taren's __VAR_0__splits__VAR_1__ and his rippling muscles are the perfect backdrop for the delicious fish."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_021",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_021"
+   ],
+   "key": "rin_sale_competitionfinal_021",
+   "category": "dialog",
+   "masked": "After tasting the sashimi, many people start singing his praises, saying it's a shame he didn't become a chef. The delicious taste and striking imagery draw a big crowd, and lots of people are taking photos."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_022",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_022"
+   ],
+   "key": "rin_sale_competitionfinal_022",
+   "category": "dialog",
+   "masked": "But I notice most of the people taking pictures are male colleagues."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_023",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_023"
+   ],
+   "key": "rin_sale_competitionfinal_023",
+   "category": "dialog",
+   "masked": "So gay men really do love big muscles, huh?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_024",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_024"
+   ],
+   "key": "rin_sale_competitionfinal_024",
+   "category": "dialog",
+   "masked": "But this doesn't stop the number of votes from rising rapidly."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_025",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_025"
+   ],
+   "key": "rin_sale_competitionfinal_025",
+   "category": "dialog",
+   "masked": "\"It's...a little cold.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_026",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_026"
+   ],
+   "key": "rin_sale_competitionfinal_026",
+   "category": "dialog",
+   "masked": "Brilliant! She's really gone all out this time."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_027",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_027"
+   ],
+   "key": "rin_sale_competitionfinal_027",
+   "category": "dialog",
+   "masked": "Instead of being fully naked, she's wearing normal office clothes and using sushi to cover her private parts."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_028",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_028"
+   ],
+   "key": "rin_sale_competitionfinal_028",
+   "category": "dialog",
+   "masked": "The more people eat, the more of her is exposed, which drives people to eat more."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_029",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_029"
+   ],
+   "key": "rin_sale_competitionfinal_029",
+   "category": "dialog",
+   "masked": "The dry ice around her is making her body and cheeks slightly flushed. Though it's unclear whether it's because she's embarrassed or if it's a physiological reaction to the cold."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_030",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_030"
+   ],
+   "key": "rin_sale_competitionfinal_030",
+   "category": "dialog",
+   "masked": "She notices my arrival and gives me a signal with her eyes, and I understand immediately."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_031",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_031"
+   ],
+   "key": "rin_sale_competitionfinal_031",
+   "category": "dialog",
+   "masked": "I pick up a piece of sashimi with my chopsticks."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_032",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_032"
+   ],
+   "key": "rin_sale_competitionfinal_032",
+   "category": "dialog",
+   "masked": "\"Ah... It's so hard to pick up.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_033",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_033"
+   ],
+   "key": "rin_sale_competitionfinal_033",
+   "category": "dialog",
+   "masked": "I use my chopsticks to hold the sashimi and pretend I can't pick it up. I press a few times on her tits."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_034",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_034"
+   ],
+   "key": "rin_sale_competitionfinal_034",
+   "category": "dialog",
+   "masked": "\"Oooooooh!!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_035",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_035"
+   ],
+   "key": "rin_sale_competitionfinal_035",
+   "category": "dialog",
+   "masked": "My \"mistake\" generates a fantastic response and the votes start to turn in her favor."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_036",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_036"
+   ],
+   "key": "rin_sale_competitionfinal_036",
+   "category": "dialog",
+   "masked": "\"Not bad! I guess it's time for me to get serious.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_037",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_037"
+   ],
+   "key": "rin_sale_competitionfinal_037",
+   "category": "dialog",
+   "masked": "\"HUH!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_038",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_038"
+   ],
+   "key": "rin_sale_competitionfinal_038",
+   "category": "dialog",
+   "masked": "There's no wind, but Taren's hair magically floats up in the air, and his veins start to bulge like a hulk."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_039",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_039"
+   ],
+   "key": "rin_sale_competitionfinal_039",
+   "category": "dialog",
+   "masked": "What is he doing?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_040",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_040"
+   ],
+   "key": "rin_sale_competitionfinal_040",
+   "category": "dialog",
+   "masked": "I carefully watch the sashimi."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_041",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_041"
+   ],
+   "key": "rin_sale_competitionfinal_041",
+   "category": "dialog",
+   "masked": "Uh-oh. He took it too far."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_042",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_042"
+   ],
+   "key": "rin_sale_competitionfinal_042",
+   "category": "dialog",
+   "masked": "A faint glow appears around the raw fish."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_043",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_043"
+   ],
+   "key": "rin_sale_competitionfinal_043",
+   "category": "dialog",
+   "masked": "\"Go on, dig in.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_044",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_044"
+   ],
+   "key": "rin_sale_competitionfinal_044",
+   "category": "dialog",
+   "masked": "A colleague picks up a piece of sashimi with his chopsticks and takes a bite."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_045",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_045"
+   ],
+   "key": "rin_sale_competitionfinal_045",
+   "category": "dialog",
+   "masked": "BANG!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_046",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_046"
+   ],
+   "key": "rin_sale_competitionfinal_046",
+   "category": "dialog",
+   "masked": "The colleague immediately loses consciousness and collapses on the ground."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_047",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_047"
+   ],
+   "key": "rin_sale_competitionfinal_047",
+   "category": "dialog",
+   "masked": "\"What the hell?!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_048",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_048"
+   ],
+   "key": "rin_sale_competitionfinal_048",
+   "category": "dialog",
+   "masked": "\"Taren, I believe I made it clear that anyone who causes a food safety problem will be disqualified. I don't want a repeat of what happened last year.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_049",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_049"
+   ],
+   "key": "rin_sale_competitionfinal_049",
+   "category": "dialog",
+   "masked": "\"Wait!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_050",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_050"
+   ],
+   "key": "rin_sale_competitionfinal_050",
+   "category": "dialog",
+   "masked": "\"Someone helps the colleague to his feet as he says:.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_051",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_051"
+   ],
+   "key": "rin_sale_competitionfinal_051",
+   "category": "dialog",
+   "masked": "\"I saw a horrible face...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_052",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_052"
+   ],
+   "key": "rin_sale_competitionfinal_052",
+   "category": "dialog",
+   "masked": "\"It stuck out its tongue and pinned me to the ground.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_053",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_053"
+   ],
+   "key": "rin_sale_competitionfinal_053",
+   "category": "dialog",
+   "masked": "\"It was so heavy... The pressure... It was like the entire Earth was pressing on my taste buds...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_054",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_054"
+   ],
+   "key": "rin_sale_competitionfinal_054",
+   "category": "dialog",
+   "masked": "\"For the first time as a human and a hunter, I experienced what it feels like to be prey.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_055",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_055"
+   ],
+   "key": "rin_sale_competitionfinal_055",
+   "category": "dialog",
+   "masked": "\"It was precisely this experience that allowed me to taste the fish's true, innate flavor. Compared to the previous taste bud explosion, this felt more like profound tranquility straight from the deep sea.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_056",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_056"
+   ],
+   "key": "rin_sale_competitionfinal_056",
+   "category": "dialog",
+   "masked": "\"How did you do that?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_057",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_057"
+   ],
+   "key": "rin_sale_competitionfinal_057",
+   "category": "dialog",
+   "masked": "\"The normal human neural reflex speed is about 200 milliseconds. Trained athletes can shorten this to 120-150 milliseconds, and the human limit is 100 milliseconds.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_058",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_058"
+   ],
+   "key": "rin_sale_competitionfinal_058",
+   "category": "dialog",
+   "masked": "\"In so-called 'Ghost Back Mode,' the muscles vibrate at a rate of once every 50 milliseconds, causing the fat molecules in the fish to blend with the salt in my sweat. When the sashimi begins to emit a faint glow, the 'Ultimate Sashimi' is born.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_059",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_059"
+   ],
+   "key": "rin_sale_competitionfinal_059",
+   "category": "dialog",
+   "masked": "When everyone hears this, they rush to grab some sashimi."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_060",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_060"
+   ],
+   "key": "rin_sale_competitionfinal_060",
+   "category": "dialog",
+   "masked": "After all, there are only a few pieces of Taren's sashimi left."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_061",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_061"
+   ],
+   "key": "rin_sale_competitionfinal_061",
+   "category": "dialog",
+   "masked": "Meanwhile..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_062",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_062"
+   ],
+   "key": "rin_sale_competitionfinal_062",
+   "category": "dialog",
+   "masked": "All the pressure of the competition has been pushed onto Miss Nakano. Ordinary body sushi can't compete with flavors straight from the deep sea."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_063",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_063"
+   ],
+   "key": "rin_sale_competitionfinal_063",
+   "category": "dialog",
+   "masked": "But in true boss lady fashion, she lives up to her reputation. Although her face is slightly flushed, she's showing no signs of nervousness whatsoever."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_064",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_064"
+   ],
+   "key": "rin_sale_competitionfinal_064",
+   "category": "dialog",
+   "masked": "Oh? Miss Nakano looks like she wants to tell me something."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_065",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_065"
+   ],
+   "key": "rin_sale_competitionfinal_065",
+   "category": "dialog",
+   "masked": "I lean in close to her."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_067",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_067"
+   ],
+   "key": "rin_sale_competitionfinal_067",
+   "category": "dialog",
+   "masked": "Understood."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_068",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_068"
+   ],
+   "key": "rin_sale_competitionfinal_068",
+   "category": "dialog",
+   "masked": "It turns out she was prepared all along. I didn't need to worry."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_069",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_069"
+   ],
+   "key": "rin_sale_competitionfinal_069",
+   "category": "dialog",
+   "masked": "\"You must all be freezing from eating so much sashimi. Here, I've prepared some warm soup for you all.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_070",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_070"
+   ],
+   "key": "rin_sale_competitionfinal_070",
+   "category": "dialog",
+   "masked": "I take out a pot of soup from underneath the table."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_071",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_071"
+   ],
+   "key": "rin_sale_competitionfinal_071",
+   "category": "dialog",
+   "masked": "Everyone understands immediately and starts getting their containers ready to try the soup when..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_072",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_072"
+   ],
+   "key": "rin_sale_competitionfinal_072",
+   "category": "dialog",
+   "masked": "\"Everyone, please wait a moment. This soup still needs some 'seasoning.'\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_073",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_073"
+   ],
+   "key": "rin_sale_competitionfinal_073",
+   "category": "dialog",
+   "masked": "That's my cue."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_074",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_074"
+   ],
+   "key": "rin_sale_competitionfinal_074",
+   "category": "dialog",
+   "masked": "I pour the soup down her legs."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_075",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_075"
+   ],
+   "key": "rin_sale_competitionfinal_075",
+   "category": "dialog",
+   "masked": "It flows down her white thighs and onto her black stockings."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_076",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_076"
+   ],
+   "key": "rin_sale_competitionfinal_076",
+   "category": "dialog",
+   "masked": "It eventually forms a small pool, perfectly concealing her private parts."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_077",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_077"
+   ],
+   "key": "rin_sale_competitionfinal_077",
+   "category": "dialog",
+   "masked": "\"This soup is called 'Yin-Yang Delta'. Everyone, please enjoy!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_078",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_078"
+   ],
+   "key": "rin_sale_competitionfinal_078",
+   "category": "dialog",
+   "masked": "\"Ooooooooooh!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_079",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_079"
+   ],
+   "key": "rin_sale_competitionfinal_079",
+   "category": "dialog",
+   "masked": "I hand out straws as my colleagues huddle around excitedly."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_080",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_080"
+   ],
+   "key": "rin_sale_competitionfinal_080",
+   "category": "dialog",
+   "masked": "Then, everyone eagerly inserts their straws into the \"delta.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_081",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_081"
+   ],
+   "key": "rin_sale_competitionfinal_081",
+   "category": "dialog",
+   "masked": "I obviously join everyone in tasting it."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_082",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_082"
+   ],
+   "key": "rin_sale_competitionfinal_082",
+   "category": "dialog",
+   "masked": "The hot soup passes down my throat and warms my stomach, now full of sashimi."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_083",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_083"
+   ],
+   "key": "rin_sale_competitionfinal_083",
+   "category": "dialog",
+   "masked": "Warm, erotic, and a little bit sour?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_084",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_084"
+   ],
+   "key": "rin_sale_competitionfinal_084",
+   "category": "dialog",
+   "masked": "\"I've been wearing these stockings for three days.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_085",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_085"
+   ],
+   "key": "rin_sale_competitionfinal_085",
+   "category": "dialog",
+   "masked": "\"Whoaaaaaaa!!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_086",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_086"
+   ],
+   "key": "rin_sale_competitionfinal_086",
+   "category": "dialog",
+   "masked": "The warm soup is slightly sour, with a hint of sweetness. The slight sourness from the stockings adds an excellent finishing touch to the soup trickling down her thighs, making it the perfect ending to the contest."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_087",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_087"
+   ],
+   "key": "rin_sale_competitionfinal_087",
+   "category": "dialog",
+   "masked": "After everyone finishes drinking, the water level in the \"delta\" drops. This makes everyone even more excited."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_088",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_088"
+   ],
+   "key": "rin_sale_competitionfinal_088",
+   "category": "dialog",
+   "masked": "The votes start to show a clear winner."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_089",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_089"
+   ],
+   "key": "rin_sale_competitionfinal_089",
+   "category": "dialog",
+   "masked": "My colleagues urge me to fill it up with more soup."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_090",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_090"
+   ],
+   "key": "rin_sale_competitionfinal_090",
+   "category": "dialog",
+   "masked": "\"Time's up! Stop voting!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_092",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_092"
+   ],
+   "key": "rin_sale_competitionfinal_092",
+   "category": "dialog",
+   "masked": "\"After a fierce competition,\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_093",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_093"
+   ],
+   "key": "rin_sale_competitionfinal_093",
+   "category": "dialog",
+   "masked": "\"we finally have a winner!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_094",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_094"
+   ],
+   "key": "rin_sale_competitionfinal_094",
+   "category": "dialog",
+   "masked": "\"Absolutely genius. She discovered and exploited a unique connection between humans and sashimi!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_095",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_095"
+   ],
+   "key": "rin_sale_competitionfinal_095",
+   "category": "dialog",
+   "masked": "\"Incredibly bold. She used her body to set traps Then she became both the vessel and an ingredient!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_096",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_096"
+   ],
+   "key": "rin_sale_competitionfinal_096",
+   "category": "dialog",
+   "masked": "\"And boy is she lucky. She turned herself into the bowl and made an instant comeback!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_097",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_097"
+   ],
+   "key": "rin_sale_competitionfinal_097",
+   "category": "dialog",
+   "masked": "\"Smart, bold, and lucky.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_098",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_098"
+   ],
+   "key": "rin_sale_competitionfinal_098",
+   "category": "dialog",
+   "masked": "\"Put your hands together for this year's champion—Rin Nakano!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_099",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_099"
+   ],
+   "key": "rin_sale_competitionfinal_099",
+   "category": "dialog",
+   "masked": "\"Thank you everyone for your support!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_100",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_100"
+   ],
+   "key": "rin_sale_competitionfinal_100",
+   "category": "dialog",
+   "masked": "\"In addition to earning high sales, the champion will also receive a pheasant tuna caught from the Lava Sea! Congratulations!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_101",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_101"
+   ],
+   "key": "rin_sale_competitionfinal_101",
+   "category": "dialog",
+   "masked": "\"Would our champion like to say a few words?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_102",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_102"
+   ],
+   "key": "rin_sale_competitionfinal_102",
+   "category": "dialog",
+   "masked": "\"My victory this year wasn't only because you gave me your support, it was also because of a promise I made.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_103",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_103"
+   ],
+   "key": "rin_sale_competitionfinal_103",
+   "category": "dialog",
+   "masked": "She stops what she's saying, and her gaze fixes on me in the crowd."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_104",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_104"
+   ],
+   "key": "rin_sale_competitionfinal_104",
+   "category": "dialog",
+   "masked": "\"I promised someone I would win this contest.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_105",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_105"
+   ],
+   "key": "rin_sale_competitionfinal_105",
+   "category": "dialog",
+   "masked": "\"I want to let him know that I am a woman of my word!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_106",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_106"
+   ],
+   "key": "rin_sale_competitionfinal_106",
+   "category": "dialog",
+   "masked": "\"I can't finish this tuna by myself, so I'd like to share it with you all!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_108",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_108"
+   ],
+   "key": "rin_sale_competitionfinal_108",
+   "category": "dialog",
+   "masked": "\"With pleasure!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_109",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_109"
+   ],
+   "key": "rin_sale_competitionfinal_109",
+   "category": "dialog",
+   "masked": "As I handle the fish, I spot the button in its belly."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_110",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_110"
+   ],
+   "key": "rin_sale_competitionfinal_110",
+   "category": "dialog",
+   "masked": "I quickly pocket it and then borrow Rin's seven-star knife to neatly slice the fish."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_111",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_111"
+   ],
+   "key": "rin_sale_competitionfinal_111",
+   "category": "dialog",
+   "masked": "Even Taren, the runner-up, praises my knife skills. He does the splits again and says he wants to add a little seasoning."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_112",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_112"
+   ],
+   "key": "rin_sale_competitionfinal_112",
+   "category": "dialog",
+   "masked": "He pulls down his underwear and says he can also make a \"Yin-Yang Delta.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_113",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_113"
+   ],
+   "key": "rin_sale_competitionfinal_113",
+   "category": "dialog",
+   "masked": "As for how many people ended up in the hospital that day... Well, that's a story for another time..."
+  },
+  {
+   "id": "string_tables/Rin.json::0_griefer_givebotton_3",
+   "ids": [
+    "string_tables/Rin.json::0_griefer_givebotton_3"
+   ],
+   "key": "0_griefer_givebotton_3",
+   "category": "dialog",
+   "masked": "\"I knew I wasn't wrong about you! You found another new button! Our collection is now complete!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_001",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_001"
+   ],
+   "key": "rin_blowjob_001",
+   "category": "dialog",
+   "masked": "(Weekly meetings will be carried out as usual.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_002",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_002"
+   ],
+   "key": "rin_blowjob_002",
+   "category": "dialog",
+   "masked": "At the conference table, Miss Nakano is spinning a pen in her fingers. She seems a little nervous."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_003",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_003"
+   ],
+   "key": "rin_blowjob_003",
+   "category": "dialog",
+   "masked": "\"Because Miss Nakano won the contest, our team is now first in the sales rankings.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_004",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_004"
+   ],
+   "key": "rin_blowjob_004",
+   "category": "dialog",
+   "masked": "\"But we mustn't become arrogant! We still need to complete our targets each month!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_005",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_005"
+   ],
+   "key": "rin_blowjob_005",
+   "category": "dialog",
+   "masked": "\"Miss Nakano, what you said was correct, right?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_006",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_006"
+   ],
+   "key": "rin_blowjob_006",
+   "category": "dialog",
+   "masked": "\"Huh? What did I say?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_007",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_007"
+   ],
+   "key": "rin_blowjob_007",
+   "category": "dialog",
+   "masked": "\"Um. Are you okay?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_008",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_008"
+   ],
+   "key": "rin_blowjob_008",
+   "category": "dialog",
+   "masked": "\"Yes, yes I'm fine please continue.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_009",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_009"
+   ],
+   "key": "rin_blowjob_009",
+   "category": "dialog",
+   "masked": "With a sudden thud, Miss Nakano's pen falls under the table."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_010",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_010"
+   ],
+   "key": "rin_blowjob_010",
+   "category": "dialog",
+   "masked": "(Description of the female boss crawling over to the protagonist's feet, pulling down the protagonist's pants, and preparing to blow him.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_011",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_011"
+   ],
+   "key": "rin_blowjob_011",
+   "category": "dialog",
+   "masked": "(Description of the female boss blowing the protagonist to complete a task. She thinks this \"blowing\" is the Message of Wind trial.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_012",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_012"
+   ],
+   "key": "rin_blowjob_012",
+   "category": "dialog",
+   "masked": "(Description of BJ. She's being careful not to let anyone discover what she's doing and is trying not to make any noises that might arouse suspicion.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_013",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_013"
+   ],
+   "key": "rin_blowjob_013",
+   "category": "dialog",
+   "masked": "Free Controls."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_014",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_014"
+   ],
+   "key": "rin_blowjob_014",
+   "category": "dialog",
+   "masked": "(Description of ejaculation.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_015",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_015"
+   ],
+   "key": "rin_blowjob_015",
+   "category": "dialog",
+   "masked": "(Description of being discovered by the manager.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_016",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_016"
+   ],
+   "key": "rin_blowjob_016",
+   "category": "dialog",
+   "masked": "(Tries to explain and ends up swallowing and choking.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_017",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_017"
+   ],
+   "key": "rin_blowjob_017",
+   "category": "dialog",
+   "masked": "(The manager expresses approval, saying this is professionalism and asks everyone to encourage her.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_018",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_018"
+   ],
+   "key": "rin_blowjob_018",
+   "category": "dialog",
+   "masked": "(Meeting adjourned.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_001"
+   ],
+   "key": "rin_sex_in_the_room_001",
+   "category": "dialog",
+   "masked": "\"Um... What are you doing?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_002"
+   ],
+   "key": "rin_sex_in_the_room_002",
+   "category": "dialog",
+   "masked": "\"What's wrong? This is just a regular nightgown.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_003",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_003"
+   ],
+   "key": "rin_sex_in_the_room_003",
+   "category": "dialog",
+   "masked": "\"This is what I normally sleep in.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_004",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_004"
+   ],
+   "key": "rin_sex_in_the_room_004",
+   "category": "dialog",
+   "masked": "\"No wonder you're the boss. You have a very astute definition of 'regular'.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_005",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_005"
+   ],
+   "key": "rin_sex_in_the_room_005",
+   "category": "dialog",
+   "masked": "\"Let's not talk about that. It's time for us to 'bond'!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_006",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_006"
+   ],
+   "key": "rin_sex_in_the_room_006",
+   "category": "dialog",
+   "masked": "The boss pulls me down onto the bed and opens her nightgown."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_007",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_007"
+   ],
+   "key": "rin_sex_in_the_room_007",
+   "category": "dialog",
+   "masked": "Angelmon jumps right next to her. It's curious about what we're about to do."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_008",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_008",
+    "string_tables/Rin.json::life_connection_003"
+   ],
+   "key": "rin_sex_in_the_room_008",
+   "category": "dialog",
+   "masked": "\"Oh? You want to watch?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_009",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_009",
+    "string_tables/Rin.json::life_connection_004"
+   ],
+   "key": "rin_sex_in_the_room_009",
+   "category": "dialog",
+   "masked": "\"Omega is about to transform into a divine pet!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_010",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_010"
+   ],
+   "key": "rin_sex_in_the_room_010",
+   "category": "dialog",
+   "masked": "\"That's strange. Angelmon doesn't normally get this close to strangers.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_011",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_011",
+    "string_tables/Rin.json::life_connection_006"
+   ],
+   "key": "rin_sex_in_the_room_011",
+   "category": "dialog",
+   "masked": "Pffft... I've sneaked in so many times that it must be pretty familiar with me."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_012",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_012",
+    "string_tables/Rin.json::life_connection_007"
+   ],
+   "key": "rin_sex_in_the_room_012",
+   "category": "dialog",
+   "masked": "\"Haha... The basic requirement of being a pet psychic is being liked by animals!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_013",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_013"
+   ],
+   "key": "rin_sex_in_the_room_013",
+   "category": "dialog",
+   "masked": "\"I guess you really are an urban shaman. Haha.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_014",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_014",
+    "string_tables/Rin.json::life_connection_009"
+   ],
+   "key": "rin_sex_in_the_room_014",
+   "category": "dialog",
+   "masked": "\"Ha... Performing the Bond of Life with you will prove my love can transform Omega into a divine pet!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_015",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_015"
+   ],
+   "key": "rin_sex_in_the_room_015",
+   "category": "dialog",
+   "masked": "\"Well then, I guess I'll start.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_016",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_016"
+   ],
+   "key": "rin_sex_in_the_room_016",
+   "category": "dialog",
+   "masked": "(After insertion, she describes how good it feels. She says it's warm and different from a vibrator.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_017",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_017"
+   ],
+   "key": "rin_sex_in_the_room_017",
+   "category": "dialog",
+   "masked": "(The cat presses the side of Nakano's breasts.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_018",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_018"
+   ],
+   "key": "rin_sex_in_the_room_018",
+   "category": "dialog",
+   "masked": "(Soothing the cat, Nakano says she's doing it to prove her love and that she loves her Angelmon too.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_019",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_019"
+   ],
+   "key": "rin_sex_in_the_room_019",
+   "category": "dialog",
+   "masked": "(Free Controls)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_020",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_020"
+   ],
+   "key": "rin_sex_in_the_room_020",
+   "category": "dialog",
+   "masked": "(Ejaculation)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_021",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_021"
+   ],
+   "key": "rin_sex_in_the_room_021",
+   "category": "dialog",
+   "masked": "(She's exhausted. Now Omega can become a divine pet.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_022",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_022"
+   ],
+   "key": "rin_sex_in_the_room_022",
+   "category": "dialog",
+   "masked": "(To maintain its divinity, it needs to be powered up repeatedly. Nakano says she'll comply.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sex_in_the_room_023",
+   "ids": [
+    "string_tables/Rin.json::rin_sex_in_the_room_023",
+    "string_tables/Rin.json::life_connection_096"
+   ],
+   "key": "rin_sex_in_the_room_023",
+   "category": "dialog",
+   "masked": "And just like that... Rin Nakano became my __VAR_0__toy__VAR_1__."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_can_touch01",
+   "ids": [
+    "string_tables/Rin.json::rin_can_touch01"
+   ],
+   "key": "rin_can_touch01",
+   "category": "dialog",
+   "masked": "\"Lower your voice... Do you want the whole company to know?\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_001",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_001"
+   ],
+   "key": "water_cleanse_001",
+   "category": "dialog",
+   "masked": "As I look through the glass into the bathroom, I see the most incredible sight."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_002",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_002"
+   ],
+   "key": "water_cleanse_002",
+   "category": "dialog",
+   "masked": "Rin is sitting with her legs spread wide, with the massive squirting turtle dildo inside her pussy."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_003",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_003"
+   ],
+   "key": "water_cleanse_003",
+   "category": "dialog",
+   "masked": "\"Speaking of stress relief... I think this might help...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_004",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_004"
+   ],
+   "key": "water_cleanse_004",
+   "category": "dialog",
+   "masked": "Rin gently lowers herself onto the toy and her pink pussy lips slowly swallow the squirting turtle."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_005",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_005"
+   ],
+   "key": "water_cleanse_005",
+   "category": "dialog",
+   "masked": "\"Haaaahhhh... That feels so goooood...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_006",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_006"
+   ],
+   "key": "water_cleanse_006",
+   "category": "dialog",
+   "masked": "\"That's only the tip...it already feels so fucking good...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_008",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_008"
+   ],
+   "key": "water_cleanse_008",
+   "category": "dialog",
+   "masked": "\"If I go even deeper...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_009",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_009"
+   ],
+   "key": "water_cleanse_009",
+   "category": "dialog",
+   "masked": "\"It'll feel so fucking good...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_011",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_011"
+   ],
+   "key": "water_cleanse_011",
+   "category": "dialog",
+   "masked": "\"It's stretching...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_012",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_012"
+   ],
+   "key": "water_cleanse_012",
+   "category": "dialog",
+   "masked": "\"...my whole pussy...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_013",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_013"
+   ],
+   "key": "water_cleanse_013",
+   "category": "dialog",
+   "masked": "Rin can't hold back any longer and starts to move slowly up and down, making the squirting turtle stimulate the deepest and most sensitive part of her pussy."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_014",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_014"
+   ],
+   "key": "water_cleanse_014",
+   "category": "dialog",
+   "masked": "\"It's so thick... So big... It's going in and out of me...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_015",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_015"
+   ],
+   "key": "water_cleanse_015",
+   "category": "dialog",
+   "masked": "\"It's too much... Haaaaaaaaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_016",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_016"
+   ],
+   "key": "water_cleanse_016",
+   "category": "dialog",
+   "masked": "Rin's moans become wilder and wilder. Her usual dignified self is nowhere to be found."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_017",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_017"
+   ],
+   "key": "water_cleanse_017",
+   "category": "dialog",
+   "masked": "\"*Moan*... It's so fucking deep...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_018",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_018"
+   ],
+   "key": "water_cleanse_018",
+   "category": "dialog",
+   "masked": "\"Haaahh... I'm all tingly... It feels so gOooOoOd...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_021",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_021"
+   ],
+   "key": "water_cleanse_021",
+   "category": "dialog",
+   "masked": "\"Just like that...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_023",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_023"
+   ],
+   "key": "water_cleanse_023",
+   "category": "dialog",
+   "masked": "\"FUCK...it feels...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_024",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_024"
+   ],
+   "key": "water_cleanse_024",
+   "category": "dialog",
+   "masked": "\"So fucking good... Ohhhh...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_025",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_025"
+   ],
+   "key": "water_cleanse_025",
+   "category": "dialog",
+   "masked": "\"I-I think... I might...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_026",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_026"
+   ],
+   "key": "water_cleanse_026",
+   "category": "dialog",
+   "masked": "\"*MOAN*... Yeahhh....\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_027",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_027"
+   ],
+   "key": "water_cleanse_027",
+   "category": "dialog",
+   "masked": "\"It's too much... I need to take a break...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_028",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_028"
+   ],
+   "key": "water_cleanse_028",
+   "category": "dialog",
+   "masked": "Rin slows down to try to reduce the intense pleasure."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_029",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_029"
+   ],
+   "key": "water_cleanse_029",
+   "category": "dialog",
+   "masked": "\"Hmph, isn't it a bit too soon to take a break?\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_030",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_030"
+   ],
+   "key": "water_cleanse_030",
+   "category": "dialog",
+   "masked": "I seize my opportunity and use the laser pointer to coax Rin's beloved cat into pressing the button on the pet-training machine."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_033",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_033"
+   ],
+   "key": "water_cleanse_033",
+   "category": "dialog",
+   "masked": "Pouncing at the pinprick of light, the cat swats at the next button with its paw. The training device plays another voice prompt."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_034",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_034"
+   ],
+   "key": "water_cleanse_034",
+   "category": "dialog",
+   "masked": "\"Accelerate.\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_037",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_037"
+   ],
+   "key": "water_cleanse_037",
+   "category": "dialog",
+   "masked": "\"Why... Aaaahh... How is it moving...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_038",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_038"
+   ],
+   "key": "water_cleanse_038",
+   "category": "dialog",
+   "masked": "The sudden stimulation throws Rin into a panic, but the intense pleasure renders her powerless. All she can do is stay put and endure it."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_039",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_039"
+   ],
+   "key": "water_cleanse_039",
+   "category": "dialog",
+   "masked": "\"Could it... Could it be...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_040",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_040"
+   ],
+   "key": "water_cleanse_040",
+   "category": "dialog",
+   "masked": "Rin peers through the frosted glass window into the living room and sees a familiar tiny figure happily pressing buttons."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_041",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_041"
+   ],
+   "key": "water_cleanse_041",
+   "category": "dialog",
+   "masked": "\"Did Angelmon...trigger the voice control function...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_043",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_043"
+   ],
+   "key": "water_cleanse_043",
+   "category": "dialog",
+   "masked": "\"It feels so good...but...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_044",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_044"
+   ],
+   "key": "water_cleanse_044",
+   "category": "dialog",
+   "masked": "\"So much stimulation at once... HAAAAA...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_045",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_045"
+   ],
+   "key": "water_cleanse_045",
+   "category": "dialog",
+   "masked": "\"I can't take it for much longer...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_046",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_046"
+   ],
+   "key": "water_cleanse_046",
+   "category": "dialog",
+   "masked": "\"NOO... *GASP*...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_047",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_047"
+   ],
+   "key": "water_cleanse_047",
+   "category": "dialog",
+   "masked": "\"I need to catch her... Haaaaah...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_048",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_048"
+   ],
+   "key": "water_cleanse_048",
+   "category": "dialog",
+   "masked": "Before Rin can move, Angelmon, guided by the laser, presses the button again, which makes the squirting turtle go even faster."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_049",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_049"
+   ],
+   "key": "water_cleanse_049",
+   "category": "dialog",
+   "masked": "The pleasure is too much for Rin. Her knees go weak, and she falls to the ground. The squirting turtle just goes deeper inside her pussy."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_051",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_051"
+   ],
+   "key": "water_cleanse_051",
+   "category": "dialog",
+   "masked": "\"It... It can't go any deeper...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_052",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_052"
+   ],
+   "key": "water_cleanse_052",
+   "category": "dialog",
+   "masked": "\"This one's next...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_053",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_053"
+   ],
+   "key": "water_cleanse_053",
+   "category": "dialog",
+   "masked": "I guide the cat towards the button at the other end of the training device and get him to press it."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_054",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_054"
+   ],
+   "key": "water_cleanse_054",
+   "category": "dialog",
+   "masked": "\"Spray water.\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_055",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_055"
+   ],
+   "key": "water_cleanse_055",
+   "category": "dialog",
+   "masked": "\"No... Haaaaaaah...!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_056",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_056"
+   ],
+   "key": "water_cleanse_056",
+   "category": "dialog",
+   "masked": "\"Haaahhhh... It's so hot... It's flowing into me...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_057",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_057"
+   ],
+   "key": "water_cleanse_057",
+   "category": "dialog",
+   "masked": "A powerful gush of hot fluid erupts from the tip of the squirting turtle and ruthlessly smashes against Rin's cervix."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_058",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_058"
+   ],
+   "key": "water_cleanse_058",
+   "category": "dialog",
+   "masked": "\"F-fuckkk!!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_059",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_059"
+   ],
+   "key": "water_cleanse_059",
+   "category": "dialog",
+   "masked": "Rin almost climaxes from the force, which feels exactly like someone cumming inside her. Her whole body trembles."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_060",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_060"
+   ],
+   "key": "water_cleanse_060",
+   "category": "dialog",
+   "masked": "\"*MOAN*... That feels so fucking goooood!!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_061",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_061"
+   ],
+   "key": "water_cleanse_061",
+   "category": "dialog",
+   "masked": "\"I can feel...so much warm liquid...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_062",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_062"
+   ],
+   "key": "water_cleanse_062",
+   "category": "dialog",
+   "masked": "\"Flowing into my uterus... Nghhh...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_065",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_065"
+   ],
+   "key": "water_cleanse_065",
+   "category": "dialog",
+   "masked": "\"It feels so strange... Oooo...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_066",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_066"
+   ],
+   "key": "water_cleanse_066",
+   "category": "dialog",
+   "masked": "\"It's...completely full...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_067",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_067"
+   ],
+   "key": "water_cleanse_067",
+   "category": "dialog",
+   "masked": "\"I-I'm gonna... Ahhhhhh... I can't take much more...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_068",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_068"
+   ],
+   "key": "water_cleanse_068",
+   "category": "dialog",
+   "masked": "\"*sob*... Haa... AH!!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_069",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_069"
+   ],
+   "key": "water_cleanse_069",
+   "category": "dialog",
+   "masked": "As the water fills her uterus, Rin's lower belly starts to swell."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_070",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_070"
+   ],
+   "key": "water_cleanse_070",
+   "category": "dialog",
+   "masked": "\"My belly is...getting bigger and bigger...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_071",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_071",
+    "string_tables/Rin.json::life_connection_021"
+   ],
+   "key": "water_cleanse_071",
+   "category": "dialog",
+   "masked": "\"*MOAN*... Haaah....\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_072",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_072"
+   ],
+   "key": "water_cleanse_072",
+   "category": "dialog",
+   "masked": "Her swollen uterus presses against the nerves of her pussy, intensifying the pleasure of the thrusting."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_073",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_073"
+   ],
+   "key": "water_cleanse_073",
+   "category": "dialog",
+   "masked": "\"NOO... HAAAAAA...\""
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_074",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_074"
+   ],
+   "key": "water_cleanse_074",
+   "category": "dialog",
+   "masked": "\"Fucking my pussy and filling me with water...\""
+  }
+ ]
+}

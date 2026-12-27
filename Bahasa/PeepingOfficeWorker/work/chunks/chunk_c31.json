@@ -1,0 +1,52 @@
+{
+ "chunk": "c31",
+ "table": "Rin",
+ "count": 5,
+ "items": [
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_0092",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_0092"
+   ],
+   "key": "rin_blowjob_0092",
+   "category": "dialog",
+   "masked": "The manager's been droning on for a while now. Everyone's on the brink of dozing off."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_0093",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_0093"
+   ],
+   "key": "rin_blowjob_0093",
+   "category": "dialog",
+   "masked": "By the time I notice something's up, Miss Nakano is already out of sight."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_0094",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_0094"
+   ],
+   "key": "rin_blowjob_0094",
+   "category": "dialog",
+   "masked": "There's a rustle under the table. Whatever's moving around down there is slowly getting closer to me."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_blowjob_0095",
+   "ids": [
+    "string_tables/Rin.json::rin_blowjob_0095"
+   ],
+   "key": "rin_blowjob_0095",
+   "category": "dialog",
+   "masked": "A second later, Rin pokes her head up between my legs. She doesn't even hesitate before unzipping my pants."
+  },
+  {
+   "id": "string_tables/Rin.json::water_cleanse_031",
+   "ids": [
+    "string_tables/Rin.json::water_cleanse_031"
+   ],
+   "key": "water_cleanse_031",
+   "category": "dialog",
+   "masked": "\"Hey, Soli!\""
+  }
+ ]
+}

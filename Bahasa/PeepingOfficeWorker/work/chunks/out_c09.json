@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/FinalEpisode.json::final_check_Sandwitch_01",
+   "text": "Ada sepotong roti panggang mentega di kulkas. Aku ambil saja, ya?"
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_check_Sandwitch_02",
+   "text": "Nggak ada yang menarik."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_001",
+   "text": "*squelch*...*squish*..."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_002",
+   "text": "\"Terima kasih semua sudah datang ke Pesta Promosiku.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_003",
+   "text": "\"Aku nggak akan bisa sampai sejauh ini tanpa kalian semua. Sekarang Itsuki sudah pergi, aku yang akan memimpin tim.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_004",
+   "text": "\"Mmm... Jangan bahas dia... Ini enak banget.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_005",
+   "text": "\"Ah... Iori...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_006",
+   "text": "\"*squelch*...*squish*...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_007",
+   "text": "\"Seperti biasa, kami pakai dana departemen buat minta Ting Ting masak pesta besar!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_008",
+   "text": "\"Jangan sungkan. Makan sepuasnya.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_009",
+   "text": "\"Ahhhh... Tenagaku habis...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_010",
+   "text": "\"Iori... Enak bangeeet...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_011",
+   "text": "\"Jangan asyik sendiri. Aku nggak bisa habisin semua makanan ini sendirian.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_012",
+   "text": "\"Mmm... Semur ayam dan jamur ini enak banget.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_013",
+   "text": "Begitulah, hari-hariku di Yorozumi makin menyenangkan seiring waktu. Aku dikenal sebagai \"Manajer Penyedot,\" dan masuk ke daftar legenda urban perusahaan."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_014",
+   "text": "\"Ting Ting benar-benar jago masak.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_015",
+   "text": "\"Sayang sekali dia nggak datang ke pesta promosiku.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_016",
+   "text": "\"Aku penasaran apa katanya kalau lihat departemen ini sudah jadi apa.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_017",
+   "text": "\"Aku bilang kalian menjijikkan.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_018",
+   "text": "\"Hah? Aku salah dengar? Kok...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_019",
+   "text": "\"Apa-apaan? Ada apa ini?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_020",
+   "text": "\"Akhirnya kena juga kalian.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_021",
+   "text": "\"Ting Ting?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_022",
+   "text": "\"Instingku selalu tajam. Tajam banget. Sejak kamu masuk, semuanya jadi kacau.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_023",
+   "text": "\"Produksi air suci tiba-tiba berhenti, bisnis psikik hewan peliharaanku dicuri orang, dan pelanggan terbaikku untuk celana dalam dan kaus kaki kotor hilang begitu saja!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_024",
+   "text": "\"Jadi selama ini kamu yang main di belakang, Ting Ting?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_025",
+   "text": "\"Kamu bunuh angsa emas yang bertahun-tahun aku rawat di sini!!! Sama saja kamu bunuh keluargaku.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_026",
+   "text": "\"Perusahaan nggak bayar kamu? Kenapa kamu segitu butuhnya uang?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_027",
+   "text": "\"Kamu nggak tahu seberapa butuhnya aku sama uang.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_028",
+   "text": "\"Kenapa, tagihan medismu makin mahal gara-gara kamu sudah tua?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_029",
+   "text": "\"Tutup mulutmu! Umurku baru __VAR_0__25 tahun__VAR_1__!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_030",
+   "text": "\"Dua puluh lima?! Sial, 25 tahunmu berat juga. Sheeeet...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_031",
+   "text": "\"Sebelum aku berubah jadi begini, laki-laki mengantre dari sini sampai Prancis cuma buat kencan denganku.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_032",
+   "text": "\"T-tapi aku masih punya pesona milf!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_033",
+   "text": "\"...'Berubah jadi begini?'\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_034",
+   "text": "\"Lima tahun lalu, aku ilmuwan yang terkenal sedunia dan orang termuda yang pernah meraih __VAR_0__Hadiah Nobel__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_035",
+   "text": "\"Terjadi kecelakaan saat eksperimen dengan __VAR_0__Gerbang Kecantikan__VAR_1__. Sel-selku __VAR_2__kekurangan energi__VAR_3__, jadi mereka berbalik, dan aku mulai __VAR_4__menua__VAR_5__ dengan cepat. Sekarang aku butuh obat untuk memperlambatnya.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_036",
+   "text": "\"Investorku cuma lihat aku sekali, lalu menarik dananya. Aku butuh uang yang sangat banyak untuk obatku dan buat lanjut mengembangkan Gerbang Kecantikan.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_037",
+   "text": "\"Lihatlah... Gerbang Kecantikan! Siapa pun yang melewatinya jadi lebih muda dan lebih cantik!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_038",
+   "text": "\"Sekarang tenaganya belum cukup buat beroperasi dengan stabil.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_039",
+   "text": "\"Tapi aku masih bisa pakai kamu sebagai kelinci percobaan! Aku butuh lebih banyak data uji coba manusia buat mempercepat penelitianku.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_040",
+   "text": "\"Gerbang, ya? Kebetulan aku punya teman baik yang paham seluk-beluk pintu.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_041",
+   "text": "\"A-ada apa ini?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_042",
+   "text": "\"Kamu? Kamu datang buat menyelamatkanku?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_043",
+   "text": "\"Ssstt. Kecilkan suaramu.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_044",
+   "text": "(Berbisik) \"Kamu di mana? Aku nggak bisa lihat kamu.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_045",
+   "text": "\"Aku menanam alat komunikasi di kamu, buat jaga-jaga kalau kamu kena masalah.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_046",
+   "text": "\"Lokasimu menunjukkan kamu di dapur, tapi pintunya pakai autentikasi biometrik. Aku nggak bisa masuk.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_047",
+   "text": "\"Ada pintu yang bahkan kamu nggak bisa tembus? Kita harus bagaimana?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_048",
+   "text": "\"Kalau kita tunggu beberapa hari di sini, Ting Ting bakal kelaparan sampai cukup kurus buat meronta lepas.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_049",
+   "text": "\"Kamu ngomong apa di situ? Kamu yang lakukan ini?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_050",
+   "text": "\"Diam. Kamu gemuk banget sampai Thanos harus nge-snap dua kali buat menghapusmu dari eksistensi.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_051",
+   "text": "\"Sepertinya cuma ada satu pilihan: pakai 'tombol' yang ditinggalkan mantan CTO.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_052",
+   "text": "\"Setelah kamu kasih tombol terakhir, sistem menunjukkan pesan dari mantan CTO. Isinya cuma __VAR_0__334321__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_053",
+   "text": "\"Aku yakin itu berhubungan dengan tombol-tombolnya. Bilang mana yang harus ditekan.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_054",
+   "text": "\"Coba aku pikir dulu.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_055",
+   "text": "\"Apa ini...?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_056",
+   "text": "\"Benda apa itu tadi?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_057",
+   "text": "\"Makhluk apa itu...? Terserahlah... Akhirnya aku bebas.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_059",
+   "text": "\"Aku baik-baik saja! Benda itu ada di kamu?!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_060",
+   "text": "\"Itu pasti __VAR_0__anjing__VAR_1__ yang ditinggalkan mantan CTO. Sejak dia pergi, anjing itu bersembunyi di __VAR_2__saluran udara__VAR_3__... Sesekali dia membantu orang mencuci dan mengantar pakaian.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_061",
+   "text": "\"Masuk akal kalau orang sebrilian mantan CTO punya anjing luar biasa. Dia membuka kuncinya tanpa kesulitan... Aku saja nggak bisa membuka benda itu! Aku mulai curiga dia punya gelar PhD di keamanan siber...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_062",
+   "text": "\"Nggak ada lagi yang bisa bikin aku kaget dari perusahaan ini...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_063",
+   "text": "\"Jadi... Kita mau bagaimana dengan Ting Ting?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_064",
+   "text": "\"Terserah kamu. Kamu yang pegang kendali di sini.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_065",
+   "text": "\"Karena sudah sampai di titik ini, lakukan apa saja padaku! Aku tahu apa yang kamu mau lakukan ke orang yang nyangkut di pintu!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_066",
+   "text": "\"Ayolah. Aku tahu kamu nggak bisa menolak pesona wanita dewasa sepertiku!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_067",
+   "text": "\"Aku harus bagaimana?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_068",
+   "text": "\"Itu bukan Omega? Ting Ting yang membawanya ke sini.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_0681",
+   "text": "Pakai alat kloning ke Omega?"
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_0682",
+   "text": "\"Aku sudah punya klon Omega.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_069",
+   "text": "Ini tersambung ke Gerbang Kecantikan. Sepertinya kamu bisa memasukkan sesuatu ke dalamnya."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_070",
+   "text": "Tekan \"F\" untuk masuk ke tangki."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_071",
+   "text": "\"Nggak, bangsat...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_072",
+   "text": "__VAR_0__Drone__VAR_1__ yang bisa dikendalikan dengan ponsel."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_073",
+   "text": "\"Apa yang terjadi? Kamu melakukan apa?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_076",
+   "text": "\"Ting Ting, kamu nggak bohong! Kamu cantik banget!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_077",
+   "text": "\"Aku... Aku sudah kembali normal?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_078",
+   "text": "\"Aku nggak tahu...harus bagaimana berterima kasih padamu!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_079",
+   "text": "\"Ah, bukan apa-apa. Aku nggak bisa cuma diem lihat kamu mati kelaparan di properti perusahaan...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_080",
+   "text": "\"Kamu nggak tahu sudah berapa lama aku...menunggu hari ini...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_081",
+   "text": "\"Bangun setiap hari... Rasanya seperti menunggu mati. Sekarang itu akhirnya selesai...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_082",
+   "text": "\"Kayaknya aku pantas dapat Hadiah Nobel sekarang! Hahaaa!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_083",
+   "text": "\"Kalau kamu mau, seluruh dunia bisa jadi milikmu! Termasuk aku...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_084",
+   "text": "\"Aku nggak butuh seluruh dunia. Tapi kalau kamu...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_085",
+   "text": "\"Aku...mengerti.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_089",
+   "text": "\"Fiuh! Semua sudah beres. Ayo kita cek komputernya.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_091",
+   "text": "Ini ruangan yang luas, dan lampunya mati."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_092",
+   "text": "Di malam hari, jendela setinggi lantai memantulkan cahaya kota."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_093",
+   "text": "Di belakang meja, seorang pria duduk di kursi Chairman. Punggungnya membelakangi ruangan."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_094",
+   "text": "Apa dia...Chairman Yorozumi? Dia belum pernah menunjukkan wajahnya..."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_095",
+   "text": "\"Kamu mencari aku?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_096",
+   "text": "\"Kamu benar-benar melampaui dugaanku...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_097",
+   "text": "\"Aku tahu kamu sudah mengawasiku dari balik bayangan.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_098",
+   "text": "\"Begitu aku lihat misi yang diberikan Sistem, cukup mudah untuk menyimpulkannya...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_099",
+   "text": "\"Kamu pria yang cerdas.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_100",
+   "text": "\"Aku sangat berterima kasih padamu.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_101",
+   "text": "\"Yorozumi bisa tumbuh sebesar ini hanya karena Sistem.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_102",
+   "text": "\"Ingat logo Yorozumi?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_103",
+   "text": "\"'Nozoki' artinya 'ngintip' dalam bahasa Jepang.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_104",
+   "text": "\"Kami memantau setiap karyawan setiap saat.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_105",
+   "text": "\"Begitulah cara kami membagi tugas.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_106",
+   "text": "\"Kami mencari ke seluruh dunia orang-orang yang cocok jadi...Rekrutan Khusus.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_107",
+   "text": "\"Bisnis asli Yorozumi adalah melayani elite global... Mereka yang ada di puncak rantai makanan.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_108",
+   "text": "\"Asal terlihat bagus di kamera, pasti ada yang mau membayarnya.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_109",
+   "text": "\"Porno, kekerasan, pengkhianatan...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_110",
+   "text": "\"Setiap emosi punya nilai.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_111",
+   "text": "\"Sistem menjalankan semuanya lewat AI. Dia menganalisis setiap bit data.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_112",
+   "text": "\"Lalu dia menentukan siapa paling cocok untuk apa.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_113",
+   "text": "\"Lalu dia mengirimkan konten itu langsung ke orang-orang yang bisa menghargainya.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_114",
+   "text": "\"Sambil menghasilkan keuntungan sebesar mungkin untuk perusahaan...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_115",
+   "text": "\"Dan kamu...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_116",
+   "text": "\"Sejak kamu bergabung, rating kami mencapai rekor tertinggi!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_117",
+   "text": "\"Kamu berani, teliti, dan jeli...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_118",
+   "text": "\"Kamu memakai psikologi, teknologi baru... Kamu memanfaatkan setiap orang dan sumber daya yang kamu punya!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_119",
+   "text": "\"Selangkah demi selangkah, kamu bikin wanita lengah. Kamu masuk ke hati mereka...dan tubuh mereka.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_120",
+   "text": "\"Jadi aku...penasaran.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_121",
+   "text": "\"Bagaimana kamu bisa sampai sejauh ini? Apa yang membawamu ke sini?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_122",
+   "text": "\"Nafsu. Aku cuma bernafsu.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_123",
+   "text": "\"Aaahahahahaaa!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_124",
+   "text": "\"Kamu mengingatkanku pada diriku sendiri... Bertahun-tahun lalu, saat semua ini baru dimulai...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_125",
+   "text": "\"Aku mulai sebagai administrator biasa. Lambat laun, mimpiku makin besar.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_126",
+   "text": "\"Dan sekarang...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_127",
+   "text": "\"Kayaknya sudah waktunya aku menyerahkan semuanya... Padamu.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_128",
+   "text": "\"Mendapat Surat Pengangkatan CEO.\n Mendapat tiga magnet khusus.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_129",
+   "text": "\"Mulai hari ini, kamu CEO baru Yorozumi.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_130",
+   "text": "\"Sejujurnya, posisi itu sudah kosong cukup lama...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_131",
+   "text": "\"Aku sudah menunggu penerusku.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_132",
+   "text": "\"A-apa?! Maksudku... Kamu sendiri bagaimana?!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_133",
+   "text": "\"Kamu mengingatkanku kenapa aku memulai semua ini dari awal...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_134",
+   "text": "\"Aku mau keluar dan melihat dunia.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_135",
+   "text": "\"Cari gunung terpencil, berendam di air panas, mungkin...minum-minum sedikit!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_136",
+   "text": "\"Mungkin itu membantuku memikirkan beberapa hal.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_137",
+   "text": "\"Soal tiga magnet itu...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_138",
+   "text": "\"Bisa kamu tempel di kulkas.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_139",
+   "text": "\"Dengan itu kamu bisa memanggil rapat perusahaan. Kamu punya semua hak istimewa seorang CEO.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_140",
+   "text": "\"Sistem akan meneruskan informasinya ke semua karyawanmu.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_141",
+   "text": "\"Kedengarannya familier, kan?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_142",
+   "text": "\"Tentu saja, kamu langsung menebakku.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_143",
+   "text": "\"Bahkan setelah aku pergi, aku tetap mengawasimu.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_144",
+   "text": "\"Jangan khawatir. Aku akan kasih pertunjukan yang bagus. Yorozumi sebentar lagi jadi lebih...menghibur.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_145",
+   "text": "\"Aku nggak sabar menunggunya.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_146",
+   "text": "Terima kasih sudah memainkan __VAR_0__Peeping Office Worker__VAR_1__! Mode CEO sekarang terbuka."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::final_147",
+   "text": "Kamu bisa terus bermain dan membuka semua konten CG."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_001",
+   "text": "Ting Ting bertumpu dengan satu tangan di Gerbang Kecantikan, dan dengan tangan lainnya membuka bibir memeknya perlahan."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_002",
+   "text": "Memek merah mudanya sudah meneteskan cairan gairahnya, seperti butiran embun. Seolah sedang menggodaku untuk masuk."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_003",
+   "text": "\"Ayo...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_004",
+   "text": "\"Ini hakmu.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_005",
+   "text": "\"Kalau kamu bilang begitu, Ting Ting...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_006",
+   "text": "\"Kalau begitu aku nggak akan sungkan...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_007",
+   "text": "Aku perlahan masuk ke memek Ting Ting, merasakan kehangatan tubuhnya membungkus kontolku yang makin mengeras."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_008",
+   "text": "\"Hyaaah...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_009",
+   "text": "\"A-akhirnya... Nnnygh...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_010",
+   "text": "\"Setelah sekian lama... Hyaaah...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_011",
+   "text": "\"Akhirnya...aku merasa jadi diriku yang dulu...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_012",
+   "text": "\"Gyaaah... Ini semua berkat kamu...!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_014",
+   "text": "\"Dulu aku...sombong banget.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_015",
+   "text": "\"Aku selalu pikir aku bisa...menyelesaikan setiap masalah sendirian...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_016",
+   "text": "\"Hyaaah...*whimper*...Aku nggak pernah pikir...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_017",
+   "text": "\"Aku nggak pernah pikir kamu yang akan membalikkan keadaan...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_018",
+   "text": "\"T-tapi pada akhirnya kamu...membantuku... Gyaaah!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_019",
+   "text": "\"A-aku menyelesaikan mahakaryaku... Aku sudah melepas...wujud yang menjijikkan itu!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_020",
+   "text": "\"T-tapi...*whimper*...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_021",
+   "text": "\"Hyaaah... Efek samping Gerbang Kecantikan...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_022",
+   "text": "\"Beneran...nggak bisa dihindari...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_023",
+   "text": "\"Apa efek samping Gerbang Kecantikan?\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_025",
+   "text": "Ting Ting tidak berkata apa-apa. Dia memalingkan wajah, dan semburat merah tipis tampak mewarnai pipinya."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_026",
+   "text": "Dia nggak menjawab, tapi luapan gairah yang menggenang di dalam memeknya sudah bicara semuanya."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_028",
+   "text": "\"Jadi begini...rasanya...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_029",
+   "text": "\"Sekujur tubuhku terasa...berdesir...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_030",
+   "text": "Ting Ting mencengkeram Gerbang Kecantikan dan berusaha tetap tegak saat tenaganya mulai meninggalkan kakinya."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_031",
+   "text": "\"Hyaaah... Memakai Gerbang Kecantikan...mengubahmu... Dia mengubah pikiranmu!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_032",
+   "text": "\"Ini harus dicatat dengan teliti...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_033",
+   "text": "\"*mooooooan*...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_034",
+   "text": "\"U-untuk penelitian selanjutnya... Nnnngh...!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_035",
+   "text": "\"Kamu masih serius banget...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_036",
+   "text": "\"Bahkan waktu aku...ngewe kamu!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_037",
+   "text": "\"Ilmu pengetahuan nggak punya batas...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_038",
+   "text": "\"A-aku mau...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_039",
+   "text": "\"Aku mau mengumpulkan data ini...s-sendiri...*MOAN*...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_040",
+   "text": "\"A-aku harus...*whimper*...Aku harus m-manfaatkan kesempatan ini!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_041",
+   "text": "\"Kamu juga... K-kamu harus serius soal ini...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_042",
+   "text": "\"Gyaaah...*squeal*...Hyaaah...!\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_043",
+   "text": "Erangan Ting Ting makin lama makin liar. Saat jeritannya yang serak memenuhi udara, aku bisa merasakan daging yang menyelimuti kontolku makin basah dan lengket."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_044",
+   "text": "\"Memekmu...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_045",
+   "text": "\"Basah...sampai kuyup...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_046",
+   "text": "\"Nnngh...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_047",
+   "text": "\"T-tidak... Jangan! Ini...bukan...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_048",
+   "text": "\"Kamu nggak punya cukup...data...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_049",
+   "text": "\"K-kamu nggak bisa tahu kalau ini...m-makin basah...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_050",
+   "text": "\"Tapi...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_051",
+   "text": "\"Ada genangan cairan memekmu di lantai...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_052",
+   "text": "Sekali lagi, Ting Ting menolak menjawab. Buku-buku jarinya memutih saat mencengkeram Gerbang Kecantikan supaya tidak roboh."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_053",
+   "text": "\"Yah, kalau kamu nggak mau bilang apa-apa...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_054",
+   "text": "\"Kayaknya aku harus mendorongmu lebih keras.\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_055",
+   "text": "Saat melihat Ting Ting tersipu malu, aku mempercepat dorongan pinggulku."
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_057",
+   "text": "\"Tunggu... P-pelan...sedikit...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_059",
+   "text": "\"Hyaaah... Gynnngh...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_060",
+   "text": "\"Mmm... Hyah... Gyaaah... Hynnngh...\""
+  },
+  {
+   "id": "string_tables/FinalEpisode.json::ting_labH_061",
+   "text": "\"Nnnngh... Hyaaah... Hyaaah...\""
+  }
+ ]
+}

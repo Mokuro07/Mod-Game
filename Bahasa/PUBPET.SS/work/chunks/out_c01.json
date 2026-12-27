@@ -1,0 +1,724 @@
+{
+ "strings": [
+  {
+   "id": "E_Alice_CG_01_1::line_001",
+   "text": "Kabar itu nyebar, dan nggak lama kemudian Drunken Dog kebanjiran pelanggan."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_003",
+   "text": "Usahanya lagi meledak, yang bagus sih, tapi bikin kedai ini selalu kekurangan orang."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_005",
+   "text": "Pelanggan terus aja berdatangan dan gue sama sekali nggak sanggup ngelayanin."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_007",
+   "text": "Gue terpaksa nolak pembeli tanpa bisa ngelayani mereka dengan benar, lebih dari beberapa kali."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_009",
+   "text": "Dan itu bahkan mulai bikin pelanggan langganan kita kabur."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_011",
+   "text": "Dulu orang-orang suka banget sama tempat kita karena gampang mampir buat minuman santai."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_013",
+   "text": "Sekarang, kapan pun lo masuk, semua kursi penuh."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_015",
+   "text": "Sedikit demi sedikit, pelanggan langganan kita mulai menjauh dan pindah ke tempat lain."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_017",
+   "text": "Solusinya cukup simpel."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_019",
+   "text": "Cuma perlu nambah pegawai kedai."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_021",
+   "text": "Tapi nggak sembarang orang bisa."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_023",
+   "text": "Sebagian besar pelanggan kedai ini laki-laki."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_025",
+   "text": "Yang berarti, tentu saja, gue butuh pelayan cewek."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_027",
+   "text": "Tapi, nggak ada yang melamar bahkan setelah gue tempel pengumuman lowongan di seantero kota."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_029",
+   "text": "Bayarannya juga nggak kecil—gue bahkan nawarin dua kali lipat upah standar di daerah sini, tapi tetap nggak ada yang datang."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_031",
+   "text": "Pas gue udah mau angkat tangan, temennya temennya temen gue ngerekomendasiin seseorang."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_033",
+   "text": "\"Aku Alice. Senang bertemu denganmu.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_035",
+   "text": "Sekali lihat gue langsung tahu dia manis banget—tipe cewek yang bakal langsung disukai pelanggan."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_037",
+   "text": "Tapi ada satu masalah besar kalau soal kerja di kedai."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_039",
+   "text": "\"Jadi, lo pernah kerja di tempat kayak apa aja sebelumnya?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_041",
+   "text": "\"Ehm... aku belum pernah kerja sebelumnya.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_043",
+   "text": "\"Maksudnya... lo nggak punya pengalaman ngelayanin pelanggan sama sekali?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_045",
+   "text": "\"N-nggak... Kayaknya aku nggak cocok deh... Maaf sudah mengganggu waktumu.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_047",
+   "text": "Alice kelihatan minta maaf dan berbalik mau pergi, tapi gue tangkap tangannya."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_049",
+   "text": "\"Tunggu, bentar! Kita lagi kewalahan banget sekarang, gue bahkan mau terima cakar kucing kalau ada.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_051",
+   "text": "\"Tapi aku belum pernah ngelayanin meja... dan aku nggak yakin bisa ngelakuinnya dengan baik.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_053",
+   "text": "\"...Lo nggak malu-malu atau gimana kalau berdiri di depan orang banyak?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_055",
+   "text": "\"Hmm, kalau aku di panggung dan semua orang menatapku, aku jadi gugup...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_057",
+   "text": "\"Tapi... cuma berdiri aja di kedai? Kayaknya aku bisa lah.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_059",
+   "text": "\"...Cuma itu yang gue butuhin! Lo gue terima!\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_061",
+   "text": "\"Eh... T-Tunggu, tapi aku...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_063",
+   "text": "\"Lo cakep banget. Cuma dengan lo berdiri di sini aja udah cukup bikin para lelaki senang.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_065",
+   "text": "\"Ada lo di sini, nggak bakal ada yang protes walaupun minuman atau makanan mereka agak lama keluar.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_067",
+   "text": "\"Ehm... kayak maskot kedai atau apa gitu?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_069",
+   "text": "\"Oh, maskot! Gue suka itu. Gimana? Lo cuma perlu berdiri di situ.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_071",
+   "text": "\"Kayaknya aku bisa sih, tapi... hmm...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_073",
+   "text": "\"Masih ada masalah?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_075",
+   "text": "\"Ehm... aku nggak terlalu risih kalau orang lihatin aku, tapi...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_077",
+   "text": "\"Agak serem kalau orang yang mukanya sangar menatapku...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_079",
+   "text": "\"...Serius? Takut sama muka kasar? Sembilan puluh persen lelaki yang minum di sini mukanya kayak pembunuh!\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_081",
+   "text": "Jadi nyuruh dia jadi pelayan itu nggak mungkin...? ...Nggak! Gue nggak bakal nyerah gampang!"
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_083",
+   "text": "Akhirnya ada cewek yang mau kerja muncul di depan pintu gue."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_085",
+   "text": "Kalau gue biarin dia pergi sekarang, belum tentu ada pelamar lain yang datang!"
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_087",
+   "text": "\"Takut muka kasar... Gimana kalau lo nggak perlu lihat orang-orang serem itu sama sekali?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_089",
+   "text": "\"Lo nggak masalah sama suara keras atau berat, kan?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_091",
+   "text": "\"Iya, sih, tapi... itu gimana caranya?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_093",
+   "text": "\"Simpel. Lo cuma berdiri di kedai...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_095",
+   "text": "\"...dengan punggung menghadap pelanggan sementara mereka minum dan main permainan mereka.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_097",
+   "text": "\"H-Hah?! Maksudku, aku bisa sih, tapi...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_099",
+   "text": "\"Tapi aku bakal berguna gitu aja?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_101",
+   "text": "\"Kayak yang barusan gue bilang, lo maskot kita.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_103",
+   "text": "\"Banyak lelaki di sini yang udah seneng banget cuma ada cewek muda yang imut di ruangan yang sama.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_105",
+   "text": "\"Jadi lo cuma perlu ada di situ.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_107",
+   "text": "\"...Hmm, kalau cuma segitu doang...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_109",
+   "text": "Dan begitulah, gue ngrekrut Alice sebagai pelayan sementara."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_111",
+   "text": "(Beneran... bakal aman, ya?)"
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_113",
+   "text": "Jadi, sesuai permintaan Kapten, Alice berdiri di situ dengan punggung menghadap pelanggan."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_115",
+   "text": "Menatap dinding, Alice nggak tahu sama sekali kalau tatapan para pelanggan praktis menjilati setiap lekuk tubuhnya."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_117",
+   "text": "\"Sial, badan itu nggak pernah bosenin, ya?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_119",
+   "text": "\"Kaki itu... Ya Tuhan, bikin gue gila.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_121",
+   "text": "(Cuma perasaan aku aja, ya? Kayak ada yang ngebolongin aku pakai matanya...)"
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_123",
+   "text": "Samar-samar merasakan tatapan penuh nafsu mereka, Alice tetap membelakangi seperti yang diperintahkan."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_125",
+   "text": "Akhirnya, salah satu pelanggan kehabisan sabar, langsung menghampirinya."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_127",
+   "text": "\"Halo, gimana kalau main game sama gue?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_129",
+   "text": "\"...Maaf. Kapten menyuruhku berdiri tepat di sini.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_131",
+   "text": "\"Ah, jangan kaku gitu. Menemani pelanggan itu bagian dari kerjaan pelayan, kan?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_133",
+   "text": "\"Ehm... mungkin itu benar, tapi...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_135",
+   "text": "\"Tenang aja, cuma permainan kecil yang nggak berbahaya kok.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_137",
+   "text": "\"...Cuma kita pasang taruhan kecil di atasnya.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_139",
+   "text": "\"Taruhan? Ehm... taruhan apa?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_141",
+   "text": "\"Yang kalah harus ngelakuin apa pun yang dibilang pemenang, nggak boleh nanya. Simpel, kan?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_143",
+   "text": "\"T-Tapi, aku...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_145",
+   "text": "\"Gini aja... Kalau lo menang, gue kasih tip berapa pun yang lo mau.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_147",
+   "text": "\"...! I-Itu kedengarannya menggoda banget...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_149",
+   "text": "\"Oke, sepakat! Permainan dimulai!\""
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_001",
+   "text": "Hasilnya terungkap dengan tenang dan pasti."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_003",
+   "text": "Kartu-kartunya dibalik tertutup, dan chip-nya disapu ke tengah meja."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_005",
+   "text": "Yang nonton bergumam sebentar, lalu memalingkan muka kayak kehilangan minat."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_007",
+   "text": "Yang kalah adalah—Alice."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_009",
+   "text": "Aturannya simpel, dan permainannya sendiri sama sekali nggak berbahaya."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_011",
+   "text": "Tapi nggak bisa disangkal kalau dia kalah."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_013",
+   "text": "Dia menggigit bibirnya tanpa sadar."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_001",
+   "text": "Membungkuk ke depan buat menjaga keseimbangan, dia menempel erat ke lelaki itu, tiba-tiba sadar betapa dekatnya mereka."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_003",
+   "text": "\"Nah, kesepakatan ya kesepakatan. Lo harus ngelakuin apa pun yang gue bilang.\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_005",
+   "text": "\"E-ehm... tepatnya kamu mau aku ngapain?\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_007",
+   "text": "\"Ayolah, simpel kok. Tetap kayak gitu aja dan jangan bergerak.\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_009",
+   "text": "\"Apa pun yang terjadi, lo nggak boleh menjauh. Itu satu-satunya aturan.\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_011",
+   "text": "\"...Cuma itu? Kalau beneran cuma itu...\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_013",
+   "text": "Alice berdiri di situ membelakangi dia, sama sekali bingung."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_015",
+   "text": "Lelaki itu tiba-tiba meraih ke arah tubuh bagian bawahnya."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_017",
+   "text": "Dia makin panas; napasnya jadi serak, dada menggiurkannya naik turun setiap tarikan napas yang berat."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_019",
+   "text": "\"...Nnngh...?! Tuan... kamu ngapain... ah!\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_021",
+   "text": "\"Hei, jangan menoleh. Itu kesepakatannya!\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_023",
+   "text": "\"Aku tahu kita udah sepakat, tapi tetap aja...\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_025",
+   "text": "Lelaki itu dengan berani meraba pinggulnya, menikmati sentuhan tubuhnya."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_027",
+   "text": "(Aku tergoda chip-nya jadi mau terima pertandingan itu, tapi...)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_029",
+   "text": "(Ini nggak beda sama kerja di rumah bordil!)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_031",
+   "text": "(Dan cara dia menyentuhku...)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_033",
+   "text": "Ujung jarinya meluncur di sepanjang belahan pantatnya, dan punggung Alice langsung menegak kaku."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_035",
+   "text": "\"Haa... ♥ haa... ♥ haah... ♥ mmm... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_037",
+   "text": "\"Erangannya enak banget!\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_039",
+   "text": "(Aku nggak bisa... ♥)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_041",
+   "text": "(Bikin suara cuma bikin dia makin bernafsu... ♥)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_043",
+   "text": "(T-Tapi... ♥ Aku nggak bisa nahan erangan yang lolos... ♥)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_045",
+   "text": "Lelaki itu meremas pantatnya dengan kasar sambil ujung jarinya menyusuri belahannya."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_047",
+   "text": "\"Haa... nnaaah ♥♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_049",
+   "text": "\"Tolong... ♥ Kalau kamu ngelakuin itu... ah ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_051",
+   "text": "Menikmati reaksi Alice, lelaki itu memvariasikan irama dan tekanannya sambil terus membelainya."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_053",
+   "text": "Walau dia belum sampai menyentuh memeknya langsung, ujung jarinya udah meluncur berbahaya mendekati—bagian paha dalamnya yang paling sensitif."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_055",
+   "text": "\"Ah-woo... ♥ Nnngh... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_057",
+   "text": "\"Jangan di situ... ah ♥ Rasanya aneh banget... ah ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_059",
+   "text": "\"Dia cuma nyentuh pantatku dan... pahaku... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_061",
+   "text": "\"Jadi kenapa sepanjang tulang punggungku... ♥ kesemutan dan gemetar gini... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_063",
+   "text": "Makin lama dia makin terangsang, tubuh bagian bawahnya mulai bergetar makin hebat."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_065",
+   "text": "\"Ahh... ini... ♥ Aku nggak bisa... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_067",
+   "text": "\"Kalau dia terus gini, aku bakal... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_069",
+   "text": "\"Nnh... nn, nnnngh... nnngh ♥♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_071",
+   "text": "Tubuhnya bergetar hebat, kayak kesetrum listrik."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_073",
+   "text": "Napasnya yang berat membawa hawa panas yang jelas dari seseorang yang baru aja mencapai puncak."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_075",
+   "text": "\"Nggak mungkin... Aku barusan...\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_077",
+   "text": "\"Gue jelas menikmatinya... Ini, chip yang gue janjiin.\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_079",
+   "text": "\"Terima... kasih... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_081",
+   "text": "Saat mengambil chip-nya, Alice merasa lemas aneh, dan erangan tipis yang menggoda lolos dari bibirnya."
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_001",
+   "text": "Kedai masih terbungkus ketenangan sore yang sunyi."
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_003",
+   "text": "Para pelanggan menggenggam minuman mereka erat, mata mereka otomatis tertuju ke cewek yang berdiri di belakang konter."
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_005",
+   "text": "\"...Sial, gue kalah. Lo kelihatannya nggak cocok, tapi lo jago banget soal ini.\""
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_007",
+   "text": "\"Ehm... jadi, aku boleh ambil chip-nya sekarang?\""
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_009",
+   "text": "\"Kesepakatan ya kesepakatan. Ini, ambil.\""
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_011",
+   "text": "\"Banyak banget...! Hehe, ini bisa jadi kerja sampingan yang lumayan bayarannya.\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_001",
+   "text": "Dia udah kerja sebagai pelayan sementara cukup lama sekarang."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_003",
+   "text": "Awalnya, dia cuma berdiri di situ membelakangi pelanggan. Tapi dia pasti udah terbiasa dengan tempatnya, karena sekarang dia bahkan sesekali menyapa mereka."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_005",
+   "text": "Tapi, dia masih gugup di dekat pelanggan yang mukanya lebih kasar dan nggak sanggup menatap mata mereka..."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_007",
+   "text": "Tapi di tengah jalan, dia belajar cara kerjanya dan lanjut kerja kayak pelayan biasa."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_009",
+   "text": "Ada sesuatu yang terjadi antara dia dan mereka waktu gue nggak lihat? Gue nggak bisa bilang pasti."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_011",
+   "text": "Yang gue tahu cuma makin banyak pelanggan yang nyari Alice langsung namanya, dan dia lebih dari senang melayaninya."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_013",
+   "text": "Terus ada chip-chip yang dia terima waktu gue nggak ada, selalu dengan wajahnya memerah."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_015",
+   "text": "Ada orang yang diam-diam bikin dia mabuk?"
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_017",
+   "text": "Tapi bagus buat usaha kalau dia perlahan mulai akrab sama pelanggan langganan."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_019",
+   "text": "Dia makin sering senyum, dan bahkan inisiatif sendiri buat ngeluarin makanan."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_021",
+   "text": "Itu semua bagus buat seorang pelayan, tapi ada hal lain yang bikin gue kepikiran."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_023",
+   "text": "Dia mulai pakai parfum entah sejak kapan."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_025",
+   "text": "Tentu aja nggak ada yang salah dengan itu, tapi gue curiga parfumnya mengandung sejenis perangsang."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_027",
+   "text": "Kalau dia keliling pakai barang itu, bisa-bisa ada pemabuk yang jadi berani pegang-pegang dia..."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_029",
+   "text": "Tapi, gue nggak perlu nunggu lama buat dapat jawaban dari kelakuan misterius Alice."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_031",
+   "text": "Hari itu, gue kebetulan memergokinya langsung."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_033",
+   "text": "Alice ngasih pelayanan seksual ke pelanggan dengan bayaran chip."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_035",
+   "text": "Tentu aja, sebagai pemilik, gue nggak terlalu keberatan."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_037",
+   "text": "Bahkan, kalau dia sendiri nggak masalah, itu sangat menguntungkan gue."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_039",
+   "text": "Kalau gue bisa pakai itu sebagai nilai jual, usahanya pasti bakal naik."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_041",
+   "text": "\"Jadi lo selama ini ngasih pelayanan seksual ke pelanggan, Alice?\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_043",
+   "text": "Alice langsung panik begitu gue tanya."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_045",
+   "text": "\"M-Maaf... tapi mereka seneng banget, dan aku dapat chip tambahan, jadi sebelum aku sadar...\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_047",
+   "text": "\"...Hei, jangan salah paham. Gue seneng-seneng aja dukung itu kalau lo mau.\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_049",
+   "text": "\"Eh...? B-Beneran?\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_051",
+   "text": "\"Tentu. Malah gue nyambut baik... Sebenernya, ada sesuatu yang mau gue omongin sama lo...\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_053",
+   "text": "Gue cerita ke Alice soal layanan spesial baru yang gue kepikiran."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_055",
+   "text": "Wajahnya langsung merah begitu dia paham betapa cabulnya semua itu."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_057",
+   "text": "\"Kamu mau aku ngelakuin itu...? Itu malu banget, aku nggak bisa...!\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_059",
+   "text": "\"Tentu, gue nggak bakal maksa. Lo bisa lanjut kerja pelayan biasa aja, atau ngasih layanan itu kapan pun lo mau, kayak sebelumnya.\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_061",
+   "text": "\"Tapi kalau lo mau nyahutin waktu ada yang manggil lo, itu bakal jauh lebih gampang buat gue. Gue bahkan bisa arahin yang suka kasih tip gede ke lo duluan. Itu sama-sama untung, kan?\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_063",
+   "text": "\"Maksudku, mungkin... tapi tetap aja...\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_065",
+   "text": "\"Ya, di hari lo nggak mood, kita... selesaiin pakai permainan kartu aja. Itu adil, kan?\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_067",
+   "text": "\"Simpan aja pilihan itu di pikiran lo, gitu aja.\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_069",
+   "text": "Alice kelihatan belum sepenuhnya yakin, tapi dia tetap mengangguk."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_071",
+   "text": "Beberapa hari kemudian, salah satu pelanggan langganan minta Alice langsung namanya."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_073",
+   "text": "\"Alice, ke sini. Lelaki ini mau layanan kartumu.\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_075",
+   "text": "\"...Kita ngelakuin itu lagi? Hari ini aku beneran nggak mood...\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_077",
+   "text": "Alice udah beberapa kali ngelakuin itu, jadi dia tahu banget apa yang dimaksud."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_079",
+   "text": "Itulah kenapa rasa malunya menang, dan gue nggak bisa nyalahin dia."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_081",
+   "text": "\"...Baiklah. Kita biarin permainan kartu yang mutusin lo ngapain. Adil, kan?\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_083",
+   "text": "\"...Oke. Bakal aman semua asal aku menang...\""
+  },
+  {
+   "id": "E_Alice_CG_02_2::line_001",
+   "text": "Hasilnya udah diputuskan, dan chip-nya udah disapu. Yang tersisa cuma hasil yang nggak bisa dibatalin."
+  },
+  {
+   "id": "E_Alice_CG_02_2::line_003",
+   "text": "\"Ayolah, kalah ya kalah. Lo harus ngelakuin kayak kata gue.\""
+  },
+  {
+   "id": "E_Alice_CG_02_2::line_005",
+   "text": "\"...Oke... Aku ngerti.\""
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_001",
+   "text": "Alice naik ke atas meja dan membuka pahanya di depan para pelanggan, satu tumpuk kartu terselip di antara pahanya."
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_003",
+   "text": "\"Lo baik-baik aja? Siap ngelakuin kerja bagus lagi hari ini?\""
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_005",
+   "text": "\"...Akan ♥ Aku pasti jaga kartumu kencang-kencang... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_007",
+   "text": "\"...Mmh... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_009",
+   "text": "Tiap kartu menggesek memeknya saat ditarik keluar, memancing erangan manis darinya."
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_011",
+   "text": "\"Lanjut aja. Nggak usah pikirin aku... ♥ Nikmatin aja permainannya... ♥\""
+  }
+ ]
+}

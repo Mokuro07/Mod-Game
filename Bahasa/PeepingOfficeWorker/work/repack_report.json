@@ -1,0 +1,103 @@
+{
+ "generated": "2026-12-19T16:25:08",
+ "summary": {
+  "files_ok": 18,
+  "files_failed": 0,
+  "strings_written": 6763,
+  "strings_skipped": 0,
+  "non_text_copied": 0
+ },
+ "files": [
+  {
+   "file": "string_tables/0_001.json",
+   "ok": true,
+   "strings": 1672
+  },
+  {
+   "file": "string_tables/CharacterDataSetting.json",
+   "ok": true,
+   "strings": 0
+  },
+  {
+   "file": "string_tables/ClozeNote.json",
+   "ok": true,
+   "strings": 0
+  },
+  {
+   "file": "string_tables/FinalEpisode.json",
+   "ok": true,
+   "strings": 271
+  },
+  {
+   "file": "string_tables/Himari.json",
+   "ok": true,
+   "strings": 835
+  },
+  {
+   "file": "string_tables/Ichika.json",
+   "ok": true,
+   "strings": 894
+  },
+  {
+   "file": "string_tables/Item.json",
+   "ok": true,
+   "strings": 151
+  },
+  {
+   "file": "string_tables/Keyword.json",
+   "ok": true,
+   "strings": 224
+  },
+  {
+   "file": "string_tables/Messenger.json",
+   "ok": true,
+   "strings": 548
+  },
+  {
+   "file": "string_tables/PromotionParty.json",
+   "ok": true,
+   "strings": 20
+  },
+  {
+   "file": "string_tables/QuestTip.json",
+   "ok": true,
+   "strings": 142
+  },
+  {
+   "file": "string_tables/Rin.json",
+   "ok": true,
+   "strings": 880
+  },
+  {
+   "file": "string_tables/Skill.json",
+   "ok": true,
+   "strings": 37
+  },
+  {
+   "file": "string_tables/Story_Prologue.json",
+   "ok": true,
+   "strings": 0
+  },
+  {
+   "file": "string_tables/Tasks.json",
+   "ok": true,
+   "strings": 166
+  },
+  {
+   "file": "string_tables/UI.json",
+   "ok": true,
+   "strings": 326
+  },
+  {
+   "file": "string_tables/Web.json",
+   "ok": true,
+   "strings": 509
+  },
+  {
+   "file": "string_tables/X.json",
+   "ok": true,
+   "strings": 88
+  }
+ ],
+ "skipped": []
+}

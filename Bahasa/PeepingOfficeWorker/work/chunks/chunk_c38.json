@@ -1,0 +1,880 @@
+{
+ "chunk": "c38",
+ "table": "Web",
+ "count": 97,
+ "items": [
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day130_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day130_content"
+   ],
+   "key": "Snowwhite_Project_Day130_content",
+   "category": "dialog",
+   "masked": "That manager is a pervert too. As the middleman, I've made quite a lot."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day144",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day144"
+   ],
+   "key": "Snowwhite_Project_Day144",
+   "category": "dialog",
+   "masked": "Day 144 | Strange"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day144_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day144_content"
+   ],
+   "key": "Snowwhite_Project_Day144_content",
+   "category": "dialog",
+   "masked": "Rin Nakano hasn't come to see me in a while. Could she have already moved on? It shouldn't have happened this quickly. At least I still have the underwear business."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day164",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day164"
+   ],
+   "key": "Snowwhite_Project_Day164",
+   "category": "dialog",
+   "masked": "Day 164 | Replaced"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day164_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day164_content"
+   ],
+   "key": "Snowwhite_Project_Day164_content",
+   "category": "dialog",
+   "masked": "Someone replaced me? Who?"
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project"
+   ],
+   "key": "Saint_Beach_Project",
+   "category": "dialog",
+   "masked": "Saint Coast Project"
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day1",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day1"
+   ],
+   "key": "Saint_Beach_Project_Day1",
+   "category": "dialog",
+   "masked": "Day 1 | Saint Coast"
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day1_content",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day1_content"
+   ],
+   "key": "Saint_Beach_Project_Day1_content",
+   "category": "dialog",
+   "masked": "I created an anonymous account.\nI used just a single letter for the name.\n\"M.\"\nI contacted Itsuki myself.\nAt first, he thought I had come to threaten him.\nHis tone was extremely guarded.\nI didn't explain much.\nI merely told him about the existence of Saint Coast.\nThe result came faster than expected.\nHe was interested.\nVery interested."
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day6",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day6"
+   ],
+   "key": "Saint_Beach_Project_Day6",
+   "category": "dialog",
+   "masked": "Day 6 | Commission"
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day6_content",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day6_content"
+   ],
+   "key": "Saint_Beach_Project_Day6_content",
+   "category": "dialog",
+   "masked": "I reconnected with a former investor. He was very…turned on by the prospect of potential \"customers.\" The terms were simple: As long as Itsuki kept attending events at Saint Coast, I would earn a fixed commission."
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day35",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day35"
+   ],
+   "key": "Saint_Beach_Project_Day35",
+   "category": "dialog",
+   "masked": "Day 35 | Obsession"
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day35_content",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day35_content"
+   ],
+   "key": "Saint_Beach_Project_Day35_content",
+   "category": "dialog",
+   "masked": "Itsuki attended an event for the first time. The atmosphere at the venue was electric. However, his outfit was completely unacceptable. It was obvious he was new to this. Even so, he was quickly swept up in the frenzy."
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day77",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day77"
+   ],
+   "key": "Saint_Beach_Project_Day77",
+   "category": "dialog",
+   "masked": "Day 77 | Underwear"
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day77_content",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day77_content"
+   ],
+   "key": "Saint_Beach_Project_Day77_content",
+   "category": "dialog",
+   "masked": "The people in the club have an unusual obsession with unwashed items. They like the scent. Demand is even higher than expected. I began supplying Rin Nakano's underwear and socks to Itsuki. I started supplying Itsuki with Rin Nakano's underwear and socks. The response was excellent. Itsuki, in particular, loved them. He even placed an additional order for Flesh of the Gods to use to get himself off."
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day122",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day122"
+   ],
+   "key": "Saint_Beach_Project_Day122",
+   "category": "dialog",
+   "masked": "Day 122 | Market Expansion"
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day122_content",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day122_content"
+   ],
+   "key": "Saint_Beach_Project_Day122_content",
+   "category": "dialog",
+   "masked": "Itsuki has fully immersed himself in the world of Saint Coast. The people at the club have grown fond of him, too. As for me, I've used him to secure plenty more orders. Demand has exploded. The whole system is growing faster than expected.\n\nSo are the profits."
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day144",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day144"
+   ],
+   "key": "Saint_Beach_Project_Day144",
+   "category": "dialog",
+   "masked": "Day 144 | Tan Lines"
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day144_content",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day144_content"
+   ],
+   "key": "Saint_Beach_Project_Day144_content",
+   "category": "dialog",
+   "masked": "That idiot has been spending too long on the coast lately. Vulgar tan lines are starting to appear all over his body. That kind of thing is dangerous. Especially for a married man. I'll have to suspend my activities for a while. Otherwise, it's only a matter of time before getting found out."
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day156",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day156"
+   ],
+   "key": "Saint_Beach_Project_Day156",
+   "category": "dialog",
+   "masked": "Day 156 | Resignation"
+  },
+  {
+   "id": "string_tables/Web.json::Saint_Beach_Project_Day156_content",
+   "ids": [
+    "string_tables/Web.json::Saint_Beach_Project_Day156_content"
+   ],
+   "key": "Saint_Beach_Project_Day156_content",
+   "category": "dialog",
+   "masked": "Itsuki resigned.\nThis is not a coincidence."
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar",
+   "ids": [
+    "string_tables/Web.json::BrownSugar"
+   ],
+   "key": "BrownSugar",
+   "category": "dialog",
+   "masked": "\"__VAR_0__Brown Sugar__VAR_1__\""
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day1",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day1"
+   ],
+   "key": "BrownSugar_Day1",
+   "category": "dialog",
+   "masked": "Day 1 | Black Cat"
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day1_content",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day1_content"
+   ],
+   "key": "BrownSugar_Day1_content",
+   "category": "dialog",
+   "masked": "I named him __VAR_0__Brown Sugar__VAR_1__.\nI can't have sugar any more.\nBut Brown Sugar is fine."
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day14",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day14"
+   ],
+   "key": "BrownSugar_Day14",
+   "category": "dialog",
+   "masked": "Day 14 | Habit"
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day14_content",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day14_content"
+   ],
+   "key": "BrownSugar_Day14_content",
+   "category": "dialog",
+   "masked": "I have grown used to his presence. He doesn't seem to like the cat tree I bought, so I stacked up several cardboard boxes and wrapped them up with tape. It looks sloppy. But he likes it."
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day18",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day18"
+   ],
+   "key": "BrownSugar_Day18",
+   "category": "dialog",
+   "masked": "Day 18 | Playing"
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day18_content",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day18_content"
+   ],
+   "key": "BrownSugar_Day18_content",
+   "category": "dialog",
+   "masked": "Brown Sugar has started treating the cat tree like a game.\nHe runs up and down.\nSometimes he suddenly speeds up,\nas though racing against something that isn't there.\nToday, he stayed on the highest level for a long time.\nI thought he was tired.\nThen he jumped straight from the top to the floor.\nThe sound was very soft.\nThe moment he landed,\nhe turned to look at me.\nThat look in his eyes\nwas a little smug."
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day26",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day26"
+   ],
+   "key": "BrownSugar_Day26",
+   "category": "dialog",
+   "masked": "Day 26 | This Is So Cat"
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day26_content",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day26_content"
+   ],
+   "key": "BrownSugar_Day26_content",
+   "category": "dialog",
+   "masked": "Brown Sugar jumped onto the lab table while I was conducting an experiment today.\n\nI was about two meters away.\nHis paw was right next to my breakfast of buttered toast.\nHe didn't move right away.\nHe only looked at me.\nIt was as though he was waiting for me to make a decision.\nI called his name.\nNothing.\nA second later,\nhe pushed the toast off the table.\nButter-side down.\n…Of course."
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day35",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day35"
+   ],
+   "key": "BrownSugar_Day35",
+   "category": "dialog",
+   "masked": "Day 35 | Cat's Righting Reflex"
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day35_content",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day35_content"
+   ],
+   "key": "BrownSugar_Day35_content",
+   "category": "dialog",
+   "masked": "A cat's \"righting reflex\" refers to a cat's ability, while falling, to use its spine and muscle control\nto adjust its posture in midair so that it lands feet-first. Thanks to this ability, Brown Sugar was able to fall from a fourth-floor balcony and land safely on the roof of my car."
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day63",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day63"
+   ],
+   "key": "BrownSugar_Day63",
+   "category": "dialog",
+   "masked": "Day 63 | Buttered Toast"
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day63_content",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day63_content"
+   ],
+   "key": "BrownSugar_Day63_content",
+   "category": "dialog",
+   "masked": "It's happened eighty-two times.\nAs soon as I butter the toast,\nBrown Sugar pushes it off the table.\nNo exceptions.\nCurrent statistics:\nProbability of landing butter-side down—100%."
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day78",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day78"
+   ],
+   "key": "BrownSugar_Day78",
+   "category": "dialog",
+   "masked": "Day 78 | Brown Sugar"
+  },
+  {
+   "id": "string_tables/Web.json::BrownSugar_Day78_content",
+   "ids": [
+    "string_tables/Web.json::BrownSugar_Day78_content"
+   ],
+   "key": "BrownSugar_Day78_content",
+   "category": "dialog",
+   "masked": "I am a little tired.\nNothing has been going right lately.\n\nIt feels as if some mysterious force is getting in my way. When this is over,\nperhaps I can take Brown Sugar out for a walk or a little trip.\n\n…If it ever ends, that is."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_detail",
+   "ids": [
+    "string_tables/Web.json::mysteries_detail"
+   ],
+   "key": "mysteries_detail",
+   "category": "dialog",
+   "masked": "Details"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_elevator",
+   "ids": [
+    "string_tables/Web.json::mysteries_elevator"
+   ],
+   "key": "mysteries_elevator",
+   "category": "dialog",
+   "masked": "Man-Eating Elevator"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_elevator_description",
+   "ids": [
+    "string_tables/Web.json::mysteries_elevator_description"
+   ],
+   "key": "mysteries_elevator_description",
+   "category": "dialog",
+   "masked": "Someone is always getting caught in the elevator...\n\nThere's an urban legend at Yorozumi about a man-eating elevator. Rumor has it that some employees have been pinned tightly between the elevator doors. Some put it down to ageing equipment, but after multiple inspections, the CTO reports that the machinery is functioning normally. Stranger still, the security cameras fail every time an accident occurs. Some even say that the former CTO's ghost is behind it."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_elevator_sentence_1",
+   "ids": [
+    "string_tables/Web.json::mysteries_elevator_sentence_1"
+   ],
+   "key": "mysteries_elevator_sentence_1",
+   "category": "dialog",
+   "masked": "The elevator occasionally traps [[0]]"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_elevator_sentence_2",
+   "ids": [
+    "string_tables/Web.json::mysteries_elevator_sentence_2"
+   ],
+   "key": "mysteries_elevator_sentence_2",
+   "category": "dialog",
+   "masked": "[[0]] can control both the anti-pinch mechanism and the security cameras at the same time"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_elevator_sentence_3",
+   "ids": [
+    "string_tables/Web.json::mysteries_elevator_sentence_3"
+   ],
+   "key": "mysteries_elevator_sentence_3",
+   "category": "dialog",
+   "masked": "Whenever someone gets stuck in the elevator, [[0]] will turn off [[1]]"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_toilet",
+   "ids": [
+    "string_tables/Web.json::mysteries_toilet"
+   ],
+   "key": "mysteries_toilet",
+   "category": "dialog",
+   "masked": "Bathroom Moans"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_toilet_description",
+   "ids": [
+    "string_tables/Web.json::mysteries_toilet_description"
+   ],
+   "key": "mysteries_toilet_description",
+   "category": "dialog",
+   "masked": "Rumor has it that in the early hours of the morning, low groaning sounds can be heard coming from the restrooms at Yorozumi. It is said that these are the lingering resentments of former employees who were forced to leave their jobs. They had been falsely accused of sexual harassment. Witnesses saw them enter the restroom, but they never came out again."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_toilet_sentence_4",
+   "ids": [
+    "string_tables/Web.json::mysteries_toilet_sentence_4"
+   ],
+   "key": "mysteries_toilet_sentence_4",
+   "category": "dialog",
+   "masked": "The resentful voices come from [[0]]"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_toilet_sentence_5",
+   "ids": [
+    "string_tables/Web.json::mysteries_toilet_sentence_5"
+   ],
+   "key": "mysteries_toilet_sentence_5",
+   "category": "dialog",
+   "masked": "The Gentlemen's Club is located in the middle [[0]]'s [[1]], open only during [[2]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_toilet_sentence_6",
+   "ids": [
+    "string_tables/Web.json::mysteries_toilet_sentence_6"
+   ],
+   "key": "mysteries_toilet_sentence_6",
+   "category": "dialog",
+   "masked": "The hostile organization is called [[0]]"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_toilet_sentence_7",
+   "ids": [
+    "string_tables/Web.json::mysteries_toilet_sentence_7"
+   ],
+   "key": "mysteries_toilet_sentence_7",
+   "category": "dialog",
+   "masked": "Employees falsely accused of [[0]] are protected by [[1]] and hide in [[2]]"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_toilet_sentence_8",
+   "ids": [
+    "string_tables/Web.json::mysteries_toilet_sentence_8"
+   ],
+   "key": "mysteries_toilet_sentence_8",
+   "category": "dialog",
+   "masked": "The protected employees are named [[0]] and [[1]]"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-vehicle",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-vehicle"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-vehicle",
+   "category": "dialog",
+   "masked": "【Plate No.】"
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_desc",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_desc"
+   ],
+   "key": "ScrectGate_web_desc",
+   "category": "dialog",
+   "masked": "The SecretGate access control system is dedicated to delivering a safer, more intuitive, and more efficient entry-management experience. The smart system supports core functions such as identity verification, access permissions, as well as entry and exit records. The system is designed to be integrated into corporate offices, warehouses, server rooms, and other high-security areas. Thanks to the highly user-friendly interface, administrators can quickly authorize access and monitor equipment."
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_ChangeLog",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_ChangeLog"
+   ],
+   "key": "ScrectGate_web_ChangeLog",
+   "category": "dialog",
+   "masked": "Version 1.023 Update Log"
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_Date",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_Date"
+   ],
+   "key": "ScrectGate_web_Date",
+   "category": "dialog",
+   "masked": "Release Date: 2026.04.06"
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_ChangeIntroduction",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_ChangeIntroduction"
+   ],
+   "key": "ScrectGate_web_ChangeIntroduction",
+   "category": "dialog",
+   "masked": "This release focuses on efficient access, reliable security, and ease of administration, with multiple options for optimizing real-world use in high-traffic settings."
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_FunctionUp",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_FunctionUp"
+   ],
+   "key": "ScrectGate_web_FunctionUp",
+   "category": "dialog",
+   "masked": "Feature Improvements"
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_SafeUp",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_SafeUp"
+   ],
+   "key": "ScrectGate_web_SafeUp",
+   "category": "dialog",
+   "masked": "Security Enhancements"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Ui",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Ui"
+   ],
+   "key": "WhiteningGate_Ui",
+   "category": "dialog",
+   "masked": "Research Journal"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_aunt",
+   "ids": [
+    "string_tables/Web.json::mysteries_aunt"
+   ],
+   "key": "mysteries_aunt",
+   "category": "dialog",
+   "masked": "Smile Thief"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_aunt_description",
+   "ids": [
+    "string_tables/Web.json::mysteries_aunt_description"
+   ],
+   "key": "mysteries_aunt_description",
+   "category": "dialog",
+   "masked": "A lunch lady in the Yorozumi cafeteria always greets people with a warm smile, but she can't stand anyone bringing up her age. They say someone once jokingly called her an old lady and vanished the very next day. Soon afterward, the cafeteria added a new dish to the menu. Everyone who tried it said it was delicious, but none of them ever smiled again."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_aunt_sentence_9",
+   "ids": [
+    "string_tables/Web.json::mysteries_aunt_sentence_9"
+   ],
+   "key": "mysteries_aunt_sentence_9",
+   "category": "dialog",
+   "masked": "The lunch lady's name is [[0]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_aunt_sentence_10",
+   "ids": [
+    "string_tables/Web.json::mysteries_aunt_sentence_10"
+   ],
+   "key": "mysteries_aunt_sentence_10",
+   "category": "dialog",
+   "masked": "She once won a [[0]]. While researching [[1]], an accident caused by [[2]] made her [[3]]. Her true age is [[4]] [[5]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_aunt_sentence_11",
+   "ids": [
+    "string_tables/Web.json::mysteries_aunt_sentence_11"
+   ],
+   "key": "mysteries_aunt_sentence_11",
+   "category": "dialog",
+   "masked": "She used the people who mocked her for [[0]] and used [[1]] to make sure others would never smile again."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_aunt_sentence_12",
+   "ids": [
+    "string_tables/Web.json::mysteries_aunt_sentence_12"
+   ],
+   "key": "mysteries_aunt_sentence_12",
+   "category": "dialog",
+   "masked": "She goes by [[0]] and resells [[1]]'s [[2]] to [[3]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_aunt_sentence_13",
+   "ids": [
+    "string_tables/Web.json::mysteries_aunt_sentence_13"
+   ],
+   "key": "mysteries_aunt_sentence_13",
+   "category": "dialog",
+   "masked": "She posed as [[0]] to trick [[1]], then used [[2]] and [[3]] to steal [[4]]'s [[5]] and named it [[6]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_aunt_sentence_14",
+   "ids": [
+    "string_tables/Web.json::mysteries_aunt_sentence_14"
+   ],
+   "key": "mysteries_aunt_sentence_14",
+   "category": "dialog",
+   "masked": "At [[0]], she serves as [[1]], demonstrates [[2]], and sells [[3]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_aunt_sentence_15",
+   "ids": [
+    "string_tables/Web.json::mysteries_aunt_sentence_15"
+   ],
+   "key": "mysteries_aunt_sentence_15",
+   "category": "dialog",
+   "masked": "She persuaded [[0]] into deceiving [[1]], poisoned [[2]]'s [[3]], and took control of [[4]], making them serve as [[5]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_dog",
+   "ids": [
+    "string_tables/Web.json::mysteries_dog"
+   ],
+   "key": "mysteries_dog",
+   "category": "dialog",
+   "masked": "Laundry Room Sprite"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_dog_description",
+   "ids": [
+    "string_tables/Web.json::mysteries_dog_description"
+   ],
+   "key": "mysteries_dog_description",
+   "category": "dialog",
+   "masked": "There's a laundry chute in the employee dorms. Drop your dirty clothes down from upstairs, and the next day you'll find them clean in your room. Nobody knows who brings them back. One night, an employee in the laundry room caught two eyes on camera deep inside the chute. Then came the faint sound of a piano, and the shadow slipped away."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_dog_sentence_16",
+   "ids": [
+    "string_tables/Web.json::mysteries_dog_sentence_16"
+   ],
+   "key": "mysteries_dog_sentence_16",
+   "category": "dialog",
+   "masked": "The eyes belong to [[0]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_dog_sentence_17",
+   "ids": [
+    "string_tables/Web.json::mysteries_dog_sentence_17"
+   ],
+   "key": "mysteries_dog_sentence_17",
+   "category": "dialog",
+   "masked": "[[0]]'s owner was the former [[1]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_dog_sentence_18",
+   "ids": [
+    "string_tables/Web.json::mysteries_dog_sentence_18"
+   ],
+   "key": "mysteries_dog_sentence_18",
+   "category": "dialog",
+   "masked": "Ever since [[0]] left the company, [[1]] has lived in [[2]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_dog_sentence_19",
+   "ids": [
+    "string_tables/Web.json::mysteries_dog_sentence_19"
+   ],
+   "key": "mysteries_dog_sentence_19",
+   "category": "dialog",
+   "masked": "The former [[0]] left behind [[1]], which can be used to summon it."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_dog_sentence_20",
+   "ids": [
+    "string_tables/Web.json::mysteries_dog_sentence_20"
+   ],
+   "key": "mysteries_dog_sentence_20",
+   "category": "dialog",
+   "masked": "Play the notes [[0]] [[1]] [[2]] [[3]] [[4]] [[5]] in order to summon it."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_mirror",
+   "ids": [
+    "string_tables/Web.json::mysteries_mirror"
+   ],
+   "key": "mysteries_mirror",
+   "category": "dialog",
+   "masked": "World in the Mirror"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_mirror_description",
+   "ids": [
+    "string_tables/Web.json::mysteries_mirror_description"
+   ],
+   "key": "mysteries_mirror_description",
+   "category": "dialog",
+   "masked": "They say there's a mirror somewhere in the company that lets you see people from the world on the other side."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_mirror_sentence_21",
+   "ids": [
+    "string_tables/Web.json::mysteries_mirror_sentence_21"
+   ],
+   "key": "mysteries_mirror_sentence_21",
+   "category": "dialog",
+   "masked": "The entrance to the secret space is in [[0]] and [[1]]'s room."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_mirror_sentence_22",
+   "ids": [
+    "string_tables/Web.json::mysteries_mirror_sentence_22"
+   ],
+   "key": "mysteries_mirror_sentence_22",
+   "category": "dialog",
+   "masked": "The two-way mirror is in [[0]] and [[1]]'s room."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_mirror_sentence_23",
+   "ids": [
+    "string_tables/Web.json::mysteries_mirror_sentence_23"
+   ],
+   "key": "mysteries_mirror_sentence_23",
+   "category": "dialog",
+   "masked": "[[0]] provided the [[1]] that switches the two-way mirror on and off."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_secretfloor",
+   "ids": [
+    "string_tables/Web.json::mysteries_secretfloor"
+   ],
+   "key": "mysteries_secretfloor",
+   "category": "dialog",
+   "masked": "Nonexistent Floor"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_secretfloor_description",
+   "ids": [
+    "string_tables/Web.json::mysteries_secretfloor_description"
+   ],
+   "key": "mysteries_secretfloor_description",
+   "category": "dialog",
+   "masked": "Rumor has it there's a floor in the Yorozumi building that doesn't exist. A solemn hymn echoes from deep within it. If you stop and listen to the whole thing, your body will be frozen to the spot, while your soul gets whisked straight up to heaven."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_secretfloor_sentence_24",
+   "ids": [
+    "string_tables/Web.json::mysteries_secretfloor_sentence_24"
+   ],
+   "key": "mysteries_secretfloor_sentence_24",
+   "category": "dialog",
+   "masked": "The floor is between floors [[0]] and [[1]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_secretfloor_sentence_25",
+   "ids": [
+    "string_tables/Web.json::mysteries_secretfloor_sentence_25"
+   ],
+   "key": "mysteries_secretfloor_sentence_25",
+   "category": "dialog",
+   "masked": "The hymn comes from [[0]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_secretfloor_sentence_26",
+   "ids": [
+    "string_tables/Web.json::mysteries_secretfloor_sentence_26"
+   ],
+   "key": "mysteries_secretfloor_sentence_26",
+   "category": "dialog",
+   "masked": "The Society of Sacred Sisters was founded in [[0]] [[1]] [[2]] [[3]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_secretfloor_sentence_27",
+   "ids": [
+    "string_tables/Web.json::mysteries_secretfloor_sentence_27"
+   ],
+   "key": "mysteries_secretfloor_sentence_27",
+   "category": "dialog",
+   "masked": "The Society of Sacred Sisters has two Sacred Sisters: [[0]] the Pure and [[1]] the Dark."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_secretfloor_sentence_28",
+   "ids": [
+    "string_tables/Web.json::mysteries_secretfloor_sentence_28"
+   ],
+   "key": "mysteries_secretfloor_sentence_28",
+   "category": "dialog",
+   "masked": "The Society of Sacred Sisters makes most of its money selling [[0]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_secretfloor_sentence_29",
+   "ids": [
+    "string_tables/Web.json::mysteries_secretfloor_sentence_29"
+   ],
+   "key": "mysteries_secretfloor_sentence_29",
+   "category": "dialog",
+   "masked": "Once you accumulate [[0]] virtue, you can receive [[1]] and demonstrate [[2]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_secretfloor_sentence_30",
+   "ids": [
+    "string_tables/Web.json::mysteries_secretfloor_sentence_30"
+   ],
+   "key": "mysteries_secretfloor_sentence_30",
+   "category": "dialog",
+   "masked": "The Society of Sacred Sisters went underground in [[0]] [[1]] [[2]] [[3]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_manager",
+   "ids": [
+    "string_tables/Web.json::mysteries_manager"
+   ],
+   "key": "mysteries_manager",
+   "category": "dialog",
+   "masked": "Ghost of Fortune"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_manager_description",
+   "ids": [
+    "string_tables/Web.json::mysteries_manager_description"
+   ],
+   "key": "mysteries_manager_description",
+   "category": "dialog",
+   "masked": "They say if you peer into the manager's office from the building across the street late at night, you'll see rainbow lights flickering in the window and a ghostly woman dancing inside. Some say she's a spirit the manager secretly keeps to bring him sales and good fortune. That's why no one dares ask what really happens in his office at night."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_manager_sentence_31",
+   "ids": [
+    "string_tables/Web.json::mysteries_manager_sentence_31"
+   ],
+   "key": "mysteries_manager_sentence_31",
+   "category": "dialog",
+   "masked": "The rumored ghost appears late every [[0]] night."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_manager_sentence_32",
+   "ids": [
+    "string_tables/Web.json::mysteries_manager_sentence_32"
+   ],
+   "key": "mysteries_manager_sentence_32",
+   "category": "dialog",
+   "masked": "The ghost is actually [[0]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_manager_sentence_33",
+   "ids": [
+    "string_tables/Web.json::mysteries_manager_sentence_33"
+   ],
+   "key": "mysteries_manager_sentence_33",
+   "category": "dialog",
+   "masked": "Itsuki Kimura wears [[0]]'s [[1]]."
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_manager_sentence_34",
+   "ids": [
+    "string_tables/Web.json::mysteries_manager_sentence_34"
+   ],
+   "key": "mysteries_manager_sentence_34",
+   "category": "dialog",
+   "masked": "Late Night, after eating the mushroom named [[0]], he will [[1]] in the manager's office."
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_FunctionUp_desc_01",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_FunctionUp_desc_01"
+   ],
+   "key": "ScrectGate_web_FunctionUp_desc_01",
+   "category": "dialog",
+   "masked": "-Optimized sensors reduce device wake-up and pairing time by approximately 30%.\n"
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_FunctionUp_desc_02",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_FunctionUp_desc_02"
+   ],
+   "key": "ScrectGate_web_FunctionUp_desc_02",
+   "category": "dialog",
+   "masked": "-Improved remote unlocking systems reduce wait time caused by network latency.\n"
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_FunctionUp_desc_03",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_FunctionUp_desc_03"
+   ],
+   "key": "ScrectGate_web_FunctionUp_desc_03",
+   "category": "dialog",
+   "masked": "-Added a quick-copy template feature to the visitor-permission creation workflow."
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_SafeUp_desc_01",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_SafeUp_desc_01"
+   ],
+   "key": "ScrectGate_web_SafeUp_desc_01",
+   "category": "dialog",
+   "masked": "-Strengthened data-encryption procedures for synchronizing local and cloud records.\n"
+  },
+  {
+   "id": "string_tables/Web.json::ScrectGate_web_SafeUp_desc_02",
+   "ids": [
+    "string_tables/Web.json::ScrectGate_web_SafeUp_desc_02"
+   ],
+   "key": "ScrectGate_web_SafeUp_desc_02",
+   "category": "dialog",
+   "masked": "-Released the v1.023 emergency patch notice in response to a hacking incident, improving backend security."
+  }
+ ]
+}

@@ -1,0 +1,1880 @@
+{
+ "chunk": "c13",
+ "table": "Himari",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Himari.json::mushroom_wait",
+   "ids": [
+    "string_tables/Himari.json::mushroom_wait"
+   ],
+   "key": "mushroom_wait",
+   "category": "dialog",
+   "masked": "\"Step outside and wait for the mushrooms to kick in.\""
+  },
+  {
+   "id": "string_tables/Himari.json::get_cheating_unproof_001",
+   "ids": [
+    "string_tables/Himari.json::get_cheating_unproof_001"
+   ],
+   "key": "get_cheating_unproof_001",
+   "category": "dialog",
+   "masked": "\"Oh? Got something for me?\""
+  },
+  {
+   "id": "string_tables/Himari.json::get_cheating_unproof_002",
+   "ids": [
+    "string_tables/Himari.json::get_cheating_unproof_002"
+   ],
+   "key": "get_cheating_unproof_002",
+   "category": "dialog",
+   "masked": "\"No, Himari... I just came to say hi.\""
+  },
+  {
+   "id": "string_tables/Himari.json::get_cheating_unproof_003",
+   "ids": [
+    "string_tables/Himari.json::get_cheating_unproof_003"
+   ],
+   "key": "get_cheating_unproof_003",
+   "category": "dialog",
+   "masked": "\"Let me see what the manager's hiding... Just to be safe!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_022",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_022"
+   ],
+   "key": "two_way_mirror_022",
+   "category": "dialog",
+   "masked": "\"I'm coming to save you...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_026",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_026"
+   ],
+   "key": "two_way_mirror_026",
+   "category": "dialog",
+   "masked": "Himari rolls her hips in pleasure. There's a banging sound coming from behind the mirror."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_027",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_027"
+   ],
+   "key": "two_way_mirror_027",
+   "category": "dialog",
+   "masked": "A moment later, the manager comes barreling through the door, furious, and pulls Himari and me apart by force."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_028",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_028"
+   ],
+   "key": "two_way_mirror_028",
+   "category": "dialog",
+   "masked": "\"W-wait! Sir, just hear me ou—\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_029",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_029"
+   ],
+   "key": "two_way_mirror_029",
+   "category": "dialog",
+   "masked": "Before I can finish, the manager hits me with a powerful right hook and knocks me to the floor."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_030",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_030"
+   ],
+   "key": "two_way_mirror_030",
+   "category": "dialog",
+   "masked": "\"Damn it... I should've locked the door...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_031",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_031"
+   ],
+   "key": "two_way_mirror_031",
+   "category": "dialog",
+   "masked": "When the manager realizes the door is locked, he has no choice but to slink back to the mirror and watch helplessly as another man satisfies his wife."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_034",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_034"
+   ],
+   "key": "two_way_mirror_034",
+   "category": "dialog",
+   "masked": "\"Why can't I...get into the room?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_035",
+   "ids": [
+    "string_tables/Himari.json::two_way_mirror_035"
+   ],
+   "key": "two_way_mirror_035",
+   "category": "dialog",
+   "masked": "\"Some dude is forcing himself on my wife and...there's nothing I can do!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_001",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_001"
+   ],
+   "key": "himari_two_sleepH_001",
+   "category": "dialog",
+   "masked": "I quietly slip into Himari and the manager's room. They're together, fast asleep in bed."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_002",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_002",
+    "string_tables/Himari.json::himari_sleepH_051"
+   ],
+   "key": "himari_two_sleepH_002",
+   "category": "dialog",
+   "masked": "\"...zzZZzzZZzz...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_003",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_003"
+   ],
+   "key": "himari_two_sleepH_003",
+   "category": "dialog",
+   "masked": "They're both sleeping soundly, completely unaware that I'm standing at the foot of their bed."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_004",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_004",
+    "string_tables/Himari.json::himari_sleepH_053"
+   ],
+   "key": "himari_two_sleepH_004",
+   "category": "dialog",
+   "masked": "\"Himari even looks hot when she's sleeping...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_005",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_005"
+   ],
+   "key": "himari_two_sleepH_005",
+   "category": "dialog",
+   "masked": "\"A wife like that, sleeping right beside him...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_006",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_006"
+   ],
+   "key": "himari_two_sleepH_006",
+   "category": "dialog",
+   "masked": "\"How is the manager still sleeping like a log...?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_007",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_007"
+   ],
+   "key": "himari_two_sleepH_007",
+   "category": "dialog",
+   "masked": "\"He doesn't know how to really appreciate her...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_008",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_008"
+   ],
+   "key": "himari_two_sleepH_008",
+   "category": "dialog",
+   "masked": "\"I guess I'll just have to do it for him...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_009",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_009",
+    "string_tables/Himari.json::himari_sleepH_056"
+   ],
+   "key": "himari_two_sleepH_009",
+   "category": "dialog",
+   "masked": "I've been holding back so long that my cock is aching. I slowly pull it out and carefully slide it into Himari's warm, pink pussy."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_011",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_011"
+   ],
+   "key": "himari_two_sleepH_011",
+   "category": "dialog",
+   "masked": "Himari lets out faint gasps of pleasure. Thankfully, she doesn't wake the manager."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_012",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_012"
+   ],
+   "key": "himari_two_sleepH_012",
+   "category": "dialog",
+   "masked": "\"I'll have to be careful...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_013",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_013",
+    "string_tables/Himari.json::himari_sleepH_060"
+   ],
+   "key": "himari_two_sleepH_013",
+   "category": "dialog",
+   "masked": "The lingering threat of getting caught sharpens the pleasure, making my throbbing cock even more sensitive."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_014",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_014",
+    "string_tables/Himari.json::himari_sleepH_061"
+   ],
+   "key": "himari_two_sleepH_014",
+   "category": "dialog",
+   "masked": "\"I've barely even moved, and...I already feel like I'm going to cum!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_015",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_015",
+    "string_tables/Himari.json::himari_sleepH_062"
+   ],
+   "key": "himari_two_sleepH_015",
+   "category": "dialog",
+   "masked": "I fight the urge to cum, and slowly start thrusting."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_016",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_016",
+    "string_tables/Himari.json::himari_two_sleepH_036",
+    "string_tables/Himari.json::himari_sleepH_063",
+    "string_tables/Himari.json::himari_sleepH_082",
+    "string_tables/Himari.json::himari_DIY_011",
+    "string_tables/Rin.json::water_cleanse_010"
+   ],
+   "key": "himari_two_sleepH_016",
+   "category": "dialog",
+   "masked": "\"Mmmmm...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_017",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_017",
+    "string_tables/Himari.json::himari_sleepH_064"
+   ],
+   "key": "himari_two_sleepH_017",
+   "category": "dialog",
+   "masked": "Himari trembles slightly, feeling the tingle of pleasure even in her sleep. Her huge tits jiggle."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_019",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_019",
+    "string_tables/Himari.json::himari_sleepH_066"
+   ],
+   "key": "himari_two_sleepH_019",
+   "category": "dialog",
+   "masked": "Every time I thrust into the depths of her pussy and smash up against her cervix, Himari's hole grips my cock like a suction cup."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_020",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_020",
+    "string_tables/Himari.json::himari_sleepH_067"
+   ],
+   "key": "himari_two_sleepH_020",
+   "category": "dialog",
+   "masked": "\"You've even got your pussy trained! S-so naughty...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_021",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_021",
+    "string_tables/Himari.json::himari_sleepH_068"
+   ],
+   "key": "himari_two_sleepH_021",
+   "category": "dialog",
+   "masked": "\"I can't even...pull my cock out!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_022",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_022",
+    "string_tables/Himari.json::himari_sleepH_069"
+   ],
+   "key": "himari_two_sleepH_022",
+   "category": "dialog",
+   "masked": "\"H-honey...? Is that...you?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_024",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_024"
+   ],
+   "key": "himari_two_sleepH_024",
+   "category": "dialog",
+   "masked": "Himari doesn't wake up. She just murmurs in her sleep, caught somewhere between consciousness and a dream."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_025",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_025",
+    "string_tables/Himari.json::himari_sleepH_071",
+    "string_tables/Himari.json::blind_h_bed_072"
+   ],
+   "key": "himari_two_sleepH_025",
+   "category": "dialog",
+   "masked": "\"Honestly...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_026",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_026",
+    "string_tables/Himari.json::himari_sleepH_072"
+   ],
+   "key": "himari_two_sleepH_026",
+   "category": "dialog",
+   "masked": "\"Up in the middle of the night... Haaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_027",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_027",
+    "string_tables/Himari.json::himari_sleepH_073"
+   ],
+   "key": "himari_two_sleepH_027",
+   "category": "dialog",
+   "masked": "\"I can't believe how...horny you are...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_028",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_028"
+   ],
+   "key": "himari_two_sleepH_028",
+   "category": "dialog",
+   "masked": "Fortunately, Himari's voice is quiet enough not to wake her husband lying beside her."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_029",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_029",
+    "string_tables/Himari.json::himari_sleepH_075"
+   ],
+   "key": "himari_two_sleepH_029",
+   "category": "dialog",
+   "masked": "\"Why does it feel like...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_030",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_030",
+    "string_tables/Himari.json::himari_sleepH_076"
+   ],
+   "key": "himari_two_sleepH_030",
+   "category": "dialog",
+   "masked": "\"Honey... You feel... Mmmh... *moooan*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_031",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_031",
+    "string_tables/Himari.json::himari_sleepH_077"
+   ],
+   "key": "himari_two_sleepH_031",
+   "category": "dialog",
+   "masked": "\"Y-you feel even bigger than usual...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_032",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_032",
+    "string_tables/Himari.json::himari_sleepH_078"
+   ],
+   "key": "himari_two_sleepH_032",
+   "category": "dialog",
+   "masked": "\"And... Nynngh... S-so hard...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_033",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_033",
+    "string_tables/Himari.json::himari_sleepH_079"
+   ],
+   "key": "himari_two_sleepH_033",
+   "category": "dialog",
+   "masked": "\"You can't usually reach these spots... They're so sensitive...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_034",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_034",
+    "string_tables/Himari.json::himari_sleepH_080"
+   ],
+   "key": "himari_two_sleepH_034",
+   "category": "dialog",
+   "masked": "\"Mmmh... It feels s-s-so good when you hit them... *mooooooan*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_035",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_035",
+    "string_tables/Himari.json::himari_sleepH_081"
+   ],
+   "key": "himari_two_sleepH_035",
+   "category": "dialog",
+   "masked": "\"*whimper*... Nnngh... Aaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_037",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_037",
+    "string_tables/Himari.json::himari_sleepH_083"
+   ],
+   "key": "himari_two_sleepH_037",
+   "category": "dialog",
+   "masked": "\"It feels...so hot...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_041",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_041",
+    "string_tables/Himari.json::himari_sleepH_087"
+   ],
+   "key": "himari_two_sleepH_041",
+   "category": "dialog",
+   "masked": "Himari's reactions get more and more intense. Her pussy begins sucking my cock even more voraciously."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_042",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_042",
+    "string_tables/Himari.json::himari_sleepH_088"
+   ],
+   "key": "himari_two_sleepH_042",
+   "category": "dialog",
+   "masked": "\"Nnngh... Wait...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_043",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_043",
+    "string_tables/Himari.json::himari_sleepH_089"
+   ],
+   "key": "himari_two_sleepH_043",
+   "category": "dialog",
+   "masked": "\"Honey... C-cum inside me...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_045",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_045",
+    "string_tables/Himari.json::himari_sleepH_091"
+   ],
+   "key": "himari_two_sleepH_045",
+   "category": "dialog",
+   "masked": "\"I can't... I can't hold it anymore!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_046",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_046",
+    "string_tables/Himari.json::himari_sleepH_092"
+   ],
+   "key": "himari_two_sleepH_046",
+   "category": "dialog",
+   "masked": "\"Mmmph...!❤\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_047",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_047",
+    "string_tables/Himari.json::himari_sleepH_093"
+   ],
+   "key": "himari_two_sleepH_047",
+   "category": "dialog",
+   "masked": "A huge load of cum floods Himari's womb. She climaxes right there on the bed, without ever waking up."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_two_sleepH_049",
+   "ids": [
+    "string_tables/Himari.json::himari_two_sleepH_049",
+    "string_tables/Himari.json::himari_sleepH_095"
+   ],
+   "key": "himari_two_sleepH_049",
+   "category": "dialog",
+   "masked": "\"Honey... You really fucked me better than ever tonight...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_sleepH_001",
+   "ids": [
+    "string_tables/Himari.json::himari_sleepH_001"
+   ],
+   "key": "himari_sleepH_001",
+   "category": "dialog",
+   "masked": "I quietly slip into Himari and the manager's room. This time, I find Himari sleeping alone."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_sleepH_052",
+   "ids": [
+    "string_tables/Himari.json::himari_sleepH_052"
+   ],
+   "key": "himari_sleepH_052",
+   "category": "dialog",
+   "masked": "Himari is sleeping soundly, completely unaware that I'm approaching the bed."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_sleepH_054",
+   "ids": [
+    "string_tables/Himari.json::himari_sleepH_054"
+   ],
+   "key": "himari_sleepH_054",
+   "category": "dialog",
+   "masked": "\"Her body's so hot... And she's splayed out, right there in front of me...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_sleepH_055",
+   "ids": [
+    "string_tables/Himari.json::himari_sleepH_055"
+   ],
+   "key": "himari_sleepH_055",
+   "category": "dialog",
+   "masked": "\"What man could resist...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_sleepH_058",
+   "ids": [
+    "string_tables/Himari.json::himari_sleepH_058"
+   ],
+   "key": "himari_sleepH_058",
+   "category": "dialog",
+   "masked": "Himari lets out a faint gasp, like a startled little animal."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_sleepH_059",
+   "ids": [
+    "string_tables/Himari.json::himari_sleepH_059"
+   ],
+   "key": "himari_sleepH_059",
+   "category": "dialog",
+   "masked": "\"I gotta be careful or...I'll wake her up!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_sleepH_074",
+   "ids": [
+    "string_tables/Himari.json::himari_sleepH_074"
+   ],
+   "key": "himari_sleepH_074",
+   "category": "dialog",
+   "masked": "Lucky for me, Himari is only talking in her sleep. She doesn't actually wake up."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_002",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_002",
+    "string_tables/Himari.json::himari_elevatorH_043"
+   ],
+   "key": "himari_elevatorH_002",
+   "category": "dialog",
+   "masked": "\"Am I...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_003",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_003",
+    "string_tables/Himari.json::himari_elevatorH_044"
+   ],
+   "key": "himari_elevatorH_003",
+   "category": "dialog",
+   "masked": "\"Stuck?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_004",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_004",
+    "string_tables/Himari.json::himari_elevatorH_045"
+   ],
+   "key": "himari_elevatorH_004",
+   "category": "dialog",
+   "masked": "Himari's thick, juicy ass is wedged in the elevator door."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_006",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_006",
+    "string_tables/Himari.json::himari_elevatorH_047"
+   ],
+   "key": "himari_elevatorH_006",
+   "category": "dialog",
+   "masked": "\"I-is...someone there?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_007",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_007",
+    "string_tables/Himari.json::himari_elevatorH_048"
+   ],
+   "key": "himari_elevatorH_007",
+   "category": "dialog",
+   "masked": "\"H-hello...? Could you maybe...give me a hand?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_008",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_008",
+    "string_tables/Himari.json::himari_elevatorH_049"
+   ],
+   "key": "himari_elevatorH_008",
+   "category": "dialog",
+   "masked": "I say nothing and simply lift her short skirt."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_010",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_010",
+    "string_tables/Himari.json::himari_elevatorH_051"
+   ],
+   "key": "himari_elevatorH_010",
+   "category": "dialog",
+   "masked": "\"T-taking advantage of me like this...at work?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_011",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_011",
+    "string_tables/Himari.json::himari_elevatorH_052"
+   ],
+   "key": "himari_elevatorH_011",
+   "category": "dialog",
+   "masked": "\"Wh-who are you?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_012",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_012",
+    "string_tables/Himari.json::himari_elevatorH_053"
+   ],
+   "key": "himari_elevatorH_012",
+   "category": "dialog",
+   "masked": "I stay silent, ignoring her cries. I quietly slip Himari's panties down around her trembling thighs."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_013",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_013",
+    "string_tables/Himari.json::himari_elevatorH_054"
+   ],
+   "key": "himari_elevatorH_013",
+   "category": "dialog",
+   "masked": "\"You'll never get away with this...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_014",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_014",
+    "string_tables/Himari.json::himari_elevatorH_055"
+   ],
+   "key": "himari_elevatorH_014",
+   "category": "dialog",
+   "masked": "Himari's useless threats only make my cock even harder. Without a word, I thrust it deep inside her quivering pussy."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_016",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_016"
+   ],
+   "key": "himari_elevatorH_016",
+   "category": "dialog",
+   "masked": "\"G-get that nasty thing out of me... N-now!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_017",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_017",
+    "string_tables/Himari.json::himari_elevatorH_058"
+   ],
+   "key": "himari_elevatorH_017",
+   "category": "dialog",
+   "masked": "\"Gyaaah! ...*moan*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_018",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_018",
+    "string_tables/Himari.json::himari_elevatorH_059"
+   ],
+   "key": "himari_elevatorH_018",
+   "category": "dialog",
+   "masked": "\"Why is it...s-s-so biiiiiiiiig?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_021",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_021",
+    "string_tables/Himari.json::himari_elevatorH_062"
+   ],
+   "key": "himari_elevatorH_021",
+   "category": "dialog",
+   "masked": "\"S-stop... P-please... I'm begging you...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_022",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_022",
+    "string_tables/Himari.json::himari_elevatorH_063"
+   ],
+   "key": "himari_elevatorH_022",
+   "category": "dialog",
+   "masked": "\"If someone sees us... Nyaaaaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_025",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_025",
+    "string_tables/Himari.json::himari_elevatorH_067",
+    "string_tables/Ichika.json::Ichika_level_5_71",
+    "string_tables/Ichika.json::Ichika_level_6_68"
+   ],
+   "key": "himari_elevatorH_025",
+   "category": "dialog",
+   "masked": "\"*gasp*... Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_026",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_026",
+    "string_tables/Himari.json::himari_elevatorH_071"
+   ],
+   "key": "himari_elevatorH_026",
+   "category": "dialog",
+   "masked": "\"N-no... Mmmngh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_027",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_027"
+   ],
+   "key": "himari_elevatorH_027",
+   "category": "dialog",
+   "masked": "I summon a clone so I can pummel Himari's holes from both ends."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_029",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_029"
+   ],
+   "key": "himari_elevatorH_029",
+   "category": "dialog",
+   "masked": "\"...*lick*... Gluuuck! *gag*... Gyuuummmmmmph! ...*sluuuurp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_030",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_030"
+   ],
+   "key": "himari_elevatorH_030",
+   "category": "dialog",
+   "masked": "\"...*lick*... Gluck! ...*gag*... Yaaaa! *slurp*... Schloooooorp!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_031",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_031",
+    "string_tables/Himari.json::himari_blowjob_028"
+   ],
+   "key": "himari_elevatorH_031",
+   "category": "dialog",
+   "masked": "\"...*lick*... Gymmmmph... *lick*... *gag*... Hngggg... *slurp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_032",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_032"
+   ],
+   "key": "himari_elevatorH_032",
+   "category": "dialog",
+   "masked": "\"Mmmh... Ahh... Mmph... *sluuuuuurp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_033",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_033"
+   ],
+   "key": "himari_elevatorH_033",
+   "category": "dialog",
+   "masked": "\"...*gag*... Hyaaah... *sluuurp*... Gymmmmmmph... Hyah... *sluuurp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_035",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_035"
+   ],
+   "key": "himari_elevatorH_035",
+   "category": "dialog",
+   "masked": "\"I c-can't hold back anymore...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_036",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_036",
+    "string_tables/Himari.json::himari_elevatorH_075"
+   ],
+   "key": "himari_elevatorH_036",
+   "category": "dialog",
+   "masked": "\"Aaaaaaaaaaagh!!!❤\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_037",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_037"
+   ],
+   "key": "himari_elevatorH_037",
+   "category": "dialog",
+   "masked": "My clone and I cum at the same time, filling both her pretty pink mouth and pussy. Our huge, thick loads drip down both her chin and her thighs."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_039",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_039"
+   ],
+   "key": "himari_elevatorH_039",
+   "category": "dialog",
+   "masked": "\"...*gasp*... Th-there's...s-so much! ...*cough*... *gag*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_057",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_057"
+   ],
+   "key": "himari_elevatorH_057",
+   "category": "dialog",
+   "masked": "\"G-get that disgusting cock out of there! N-now!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_064",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_064"
+   ],
+   "key": "himari_elevatorH_064",
+   "category": "dialog",
+   "masked": "\"I-I'll make sure it hurts...wh-when they kill you! ...*mooooooan*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_068",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_068"
+   ],
+   "key": "himari_elevatorH_068",
+   "category": "dialog",
+   "masked": "\"...*pant*... Hyaa... Mmmph... *moooan*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_069",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_069"
+   ],
+   "key": "himari_elevatorH_069",
+   "category": "dialog",
+   "masked": "\"Nyuuugh... Mmmmph! Hyaaah... Hyaaah... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_070",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_070"
+   ],
+   "key": "himari_elevatorH_070",
+   "category": "dialog",
+   "masked": "\"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_072",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_072"
+   ],
+   "key": "himari_elevatorH_072",
+   "category": "dialog",
+   "masked": "\"If you...keep going... Mmmph... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_074",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_074"
+   ],
+   "key": "himari_elevatorH_074",
+   "category": "dialog",
+   "masked": "\"I...can't hold back!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_076",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_076"
+   ],
+   "key": "himari_elevatorH_076",
+   "category": "dialog",
+   "masked": "Cum erupts deep inside Himari's pussy, my thick load flooding her womb."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_elevatorH_078",
+   "ids": [
+    "string_tables/Himari.json::himari_elevatorH_078"
+   ],
+   "key": "himari_elevatorH_078",
+   "category": "dialog",
+   "masked": "\"Th-there's...so much! H-how can there be so much?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_001",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_001"
+   ],
+   "key": "himari_footH_001",
+   "category": "dialog",
+   "masked": "Himari faces me, trapping my cock tightly between the soles of her feet."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_002",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_002"
+   ],
+   "key": "himari_footH_002",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Mmmh... D-d-does that feel good...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_004",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_004"
+   ],
+   "key": "himari_footH_004",
+   "category": "dialog",
+   "masked": "\"...Nnngh... Gently... Hyaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_005",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_005",
+    "string_tables/Himari.json::himari_breastH_009",
+    "string_tables/Himari.json::himari_blowjob_010"
+   ],
+   "key": "himari_footH_005",
+   "category": "dialog",
+   "masked": "\"Gyaaaah... Nnngh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_006",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_006"
+   ],
+   "key": "himari_footH_006",
+   "category": "dialog",
+   "masked": "\"Mmmh... It's so hot...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_007",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_007"
+   ],
+   "key": "himari_footH_007",
+   "category": "dialog",
+   "masked": "\"I-it's getting bigger...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_008",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_008"
+   ],
+   "key": "himari_footH_008",
+   "category": "dialog",
+   "masked": "\"I'll massage it with...the soles of my feet!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_009",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_009",
+    "string_tables/Himari.json::himari_breastH_011",
+    "string_tables/Himari.json::himari_blowjob_012"
+   ],
+   "key": "himari_footH_009",
+   "category": "dialog",
+   "masked": "\"Mmmnh... Ngh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_010",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_010"
+   ],
+   "key": "himari_footH_010",
+   "category": "dialog",
+   "masked": "\"Good boy... Don't rush...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_011",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_011",
+    "string_tables/Himari.json::himari_breastH_013",
+    "string_tables/Himari.json::himari_trueH_004",
+    "string_tables/Himari.json::himari_blowjob_017"
+   ],
+   "key": "himari_footH_011",
+   "category": "dialog",
+   "masked": "\"Ooooh... Nnnyah... *moooan*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_012",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_012"
+   ],
+   "key": "himari_footH_012",
+   "category": "dialog",
+   "masked": "\"My toes are rubbing it... Mmmngh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_013",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_013",
+    "string_tables/Himari.json::himari_breastH_015",
+    "string_tables/Himari.json::himari_blowjob_020"
+   ],
+   "key": "himari_footH_013",
+   "category": "dialog",
+   "masked": "\"Gyuuuh... *MOOOAN*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_014",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_014"
+   ],
+   "key": "himari_footH_014",
+   "category": "dialog",
+   "masked": "\"Am I doing it...too hard?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_015",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_015",
+    "string_tables/Himari.json::himari_trueH_010"
+   ],
+   "key": "himari_footH_015",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Mmmh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_016",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_016",
+    "string_tables/Himari.json::himari_breastH_006"
+   ],
+   "key": "himari_footH_016",
+   "category": "dialog",
+   "masked": "\"So hot... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_018",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_018",
+    "string_tables/Himari.json::himari_trueH_008"
+   ],
+   "key": "himari_footH_018",
+   "category": "dialog",
+   "masked": "\"Ahh... Nnngh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_019",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_019"
+   ],
+   "key": "himari_footH_019",
+   "category": "dialog",
+   "masked": "\"You can cum...whenever you want... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_021",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_021"
+   ],
+   "key": "himari_footH_021",
+   "category": "dialog",
+   "masked": "A hot jet of cum erupts from my massive, throbbing cock, splattering all over Himari's cute face."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_023",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_023"
+   ],
+   "key": "himari_footH_023",
+   "category": "dialog",
+   "masked": "\"...*gasp*... Y-you sprayed everywhere!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_024",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_024"
+   ],
+   "key": "himari_footH_024",
+   "category": "dialog",
+   "masked": "A hot jet spurts from my dick, coating Himari's entire foot in cum. It even oozes between her little wriggling toes."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_026",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_026"
+   ],
+   "key": "himari_footH_026",
+   "category": "dialog",
+   "masked": "\"My foot's so sticky!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_027",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_027"
+   ],
+   "key": "himari_footH_027",
+   "category": "dialog",
+   "masked": "As the hot stream bursts from my dick, Himari presses down hard on the head of my cock. A huge load shoots out like a high-pressure jet, glazing the soles of her feet."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_029",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_029"
+   ],
+   "key": "himari_footH_029",
+   "category": "dialog",
+   "masked": "Himari gently lifts her foot, sticky strands of cum stretching between her toes and the head of my cock."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_footH_030",
+   "ids": [
+    "string_tables/Himari.json::himari_footH_030"
+   ],
+   "key": "himari_footH_030",
+   "category": "dialog",
+   "masked": "\"You came s-so much...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_001",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_001"
+   ],
+   "key": "himari_breastH_001",
+   "category": "dialog",
+   "masked": "Himari kneels in front of me, her heavy tits hanging low and pressing around my fat cock."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_002",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_002"
+   ],
+   "key": "himari_breastH_002",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Mmmh... My boobs are really soft, aren't they...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_004",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_004",
+    "string_tables/Himari.json::himari_blowjob_006",
+    "string_tables/Rin.json::rin_footH_002",
+    "string_tables/Rin.json::rin_footH_015"
+   ],
+   "key": "himari_breastH_004",
+   "category": "dialog",
+   "masked": "\"Nnngh... Hyaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_005",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_005"
+   ],
+   "key": "himari_breastH_005",
+   "category": "dialog",
+   "masked": "\"*gasp*... It's gotten...s-so big!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_008",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_008"
+   ],
+   "key": "himari_breastH_008",
+   "category": "dialog",
+   "masked": "\"How about I massage you...with these?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_010",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_010"
+   ],
+   "key": "himari_breastH_010",
+   "category": "dialog",
+   "masked": "\"Good boy... Don't rush now...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_012",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_012"
+   ],
+   "key": "himari_breastH_012",
+   "category": "dialog",
+   "masked": "\"My nipples are rubbing up against it... Mmmmmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_014",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_014"
+   ],
+   "key": "himari_breastH_014",
+   "category": "dialog",
+   "masked": "\"Does it feel good...wh-when I squeeze your big, thick cock like this? ...*whimper*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_016",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_016"
+   ],
+   "key": "himari_breastH_016",
+   "category": "dialog",
+   "masked": "\"My body feels...s-s-so hot!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_017",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_017"
+   ],
+   "key": "himari_breastH_017",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Mmmh... Relax... J-just leave everything to me! Nnnnnnyaaagh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_018",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_018"
+   ],
+   "key": "himari_breastH_018",
+   "category": "dialog",
+   "masked": "\"You're trembling so much! How cute...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_019",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_019"
+   ],
+   "key": "himari_breastH_019",
+   "category": "dialog",
+   "masked": "\"You don't have to hold back... Let it out all over me...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_021",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_021"
+   ],
+   "key": "himari_breastH_021",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Honestly...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_022",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_022"
+   ],
+   "key": "himari_breastH_022",
+   "category": "dialog",
+   "masked": "\"Y-you came all over my face!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_023",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_023"
+   ],
+   "key": "himari_breastH_023",
+   "category": "dialog",
+   "masked": "As I'm about to cum, Himari flicks the tip of her tongue against the bulging head of my cock."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_025",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_025"
+   ],
+   "key": "himari_breastH_025",
+   "category": "dialog",
+   "masked": "\"Hehe... You're even more sensitive than I thought...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_026",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_026"
+   ],
+   "key": "himari_breastH_026",
+   "category": "dialog",
+   "masked": "As I get closer and closer to dumping my load, Himari starts to slurp on my cock even faster."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_028",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_028"
+   ],
+   "key": "himari_breastH_028",
+   "category": "dialog",
+   "masked": "\"Gyaaaaaagh... My mouth is full of cum... *gag*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_029",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_029"
+   ],
+   "key": "himari_breastH_029",
+   "category": "dialog",
+   "masked": "Himari sticks out her tongue a little. Thick cum slowly dribbles to the tip and drips onto her huge, snow-white tits."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_breastH_030",
+   "ids": [
+    "string_tables/Himari.json::himari_breastH_030"
+   ],
+   "key": "himari_breastH_030",
+   "category": "dialog",
+   "masked": "\"Look... My tits smell like you now... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_001",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_001"
+   ],
+   "key": "himari_trueH_001",
+   "category": "dialog",
+   "masked": "Himari straddles my lap. She eagerly lines her pussy up with my cock before plunging down on it."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_002",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_002"
+   ],
+   "key": "himari_trueH_002",
+   "category": "dialog",
+   "masked": "\"...*gasp*... Hyaaah... Slower...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_003",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_003"
+   ],
+   "key": "himari_trueH_003",
+   "category": "dialog",
+   "masked": "\"Mmmngh... Nnngh... Aaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_005",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_005"
+   ],
+   "key": "himari_trueH_005",
+   "category": "dialog",
+   "masked": "\"Yeeeah... R-right there!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_006",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_006"
+   ],
+   "key": "himari_trueH_006",
+   "category": "dialog",
+   "masked": "\"...*whimper*... H-harder... Mmmngh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_007",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_007"
+   ],
+   "key": "himari_trueH_007",
+   "category": "dialog",
+   "masked": "\"Mmmmph... Hyaaaah... Aaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_009",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_009",
+    "string_tables/Himari.json::himari_trueH_017"
+   ],
+   "key": "himari_trueH_009",
+   "category": "dialog",
+   "masked": "\"S-so intense... Hyaaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_011",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_011"
+   ],
+   "key": "himari_trueH_011",
+   "category": "dialog",
+   "masked": "\"It's hitting me...so deep inside!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_012",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_012"
+   ],
+   "key": "himari_trueH_012",
+   "category": "dialog",
+   "masked": "\"Mmmph... Gyaaah... Mmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_013",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_013"
+   ],
+   "key": "himari_trueH_013",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Nnngh... Gyaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_014",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_014"
+   ],
+   "key": "himari_trueH_014",
+   "category": "dialog",
+   "masked": "\"Mmmph... Aaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_015",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_015"
+   ],
+   "key": "himari_trueH_015",
+   "category": "dialog",
+   "masked": "\"Ngh... Haaah... S-s-so hot... It feels soooooooo good... *MOAN*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_018",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_018"
+   ],
+   "key": "himari_trueH_018",
+   "category": "dialog",
+   "masked": "\"Hyaaah... I'm about to cum! ...*mooooooan*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_019",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_019"
+   ],
+   "key": "himari_trueH_019",
+   "category": "dialog",
+   "masked": "\"I'm cumming! I'm cumming! I'm cumming! I'm...C-C-CUMMIIIIIIIIING!!!❤\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_trueH_020",
+   "ids": [
+    "string_tables/Himari.json::himari_trueH_020"
+   ],
+   "key": "himari_trueH_020",
+   "category": "dialog",
+   "masked": "\"...*pant*... Oh my... You filled me up again...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_001",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_001"
+   ],
+   "key": "himari_blowjob_001",
+   "category": "dialog",
+   "masked": "The bathroom is filled with steam. I press my cock against Himari's soft lips."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_002",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_002"
+   ],
+   "key": "himari_blowjob_002",
+   "category": "dialog",
+   "masked": "Himari is still fast asleep. She doesn't resist. Her mouth hangs slightly open."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_003",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_003"
+   ],
+   "key": "himari_blowjob_003",
+   "category": "dialog",
+   "masked": "\"I'm sure I won't wake her...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_004",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_004"
+   ],
+   "key": "himari_blowjob_004",
+   "category": "dialog",
+   "masked": "I slowly slip my cock into her mouth. The wet heat of her tongue feels completely different from her pussy. Her throat immediately envelops my thick shaft."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_005",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_005"
+   ],
+   "key": "himari_blowjob_005",
+   "category": "dialog",
+   "masked": "\"Gyuuuh... *gag*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_009",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_009"
+   ],
+   "key": "himari_blowjob_009",
+   "category": "dialog",
+   "masked": "\"Hymmmmmph... *gulp*... Gyaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_011",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_011"
+   ],
+   "key": "himari_blowjob_011",
+   "category": "dialog",
+   "masked": "\"...*slurp*... Gynngh... Mmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_014",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_014"
+   ],
+   "key": "himari_blowjob_014",
+   "category": "dialog",
+   "masked": "\"This is incredible...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_015",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_015"
+   ],
+   "key": "himari_blowjob_015",
+   "category": "dialog",
+   "masked": "\"Her tongue is wrapping itself around my dick...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_016",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_016"
+   ],
+   "key": "himari_blowjob_016",
+   "category": "dialog",
+   "masked": "Although Himari is still fast asleep, her body reacts instinctively."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_018",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_018"
+   ],
+   "key": "himari_blowjob_018",
+   "category": "dialog",
+   "masked": "\"Mmmph... *slurp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_019",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_019"
+   ],
+   "key": "himari_blowjob_019",
+   "category": "dialog",
+   "masked": "\"Gyaaah... Mmmph... Pyaaah... *gulp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_021",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_021"
+   ],
+   "key": "himari_blowjob_021",
+   "category": "dialog",
+   "masked": "\"*sluuuuuurp*... Nyaaah... Mmmph... *gulp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_022",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_022"
+   ],
+   "key": "himari_blowjob_022",
+   "category": "dialog",
+   "masked": "\"Hynnnngh...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_023",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_023"
+   ],
+   "key": "himari_blowjob_023",
+   "category": "dialog",
+   "masked": "\"O-oh no...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_024",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_024"
+   ],
+   "key": "himari_blowjob_024",
+   "category": "dialog",
+   "masked": "\"This feels a little...too good...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_025",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_025"
+   ],
+   "key": "himari_blowjob_025",
+   "category": "dialog",
+   "masked": "The pleasure builds until I'm nearly at my limit. I can't help but speed up my thrusts."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_026",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_026"
+   ],
+   "key": "himari_blowjob_026",
+   "category": "dialog",
+   "masked": "\"...*slurp*... Mmmm... Yaaaa... *moan*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_027",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_027"
+   ],
+   "key": "himari_blowjob_027",
+   "category": "dialog",
+   "masked": "\"...*gag*... Nnyaaah... *slurp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_029",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_029"
+   ],
+   "key": "himari_blowjob_029",
+   "category": "dialog",
+   "masked": "\"Mmmph... Mmmmmph! Gyuuuh... *sluuurp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_030",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_030"
+   ],
+   "key": "himari_blowjob_030",
+   "category": "dialog",
+   "masked": "\"I can't hold it...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_031",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_031",
+    "string_tables/Ichika.json::Ichika_level_6_83"
+   ],
+   "key": "himari_blowjob_031",
+   "category": "dialog",
+   "masked": "\"C-cumming!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_032",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_032"
+   ],
+   "key": "himari_blowjob_032",
+   "category": "dialog",
+   "masked": "\"Hynnnnnghhh!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_033",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_033"
+   ],
+   "key": "himari_blowjob_033",
+   "category": "dialog",
+   "masked": "I thrust hard, and a white fountain erupts deep in Himari's throat."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_034",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_034"
+   ],
+   "key": "himari_blowjob_034",
+   "category": "dialog",
+   "masked": "\"Aaaaah! ...*gasp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_blowjob_035",
+   "ids": [
+    "string_tables/Himari.json::himari_blowjob_035"
+   ],
+   "key": "himari_blowjob_035",
+   "category": "dialog",
+   "masked": "Satisfied by the sight of Himari's sleeping face thoroughly ruined by my load, I leave the bathroom."
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_002",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_002"
+   ],
+   "key": "blind_h_bed_002",
+   "category": "dialog",
+   "masked": "\"Honey... Why do you always make me wear this?\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_003",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_003"
+   ],
+   "key": "blind_h_bed_003",
+   "category": "dialog",
+   "masked": "Himari and the manager are on their bed. He wears women's underwear as he gently makes love to her. She's wearing a blindfold."
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_004",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_004"
+   ],
+   "key": "blind_h_bed_004",
+   "category": "dialog",
+   "masked": "\"I __VAR_0__can't see__VAR_1__ a thing...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_005",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_005"
+   ],
+   "key": "blind_h_bed_005",
+   "category": "dialog",
+   "masked": "\"It feels...so strange...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_006",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_006"
+   ],
+   "key": "blind_h_bed_006",
+   "category": "dialog",
+   "masked": "\"Does it?\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_007",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_007"
+   ],
+   "key": "blind_h_bed_007",
+   "category": "dialog",
+   "masked": "\"Then why does it seem like it's turning you on?\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_008",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_008"
+   ],
+   "key": "blind_h_bed_008",
+   "category": "dialog",
+   "masked": "\"Your little pussy is...tighter than ever!\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_009",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_009"
+   ],
+   "key": "blind_h_bed_009",
+   "category": "dialog",
+   "masked": "\"*MOAN*... Hyaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_010",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_010"
+   ],
+   "key": "blind_h_bed_010",
+   "category": "dialog",
+   "masked": "\"M-maybe... B-but still...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_011",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_011"
+   ],
+   "key": "blind_h_bed_011",
+   "category": "dialog",
+   "masked": "\"I'd rather...take it off...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_012",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_012"
+   ],
+   "key": "blind_h_bed_012",
+   "category": "dialog",
+   "masked": "\"Well, you can't.\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_013",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_013"
+   ],
+   "key": "blind_h_bed_013",
+   "category": "dialog",
+   "masked": "\"Why don't you keep it on until we're finished...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_014",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_014"
+   ],
+   "key": "blind_h_bed_014",
+   "category": "dialog",
+   "masked": "\"Gyaah... Mmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_015",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_015"
+   ],
+   "key": "blind_h_bed_015",
+   "category": "dialog",
+   "masked": "\"Nnngh... It's s-so dark...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_016",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_016"
+   ],
+   "key": "blind_h_bed_016",
+   "category": "dialog",
+   "masked": "\"Nynnnnnngh... I-it's pitch-black...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_017",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_017"
+   ],
+   "key": "blind_h_bed_017",
+   "category": "dialog",
+   "masked": "\"Hyaaah... It makes me feel so uneasy...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_018",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_018"
+   ],
+   "key": "blind_h_bed_018",
+   "category": "dialog",
+   "masked": "\"What if someone is...watching us?\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_019",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_019"
+   ],
+   "key": "blind_h_bed_019",
+   "category": "dialog",
+   "masked": "Her words startle me a little."
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+
+## cum -> mani (22)
+  E_Alice_CG_05_3::line_085
+    SRC '"So don\'t worry, fuck away! ♥ Please... cum as much as you want inside me...! ♥"'
+    OUT '"Jadi tenang aja, ngentot yang puas! ♥ Tolong... keluar sebanyak yang kamu mau di dalam aku...! ♥"'
+  E_Alice_CG_07_3::line_047
+    SRC '"Captain... ♥ please watch my pussy... ♥get stretched open by someone else\'s cock...♥ Do it, cum...♥"'
+    OUT '"Kapten... ♥ tolong liat memekku... ♥ diregangin kontol orang lain...♥ Ayo, keluar...♥"'
+  E_Alice_CG_08_3::line_049
+    SRC '"Ahhh, mmm! Cum, yes, nnnngh—! ♥♥♥"'
+    OUT '"Ahhh, mmm! Keluar, iya, nnnngh—! ♥♥♥"'
+  E_Alice_CG_09_3::line_039
+    SRC '"Once I\'m carrying his baby... ♥ you can cum inside me as much as you want... ♥ but until then... ♥"'
+    OUT '"Begitu aku udah bawa bayinya... ♥ kalian boleh keluar di dalem aku sebanyak yang kalian mau... ♥ tapi sampai '
+  E_Alice_CG_09_3::line_079
+    SRC '"Don\'t tell me you\'re all about to cum at once... ♥ No... ♥ If you do that to me, I\'ll... ah ♥"'
+    OUT '"Jangan bilang kalian semua mau keluar bareng... ♥ Jangan... ♥ Kalau kalian gituin aku, aku bakal... ah ♥"'
+  E_Anto_CG_04_3::line_025
+    SRC '"What\'s the hold up? Come over here, hurry! Who\'s gonna make me cum today?"'
+    OUT '"Kenapa lama? Sini, cepetan! Siapa yang bakal bikin gue keluar hari ini?"'
+
+## hell -> neraka (18)
+  E_Alice_CG_10_2::line_003
+    SRC '"Hell yeah! We won!"'
+    OUT '"Asik! Kita menang!"'
+  E_Anto_CG_02_1::line_025
+    SRC '"Now that\'s what I\'m talking about! Round two—and there\'s no way in hell I\'m losing this time!"'
+    OUT '"Nah gitu dong! Ronde dua—dan kali ini nggak mungkin gue kalah!"'
+  E_Anto_CG_02_3::line_007
+    SRC '"Why the hell does a treasure chest have tentacles?!"'
+    OUT '"Kenapa sih peti harta karun punya tentakel?!"'
+  E_Anto_CG_04_3::line_011
+    SRC '"Hell no! I fantasize about you every single night, Anto!"'
+    OUT '"Nggak mungkin! Gue ngebayangin lu tiap malem, Anto!"'
+  E_Anto_CG_05_1::line_023
+    SRC '"Right? Sketchy as hell. And who in their right mind would even need a Claw-Tongued Frog\'s brain anyway?"'
+    OUT '"Iya, kan? Curiga banget. Lagian siapa orang waras yang butuh otak Katak Lidah Cakar?"'
+  E_Anto_CG_05_1::line_031
+    SRC '"Sounds like you might have to deal with two of them at once. And whatever the client\'s after is suspicious as'
+    OUT '"Kayaknya lu bakal ngadepin dua sekaligus. Dan apa pun yang dikincer kliennya juga curiga banget."'
+
+## drink -> minuman (13)
+  E_Alice_CG_01_1::line_079
+    SRC '"...Seriously? Scared of rough faces? Ninety percent of the guys who drink here look like killers!"'
+    OUT '"...Serius? Takut sama muka kasar? Sembilan puluh persen lelaki yang minum di sini mukanya kayak pembunuh!"'
+  E_Alice_CG_01_1::line_095
+    SRC '"...with your back turned to the patrons while they drink and play their games."'
+    OUT '"...dengan punggung menghadap pelanggan sementara mereka minum dan main permainan mereka."'
+  E_Alice_CG_05_1::line_015
+    SRC '"Alice... you\'ve had quite a lot to drink. You\'re drunk as a skunk."'
+    OUT '"Alice... lu udah minum kebanyakan. Mabuk berat lu."'
+  E_Alice_CG_05_1::line_029
+    SRC '"Huh? Whassamatter, ya shay? Haven\'t had enuff ta drink yet? Then c\'mon, \'ave anotha drink wiv me!"'
+    OUT '"Huh? Kenapa, say? Belum cukup minumnya? Ayo dong, minum lagi bareng gue!"'
+  E_Alice_CG_05_1::line_033
+    SRC '"Sorry folks, but I think she\'s hit her limit for tonight... You can drink with her again next time."'
+    OUT '"Maaf, geng, kayaknya dia udah mentok buat malam ini... Lain kali kalian bisa minum bareng dia lagi."'
+  E_Alice_CG_05_3::line_005
+    SRC '"No, no, we\'d like to show our gratitude. You\'re a fine server, and deserve a reward! We\'ll make sure you drin'
+    OUT '"Nggak, nggak, kita mau nunjukin rasa terima kasih. Lu pelayan yang bagus, dan pantes dapet hadiah! Kita pasti'
+
+## damn -> sial (11)
+  E_Alice_CG_08_1::line_053
+    SRC '"Damn right! Y\'know what, I brought a pal of mine tonight who can\'t hold his drink... Hey, fella! C\'mere, try '
+    OUT '"Bener banget! Tau nggak, malam ini gue bawa temen yang nggak tahan minuman... Hei, kawan! Sini, coba ini!"'
+  E_Alice_CG_10_2::line_011
+    SRC '"That was a damn good game."'
+    OUT '"Tadi permainan yang bagus banget."'
+  E_Anto_CG_03_1::line_025
+    SRC '"Who knows? I might be so damn cute someone\'ll carry me off right under your nose."'
+    OUT '"Siapa tau? Gue bisa jadi lucu banget sampe ada yang bawa gue kabur tepat di depan idung lu."'
+  E_Anto_CG_05_3::line_047
+    SRC '"Hounded by spears the entire damn time... That was easily the worst quest ever."'
+    OUT '"Diburu tombak terus sepanjang waktu... Ini jelas quest terburuk yang pernah ada."'
+  E_Anto_CG_06_3::line_041
+    SRC '"Tricking me out here to hunt slimes... You planned this the whole damn time, didn\'t you, you little brat?!"'
+    OUT '"Ngibulin gue ke sini buat buru slime... Dari awal lu udah ngrencanain ini, kan, bocah nakal?!"'
+  E_Anto_CG_07_3::line_035
+    SRC '"My fault? Why do you always have to be so damn stubborn?"'
+    OUT '"Salah gue? Kenapa lu selalu aja keras kepala banget?"'
+
+## cumming -> muncrat (9)
+  E_Alice_CG_06_3::line_077
+    SRC '"If you\'re all cumming so hard, each and every day... You\'ll get worn out. I\'ll make sure to whip up more stam'
+    OUT '"Kalau kalian semua keluar sebanyak itu, tiap hari... Kalian bakal capek. Aku pastiin bikin lebih banyak ramua'
+  E_Alice_CG_09_1::line_047
+    SRC "To be honest, there wasn't really any downside to it all. Perhaps only that cumming insider her so often left "
+    OUT 'Jujur, sebenernya nggak ada sisi buruknya. Mungkin cuma karena sering keluar di dalemnya bikin Alice selalu te'
+  E_Anto_CG_07_3::line_145
+    SRC '"Like I can even look right now... No, no, nooo ❤ Aaaahhhhh!! I\'m cumming, I\'m cumming, I\'m cummiiiing!!!"'
+    OUT '"Mana bisa lihat sekarang... Nggak, nggak, nggak ❤ Aaaahhhhh!! Gue keluar, gue keluar, gue keluaaaar!!!"'
+  E_Anto_CG_08_3::line_065
+    SRC '"Look! ❤ Here it is, what you all wanted to see—a bitch\'s pussy right after cumming! ❤"'
+    OUT '"Lihat! ❤ Ini dia yang kalian semua pengen lihat—memek jalang abis keluar! ❤"'
+  E_Anto_CG_08_3::line_093
+    SRC 'The camera zoomed in for a crisp close-up of her pussy, still oversensitive from cumming like a bitch in heat.'
+    OUT 'Kamera ngezoom buat close-up tajam memeknya, yang masih kelewat sensitif abis keluar kayak jalang birahi.'
+  E_Anto_CG_08_3::line_151
+    SRC '"Ahhh... ❤ I\'m cumming, I\'m cummiiing! ❤"'
+    OUT '"Ahhh... ❤ Gue keluar, gue keluaaaar! ❤"'
+
+## milk -> susu (7)
+  E_Alice_CG_08_1::line_079
+    SRC '"But sir, I uh... It\'s kind of awkward, \'cause it\'s my breast milk they\'re drinking. I don\'t know if I can..."'
+    OUT '"Tapi, Kapten, aku, eh... agak canggung, soalnya yang mereka minum itu ASI aku. Aku nggak tahu bisa atau nggak'
+  E_Alice_CG_08_3::line_037
+    SRC '"Once I\'ve made enough... I\'ll milk your cum. Every drop... ♥"'
+    OUT '"Setelah aku bikin cukup banyak... aku bakal perah mani kalian. Tiap tetesnya... ♥"'
+  E_Alice_CG_08_3::line_041
+    SRC "The gold kept rolling in. Business was booming, and people couldn't get enough of the breast milk. The only re"
+    OUT 'Emas terus ngalir. Bisnisnya meledak, dan orang nggak pernah cukup sama ASI-nya. Satu-satunya masalah beneran '
+  E_Alice_CG_08_3::line_095
+    SRC 'Her pleasure only grew, and with it, our stock of her breask milk.'
+    OUT 'Kenikmatannya makin jadi, dan bersamanya, stok ASI kita juga nambah.'
+  E_Alice_CG_10_3::line_037
+    SRC 'Alice began to leak breast milk.'
+    OUT 'Alice mulai bocor ASI.'
+  E_Anto_CG_06_3::line_055
+    SRC 'Her body convulsed violently and she clamped down hard, using her pussy to milk my cock like a starving mouth.'
+    OUT 'Badannya kejang parah dan dia ngencep kenceng, pake memeknya buat meres kontol gue kayak mulut kelaparan.'
+
+## fucking -> ngentot (6)
+  E_Alice_CG_06_3::line_029
+    SRC '"Nngh... Thank you... Captain. ♥ You\'re so fucking hard... and... warm, too..."'
+    OUT '"Nngh... Makasih... Kapten. ♥ Keras banget... dan... hangat juga..."'
+  E_Anto_CG_07_3::line_185
+    SRC '"Hey! This whole thing was just a fucking farce!"'
+    OUT '"Hei! Semua ini cuma drama sialan!"'
+  E_Anto_CG_08_3::line_099
+    SRC '"Still haven\'t learned your lesson, you fucking bitch?!"'
+    OUT '"Masih belum kapok juga, jalang sialan?!"'
+  E_Anto_CG_09_1::line_021
+    SRC '"Mmph... so fucking hot..."'
+    OUT '"Mmph... panas banget sial..."'
+  E_Hetty_CG_03_3::line_011
+    SRC '"You fucking slut...! You used to suck us dry like your life depended on it...!"'
+    OUT '"Dasar jalang...! Dulu kamu nyedot kita sampai kering kayak nyawa taruhannya...!"'
+  E_Hetty_CG_05_3::line_065
+    SRC '"Hahaha, works like a charm every fucking time."'
+    OUT '"Hahaha, manjur banget tiap kali, sialan."'
+
+## breast -> dada (5)
+  E_Alice_CG_08_1::line_079
+    SRC '"But sir, I uh... It\'s kind of awkward, \'cause it\'s my breast milk they\'re drinking. I don\'t know if I can..."'
+    OUT '"Tapi, Kapten, aku, eh... agak canggung, soalnya yang mereka minum itu ASI aku. Aku nggak tahu bisa atau nggak'
+  E_Alice_CG_08_3::line_041
+    SRC "The gold kept rolling in. Business was booming, and people couldn't get enough of the breast milk. The only re"
+    OUT 'Emas terus ngalir. Bisnisnya meledak, dan orang nggak pernah cukup sama ASI-nya. Satu-satunya masalah beneran '
+  E_Alice_CG_10_3::line_037
+    SRC 'Alice began to leak breast milk.'
+    OUT 'Alice mulai bocor ASI.'
+  E_Hetty_CG_01_3::line_013
+    SRC 'A slow bead of sweat rolled from her collarbone and traced the heavy curve of her breast.'
+    OUT 'Satu tetes keringat pelan-pelan ngalir dari tulang selangkanya dan nyusurin lengkungan payudaranya yang berat.'
+  E_Hetty_CG_01_3::line_023
+    SRC 'One of them reached around her shoulder and closed his hand over a full, heavy breast.'
+    OUT 'Salah satu dari mereka nyamperin lewat balik bahunya dan ngeremus satu payudaranya yang penuh dan berat.'
+
+## fuck -> ngentot (4)
+  E_Alice_CG_05_3::line_097
+    SRC '"Haahh, fuck...! ♥ Ohh... I p-promise..."'
+    OUT '"Haahh, sial...! ♥ Ohh... A-aku janji..."'
+  E_Alice_CG_08_3::line_029
+    SRC '"Fuck, that feels... good... *Slurp-slurp* Nnnngh! ♥"'
+    OUT '"Sial, rasanya... enak... *Slurp-slurp* Nnnngh! ♥"'
+  E_Hetty_CG_02_3::line_087
+    SRC '"Fuck, they\'re so soft and full...!"'
+    OUT '"Sial, empuk banget dan penuh...!"'
+  E_Hetty_CG_03_3::line_031
+    SRC '"Shut the fuck up, bitch!"'
+    OUT '"Diem aja, jalang!"'
+
+## card game -> permainan kartu (3)
+  E_Alice_CG_10_1::line_069
+    SRC 'The patrons perked up the second they heard Alice wanted to challenge me to a card game.'
+    OUT 'Pelanggan langsung bersemangat begitu denger Alice mau nantang gue main kartu.'
+  E_Anto_CG_07_3::line_081
+    SRC '"Nngh... don\'t think winning a card game gives you the right... to fuck a girl like me..."'
+    OUT '"Nngh... jangan mikir menang kartu bikin kalian berhak... ngentot cewek kayak gue..."'
+  E_Hetty_CG_07_4::line_021
+    SRC 'Never again would I casually challenge Hetty to a card game.'
+    OUT 'Gue nggak akan lagi-lagi iseng nantangin Hetty main kartu.'
+
+## brat -> bocah nakal (3)
+  E_Hetty_CG_05_3::line_037
+    SRC '"Doing this for someone other than your husband for once? What\'s this brat to you?"'
+    OUT '"Kali ini ngelakuin buat orang selain suamimu? Anak ingusan ini siapa buat kamu?"'
+  E_Hetty_CG_05_3::line_051
+    SRC '"Big talk for a cheating slut... ♥ You\'re here getting gangbanged while giving this brat bedroom eyes, and you'
+    OUT '"Besar banget omongannya buat jalang yang selingkuh... ♥ Kamu di sini digilir rame-rame sambil ngelirik genit '
+  E_Hetty_CG_05_3::line_089
+    SRC '"You really let yourself get won over so easily by that brat...?"'
+    OUT '"Kamu beneran gampang banget ditaklukin sama anak ingusan itu...?"'
+
+## Miss -> Nona (2)
+  E_Alice_CG_10_1::line_051
+    SRC 'I took off my apron, handed Alice her drink, and sat down beside her. The feverish heat rolling off her skin w'
+    OUT 'Gue lepas celemek, kasih Alice minumannya, dan duduk di sebelahnya. Panas demam yang ngembus dari kulitnya mus'
+  E_Anto_CG_02_1::line_019
+    SRC '"I\'m just giving you a heads-up—stay this dense, and you\'re gonna miss out on the good stuff!"'
+    OUT '"Gue cuma ngasih aba-aba—kalau lu tetep begoblok gini, lu bakal ketinggalan hal yang enak!"'
+
+## make me cum -> bikin aku keluar (2)
+  E_Anto_CG_04_3::line_025
+    SRC '"What\'s the hold up? Come over here, hurry! Who\'s gonna make me cum today?"'
+    OUT '"Kenapa lama? Sini, cepetan! Siapa yang bakal bikin gue keluar hari ini?"'
+  E_Anto_CG_07_3::line_107
+    SRC '"Pound me more... ❤ Make me cum ❤"'
+    OUT '"Hajar terus... ❤ Bikin gue keluar ❤"'
+
+## lordling -> bangsawan kecil (2)
+  E_Hetty_CG_05_3::line_101
+    SRC "Pinned in the lordling's grip, she trembled without stopping. No longer able to maintain her composure, she le"
+    OUT 'Tertahan dalam cengkeraman bangsawan itu, dia gemetar tanpa henti. Udah nggak bisa jaga ketenangan, dia ngelua'
+  E_Hetty_CG_08_1::line_035
+    SRC '"No lordling. I want you to give ME a blowjob."'
+    OUT '"Nggak ada bangsawan. Gue mau KAMU yang blowjob gue."'
+
+## Boss -> Bos (1)
+  E_Alice_CG_09_2::line_005
+    SRC "She hadn't even registered that it wasn't her boss standing there. The orgasm had left her floating, everythin"
+    OUT 'Dia bahkan belum sadar kalau yang berdiri di situ bukan atasannya. Orgasmenya bikin dia melayang, semuanya kab'
+
+## cum inside -> keluar di dalam (1)
+  E_Alice_CG_09_3::line_039
+    SRC '"Once I\'m carrying his baby... ♥ you can cum inside me as much as you want... ♥ but until then... ♥"'
+    OUT '"Begitu aku udah bawa bayinya... ♥ kalian boleh keluar di dalem aku sebanyak yang kalian mau... ♥ tapi sampai '
+
+## about to cum -> hampir keluar (1)
+  E_Alice_CG_09_3::line_079
+    SRC '"Don\'t tell me you\'re all about to cum at once... ♥ No... ♥ If you do that to me, I\'ll... ah ♥"'
+    OUT '"Jangan bilang kalian semua mau keluar bareng... ♥ Jangan... ♥ Kalau kalian gituin aku, aku bakal... ah ♥"'
+
+## pet -> piaraan (1)
+  E_Hetty_CG_07_3::line_109
+    SRC 'What could a woman who loved her husband so deeply be feeling through each of these acts of immoral infidelity'
+    OUT 'Apa yang dirasain perempuan yang cintanya sedalem itu ke suaminya di tiap perbuatan perselingkuhan amoral ini?'

@@ -1,0 +1,1812 @@
+{
+ "chunk": "c36",
+ "table": "Web",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_yardshroom_Description",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_yardshroom_Description"
+   ],
+   "key": "webpage_leafbook_yardshroom_Description",
+   "category": "dialog",
+   "masked": "Jokingly called the __VAR_0__'God of Diarrhea'__VAR_1__—it'll have you trapped in the bathroom within ten minutes."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_godmeat_Description",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_godmeat_Description"
+   ],
+   "key": "webpage_leafbook_godmeat_Description",
+   "category": "dialog",
+   "masked": "May cause elevated blood pressure, increased heart rate, dilated pupils, persistent erections, __VAR_0__visual distortion__VAR_1__, and other effects."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_blueshroom_Description",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_blueshroom_Description"
+   ],
+   "key": "webpage_leafbook_blueshroom_Description",
+   "category": "dialog",
+   "masked": "An edible mushroom. Remove the mushroom's pustules completely before cooking, or they will cause __VAR_0__extreme drowsiness__VAR_1__."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_dotty_Description",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_dotty_Description"
+   ],
+   "key": "webpage_leafbook_dotty_Description",
+   "category": "dialog",
+   "masked": "A plumber discovered the seeds of this plant in a sewer. Testing has shown that the bloom reacts by attempting to swallow any cylindrically shaped objects with a temperature of 37°C (the average human body temperature). The thorns have been removed for safety. A popular product among men."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_dotty",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_dotty"
+   ],
+   "key": "webpage_leafbook_dotty",
+   "category": "dialog",
+   "masked": "Spotted Flower"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_hamon_Description",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_hamon_Description"
+   ],
+   "key": "webpage_leafbook_hamon_Description",
+   "category": "dialog",
+   "masked": "It is known to increase religious fervor. When burned, its smoke causes people to repeat the word \"Hamon.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_hamon",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_hamon"
+   ],
+   "key": "webpage_leafbook_hamon",
+   "category": "dialog",
+   "masked": "Hamon Grass"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_catcom_Description",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_catcom_Description"
+   ],
+   "key": "webpage_leafbook_catcom_Description",
+   "category": "dialog",
+   "masked": "Cats are sensitive to its taste and aroma. Rumor has it that it shows them visions of cat heaven, but causes a loss of balance. Human consumption causes temporary difficulty with speech."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_catcom",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_catcom"
+   ],
+   "key": "webpage_leafbook_catcom",
+   "category": "dialog",
+   "masked": "Catcom"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_sciName",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_sciName"
+   ],
+   "key": "webpage_leafbook_sciName",
+   "category": "dialog",
+   "masked": "Scientific name:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_cookie",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_cookie"
+   ],
+   "key": "webpage_leafbook_cookie",
+   "category": "dialog",
+   "masked": "Cookie Statement"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_dev",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_dev"
+   ],
+   "key": "webpage_leafbook_dev",
+   "category": "dialog",
+   "masked": "Developers"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_rule",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_rule"
+   ],
+   "key": "webpage_leafbook_rule",
+   "category": "dialog",
+   "masked": "Code of Conduct"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_disclaimer",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_disclaimer"
+   ],
+   "key": "webpage_leafbook_disclaimer",
+   "category": "dialog",
+   "masked": "Disclaimers"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_about",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_about"
+   ],
+   "key": "webpage_leafbook_about",
+   "category": "dialog",
+   "masked": "About Plantopedia"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_privacy",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_privacy",
+    "string_tables/Web.json::webpage_MBTI_privacy_policy"
+   ],
+   "key": "webpage_leafbook_privacy",
+   "category": "dialog",
+   "masked": "Privacy Policy"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_login",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_login"
+   ],
+   "key": "webpage_leafbook_login",
+   "category": "dialog",
+   "masked": "Log In"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_signup",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_signup"
+   ],
+   "key": "webpage_leafbook_signup",
+   "category": "dialog",
+   "masked": "Create Account"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_donate",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_donate"
+   ],
+   "key": "webpage_leafbook_donate",
+   "category": "dialog",
+   "masked": "Sponsor LeafBook"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_codex",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_codex"
+   ],
+   "key": "webpage_leafbook_codex",
+   "category": "dialog",
+   "masked": "There are already __VAR_0__1,520,750__VAR_1__ entries"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_slogan",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_slogan"
+   ],
+   "key": "webpage_leafbook_slogan",
+   "category": "dialog",
+   "masked": "~ The Plant Encyclopedia Everyone Uses ~"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_500yrs",
+   "ids": [
+    "string_tables/Web.json::webpage_leafbook_500yrs"
+   ],
+   "key": "webpage_leafbook_500yrs",
+   "category": "dialog",
+   "masked": "Celebrating 500 Years"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_news",
+   "ids": [
+    "string_tables/Web.json::saintCoast_news"
+   ],
+   "key": "saintCoast_news",
+   "category": "dialog",
+   "masked": "JizzingNewz"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_overview",
+   "ids": [
+    "string_tables/Web.json::saintCoast_overview"
+   ],
+   "key": "saintCoast_overview",
+   "category": "dialog",
+   "masked": "OVERVIEW"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_new",
+   "ids": [
+    "string_tables/Web.json::saintCoast_new"
+   ],
+   "key": "saintCoast_new",
+   "category": "dialog",
+   "masked": "NEW"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_hot",
+   "ids": [
+    "string_tables/Web.json::saintCoast_hot"
+   ],
+   "key": "saintCoast_hot",
+   "category": "dialog",
+   "masked": "HOT"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_life",
+   "ids": [
+    "string_tables/Web.json::saintCoast_life"
+   ],
+   "key": "saintCoast_life",
+   "category": "dialog",
+   "masked": "LIFE"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_med",
+   "ids": [
+    "string_tables/Web.json::saintCoast_med"
+   ],
+   "key": "saintCoast_med",
+   "category": "dialog",
+   "masked": "MEDICAL"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_eco",
+   "ids": [
+    "string_tables/Web.json::saintCoast_eco"
+   ],
+   "key": "saintCoast_eco",
+   "category": "dialog",
+   "masked": "ECONOMICS"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_saintcoast",
+   "ids": [
+    "string_tables/Web.json::saintCoast_saintcoast"
+   ],
+   "key": "saintCoast_saintcoast",
+   "category": "dialog",
+   "masked": "SAINT COAST"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_hashtags",
+   "ids": [
+    "string_tables/Web.json::saintCoast_hashtags"
+   ],
+   "key": "saintCoast_hashtags",
+   "category": "dialog",
+   "masked": "＃saintcoast＃bikini＃wardrobemalfunction"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_article",
+   "ids": [
+    "string_tables/Web.json::saintCoast_article"
+   ],
+   "key": "saintCoast_article",
+   "category": "dialog",
+   "masked": "Recently, a mysterious island base known as “Saint Coast” has been exposed by outside sources. It is rumored to have long served as a private gathering place for elite circles, famous for its theme of men cross-dressing in fashionable and sexy lingerie. After the news broke, a number of prominent figures and businesspeople stepped forward to deny any involvement, claiming they had never participated in any activities on the island and asserting that most of the rumors are exaggerated. Nevertheless, journalists from multiple media outlets continue to investigate the list of visitors to the island, the routes of private vessels, and the flow of funds, attempting to uncover the true nature of this secret maritime enclave."
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_like",
+   "ids": [
+    "string_tables/Web.json::saintCoast_like"
+   ],
+   "key": "saintCoast_like",
+   "category": "dialog",
+   "masked": "Likes"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_share",
+   "ids": [
+    "string_tables/Web.json::saintCoast_share"
+   ],
+   "key": "saintCoast_share",
+   "category": "dialog",
+   "masked": "Share"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_noComment",
+   "ids": [
+    "string_tables/Web.json::saintCoast_noComment"
+   ],
+   "key": "saintCoast_noComment",
+   "category": "dialog",
+   "masked": "No Comments"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_slogan",
+   "ids": [
+    "string_tables/Web.json::saintCoast_slogan"
+   ],
+   "key": "saintCoast_slogan",
+   "category": "dialog",
+   "masked": "- FAIR, OBJECTIVE, TIMELY-"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_ptt",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_ptt"
+   ],
+   "key": "frostedGlass_ptt",
+   "category": "dialog",
+   "masked": "Totally Legit Reddit"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_board",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_board"
+   ],
+   "key": "frostedGlass_board",
+   "category": "dialog",
+   "masked": "Posted on r/"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_contact",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_contact"
+   ],
+   "key": "frostedGlass_contact",
+   "category": "dialog",
+   "masked": "Contact"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_about",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_about"
+   ],
+   "key": "frostedGlass_about",
+   "category": "dialog",
+   "masked": "About"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_auhor",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_auhor"
+   ],
+   "key": "frostedGlass_auhor",
+   "category": "dialog",
+   "masked": "Author"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_caption",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_caption"
+   ],
+   "key": "frostedGlass_caption",
+   "category": "dialog",
+   "masked": "Title"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_caption_content",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_caption_content"
+   ],
+   "key": "frostedGlass_caption_content",
+   "category": "dialog",
+   "masked": "[Fun Fact] Does putting tape on frosted glass make it transparent?"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_time",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_time"
+   ],
+   "key": "frostedGlass_time",
+   "category": "dialog",
+   "masked": "Posted"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_post",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_post"
+   ],
+   "key": "frostedGlass_post",
+   "category": "dialog",
+   "masked": "Episode 8 of Detective Conan mentioned this:\n\nFrosted glass is made by creating tiny rough textures on the surface, which scatter light (diffuse reflection) and blur whatever’s behind it. But if you stick some __VAR_0__clear tape__VAR_1__ on it, it fills in those microscopic grooves, making the surface smoother—so the glass becomes more transparent.\n\nI just tried it and it actually worked. Learned something from anime lol. Anyone else got random “anime taught me this” facts to share?"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_url",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_url"
+   ],
+   "key": "frostedGlass_url",
+   "category": "dialog",
+   "masked": "Link: https://www.btt.cc/ProbablyTrue/M.23445932.B.html"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_reply_boldIdea",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_reply_boldIdea"
+   ],
+   "key": "frostedGlass_reply_boldIdea",
+   "category": "dialog",
+   "masked": "I have a bold idea…"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_reply_no_boldIdea",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_reply_no_boldIdea"
+   ],
+   "key": "frostedGlass_reply_no_boldIdea",
+   "category": "dialog",
+   "masked": "Bro, keep that idea to yourself"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_reply_getCaught",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_reply_getCaught"
+   ],
+   "key": "frostedGlass_reply_getCaught",
+   "category": "dialog",
+   "masked": "Tried it, now I’m at the police station. Any “life hacks” to escape?"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_reply_daily",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_reply_daily"
+   ],
+   "key": "frostedGlass_reply_daily",
+   "category": "dialog",
+   "masked": "That little detective really be using his powers for the wrong reasons"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_update_off",
+   "ids": [
+    "string_tables/Web.json::frostedGlass_update_off"
+   ],
+   "key": "frostedGlass_update_off",
+   "category": "dialog",
+   "masked": "Comments are locked"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_kiwi",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_kiwi"
+   ],
+   "key": "goldenRatio_kiwi",
+   "category": "dialog",
+   "masked": "Kiwi Wiki"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_slogan",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_slogan"
+   ],
+   "key": "goldenRatio_slogan",
+   "category": "dialog",
+   "masked": "The Free Encyclopedia of Knowledge"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_donate",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_donate"
+   ],
+   "key": "goldenRatio_donate",
+   "category": "dialog",
+   "masked": "Sponsor Kiwi Wiki"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_content",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_content"
+   ],
+   "key": "goldenRatio_content",
+   "category": "dialog",
+   "masked": "Contents"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_prologue",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_prologue",
+    "string_tables/Web.json::ScrectGate_web_Introduction"
+   ],
+   "key": "goldenRatio_prologue",
+   "category": "dialog",
+   "masked": "Introduction"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_array",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_array"
+   ],
+   "key": "goldenRatio_array",
+   "category": "dialog",
+   "masked": "Fibonacci Sequence"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_reference",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_reference"
+   ],
+   "key": "goldenRatio_reference",
+   "category": "dialog",
+   "masked": "References"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_citation",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_citation"
+   ],
+   "key": "goldenRatio_citation",
+   "category": "dialog",
+   "masked": "Citations"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_moreArticles",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_moreArticles"
+   ],
+   "key": "goldenRatio_moreArticles",
+   "category": "dialog",
+   "masked": "Further Reading"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_ratio",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_ratio"
+   ],
+   "key": "goldenRatio_ratio",
+   "category": "dialog",
+   "masked": "Golden Ratio"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_content_ratio",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_content_ratio"
+   ],
+   "key": "goldenRatio_content_ratio",
+   "category": "dialog",
+   "masked": "Exuding a refined sense of artistry and harmony, the Golden Ratio embodies profound aesthetic value and is naturally manifested in the structures of various flora and fauna. Today, it is widely incorporated across industrial products, consumer electronics, architecture, and fine arts to enhance their aesthetic appeal.__VAR_0____VAR_1__[1]__VAR_2____VAR_3__"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_content_array",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_content_array"
+   ],
+   "key": "goldenRatio_content_array",
+   "category": "dialog",
+   "masked": "Fibonacci numbers are obtained by adding the two preceding terms, as follows:__VAR_0____VAR_1____VAR_2__1, 1, 2, 3, 5, 8, 13, 21...__VAR_3__ __VAR_4____VAR_5__If each later Fibonacci number is divided by the preceding one, the results are:__VAR_6____VAR_7__1 / 1 = 1, 2 / 1 = 2, 3 / 2 = 1.5, 5 / 3 = 1.67, 8 / 5 = 1.6, 13 / 8 = 1.625, 21 / 13 = 1.615... __VAR_8____VAR_9__ By now, you must have noticed something remarkable. As the sequence continues and the numbers are divided, this value gets closer and closer to the Golden Ratio. That is why the Fibonacci sequence is also called the \"Golden Sequence.\"__VAR_10____VAR_11__[2]__VAR_12____VAR_13__"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_newbie",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_newbie"
+   ],
+   "key": "goldenRatio_newbie",
+   "category": "dialog",
+   "masked": "Getting Started with Kiwi Wiki"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_QA",
+   "ids": [
+    "string_tables/Web.json::goldenRatio_QA"
+   ],
+   "key": "goldenRatio_QA",
+   "category": "dialog",
+   "masked": "Frequently Asked Questions"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_petMarket",
+   "ids": [
+    "string_tables/Web.json::PetButton_petMarket"
+   ],
+   "key": "PetButton_petMarket",
+   "category": "dialog",
+   "masked": "Pet Market"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_home",
+   "ids": [
+    "string_tables/Web.json::PetButton_home"
+   ],
+   "key": "PetButton_home",
+   "category": "dialog",
+   "masked": "Home"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_Training_Buttons",
+   "ids": [
+    "string_tables/Web.json::PetButton_Training_Buttons"
+   ],
+   "key": "PetButton_Training_Buttons",
+   "category": "dialog",
+   "masked": "Pet Training Buttons"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_member",
+   "ids": [
+    "string_tables/Web.json::PetButton_member"
+   ],
+   "key": "PetButton_member",
+   "category": "dialog",
+   "masked": "Member"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_favorites",
+   "ids": [
+    "string_tables/Web.json::PetButton_favorites"
+   ],
+   "key": "PetButton_favorites",
+   "category": "dialog",
+   "masked": "Favorites"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_shoppingCart",
+   "ids": [
+    "string_tables/Web.json::PetButton_shoppingCart"
+   ],
+   "key": "PetButton_shoppingCart",
+   "category": "dialog",
+   "masked": "Shopping Cart"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_subtitle",
+   "ids": [
+    "string_tables/Web.json::PetButton_subtitle"
+   ],
+   "key": "PetButton_subtitle",
+   "category": "dialog",
+   "masked": "Family Pet Button"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_content",
+   "ids": [
+    "string_tables/Web.json::PetButton_content"
+   ],
+   "key": "PetButton_content",
+   "category": "dialog",
+   "masked": "Let your pet find their voice with Joja Pet Buttons! Our custom recording feature lets you save your own voice—record phrases like \"Dinner time!\", \"Walkie?\", or \"Cuddle\" to help your pet communicate their needs. Designed with sensitive touch and crystal-clear sound, it’s the ultimate training tool to boost your bond with your dog or cat."
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_addFavorites",
+   "ids": [
+    "string_tables/Web.json::PetButton_addFavorites"
+   ],
+   "key": "PetButton_addFavorites",
+   "category": "dialog",
+   "masked": "Add to my favorites"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_addShoppingCartcart",
+   "ids": [
+    "string_tables/Web.json::PetButton_addShoppingCartcart"
+   ],
+   "key": "PetButton_addShoppingCartcart",
+   "category": "dialog",
+   "masked": "Add to cart"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_buyNow",
+   "ids": [
+    "string_tables/Web.json::PetButton_buyNow"
+   ],
+   "key": "PetButton_buyNow",
+   "category": "dialog",
+   "masked": "Buy now"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Name",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Name"
+   ],
+   "key": "saintesSect_Name",
+   "category": "dialog",
+   "masked": "Society of Sacred Sisters"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_History",
+   "ids": [
+    "string_tables/Web.json::saintesSect_History"
+   ],
+   "key": "saintesSect_History",
+   "category": "dialog",
+   "masked": "History"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Saintes",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Saintes"
+   ],
+   "key": "saintesSect_Saintes",
+   "category": "dialog",
+   "masked": "Sacred Sisters"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Goods",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Goods"
+   ],
+   "key": "saintesSect_Goods",
+   "category": "dialog",
+   "masked": "Products"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_History_Content",
+   "ids": [
+    "string_tables/Web.json::saintesSect_History_Content"
+   ],
+   "key": "saintesSect_History_Content",
+   "category": "dialog",
+   "masked": "In 1857, the British Parliament passed the Obscene Publications Act, explicitly banning the sale of obscene books, periodicals, and related items, while authorizing the government to seize and destroy such publications.\n\nYet in a corner of London, an inconspicuous bookstall refused to be silenced. Instead, it secretly gathered a group of radical-minded readers and formed a reading circle devoted to a question considered dangerous by their era: \"If people do not first understand sex, how can they ever truly understand love?\"\n\nThe circle quickly grew, along with its collection of banned erotic literature, underground manuscripts, and heretical philosophy. It went beyond attracting young people hungry for new ideas, and gradually permeated every stratum of British society. Young people saw it as a symbol of fashionable rebellion. The middle class revered it as a clandestine guide to love and marriage. The aristocracy treated participation as a mark of the utmost taste. As its influence expanded, the bookstall's owner transformed the reading circle into a religion. In 1887, he formally founded the Society of Sacred Sisters.\n\nIn its doctrine, the Sacred Sisters are seen as divine messengers of Venus, goddess of love, descended into the mortal world. They receive mortal desire, listen to questions about love and sex, and preach and offer guidance in the name of divine revelation, leading people to understand the true meaning of the union between body and soul. \n\nWith shifting social attitudes and aristocratic support, the Society of Sacred Sisters reached the height of its power in 1892. It was even briefly elevated to the status of England's state religion, entering its most glorious golden age. Yet hardship often follows in the wake of prosperity. 1907 was marked by the \"Old Royal Maid Incident.\" The incident shattered the fragile balance between the royal family and religion, and the Society of Sacred Sisters was sacrificed in the ensuing power struggle. Though its followers were spread across the country, two years later, the order was forced to withdraw from public view under royal pressure in order to preserve its religious lineage. It returned to the shadows of the city, underground salons, and secret gatherings. From then on, the Society no longer pursued faith in the light, but continued its miracles in the dark. Even today, some still claim that the miracles of the Sacred Sisters can be felt in the depths of some of London's oldest streets."
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Iori",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Iori"
+   ],
+   "key": "saintesSect_Iori",
+   "category": "dialog",
+   "masked": "Sacred Sister: Pure"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Iori_title",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Iori_title"
+   ],
+   "key": "saintesSect_Iori_title",
+   "category": "dialog",
+   "masked": "A Gentle Guide"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Iori_intro",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Iori_intro"
+   ],
+   "key": "saintesSect_Iori_intro",
+   "category": "dialog",
+   "masked": "Iori the Pure is one of the most beloved figures within the order. She always listens to the people's troubles with an almost all-embracing gentleness, soothing the emptiness and unease in their hearts with delicate, considerate words."
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Ann",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Ann"
+   ],
+   "key": "saintesSect_Ann",
+   "category": "dialog",
+   "masked": "Sacred Sister: Dark"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Ann_title",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Ann_title"
+   ],
+   "key": "saintesSect_Ann_title",
+   "category": "dialog",
+   "masked": "An Awakener Of Pain"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Ann_intro",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Ann_intro"
+   ],
+   "key": "saintesSect_Ann_intro",
+   "category": "dialog",
+   "masked": "Ann the Dark represents another, harsher path within the Society of Sacred Sisters. Her voice is cold and her gaze keen. She is adept at using merciless rebukes, deprivation, and unbearable pressure to force believers to confront their deepest desires and weaknesses, with remarkable results for some followers."
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Holywater",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Holywater"
+   ],
+   "key": "saintesSect_Holywater",
+   "category": "dialog",
+   "masked": "Holy Water"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Holywater_Intro",
+   "ids": [
+    "string_tables/Web.json::saintesSect_Holywater_Intro"
+   ],
+   "key": "saintesSect_Holywater_Intro",
+   "category": "dialog",
+   "masked": "Personally crafted by Sacred Sisters Iori the Pure and Ann the Dark, it embodies two distinct yet intertwined expressions of divine love. After using it, believers can gradually accumulate \"love energy.\" Once their energy reaches the required level, they may present themselves to the leader for a __VAR_0__baptismal__VAR_1__ rite, witness the Sacred Sisters' miracles firsthand, and receive deeper love and revelation."
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_BuyNow",
+   "ids": [
+    "string_tables/Web.json::saintesSect_BuyNow"
+   ],
+   "key": "saintesSect_BuyNow",
+   "category": "dialog",
+   "masked": "Buy Now"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_Title",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_Title"
+   ],
+   "key": "webpage_SQLInjection_Title",
+   "category": "dialog",
+   "masked": "SQLi Incident Tracking"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_Content",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_Content"
+   ],
+   "key": "webpage_SQLInjection_Content",
+   "category": "dialog",
+   "masked": "Recently, the notorious hacking forum \"Hacker's Gate\" claimed to have launched SQL injection (SQLi) attacks against the widely used SG Access Control Systems, attempting to bypass authentication processes and gain unauthorized access.\nThe exposure of this incident has raised significant concerns among enterprise users regarding the security of smart access control systems.\nRelevant technical teams have immediately activated emergency response mechanisms, conducting comprehensive security audits on authentication, cloud synchronization, and Bluetooth modules, while simultaneously rolling out urgent security patches.\nThis incident once again underscores that beyond convenience, smart hardware must establish higher-level security architectures and anomaly detection capabilities."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_cipherFlow_web",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_cipherFlow_web"
+   ],
+   "key": "webpage_SQLInjection_cipherFlow_web",
+   "category": "dialog",
+   "masked": "CipherFlow Web"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_enterprise_security",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_enterprise_security"
+   ],
+   "key": "webpage_SQLInjection_enterprise_security",
+   "category": "dialog",
+   "masked": "Enterprise Security"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_cybersecurity_wiki",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_cybersecurity_wiki"
+   ],
+   "key": "webpage_SQLInjection_cybersecurity_wiki",
+   "category": "dialog",
+   "masked": "Cybersecurity Wiki"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_cipherFlow_security_technology",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_cipherFlow_security_technology"
+   ],
+   "key": "webpage_SQLInjection_cipherFlow_security_technology",
+   "category": "dialog",
+   "masked": "CipherFlow Security Technology"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_security_alert",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_security_alert"
+   ],
+   "key": "webpage_SQLInjection_security_alert",
+   "category": "dialog",
+   "masked": "Security Alert | \"Hacker's Gate\" Launches Attack on SG Access Control Systems"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_subtitle",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_subtitle"
+   ],
+   "key": "webpage_SQLInjection_subtitle",
+   "category": "dialog",
+   "masked": "What is SQL Injection (SQLi)?"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_content_info",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_content_info"
+   ],
+   "key": "webpage_SQLInjection_content_info",
+   "category": "dialog",
+   "masked": "SQL injection is a security vulnerability that occurs between the application and database layers."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_login",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_login"
+   ],
+   "key": "webpage_SQLInjection_login",
+   "category": "dialog",
+   "masked": "Login"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_example",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_example"
+   ],
+   "key": "webpage_SQLInjection_example",
+   "category": "dialog",
+   "masked": "Example:\nSuppose a website uses the following SQL query for login authentication:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_example_content",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_example_content"
+   ],
+   "key": "webpage_SQLInjection_example_content",
+   "category": "dialog",
+   "masked": "If an attacker intentionally enters"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_example_transforms",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_example_transforms"
+   ],
+   "key": "webpage_SQLInjection_example_transforms",
+   "category": "dialog",
+   "masked": "the original SQL string will be manipulated into\nstrSQL = \"SELECT * FROM users WHERE (name = '' O"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_summary",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_summary"
+   ],
+   "key": "webpage_SQLInjection_summary",
+   "category": "dialog",
+   "masked": "This allows the attacker to log in without a valid username or password. Consequently, SQL injection is often colloquially referred to as the Hacker's Fill-in-the-Blanks Game."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_cyberSec_expo",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_cyberSec_expo"
+   ],
+   "key": "webpage_SQLInjection_cyberSec_expo",
+   "category": "dialog",
+   "masked": "CyberSec Expo"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_Inside_Look ",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_Inside_Look "
+   ],
+   "key": "webpage_SQLInjection_Inside_Look ",
+   "category": "dialog",
+   "masked": "CipherFlow AI Inside Look >>>"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_newsletter",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_newsletter"
+   ],
+   "key": "webpage_SQLInjection_newsletter",
+   "category": "dialog",
+   "masked": "Stay Ahead of Hackers,Subscribe to Newsletter"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_buttion_subscribe",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_buttion_subscribe",
+    "string_tables/Web.json::webpage-OnlyFun-Subscriptions"
+   ],
+   "key": "webpage_SQLInjection_buttion_subscribe",
+   "category": "dialog",
+   "masked": "Subscribe"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_latest",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_latest"
+   ],
+   "key": "webpage_SQLInjection_latest",
+   "category": "dialog",
+   "masked": "Recent Posts"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_latest_Q&A",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_latest_Q&A"
+   ],
+   "key": "webpage_SQLInjection_latest_Q&A",
+   "category": "dialog",
+   "masked": "Security Alert | \"Hacker's Gate\" Launches Attack on SG Access Control Systems\nWhat is SQL Injection (SQLi)?\nWhat is the Hacker's Fill-in-the-Blanks？"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_mainContent",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_mainContent"
+   ],
+   "key": "webpage_SQLInjection_mainContent",
+   "category": "dialog",
+   "masked": "Recently, the well-known hacker website \"Hacker's Gate\" claimed to have launched a stealth attack against the widely used SG access control system, attempting to bypass existing verification processes and gain unauthorized access. Following the incident, enterprise users have become highly concerned about the security of smart access control systems. The relevant technical team immediately activated its response mechanism, comprehensively checking identity verification, cloud synchronization, and Bluetooth module security, and simultaneously pushing out emergency patches and updates. This incident once again highlights that in addition to convenience, smart hardware must also establish a higher level of protection architecture and anomaly detection capabilities."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_PetCamera_pet_camera",
+   "ids": [
+    "string_tables/Web.json::webpage_PetCamera_pet_camera"
+   ],
+   "key": "webpage_PetCamera_pet_camera",
+   "category": "dialog",
+   "masked": "Pet Camera"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_PetCamera_pet_heart",
+   "ids": [
+    "string_tables/Web.json::webpage_PetCamera_pet_heart"
+   ],
+   "key": "webpage_PetCamera_pet_heart",
+   "category": "dialog",
+   "masked": "Pet Heart - RXB-2857"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_PetCamera_content",
+   "ids": [
+    "string_tables/Web.json::webpage_PetCamera_content"
+   ],
+   "key": "webpage_PetCamera_content",
+   "category": "dialog",
+   "masked": "Whether you’re at work, out and about, or traveling, our pet camera lets you keep a real-time eye on your furry companion’s every move. Cloud storage automatically saves each day’s highlights and any unusual activity, so you’ll never miss an adorable moment and can play them back anytime.\n\nIn addition to the standard home camera, you can also purchase a portable version as an optional add-on. It’s perfect for outings, pet boarding, car rides, or travel, so you can watch over your pet wherever you go."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SmartButler_smart_butler",
+   "ids": [
+    "string_tables/Web.json::webpage_SmartButler_smart_butler"
+   ],
+   "key": "webpage_SmartButler_smart_butler",
+   "category": "dialog",
+   "masked": "Smart Home Assistant"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SmartButler_smart_home_pavilion",
+   "ids": [
+    "string_tables/Web.json::webpage_SmartButler_smart_home_pavilion"
+   ],
+   "key": "webpage_SmartButler_smart_home_pavilion",
+   "category": "dialog",
+   "masked": "Home Living Store"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SmartButler_smart_butler_Soli",
+   "ids": [
+    "string_tables/Web.json::webpage_SmartButler_smart_butler_Soli"
+   ],
+   "key": "webpage_SmartButler_smart_butler_Soli",
+   "category": "dialog",
+   "masked": "Smart Home Assistant [Soli]"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SmartButler_Soli",
+   "ids": [
+    "string_tables/Web.json::webpage_SmartButler_Soli"
+   ],
+   "key": "webpage_SmartButler_Soli",
+   "category": "dialog",
+   "masked": "Soli"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SmartButler_ content",
+   "ids": [
+    "string_tables/Web.json::webpage_SmartButler_ content"
+   ],
+   "key": "webpage_SmartButler_ content",
+   "category": "dialog",
+   "masked": "Soli is your thoughtful AI companion for everyday life. Just softly say \"Hey Soli\" to wake her up. She can help with a range of at-home systems, including smart door unlocking, Bluetooth device connections, lighting and audio management, and appliance activation, making everyday tasks more intuitive and seamless."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_WaterTurtleMassageStick_title",
+   "ids": [
+    "string_tables/Web.json::webpage_WaterTurtleMassageStick_title"
+   ],
+   "key": "webpage_WaterTurtleMassageStick_title",
+   "category": "dialog",
+   "masked": "Love Ching-Chu"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_WaterTurtleMassageStick_aquaShell_assager",
+   "ids": [
+    "string_tables/Web.json::webpage_WaterTurtleMassageStick_aquaShell_assager"
+   ],
+   "key": "webpage_WaterTurtleMassageStick_aquaShell_assager",
+   "category": "dialog",
+   "masked": "AquaShell Massager"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_WaterTurtleMassageStick_content",
+   "ids": [
+    "string_tables/Web.json::webpage_WaterTurtleMassageStick_content"
+   ],
+   "key": "webpage_WaterTurtleMassageStick_content",
+   "category": "dialog",
+   "masked": "AquaShell's Squirting Turtle blends relaxation with cutting-edge technology to create a smart wellness product for a new generation. The device uses smart Bluetooth connectivity to maintain a consistent temperature and water circulation. It delivers a reliable, warm, and soothing experience. Its high-performance motor pumps __VAR_0__a huge volume of water__VAR_1__ through the device for automatic cleaning. It's convenient, clean, and leaves no trace."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_WaterTurtleMassageStick_warning",
+   "ids": [
+    "string_tables/Web.json::webpage_WaterTurtleMassageStick_warning"
+   ],
+   "key": "webpage_WaterTurtleMassageStick_warning",
+   "category": "dialog",
+   "masked": "Pictures are for illustrative purposes only. The actual product may vary."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_gameInfo",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_gameInfo"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_gameInfo",
+   "category": "dialog",
+   "masked": "Game Info"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_title",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_title"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_title",
+   "category": "dialog",
+   "masked": "Play Now — Begin an Endless Adventure!"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_exclusiveWeapons",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_exclusiveWeapons"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_exclusiveWeapons",
+   "category": "dialog",
+   "masked": "Exclusive Weapons"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_MedusaStare",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_MedusaStare"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_MedusaStare",
+   "category": "dialog",
+   "masked": "Eye of Medusa"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_gameTitle",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_gameTitle"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_gameTitle",
+   "category": "dialog",
+   "masked": "The Emperor Rides a Polar Bear"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_gameSubtitle",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_gameSubtitle"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_gameSubtitle",
+   "category": "dialog",
+   "masked": "Been Blessed by Qin Shi Huang Today?!"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_mainTitle",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_mainTitle"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_mainTitle",
+   "category": "dialog",
+   "masked": "Emperor Polar Bear"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_WAWDate",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_WAWDate"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_WAWDate",
+   "category": "dialog",
+   "masked": "WAW — June 3, 2026"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_content",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_content"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_content",
+   "category": "dialog",
+   "masked": "WAW unveils a brand-new limited-event mount: Emperor Polar Bear!\n\nWhen the majesty of an ancient emperor merges with the tyrannical aura of the ruler of the polar regions, a supreme leader will descend upon the battlefield. Clad in noble adornments and moving with strides that shake mountains, every step radiates an unchallenged royal aura. Whether racing through the main city or crossing snowy plains, you'll always be the center of attention.\nPair it with the exclusive limited weapon \"Eye of Medusa\" and make history alongside the Terracotta Warriors in WAW!"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_entertainmentInc",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_entertainmentInc"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_entertainmentInc",
+   "category": "dialog",
+   "masked": "© 2026 PolarBear Entertainment, Inc."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_limit",
+   "ids": [
+    "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_limit"
+   ],
+   "key": "webpage_QinShiHuang-riding-PolarBear_limit",
+   "category": "dialog",
+   "masked": "Limited"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_title",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_title"
+   ],
+   "key": "webpage_MBTI_title",
+   "category": "dialog",
+   "masked": "MBTI Test"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_subtitle",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_subtitle"
+   ],
+   "key": "webpage_MBTI_subtitle",
+   "category": "dialog",
+   "masked": "MBTI"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_MBTI-english",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_MBTI-english"
+   ],
+   "key": "webpage_MBTI_MBTI-english",
+   "category": "dialog",
+   "masked": "(Meeting Break Toilet Inbox)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_ESTJ",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_ESTJ"
+   ],
+   "key": "webpage_MBTI_ESTJ",
+   "category": "dialog",
+   "masked": "ESTJ"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_ESTJ-info",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_ESTJ-info"
+   ],
+   "key": "webpage_MBTI_ESTJ-info",
+   "category": "dialog",
+   "masked": "ESTJ (General Manager) personalities are outgoing, practical, rational, and decisive. They are classic defenders of order, focused on efficiency, detail, and planning. They follow rules, excel at organization, management, task execution, and taking responsibility, and often assume leadership roles in their communities or workplaces. Their core traits include a strong sense of responsibility and sincerity and directness, though they can sometimes seem overly stubborn or forceful.\n\n\"Good order is the foundation of all things.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_pros",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_pros"
+   ],
+   "key": "webpage_MBTI_pros",
+   "category": "dialog",
+   "masked": "ESTJ's Core Strengths:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_pros_info",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_pros_info"
+   ],
+   "key": "webpage_MBTI_pros_info",
+   "category": "dialog",
+   "masked": "A born manager who executes tasks efficiently — They stay focused, excel at systematizing complex tasks, and are highly goal-oriented, ensuring that plans are carried out precisely.\n\nOrganized and detail-oriented — They are skilled at maintaining rules and order, work methodically, and handle every detail in an orderly fashion."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_cons",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_cons"
+   ],
+   "key": "webpage_MBTI_cons",
+   "category": "dialog",
+   "masked": "ESTJ's Core Weaknesses:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_cons_info",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_cons_info"
+   ],
+   "key": "webpage_MBTI_cons_info",
+   "category": "dialog",
+   "masked": "Controlling, with poor listening skills — In pursuit of high efficiency, they tend to control the big picture and often appear authoritarian. When others' opinions conflict with theirs, they may ignore them or even force others to act according to their views.\n\nOverly concerned with status and evaluation — They may place too much importance on social status, reputation, and how others perceive them, causing them to overlook what matters most in favor of more superficial details."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_entertainmentInc",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_entertainmentInc"
+   ],
+   "key": "webpage_MBTI_entertainmentInc",
+   "category": "dialog",
+   "masked": "© 2026 MBTI Entertainment, Inc."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_list_online_courses",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_list_online_courses"
+   ],
+   "key": "webpage_MBTI_list_online_courses",
+   "category": "dialog",
+   "masked": "Online Courses"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_quiz_now",
+   "ids": [
+    "string_tables/Web.json::webpage_MBTI_quiz_now"
+   ],
+   "key": "webpage_MBTI_quiz_now",
+   "category": "dialog",
+   "masked": "Take the Test Now"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_ultra_patent",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_ultra_patent"
+   ],
+   "key": "webpage-ultrapatent_ultra_patent",
+   "category": "dialog",
+   "masked": "CyberWheel Ultra Patent Application"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_ultra_number",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_ultra_number"
+   ],
+   "key": "webpage-ultrapatent_ultra_number",
+   "category": "dialog",
+   "masked": "Application No.: 342774221"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_applicant_Griefr",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_applicant_Griefr"
+   ],
+   "key": "webpage-ultrapatent_applicant_Griefr",
+   "category": "dialog",
+   "masked": "Applicant: Cyber Wheel"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_smart_commodeMount",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_smart_commodeMount"
+   ],
+   "key": "webpage-ultrapatent_smart_commodeMount",
+   "category": "dialog",
+   "masked": "Product: CyberWheel Ultra - Multifunctional, Turbo-Propelled Smart Excretion Mount"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_summary",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_summary"
+   ],
+   "key": "webpage-ultrapatent_summary",
+   "category": "dialog",
+   "masked": "Application Summary:\n\nThis invention is a composite smart device integrating a toilet, turbo propulsor, Bluetooth keyboard, and ergonomic comfort chair, intended to entertain users and improve efficiency while using the restroom. Its main structure includes a cockpit-style comfort chair that supports sitting for extended periods. A detachable Bluetooth keyboard is mounted at the front, allowing users to handle documents, play games, or attend remote meetings while relieving themselves. A high-pressure turbo-propelled toilet module is installed underneath. Its airflow pressurization system improves excretion and flushing efficiency, creating an innovative three-in-one experience of high-speed excretion, efficient office work, and comfortable movement."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_functional_description",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_functional_description"
+   ],
+   "key": "webpage-ultrapatent_functional_description",
+   "category": "dialog",
+   "masked": "Functional Description"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_turbo-thruster ",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_turbo-thruster "
+   ],
+   "key": "webpage-ultrapatent_turbo-thruster ",
+   "category": "dialog",
+   "masked": "Turbo Propulsor"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_cozy-recliner",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_cozy-recliner"
+   ],
+   "key": "webpage-ultrapatent_cozy-recliner",
+   "category": "dialog",
+   "masked": "Comfort Chair"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_toilet ",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_toilet "
+   ],
+   "key": "webpage-ultrapatent_toilet ",
+   "category": "dialog",
+   "masked": "Toilet"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_bluetooth-keyboard",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_bluetooth-keyboard"
+   ],
+   "key": "webpage-ultrapatent_bluetooth-keyboard",
+   "category": "dialog",
+   "masked": "Bluetooth Keyboard"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_examination",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_examination"
+   ],
+   "key": "webpage-ultrapatent_examination",
+   "category": "dialog",
+   "masked": "Examination Result: Rejected"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_declined",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_declined"
+   ],
+   "key": "webpage-ultrapatent_declined",
+   "category": "dialog",
+   "masked": "Declined"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_reason",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_reason"
+   ],
+   "key": "webpage-ultrapatent_reason",
+   "category": "dialog",
+   "masked": "Reason for Rejection:\n\nPrototype testing found major safety and hygiene concerns. When the applicant activated combined turbo propulsion and high-pressure flushing mode, the propulsor's air pressure and the toilet's water jet increased simultaneously, creating an instantaneous reverse-jet effect inside the seat. The test site suffered an uncontrolled incident in which high-pressure water carrying excrement sprayed in all directions. The contamination covered the walls, ceiling, Bluetooth keyboard, and the entire bodies of the test personnel, while the chair slid out of position and control was lost. The scene of the disaster looked like hell itself. The review committee unanimously concluded that this invention does not yet meet basic public-health or personal-safety requirements and cannot satisfy patent-utility or industrial-application standards. It is therefore rejected."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-title",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-title"
+   ],
+   "key": "webpage-Maslow-hierarchy-title",
+   "category": "dialog",
+   "masked": "Maslow's Needs Hierarchy"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-category03",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-category03",
+    "string_tables/Web.json::webpage-Maslow-hierarchy-selfActualization"
+   ],
+   "key": "webpage-Maslow-hierarchy-category03",
+   "category": "dialog",
+   "masked": "Self-Actualization Needs"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo05",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo05"
+   ],
+   "key": "webpage-Maslow-hierarchy-needInfo05",
+   "category": "dialog",
+   "masked": "Fulfilling personal potential, realizing dreams, and transcending oneself to achieve peak experiences."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-category02",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-category02"
+   ],
+   "key": "webpage-Maslow-hierarchy-category02",
+   "category": "dialog",
+   "masked": "Psychological Needs"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-esteemNeeds",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-esteemNeeds"
+   ],
+   "key": "webpage-Maslow-hierarchy-esteemNeeds",
+   "category": "dialog",
+   "masked": "Esteem Needs"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo04",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo04"
+   ],
+   "key": "webpage-Maslow-hierarchy-needInfo04",
+   "category": "dialog",
+   "masked": "Self-esteem: Confidence, competence, sense of achievement, self-worth, independence. Status/Image: Influence, prestige, reputation, social standing, VIP status."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-socialNeeds",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-socialNeeds"
+   ],
+   "key": "webpage-Maslow-hierarchy-socialNeeds",
+   "category": "dialog",
+   "masked": "Social Needs"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo03",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo03"
+   ],
+   "key": "webpage-Maslow-hierarchy-needInfo03",
+   "category": "dialog",
+   "masked": "Interpersonal relationships (love, friendship, family bonds)."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-category01",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-category01"
+   ],
+   "key": "webpage-Maslow-hierarchy-category01",
+   "category": "dialog",
+   "masked": "Basic Needs"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-safetyNeeds",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-safetyNeeds"
+   ],
+   "key": "webpage-Maslow-hierarchy-safetyNeeds",
+   "category": "dialog",
+   "masked": "Safety Needs"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo02",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo02"
+   ],
+   "key": "webpage-Maslow-hierarchy-needInfo02",
+   "category": "dialog",
+   "masked": "Personal safety, financial security, health/wellness, sense of security."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-physiologicalNeeds",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-physiologicalNeeds"
+   ],
+   "key": "webpage-Maslow-hierarchy-physiologicalNeeds",
+   "category": "dialog",
+   "masked": "Physiological Needs"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo01",
+   "ids": [
+    "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo01"
+   ],
+   "key": "webpage-Maslow-hierarchy-needInfo01",
+   "category": "dialog",
+   "masked": "Air, water, food, sleep, clothing/warmth, shelter, homeostasis, sex/reproduction."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-title",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-title"
+   ],
+   "key": "webpage-BlueStaringFish-title",
+   "category": "dialog",
+   "masked": "Sky-Blue Oculuspiscus"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-traits",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-traits"
+   ],
+   "key": "webpage-BlueStaringFish-traits",
+   "category": "dialog",
+   "masked": "Traits"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-webMeme",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-webMeme"
+   ],
+   "key": "webpage-BlueStaringFish-webMeme",
+   "category": "dialog",
+   "masked": "Web Meme"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-content01",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-content01"
+   ],
+   "key": "webpage-BlueStaringFish-content01",
+   "category": "dialog",
+   "masked": "The Azure Stargazer| Deep Sea Legend (Scientific name: Azure Oculuspiscus) is an extremely rare ornamental fish species. Its scales exhibit a cyan-blue luster resembling rain-washed porcelain glaze. Under aquarium lighting, it emits a subtle, misty glow, as if an entire overcast day has been encapsulated within the tank.The Azure Stargazer first appeared within online creative communities, gaining its name from its pale cyan-blue coloration, which closely resembles the shade of sky-blue porcelain after rain. Its most iconic defining trait is a pair of massive, round eyes that almost never close, frequently described as being in a state of \"eternal shock.\"Some aquarists believe that when the sky turns overcast or rain is imminent, the pupils of the Azure Stargazer show a distinct reflection, earning the fish a mythical reputation for its alleged ability to \"predict the rain.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-content02",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-content02"
+   ],
+   "key": "webpage-BlueStaringFish-content02",
+   "category": "dialog",
+   "masked": "Following its viral explosion on the internet, the fish spawned a massive wave of secondary fan creations. Among these, the most famous is a meme song cover titled \"Azure Stargazer\" by the renowned pop singer Jay Chou.\"The sky-blue fish is staring at you, while I am staring back.\"\"Bubbles curl upward and rise, separated by thousands of miles across the glass tank.\"This piece briefly became a viral audio trend across short-video platforms, earning the species its tongue-in-cheek nickname as the \"most musical ornamental fish.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-quote",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-quote"
+   ],
+   "key": "webpage-BlueStaringFish-quote",
+   "category": "dialog",
+   "masked": "2.YouTube \"Advanced Marine Aquaria\" – Biology Series: The ChromisCategory: Biological TerminologyMegaopsidae (Stargazer/Bigeye family)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-biologicaIterms",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-biologicaIterms"
+   ],
+   "key": "webpage-BlueStaringFish-biologicaIterms",
+   "category": "dialog",
+   "masked": "Category: Biological terms"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-megaopsidae",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-megaopsidae",
+    "string_tables/Web.json::webpage-BlueStaringFish-megaopsidaeEn"
+   ],
+   "key": "webpage-BlueStaringFish-megaopsidae",
+   "category": "dialog",
+   "masked": "Megaopsidae"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-scientificClassification",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-scientificClassification"
+   ],
+   "key": "webpage-BlueStaringFish-scientificClassification",
+   "category": "dialog",
+   "masked": "Scientific Classification"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-kingdom",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-kingdom"
+   ],
+   "key": "webpage-BlueStaringFish-kingdom",
+   "category": "dialog",
+   "masked": "Kingdom:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-animalia",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-animalia"
+   ],
+   "key": "webpage-BlueStaringFish-animalia",
+   "category": "dialog",
+   "masked": "Animalia"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-phylum",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-phylum"
+   ],
+   "key": "webpage-BlueStaringFish-phylum",
+   "category": "dialog",
+   "masked": "Phylum:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-chordata",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-chordata"
+   ],
+   "key": "webpage-BlueStaringFish-chordata",
+   "category": "dialog",
+   "masked": "Chordata"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-class:",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-class:"
+   ],
+   "key": "webpage-BlueStaringFish-class:",
+   "category": "dialog",
+   "masked": "Class:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-actinopterygii",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-actinopterygii"
+   ],
+   "key": "webpage-BlueStaringFish-actinopterygii",
+   "category": "dialog",
+   "masked": "Actinopterygii"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-superorder",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-superorder"
+   ],
+   "key": "webpage-BlueStaringFish-superorder",
+   "category": "dialog",
+   "masked": "Superorder:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-percomorpha",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-percomorpha"
+   ],
+   "key": "webpage-BlueStaringFish-percomorpha",
+   "category": "dialog",
+   "masked": "Percomorpha"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-family: ",
+   "ids": [
+    "string_tables/Web.json::webpage-BlueStaringFish-family: "
+   ],
+   "key": "webpage-BlueStaringFish-family: ",
+   "category": "dialog",
+   "masked": "Family:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_title",
+   "ids": [
+    "string_tables/Web.json::webpage_Body-Sush_title"
+   ],
+   "key": "webpage_Body-Sush_title",
+   "category": "dialog",
+   "masked": "Nyotaimori (Body Sushi)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_definition_content",
+   "ids": [
+    "string_tables/Web.json::webpage_Body-Sush_definition_content"
+   ],
+   "key": "webpage_Body-Sush_definition_content",
+   "category": "dialog",
+   "masked": "Nyotaimori, also known as body sushi or naked sushi, is a form of catering presentation where sushi, sashimi, or other cold foods are served directly on a human body. This term is often used in correspondence with the Japanese \"Nyotaimori\" (女体盛り), which uses a female body as a platform for food display; the corresponding male version is called \"Nantaimori\" (男体盛り)."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_overview",
+   "ids": [
+    "string_tables/Web.json::webpage_Body-Sush_overview"
+   ],
+   "key": "webpage_Body-Sush_overview",
+   "category": "dialog",
+   "masked": "Overview"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_overview_content",
+   "ids": [
+    "string_tables/Web.json::webpage_Body-Sush_overview_content"
+   ],
+   "key": "webpage_Body-Sush_overview_content",
+   "category": "dialog",
+   "masked": "Body sushi usually appears in private parties, special dining events, adult entertainment venues, or high-end dining services with a performance element. Participants are generally required to remain still, while chefs or staff arrange the food according to the contours of the body, and diners consume the food directly from the body."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_References_01",
+   "ids": [
+    "string_tables/Web.json::webpage_Body-Sush_References_01"
+   ],
+   "key": "webpage_Body-Sush_References_01",
+   "category": "dialog",
+   "masked": "1. My experience with Nyotaimori in Japan [2014-09-02]."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_References_02",
+   "ids": [
+    "string_tables/Web.json::webpage_Body-Sush_References_02"
+   ],
+   "key": "webpage_Body-Sush_References_02",
+   "category": "dialog",
+   "masked": "2. Exploring the profound history of \"Nyotaimori\": The sorrowful nostalgia that the Japanese hold for the naked body."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_JapaneseTerminology",
+   "ids": [
+    "string_tables/Web.json::webpage_Body-Sush_JapaneseTerminology"
+   ],
+   "key": "webpage_Body-Sush_JapaneseTerminology",
+   "category": "dialog",
+   "masked": "Japanese Terminology"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_femaleServer",
+   "ids": [
+    "string_tables/Web.json::webpage_Body-Sush_femaleServer"
+   ],
+   "key": "webpage_Body-Sush_femaleServer",
+   "category": "dialog",
+   "masked": "Female server: Nyotaimori 女体盛り"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_maleServer",
+   "ids": [
+    "string_tables/Web.json::webpage_Body-Sush_maleServer"
+   ],
+   "key": "webpage_Body-Sush_maleServer",
+   "category": "dialog",
+   "masked": "Male server: Nantaimori 男体盛り"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_scenario",
+   "ids": [
+    "string_tables/Web.json::webpage_Body-Sush_scenario"
+   ],
+   "key": "webpage_Body-Sush_scenario",
+   "category": "dialog",
+   "masked": "Customers are eating food from the servers' bodies."
+  }
+ ]
+}

@@ -1,0 +1,1810 @@
+{
+ "chunk": "c27",
+ "table": "Rin",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_004",
+   "ids": [
+    "string_tables/Rin.json::rin_shower_talk_004"
+   ],
+   "key": "rin_shower_talk_004",
+   "category": "dialog",
+   "masked": "\"I initially thought __VAR_0__ was trying to trick me, but it seems he knows what he's talking about.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_015",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_015"
+   ],
+   "key": "rin_sale_competition_prologue_015",
+   "category": "dialog",
+   "masked": "\"Next, we have our junior newcomer __VAR_0__.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_107",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_107"
+   ],
+   "key": "rin_sale_competitionfinal_107",
+   "category": "dialog",
+   "masked": "\"__VAR_0__, can you help me with this fish?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_default_001",
+   "ids": [
+    "string_tables/Rin.json::rin_default_001"
+   ],
+   "key": "rin_default_001",
+   "category": "dialog",
+   "masked": "\"Why are you still hanging around here? Have you met your sales targets already?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_001",
+   "ids": [
+    "string_tables/Rin.json::rin_printer_001"
+   ],
+   "key": "rin_printer_001",
+   "category": "dialog",
+   "masked": "\"Umm... Miss Nakano... Why are you sitting on the photocopier?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_002",
+   "ids": [
+    "string_tables/Rin.json::rin_printer_002"
+   ],
+   "key": "rin_printer_002",
+   "category": "dialog",
+   "masked": "\"Isn't it obvious? What else would a photocopier be used for besides making copies?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_003",
+   "ids": [
+    "string_tables/Rin.json::rin_printer_003"
+   ],
+   "key": "rin_printer_003",
+   "category": "dialog",
+   "masked": "\"My head's a bit fuzzy. I don't know where that question came from.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_004",
+   "ids": [
+    "string_tables/Rin.json::rin_printer_004"
+   ],
+   "key": "rin_printer_004",
+   "category": "dialog",
+   "masked": "\"Don't ask questions you're not supposed to know the answer to, okay? What each of us does here is top secret.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_005",
+   "ids": [
+    "string_tables/Rin.json::rin_printer_005"
+   ],
+   "key": "rin_printer_005",
+   "category": "dialog",
+   "masked": "\"That's quite a sacrifice to make for the sake of sales.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_006",
+   "ids": [
+    "string_tables/Rin.json::rin_printer_006"
+   ],
+   "key": "rin_printer_006",
+   "category": "dialog",
+   "masked": "\"I work hard and earn an honest living. __VAR_0__I'm willing to do anything to give my baby a good life__VAR_1__. Feeling shame doesn't put food on the table.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_007",
+   "ids": [
+    "string_tables/Rin.json::rin_printer_007"
+   ],
+   "key": "rin_printer_007",
+   "category": "dialog",
+   "masked": "\"Get back to work if you don't have anything to do. You're letting everyone down.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_008",
+   "ids": [
+    "string_tables/Rin.json::rin_printer_008"
+   ],
+   "key": "rin_printer_008",
+   "category": "dialog",
+   "masked": "\"Can I take just one sheet?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_009",
+   "ids": [
+    "string_tables/Rin.json::rin_printer_009"
+   ],
+   "key": "rin_printer_009",
+   "category": "dialog",
+   "masked": "\"Fuck off.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_ladder_001",
+   "ids": [
+    "string_tables/Rin.json::rin_balcony_ladder_001"
+   ],
+   "key": "rin_balcony_ladder_001",
+   "category": "dialog",
+   "masked": "\"If I'm not mistaken, Rin's balcony is right above me. But it doesn't look like the ladder is long enough for me to reach it from here.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_ladder_002",
+   "ids": [
+    "string_tables/Rin.json::rin_balcony_ladder_002"
+   ],
+   "key": "rin_balcony_ladder_002",
+   "category": "dialog",
+   "masked": "\"Maybe I can hook the ladder somehow...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_001",
+   "ids": [
+    "string_tables/Rin.json::rin_game_with_taren_001"
+   ],
+   "key": "rin_game_with_taren_001",
+   "category": "dialog",
+   "masked": "\"Taren, what are you doing here?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_002",
+   "ids": [
+    "string_tables/Rin.json::rin_game_with_taren_002"
+   ],
+   "key": "rin_game_with_taren_002",
+   "category": "dialog",
+   "masked": "\"The stifling atmosphere in the office makes it hard to breathe. Now and then, I step out onto the balcony to catch a breath of fresh air and think about my late father.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_003",
+   "ids": [
+    "string_tables/Rin.json::rin_game_with_taren_003"
+   ],
+   "key": "rin_game_with_taren_003",
+   "category": "dialog",
+   "masked": "\"When I was little, he played a lot of games with me.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_004",
+   "ids": [
+    "string_tables/Rin.json::rin_game_with_taren_004"
+   ],
+   "key": "rin_game_with_taren_004",
+   "category": "dialog",
+   "masked": "\"What kinds of games?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_005",
+   "ids": [
+    "string_tables/Rin.json::rin_game_with_taren_005"
+   ],
+   "key": "rin_game_with_taren_005",
+   "category": "dialog",
+   "masked": "\"They're a little complicated to explain, but there was one game called 'Dress' that was supposed to help me get in shape.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_006",
+   "ids": [
+    "string_tables/Rin.json::rin_game_with_taren_006"
+   ],
+   "key": "rin_game_with_taren_006",
+   "category": "dialog",
+   "masked": "\"Do you want to try?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_check_title",
+   "ids": [
+    "string_tables/Rin.json::rin_game_with_taren_check_title"
+   ],
+   "key": "rin_game_with_taren_check_title",
+   "category": "dialog",
+   "masked": "Taren's Game Invitation"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_check",
+   "ids": [
+    "string_tables/Rin.json::rin_game_with_taren_check"
+   ],
+   "key": "rin_game_with_taren_check",
+   "category": "dialog",
+   "masked": "Do you want to play \"Dress\" with Taren?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_008",
+   "ids": [
+    "string_tables/Rin.json::rin_game_with_taren_008"
+   ],
+   "key": "rin_game_with_taren_008",
+   "category": "dialog",
+   "masked": "\"I see... Well, if you ever want to try it, just let me know.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_009",
+   "ids": [
+    "string_tables/Rin.json::rin_game_with_taren_009"
+   ],
+   "key": "rin_game_with_taren_009",
+   "category": "dialog",
+   "masked": "\"What the hell?! Is this thing trying to send me to meet his dad in the afterlife?!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_check_curtain_off_001",
+   "ids": [
+    "string_tables/Rin.json::rin_balcony_check_curtain_off_001"
+   ],
+   "key": "rin_balcony_check_curtain_off_001",
+   "category": "dialog",
+   "masked": "The curtains are drawn, so I can't see what's going on inside."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_check_curtain_off_002",
+   "ids": [
+    "string_tables/Rin.json::rin_balcony_check_curtain_off_002"
+   ],
+   "key": "rin_balcony_check_curtain_off_002",
+   "category": "dialog",
+   "masked": "I need to figure out a way to convince Rin to open the curtains..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_check_curtain_on",
+   "ids": [
+    "string_tables/Rin.json::rin_balcony_check_curtain_on"
+   ],
+   "key": "rin_balcony_check_curtain_on",
+   "category": "dialog",
+   "masked": "There's a row of buttons, but I have no idea what they do! Maybe I can get the cat to press one..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_laserpointer_pre",
+   "ids": [
+    "string_tables/Rin.json::rin_balcony_laserpointer_pre"
+   ],
+   "key": "rin_balcony_laserpointer_pre",
+   "category": "dialog",
+   "masked": "The row of buttons is on the ground. I happen to have a laser pointer on me, so I decide to try coaxing the cat into pressing the buttons!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_check_curtain_open_with_key",
+   "ids": [
+    "string_tables/Rin.json::rin_check_curtain_open_with_key"
+   ],
+   "key": "rin_check_curtain_open_with_key",
+   "category": "dialog",
+   "masked": "I've triggered the backup magnetic chip. I can walk straight through the main entrance! I don't need to coax the cat again."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_lily",
+   "ids": [
+    "string_tables/Rin.json::rin_pet_button_lily"
+   ],
+   "key": "rin_pet_button_lily",
+   "category": "dialog",
+   "masked": "Hey! Soli!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_open",
+   "ids": [
+    "string_tables/Rin.json::rin_pet_button_open"
+   ],
+   "key": "rin_pet_button_open",
+   "category": "dialog",
+   "masked": "Open!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_water",
+   "ids": [
+    "string_tables/Rin.json::rin_pet_button_water"
+   ],
+   "key": "rin_pet_button_water",
+   "category": "dialog",
+   "masked": "Water!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_food",
+   "ids": [
+    "string_tables/Rin.json::rin_pet_button_food"
+   ],
+   "key": "rin_pet_button_food",
+   "category": "dialog",
+   "masked": "Food!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_annoying",
+   "ids": [
+    "string_tables/Rin.json::rin_pet_button_annoying"
+   ],
+   "key": "rin_pet_button_annoying",
+   "category": "dialog",
+   "masked": "Shut up!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_beep",
+   "ids": [
+    "string_tables/Rin.json::rin_pet_button_beep"
+   ],
+   "key": "rin_pet_button_beep",
+   "category": "dialog",
+   "masked": "Beep!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_wait",
+   "ids": [
+    "string_tables/Rin.json::rin_pet_button_wait"
+   ],
+   "key": "rin_pet_button_wait",
+   "category": "dialog",
+   "masked": "Opening! Please repeat the command to confirm execution"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_success",
+   "ids": [
+    "string_tables/Rin.json::rin_pet_button_success"
+   ],
+   "key": "rin_pet_button_success",
+   "category": "dialog",
+   "masked": "Open! The door is unlocked!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_laserpointer_success",
+   "ids": [
+    "string_tables/Rin.json::rin_balcony_laserpointer_success"
+   ],
+   "key": "rin_balcony_laserpointer_success",
+   "category": "dialog",
+   "masked": "Rin's room is unlocked. Now's your chance to sneak in through the front door of Rin's room on the fourth floor!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_laserpointer_relock",
+   "ids": [
+    "string_tables/Rin.json::rin_balcony_laserpointer_relock"
+   ],
+   "key": "rin_balcony_laserpointer_relock",
+   "category": "dialog",
+   "masked": "Looks like Rin's door is locked again."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_keytag",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_keytag"
+   ],
+   "key": "rin_roomcheck_keytag",
+   "category": "dialog",
+   "masked": "I found a magnetic chip... It's probably this room's backup."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_assistant",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_assistant"
+   ],
+   "key": "rin_roomcheck_assistant",
+   "category": "dialog",
+   "masked": "__VAR_0__The virtual assistant__VAR_1__ \" Soli \" can connect to any Bluetooth device."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petbutton",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_petbutton"
+   ],
+   "key": "rin_roomcheck_petbutton",
+   "category": "dialog",
+   "masked": "I remember an especially strange-looking __VAR_0__button__VAR_1__ with no instructions..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petbutton_empty",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_petbutton_empty"
+   ],
+   "key": "rin_roomcheck_petbutton_empty",
+   "category": "dialog",
+   "masked": "None of the other buttons look like the ones that Griefer is collecting."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_button",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_button"
+   ],
+   "key": "rin_roomcheck_button",
+   "category": "dialog",
+   "masked": "Pick up the strange button?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_buttonGet",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_buttonGet"
+   ],
+   "key": "rin_roomcheck_buttonGet",
+   "category": "dialog",
+   "masked": "Obtained the keyword __VAR_0__Griefer button__VAR_1__."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_vibrator_001",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_vibrator_001"
+   ],
+   "key": "rin_roomcheck_vibrator_001",
+   "category": "dialog",
+   "masked": "A sex toy with a small hose attached. The base is labeled __VAR_0__\"Blastoise Squirting Turtle__VAR_1__\"."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_vibrator_002",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_vibrator_002"
+   ],
+   "key": "rin_roomcheck_vibrator_002",
+   "category": "dialog",
+   "masked": "\"This must be Rin's toy. Let's see...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_vibrator_003",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_vibrator_003"
+   ],
+   "key": "rin_roomcheck_vibrator_003",
+   "category": "dialog",
+   "masked": "Should I connect the squirting turtle to the virtual assistant?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_vibrator_004",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_vibrator_004"
+   ],
+   "key": "rin_roomcheck_vibrator_004",
+   "category": "dialog",
+   "masked": "\"Squirting Turtle successfully connected to virtual assistant.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_glass",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_glass"
+   ],
+   "key": "rin_roomcheck_glass",
+   "category": "dialog",
+   "masked": "__VAR_0__Frosted glass__VAR_1__ separates the bathroom from the bedroom. That's pretty spicy..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_glass_with_Tape",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_glass_with_Tape"
+   ],
+   "key": "rin_roomcheck_glass_with_Tape",
+   "category": "dialog",
+   "masked": "There's scotch tape taped to the frosted glass."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petCamera_NoUSB",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_petCamera_NoUSB"
+   ],
+   "key": "rin_roomcheck_petCamera_NoUSB",
+   "category": "dialog",
+   "masked": "It's a pet camera. If I can hack into it, I'll probably see some very interesting footage."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petCamera_USB_01",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_petCamera_USB_01"
+   ],
+   "key": "rin_roomcheck_petCamera_USB_01",
+   "category": "dialog",
+   "masked": "I bought a hacker USB at the gentleman's club... I'll use it to hack into the pet camera."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petCamera_USB_02",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_petCamera_USB_02"
+   ],
+   "key": "rin_roomcheck_petCamera_USB_02",
+   "category": "dialog",
+   "masked": "Do you want to install \"Hacker USB\"?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petCamera_USB_03",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_petCamera_USB_03"
+   ],
+   "key": "rin_roomcheck_petCamera_USB_03",
+   "category": "dialog",
+   "masked": "If this works, I should be able to use my computer to view the camera's footage."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petCamera_Hacked",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_petCamera_Hacked"
+   ],
+   "key": "rin_roomcheck_petCamera_Hacked",
+   "category": "dialog",
+   "masked": "I've hacked the pet camera, and I should be able to see the footage on my computer now."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_balcony",
+   "ids": [
+    "string_tables/Rin.json::rin_roomcheck_balcony"
+   ],
+   "key": "rin_roomcheck_balcony",
+   "category": "dialog",
+   "masked": "If I go out through the balcony, the unlocked window will give me away."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_blocked_001",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_blocked_001"
+   ],
+   "key": "rin_frosted_glass_blocked_001",
+   "category": "dialog",
+   "masked": "\"The __VAR_0__frosted glass__VAR_1__ is blocking my view. I can't see a thing...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_blocked_002",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_blocked_002"
+   ],
+   "key": "rin_frosted_glass_blocked_002",
+   "category": "dialog",
+   "masked": "\"If only I could convince Rin to do something about the frosted glass...\""
+  },
+  {
+   "id": "string_tables/Rin.json::0_griefer_givebotton_2",
+   "ids": [
+    "string_tables/Rin.json::0_griefer_givebotton_2"
+   ],
+   "key": "0_griefer_givebotton_2",
+   "category": "dialog",
+   "masked": "\"Bro, I knew you could do it. Now there's only one left.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_001",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_001"
+   ],
+   "key": "rin_frosted_glass_talk_001",
+   "category": "dialog",
+   "masked": "\"I've realized something recently, Rin.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_002",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_002"
+   ],
+   "key": "rin_frosted_glass_talk_002",
+   "category": "dialog",
+   "masked": "\"Oh really? Come on, tell me what it is.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_003",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_003"
+   ],
+   "key": "rin_frosted_glass_talk_003",
+   "category": "dialog",
+   "masked": "\"It has nothing to do with the black cat. It's about something your Angelmon told me.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_004",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_004"
+   ],
+   "key": "rin_frosted_glass_talk_004",
+   "category": "dialog",
+   "masked": "\"What's wrong with Angelmon?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_005",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_005"
+   ],
+   "key": "rin_frosted_glass_talk_005",
+   "category": "dialog",
+   "masked": "\"It said it's worried about your trial by water, so it wants to come in and watch you. It hopes you won't be angry at the suggestion.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_006",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_006"
+   ],
+   "key": "rin_frosted_glass_talk_006",
+   "category": "dialog",
+   "masked": "\"Oh really?! *SOBBB*... My baby! You really are an angel!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_007",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_007"
+   ],
+   "key": "rin_frosted_glass_talk_007",
+   "category": "dialog",
+   "masked": "\"Every time it cries its little heart out waiting for you outside the door, I can't help but feel sad too...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_008",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_008"
+   ],
+   "key": "rin_frosted_glass_talk_008",
+   "category": "dialog",
+   "masked": "\"Can't it wait for me in the bedroom?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_009",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_009"
+   ],
+   "key": "rin_frosted_glass_talk_009",
+   "category": "dialog",
+   "masked": "\"It says it can't see you in the bedroom because the walls are fuzzy.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_010",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_010"
+   ],
+   "key": "rin_frosted_glass_talk_010",
+   "category": "dialog",
+   "masked": "\"Oh... There's frosted glass separating my bathroom. I heard the person who lived in my room before me put it there, and I haven't moved it.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_011",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_011"
+   ],
+   "key": "rin_frosted_glass_talk_011",
+   "category": "dialog",
+   "masked": "\"That makes things easy.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_012",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_012"
+   ],
+   "key": "rin_frosted_glass_talk_012",
+   "category": "dialog",
+   "masked": "\"All you need to do is stick scotch tape over the glass, and it'll become transparent again. Then Angelmon will be able to see you from your bedroom.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_013",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_013"
+   ],
+   "key": "rin_frosted_glass_talk_013",
+   "category": "dialog",
+   "masked": "\"Huh? Really? You really are full of useless knowledge.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_014",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_014"
+   ],
+   "key": "rin_frosted_glass_talk_014",
+   "category": "dialog",
+   "masked": "\"Come on. I happen to have some tape with me. Go back to your room and try it.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_015",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_015"
+   ],
+   "key": "rin_frosted_glass_talk_015",
+   "category": "dialog",
+   "masked": "\"Okay... You're much more impressive than I thought.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_016",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_016"
+   ],
+   "key": "rin_frosted_glass_talk_016",
+   "category": "dialog",
+   "masked": "\"I'm just passing on the information. It's nothing.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_017",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_017"
+   ],
+   "key": "rin_frosted_glass_talk_017",
+   "category": "dialog",
+   "masked": "\"But if you give me a little bit of encouragement, I think I'll feel more motivated.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_018",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_018"
+   ],
+   "key": "rin_frosted_glass_talk_018",
+   "category": "dialog",
+   "masked": "\"What do you mean?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_019",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_019"
+   ],
+   "key": "rin_frosted_glass_talk_019",
+   "category": "dialog",
+   "masked": "\"For example... Your socks?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_020",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_020"
+   ],
+   "key": "rin_frosted_glass_talk_020",
+   "category": "dialog",
+   "masked": "\"...I didn't expect you to be into that kind of thing.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_021",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_021"
+   ],
+   "key": "rin_frosted_glass_talk_021",
+   "category": "dialog",
+   "masked": "(Rin seems embarrassed and looks around to see if anyone's watching.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_022",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_022"
+   ],
+   "key": "rin_frosted_glass_talk_022",
+   "category": "dialog",
+   "masked": "\"...Don't tell anyone, okay?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_023",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_023"
+   ],
+   "key": "rin_frosted_glass_talk_023",
+   "category": "dialog",
+   "masked": "\"I'll leave it in the corner of the meeting room later.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_024",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_024"
+   ],
+   "key": "rin_frosted_glass_talk_024",
+   "category": "dialog",
+   "masked": "\"Fantastic! Thanks Miss Nakano!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_025",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_025"
+   ],
+   "key": "rin_frosted_glass_talk_025",
+   "category": "dialog",
+   "masked": "\"Lower your voice! Do you want everyone in the company to hear us?!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_026",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_026"
+   ],
+   "key": "rin_frosted_glass_talk_026",
+   "category": "dialog",
+   "masked": "\"Ah, sorry, sorry. Oooo... Miss Nakano, the ones you just took off will do nicely.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_027",
+   "ids": [
+    "string_tables/Rin.json::rin_frosted_glass_talk_027"
+   ],
+   "key": "rin_frosted_glass_talk_027",
+   "category": "dialog",
+   "masked": "\"...OK, fine.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleep_talk_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sleep_talk_001"
+   ],
+   "key": "rin_sleep_talk_001",
+   "category": "dialog",
+   "masked": "*sob*... Thanks so much for your help..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleep_talk_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sleep_talk_002"
+   ],
+   "key": "rin_sleep_talk_002",
+   "category": "dialog",
+   "masked": "Today's __VAR_0__stinky pantyhose__VAR_1__... were won by Chicken Bro again…"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_tatoo_OmegaRoar",
+   "ids": [
+    "string_tables/Rin.json::rin_tatoo_OmegaRoar"
+   ],
+   "key": "rin_tatoo_OmegaRoar",
+   "category": "dialog",
+   "masked": "__VAR_0__Omega__VAR_1__"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_001",
+   "ids": [
+    "string_tables/Rin.json::rin_shower_talk_001"
+   ],
+   "key": "rin_shower_talk_001",
+   "category": "dialog",
+   "masked": "After applying the tape, the frosted glass turns clear, and the cat on the bed looks at its owner."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_002",
+   "ids": [
+    "string_tables/Rin.json::rin_shower_talk_002"
+   ],
+   "key": "rin_shower_talk_002",
+   "category": "dialog",
+   "masked": "But she has no idea I'm also watching her from the shadows."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_003",
+   "ids": [
+    "string_tables/Rin.json::rin_shower_talk_003"
+   ],
+   "key": "rin_shower_talk_003",
+   "category": "dialog",
+   "masked": "\"I've spent so much money recently. Snow White is really expensive...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_005",
+   "ids": [
+    "string_tables/Rin.json::rin_shower_talk_005"
+   ],
+   "key": "rin_shower_talk_005",
+   "category": "dialog",
+   "masked": "\"He said he was an...\"urban shaman.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_006",
+   "ids": [
+    "string_tables/Rin.json::rin_shower_talk_006"
+   ],
+   "key": "rin_shower_talk_006",
+   "category": "dialog",
+   "masked": "\"I checked the rankings, and he's even higher than Snow White. There's no way it's fake, right?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_007",
+   "ids": [
+    "string_tables/Rin.json::rin_shower_talk_007"
+   ],
+   "key": "rin_shower_talk_007",
+   "category": "dialog",
+   "masked": "\"Whatever. It was free. And if it's genuine and he's my subordinate, then I've hit the jackpot.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_hint_001",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_hint_001",
+    "string_tables/Rin.json::rin_water_unknow_cleanse_hint_001"
+   ],
+   "key": "rin_water_cleanse_hint_001",
+   "category": "dialog",
+   "masked": "Alright, I've synced up the Squirting Turtle with the smart home system..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_hint_002",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_hint_002"
+   ],
+   "key": "rin_water_cleanse_hint_002",
+   "category": "dialog",
+   "masked": "But if I remember correctly, the pet buttons in Rin's room are also connected to the system, too..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_hint_003",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_hint_003"
+   ],
+   "key": "rin_water_cleanse_hint_003",
+   "category": "dialog",
+   "masked": "Let's head over to Rin's balcony and give it a try!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_hint_004",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_hint_004"
+   ],
+   "key": "rin_water_cleanse_hint_004",
+   "category": "dialog",
+   "masked": "Rin's insatiable..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_001",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_001"
+   ],
+   "key": "rin_water_cleanse_001",
+   "category": "dialog",
+   "masked": "(Description of masturbation.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_002",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_002"
+   ],
+   "key": "rin_water_cleanse_002",
+   "category": "dialog",
+   "masked": "(Use lasers to get the cat to step on the button and control the virtual assistant to speed up the thrusting.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_003",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_003"
+   ],
+   "key": "rin_water_cleanse_003",
+   "category": "dialog",
+   "masked": "(Protagonist's superior is surprised.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_004",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_004"
+   ],
+   "key": "rin_water_cleanse_004",
+   "category": "dialog",
+   "masked": "(She is about to leave when the toy speeds up and makes her fall.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_005",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_005"
+   ],
+   "key": "rin_water_cleanse_005",
+   "category": "dialog",
+   "masked": "(Water shoots into her belly and makes it swell up.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_006",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_006"
+   ],
+   "key": "rin_water_cleanse_006",
+   "category": "dialog",
+   "masked": "(She squirts everywhere as she climaxes. And as the dildo falls out of her, the water in her belly flows out of her as well.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_007",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_007"
+   ],
+   "key": "rin_water_cleanse_007",
+   "category": "dialog",
+   "masked": "Was that the Purification of Water trial?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_008",
+   "ids": [
+    "string_tables/Rin.json::rin_water_cleanse_008"
+   ],
+   "key": "rin_water_cleanse_008",
+   "category": "dialog",
+   "masked": "Does that mean that he had already figured out I was going to be here?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_001",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_001"
+   ],
+   "key": "rin_friday_meeting_001",
+   "category": "dialog",
+   "masked": "\"Today, Ting Ting has something to announce! And she's brought some delicious food to share!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_002",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_002"
+   ],
+   "key": "rin_friday_meeting_002",
+   "category": "dialog",
+   "masked": "\"Wow! Sashimi!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_003",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_003"
+   ],
+   "key": "rin_friday_meeting_003",
+   "category": "dialog",
+   "masked": "\"I want to save some for my baby.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_004",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_004"
+   ],
+   "key": "rin_friday_meeting_004",
+   "category": "dialog",
+   "masked": "\"Everyone! Listen to me while you dig in.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_005",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_005"
+   ],
+   "key": "rin_friday_meeting_005",
+   "category": "dialog",
+   "masked": "\"As is customary, it's time for our annual __VAR_0__sales competition__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_006",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_006"
+   ],
+   "key": "rin_friday_meeting_006",
+   "category": "dialog",
+   "masked": "\"This year's theme is \"sashimi.\" The judging will be held at the restaurant on Friday afternoon. 50% of your score will be based on your total sales figure, and the other 50% will be based on how creative you are.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_007",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_007",
+    "string_tables/Rin.json::rin_sale_competition_prologue_010"
+   ],
+   "key": "rin_friday_meeting_007",
+   "category": "dialog",
+   "masked": "\"In addition to earning high sales, the champion will also receive a pheasant tuna caught from the Lava Sea!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_008",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_008"
+   ],
+   "key": "rin_friday_meeting_008",
+   "category": "dialog",
+   "masked": "\"Hm? This reaction is...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_009",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_009"
+   ],
+   "key": "rin_friday_meeting_009",
+   "category": "dialog",
+   "masked": "\"Iori, let's work together again.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_010",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_010"
+   ],
+   "key": "rin_friday_meeting_010",
+   "category": "dialog",
+   "masked": "\"*sigh*... I'm the worst at selling things. I'll only drag you down.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_011",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_011"
+   ],
+   "key": "rin_friday_meeting_011",
+   "category": "dialog",
+   "masked": "\"What?! What exactly are we supposed to do?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_012",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_012"
+   ],
+   "key": "rin_friday_meeting_012",
+   "category": "dialog",
+   "masked": "\"According to tradition, the newest member of the team judges the contest. __VAR_0__, that's you! You'll judge and, at the same time, get to know all your new colleagues.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_017",
+   "ids": [
+    "string_tables/Rin.json::rin_friday_meeting_017"
+   ],
+   "key": "rin_friday_meeting_017",
+   "category": "dialog",
+   "masked": "\"You can all head back and get ready. __VAR_0__, once you're ready, come find me at the restaurant. I can't wait to see what you all can do!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_check_msg_before_sale_001",
+   "ids": [
+    "string_tables/Rin.json::rin_check_msg_before_sale_001"
+   ],
+   "key": "rin_check_msg_before_sale_001",
+   "category": "dialog",
+   "masked": "\"It looks like I've got a message.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_check_msg_before_sale_002",
+   "ids": [
+    "string_tables/Rin.json::rin_check_msg_before_sale_002",
+    "string_tables/Rin.json::rin_sale_competition_UnReady_003"
+   ],
+   "key": "rin_check_msg_before_sale_002",
+   "category": "dialog",
+   "masked": "\"Let's see what the message says before the sales competition starts.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_check_msg_before_sale_003",
+   "ids": [
+    "string_tables/Rin.json::rin_check_msg_before_sale_003"
+   ],
+   "key": "rin_check_msg_before_sale_003",
+   "category": "dialog",
+   "masked": "\"Griefer says I need to collect buttons. He says they're around here somewhere...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_check_msg_before_sale_004",
+   "ids": [
+    "string_tables/Rin.json::rin_check_msg_before_sale_004"
+   ],
+   "key": "rin_check_msg_before_sale_004",
+   "category": "dialog",
+   "masked": "\"Let's double-check the message again before the sales competition starts.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_elevator_block",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_elevator_block"
+   ],
+   "key": "rin_sale_competition_elevator_block",
+   "category": "dialog",
+   "masked": "Unable to leave during the sales competition."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_001"
+   ],
+   "key": "rin_sale_competition_prologue_001",
+   "category": "dialog",
+   "masked": "\"Welcome everyone, to this year's sales competition. I'm your head judge, Ting Ting.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_002"
+   ],
+   "key": "rin_sale_competition_prologue_002",
+   "category": "dialog",
+   "masked": "\"Today's theme is 'sashimi'!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_003",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_003"
+   ],
+   "key": "rin_sale_competition_prologue_003",
+   "category": "dialog",
+   "masked": "\"Today, we are not here to talk about performance, reports, or what time we got off work last night.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_004",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_004"
+   ],
+   "key": "rin_sale_competition_prologue_004",
+   "category": "dialog",
+   "masked": "\"Today we're here to talk about one thing:\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_005",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_005"
+   ],
+   "key": "rin_sale_competition_prologue_005",
+   "category": "dialog",
+   "masked": "\"Who in this room can take selling a piece of fish and turn it into a thing of legend?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_006",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_006"
+   ],
+   "key": "rin_sale_competition_prologue_006",
+   "category": "dialog",
+   "masked": "\"Who can make a customer say, after just one taste, 'I'm willing to work to death for this flavor!'\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_007",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_007"
+   ],
+   "key": "rin_sale_competition_prologue_007",
+   "category": "dialog",
+   "masked": "\"We're not just competing to see who can sell the most. We're competing to see who can make customers smile as they pay their bill, take photos, and go home and tell their families, 'I've eaten this salmon, and I'm proud of it!'\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_008",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_008"
+   ],
+   "key": "rin_sale_competition_prologue_008",
+   "category": "dialog",
+   "masked": "\"So this time, it's extremely important to figure out how to get points for creativity from the judges.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_009",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_009"
+   ],
+   "key": "rin_sale_competition_prologue_009",
+   "category": "dialog",
+   "masked": "\"After two hours, the two contestants with the highest scores will advance to the finals, where we will decide who will reign supreme as this year's sales competition champion!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_011",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_011"
+   ],
+   "key": "rin_sale_competition_prologue_011",
+   "category": "dialog",
+   "masked": "\"I'm sure everyone is very eager to start.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_012",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_012"
+   ],
+   "key": "rin_sale_competition_prologue_012",
+   "category": "dialog",
+   "masked": "\"So, let's introduce our judges.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_013",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_013"
+   ],
+   "key": "rin_sale_competition_prologue_013",
+   "category": "dialog",
+   "masked": "\"First up, we have last year's champion, Mr. Lightbulb.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_016",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_016"
+   ],
+   "key": "rin_sale_competition_prologue_016",
+   "category": "dialog",
+   "masked": "\"We hope this contest will allow him to quickly integrate into the company and become a part of our big family.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_017",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_prologue_017"
+   ],
+   "key": "rin_sale_competition_prologue_017",
+   "category": "dialog",
+   "masked": "\"Without further ado, I declare that the 14th annual sales competition has officially begun!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_001"
+   ],
+   "key": "rin_sale_competition_Taren_001",
+   "category": "dialog",
+   "masked": "Taren seems different from normal."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_002"
+   ],
+   "key": "rin_sale_competition_Taren_002",
+   "category": "dialog",
+   "masked": "Both of his arms are raised as he stares intensely at the food in front of him."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_003",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_003"
+   ],
+   "key": "rin_sale_competition_Taren_003",
+   "category": "dialog",
+   "masked": "\"You may begin your presentation.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_004",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_004"
+   ],
+   "key": "rin_sale_competition_Taren_004",
+   "category": "dialog",
+   "masked": "\"This fish, named __VAR_0__Blue Eyes__VAR_1__, inhabits a dried-up stream deep in the mountains called the 'River of Oblivion.'\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_005",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_005"
+   ],
+   "key": "rin_sale_competition_Taren_005",
+   "category": "dialog",
+   "masked": "\"The traditional 'long stream' way of maturing, pounding, and cutting the fish has been handed down through generations. This ensures that the fish fillets, fat, and temperature are maintained at the Golden Ratio of 4:1:2.5.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_006",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_006"
+   ],
+   "key": "rin_sale_competition_Taren_006",
+   "category": "dialog",
+   "masked": "\"Please, enjoy.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_007",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_007"
+   ],
+   "key": "rin_sale_competition_Taren_007",
+   "category": "dialog",
+   "masked": "I take a bite. It's absolutely mind-blowing."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_008",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_008"
+   ],
+   "key": "rin_sale_competition_Taren_008",
+   "category": "dialog",
+   "masked": "Delicious! This is...incredible! I've never tasted anything like this before!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_009",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_009"
+   ],
+   "key": "rin_sale_competition_Taren_009",
+   "category": "dialog",
+   "masked": "After the initial excitement, a sense of unease set in. Something this delicious is bound to be a big hit, and yet the only ones judging the contestants' creativity are the three of us."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_010",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_010"
+   ],
+   "key": "rin_sale_competition_Taren_010",
+   "category": "dialog",
+   "masked": "No way, Taren. I'm sorry, but I can't let you get away with this. I'm gonna have to play dirty."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_011",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_011"
+   ],
+   "key": "rin_sale_competition_Taren_011",
+   "category": "dialog",
+   "masked": "\"Taren, this sashimi is arguably the most delicious thing I've ever tasted, but...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_012",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_012"
+   ],
+   "key": "rin_sale_competition_Taren_012",
+   "category": "dialog",
+   "masked": "\"I found a hair under this plate of fish!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_013",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_013"
+   ],
+   "key": "rin_sale_competition_Taren_013",
+   "category": "dialog",
+   "masked": "\"What?! There's no way!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_014",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_014"
+   ],
+   "key": "rin_sale_competition_Taren_014",
+   "category": "dialog",
+   "masked": "\"Hm... And the hair is curly!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_016",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_016"
+   ],
+   "key": "rin_sale_competition_Taren_016",
+   "category": "dialog",
+   "masked": "\"That won't be necessary. I'm sure Taren didn't do it on purpose. Go easy on him, Ting Ting...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_017",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_017"
+   ],
+   "key": "rin_sale_competition_Taren_017",
+   "category": "dialog",
+   "masked": "\"Well, food safety standards are very important, and I hope all the contestants will take that into serious consideration.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_018",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_018"
+   ],
+   "key": "rin_sale_competition_Taren_018",
+   "category": "dialog",
+   "masked": "\"Although this will not affect the next round, this will still impact your overall score.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_seen",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Taren_seen"
+   ],
+   "key": "rin_sale_competition_Taren_seen",
+   "category": "dialog",
+   "masked": "\"That's impossible...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Rin_001"
+   ],
+   "key": "rin_sale_competition_Rin_001",
+   "category": "dialog",
+   "masked": "\"Dearest customer, your order of '__VAR_0__Barefoot__VAR_1__ Sashimi' is ready.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Rin_002"
+   ],
+   "key": "rin_sale_competition_Rin_002",
+   "category": "dialog",
+   "masked": "\"Next, please.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_003",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Rin_003"
+   ],
+   "key": "rin_sale_competition_Rin_003",
+   "category": "dialog",
+   "masked": "\"The profit margin for ordinary sashimi is 30% at most, but after it's been stepped on by a hot babe, it can increase to at least 230%. Genius!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_004",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Rin_004"
+   ],
+   "key": "rin_sale_competition_Rin_004",
+   "category": "dialog",
+   "masked": "\"I've found the secret to getting rich!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_005",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Rin_005"
+   ],
+   "key": "rin_sale_competition_Rin_005",
+   "category": "dialog",
+   "masked": "\"I've turned stinky feet into stinky meat—'Stinky Sashimi'. Come to think of it, that could actually be a very good slogan.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_007",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Rin_007"
+   ],
+   "key": "rin_sale_competition_Rin_007",
+   "category": "dialog",
+   "masked": "\"It seems like Mr. Lightbulb wholeheartedly agrees. Let's keep selling!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_seen",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Rin_seen"
+   ],
+   "key": "rin_sale_competition_Rin_seen",
+   "category": "dialog",
+   "masked": "\"Next.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Iori_001"
+   ],
+   "key": "rin_sale_competition_Iori_001",
+   "category": "dialog",
+   "masked": "\"Oh no! The judges are here!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Iori_002"
+   ],
+   "key": "rin_sale_competition_Iori_002",
+   "category": "dialog",
+   "masked": "\"Can you explain what's going on here?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_003",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Iori_003"
+   ],
+   "key": "rin_sale_competition_Iori_003",
+   "category": "dialog",
+   "masked": "\"Umm... I've made a plant obstacle course! After paying the registration fee, anyone who completes the course will receive a reward and some sashimi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_004",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Iori_004"
+   ],
+   "key": "rin_sale_competition_Iori_004",
+   "category": "dialog",
+   "masked": "\"My original idea was to create a unique and interesting marketing campaign.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_005",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Iori_005"
+   ],
+   "key": "rin_sale_competition_Iori_005",
+   "category": "dialog",
+   "masked": "\"But the movements of the night workers, combined with the plants' attacks, have created a strange balance. And now the entire competition has come to a standstill!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_006",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Iori_006"
+   ],
+   "key": "rin_sale_competition_Iori_006",
+   "category": "dialog",
+   "masked": "\"Iori, you're just as reckless as ever.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_008",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Iori_008"
+   ],
+   "key": "rin_sale_competition_Iori_008",
+   "category": "dialog",
+   "masked": "\"Your marketing tactics are pretty good, but you should have set a time limit. What a shame.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_seen",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Iori_seen"
+   ],
+   "key": "rin_sale_competition_Iori_seen",
+   "category": "dialog",
+   "masked": "\"Ahhhhhhh! The competition has come to a standstill!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_001"
+   ],
+   "key": "rin_sale_competition_Ann_001",
+   "category": "dialog",
+   "masked": "\"What is this?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_002"
+   ],
+   "key": "rin_sale_competition_Ann_002",
+   "category": "dialog",
+   "masked": "\"Fish eye sashimi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_003",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_003"
+   ],
+   "key": "rin_sale_competition_Ann_003",
+   "category": "dialog",
+   "masked": "\"Fish eyes are rich in Omega-3 fatty acids and have a high concentration of collagen.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_004",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_004"
+   ],
+   "key": "rin_sale_competition_Ann_004",
+   "category": "dialog",
+   "masked": "\"After being matured at low temperature, the pupils become as smooth as jelly, and the outer membrane becomes slightly elastic. When you bite into one, the ocean sweetness and fatty taste explodes in your mouth.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_005",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_005"
+   ],
+   "key": "rin_sale_competition_Ann_005",
+   "category": "dialog",
+   "masked": "\"For those who truly appreciate good food, fish eyes are the crown of sashimi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_006",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_006"
+   ],
+   "key": "rin_sale_competition_Ann_006",
+   "category": "dialog",
+   "masked": "At this moment, Ann abruptly turns to me and says..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_007",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_007"
+   ],
+   "key": "rin_sale_competition_Ann_007",
+   "category": "dialog",
+   "masked": "\"I used a seven-star knife made by a famous craftsman to remove the eyes. Thanks to my skillful knife work, each fish is still alive and well, even after having their eyes gouged out.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_008",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_008"
+   ],
+   "key": "rin_sale_competition_Ann_008",
+   "category": "dialog",
+   "masked": "\"Yes, that certainly requires a very high level of understanding of fish anatomy.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_009",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_009"
+   ],
+   "key": "rin_sale_competition_Ann_009",
+   "category": "dialog",
+   "masked": "\"Besides fish, I am also very familiar with cows, sheep, chickens, pigs, and even...people.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_010",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_010"
+   ],
+   "key": "rin_sale_competition_Ann_010",
+   "category": "dialog",
+   "masked": "Her eyes don't leave me as she explains all this to Ting Ting. I can't help but break out in a cold sweat."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_011",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_011"
+   ],
+   "key": "rin_sale_competition_Ann_011",
+   "category": "dialog",
+   "masked": "This is blatant intimidation..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_013",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_013"
+   ],
+   "key": "rin_sale_competition_Ann_013",
+   "category": "dialog",
+   "masked": "\"This taste... It's a bit overwhelming...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_014",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_014"
+   ],
+   "key": "rin_sale_competition_Ann_014",
+   "category": "dialog",
+   "masked": "\"When you gaze into the abyss, the abyss gazes back at you.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_seen",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competition_Ann_seen"
+   ],
+   "key": "rin_sale_competition_Ann_seen",
+   "category": "dialog",
+   "masked": "\"Besides fish, I am also very familiar with cows, sheep, chicken, pigs, and even...people.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_001",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_001"
+   ],
+   "key": "rin_sale_competitionfinal_001",
+   "category": "dialog",
+   "masked": "\"Time's up! Let's start the count!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_002",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_002"
+   ],
+   "key": "rin_sale_competitionfinal_002",
+   "category": "dialog",
+   "masked": "\"First of all, thank you all for taking part in this contest!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_003",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_003"
+   ],
+   "key": "rin_sale_competitionfinal_003",
+   "category": "dialog",
+   "masked": "\"However, only two players can advance to the finals.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_004",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_004"
+   ],
+   "key": "rin_sale_competitionfinal_004",
+   "category": "dialog",
+   "masked": "\"Surprisingly, according to the scoreboard, these two players scored the same!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_005",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_005"
+   ],
+   "key": "rin_sale_competitionfinal_005",
+   "category": "dialog",
+   "masked": "\"I will now announce the two competitors going through to the finals.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_006",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_006"
+   ],
+   "key": "rin_sale_competitionfinal_006",
+   "category": "dialog",
+   "masked": "\"First up is __VAR_0__Taren__VAR_1__, who used exceptional skills to sous-vide the fish and slice it into perfect sashimi! The flavor was unparalleled, and his dishes have generated the highest sales.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_007",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_007"
+   ],
+   "key": "rin_sale_competitionfinal_007",
+   "category": "dialog",
+   "masked": "\"The next contestant redefined what 'sashimi' could be in terms of taste, shape, and sexual fetish, and received unanimous praise from the judges! Congratulations, Rin Nakano!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_008",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_008"
+   ],
+   "key": "rin_sale_competitionfinal_008",
+   "category": "dialog",
+   "masked": "\"Their two distinctly delicious dishes have earned them a place in the finals.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_009",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_009"
+   ],
+   "key": "rin_sale_competitionfinal_009",
+   "category": "dialog",
+   "masked": "\"Next, the same approach as the preliminary round cannot be used, as this round tests the finalists' creativity and skills on the spot!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_010",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_010"
+   ],
+   "key": "rin_sale_competitionfinal_010",
+   "category": "dialog",
+   "masked": "\"In this round, everyone is a judge! Cast your vote for the sashimi you'd most like to buy, and the person with the most votes will be crowned champion of this sales competition!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_011",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_011"
+   ],
+   "key": "rin_sale_competitionfinal_011",
+   "category": "dialog",
+   "masked": "\"The final vote count will be displayed in real time on the panel behind me! You have 30 minutes!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_012",
+   "ids": [
+    "string_tables/Rin.json::rin_sale_competitionfinal_012"
+   ],
+   "key": "rin_sale_competitionfinal_012",
+   "category": "dialog",
+   "masked": "\"I hereby declare the finals open!\""
+  }
+ ]
+}

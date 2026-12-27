@@ -1,0 +1,358 @@
+{
+ "chunk": "c35",
+ "table": "UI",
+ "count": 37,
+ "items": [
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_BlowJob",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ichika_BlowJob"
+   ],
+   "key": "Gallery_Tip_Ichika_BlowJob",
+   "category": "dialog",
+   "masked": "Unlock Hint: Raise Ichika's Affection to 4"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_BackH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ichika_BackH"
+   ],
+   "key": "Gallery_Tip_Ichika_BackH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Raise Ichika's Affection to 5"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_RideH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ichika_RideH"
+   ],
+   "key": "Gallery_Tip_Ichika_RideH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Raise Ichika's Affection to 6"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_TrueH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ichika_TrueH"
+   ],
+   "key": "Gallery_Tip_Ichika_TrueH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Raise Ichika's Affection to 7"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ting_BackH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ting_BackH",
+    "string_tables/UI.json::gallery_Matriach_pixel_tip_Idle_25",
+    "string_tables/UI.json::gallery_Matriach_pixel_tip_Idle_25_Lab",
+    "string_tables/UI.json::gallery_Ting_pixel_tip_Idle",
+    "string_tables/UI.json::gallery_Ting_pixel_tip_Idle_Spoon",
+    "string_tables/UI.json::gallery_Matriach_pixel_tip_Idle"
+   ],
+   "key": "Gallery_Tip_Ting_BackH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Complete the final chapter"
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_Party_01",
+   "ids": [
+    "string_tables/UI.json::Magnetic_Party_01"
+   ],
+   "key": "Magnetic_Party_01",
+   "category": "dialog",
+   "masked": "Call an emergency meeting in the office?"
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_Party_02",
+   "ids": [
+    "string_tables/UI.json::Magnetic_Party_02"
+   ],
+   "key": "Magnetic_Party_02",
+   "category": "dialog",
+   "masked": "Call an emergency meeting in the conference room?"
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_Party_03",
+   "ids": [
+    "string_tables/UI.json::Magnetic_Party_03"
+   ],
+   "key": "Magnetic_Party_03",
+   "category": "dialog",
+   "masked": "Call an emergency meeting in the cafeteria?"
+  },
+  {
+   "id": "string_tables/UI.json::Protagonist_access_controll_talk_01",
+   "ids": [
+    "string_tables/UI.json::Protagonist_access_controll_talk_01"
+   ],
+   "key": "Protagonist_access_controll_talk_01",
+   "category": "dialog",
+   "masked": "Now I can come and go as I please."
+  },
+  {
+   "id": "string_tables/UI.json::Protagonist_access_controll_talk_02",
+   "ids": [
+    "string_tables/UI.json::Protagonist_access_controll_talk_02"
+   ],
+   "key": "Protagonist_access_controll_talk_02",
+   "category": "dialog",
+   "masked": "Let's get in there and take a look."
+  },
+  {
+   "id": "string_tables/UI.json::Protagonist_access_controll_talk_03",
+   "ids": [
+    "string_tables/UI.json::Protagonist_access_controll_talk_03"
+   ],
+   "key": "Protagonist_access_controll_talk_03",
+   "category": "dialog",
+   "masked": "There's no need to add any more users."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-skill_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-skill_1"
+   ],
+   "key": "tutorial-skill_1",
+   "category": "dialog",
+   "masked": "You can learn a variety of Sex Skills from Yajuu Senpai."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-skill_3",
+   "ids": [
+    "string_tables/UI.json::tutorial-skill_3"
+   ],
+   "key": "tutorial-skill_3",
+   "category": "dialog",
+   "masked": "More skills unlock as you progress through the game."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-elevator_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-elevator_1"
+   ],
+   "key": "tutorial-elevator_1",
+   "category": "dialog",
+   "masked": "Once you have the Elevator Hacking Device, use the elevator interface to capture a target of your choice."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-elevator_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-elevator_2"
+   ],
+   "key": "tutorial-elevator_2",
+   "category": "dialog",
+   "masked": "Once you capture the target, you can trigger a special event."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-passgame_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-passgame_1"
+   ],
+   "key": "tutorial-passgame_1",
+   "category": "dialog",
+   "masked": "You've completed the main story. You're now entering CEO Mode."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-passgame_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-passgame_2"
+   ],
+   "key": "tutorial-passgame_2",
+   "category": "dialog",
+   "masked": "In CEO Mode, you can collect any CGs and items you missed. Check the Gallery for unlock requirements."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-passgame_3",
+   "ids": [
+    "string_tables/UI.json::tutorial-passgame_3"
+   ],
+   "key": "tutorial-passgame_3",
+   "category": "dialog",
+   "masked": "Use the magnets on the fridge to throw sex parties and watch the detailed pixel-art scenes."
+  },
+  {
+   "id": "string_tables/UI.json::ask_H",
+   "ids": [
+    "string_tables/UI.json::ask_H"
+   ],
+   "key": "ask_H",
+   "category": "ui",
+   "masked": "Spend Time Together"
+  },
+  {
+   "id": "string_tables/UI.json::ask_double_H",
+   "ids": [
+    "string_tables/UI.json::ask_double_H"
+   ],
+   "key": "ask_double_H",
+   "category": "ui",
+   "masked": "Spend Time Together (All Three)"
+  },
+  {
+   "id": "string_tables/UI.json::party_confirm_title",
+   "ids": [
+    "string_tables/UI.json::party_confirm_title"
+   ],
+   "key": "party_confirm_title",
+   "category": "ui",
+   "masked": "Call a Party"
+  },
+  {
+   "id": "string_tables/UI.json::party_confirm_message",
+   "ids": [
+    "string_tables/UI.json::party_confirm_message"
+   ],
+   "key": "party_confirm_message",
+   "category": "ui",
+   "masked": "Switch to party time?"
+  },
+  {
+   "id": "string_tables/UI.json::Shop_no_condition",
+   "ids": [
+    "string_tables/UI.json::Shop_no_condition"
+   ],
+   "key": "Shop_no_condition",
+   "category": "ui",
+   "masked": "Requirements Not Met"
+  },
+  {
+   "id": "string_tables/UI.json::secretGate_login_title_smill",
+   "ids": [
+    "string_tables/UI.json::secretGate_login_title_smill",
+    "string_tables/Web.json::ScrectGate_web_title"
+   ],
+   "key": "secretGate_login_title_smill",
+   "category": "dialog/ui",
+   "masked": "SecretGate Access Control System"
+  },
+  {
+   "id": "string_tables/UI.json::Shop_has_condition",
+   "ids": [
+    "string_tables/UI.json::Shop_has_condition"
+   ],
+   "key": "Shop_has_condition",
+   "category": "ui",
+   "masked": "Requirements Met"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Iori_pixel_tip_sleep",
+   "ids": [
+    "string_tables/UI.json::gallery_Iori_pixel_tip_sleep"
+   ],
+   "key": "gallery_Iori_pixel_tip_sleep",
+   "category": "ui",
+   "masked": "Unlock Hint: Enter Iori's room"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Iori_pixel_tip_party",
+   "ids": [
+    "string_tables/UI.json::gallery_Iori_pixel_tip_party",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_party_idle",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_party_duo_idle",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_party",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_party",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_party_idle",
+    "string_tables/UI.json::gallery_Ting_pixel_tip_party",
+    "string_tables/UI.json::gallery_Ting_pixel_tip_party_idle",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_party",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_party_idle",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_party_idle"
+   ],
+   "key": "gallery_Iori_pixel_tip_party",
+   "category": "dialog",
+   "masked": "Unlock Hint: Call an emergency meeting"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Ann_pixel_tip_idle",
+   "ids": [
+    "string_tables/UI.json::gallery_Ann_pixel_tip_idle",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_sit"
+   ],
+   "key": "gallery_Ann_pixel_tip_idle",
+   "category": "dialog",
+   "masked": "Unlock Hint: Eavesdrop on a break room conversation"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Ann_pixel_tip_sleep",
+   "ids": [
+    "string_tables/UI.json::gallery_Ann_pixel_tip_sleep"
+   ],
+   "key": "gallery_Ann_pixel_tip_sleep",
+   "category": "ui",
+   "masked": "Unlock Hint: Enter Ann's room"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Ann_pixel_tip_kneel",
+   "ids": [
+    "string_tables/UI.json::gallery_Ann_pixel_tip_kneel"
+   ],
+   "key": "gallery_Ann_pixel_tip_kneel",
+   "category": "dialog",
+   "masked": "Unlock Hint: Peep into Ann's computer desk"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Himari_pixel_tip_sleep",
+   "ids": [
+    "string_tables/UI.json::gallery_Himari_pixel_tip_sleep",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_bath"
+   ],
+   "key": "gallery_Himari_pixel_tip_sleep",
+   "category": "ui",
+   "masked": "Unlock Hint: Enter Himari's room"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Himari_pixel_tip_cook_A",
+   "ids": [
+    "string_tables/UI.json::gallery_Himari_pixel_tip_cook_A"
+   ],
+   "key": "gallery_Himari_pixel_tip_cook_A",
+   "category": "dialog",
+   "masked": "Unlock Hint: Talk to Himari in the cafeteria"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Ichika_pixel_tip_party",
+   "ids": [
+    "string_tables/UI.json::gallery_Ichika_pixel_tip_party"
+   ],
+   "key": "gallery_Ichika_pixel_tip_party",
+   "category": "dialog",
+   "masked": "Unlock Hint: Call an emergency meeting after completing the Seven Mysteries"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Ichika_pixel_tip_party_idle",
+   "ids": [
+    "string_tables/UI.json::gallery_Ichika_pixel_tip_party_idle"
+   ],
+   "key": "gallery_Ichika_pixel_tip_party_idle",
+   "category": "dialog",
+   "masked": "Unlock Hint: Call an emergency meeting after completing the Seven Mysterie"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Rin_pixel_tip_sleep",
+   "ids": [
+    "string_tables/UI.json::gallery_Rin_pixel_tip_sleep"
+   ],
+   "key": "gallery_Rin_pixel_tip_sleep",
+   "category": "ui",
+   "masked": "Unlock Hint: Enter Rin's room"
+  },
+  {
+   "id": "string_tables/UI.json::DemoSaveRemoved_Title",
+   "ids": [
+    "string_tables/UI.json::DemoSaveRemoved_Title"
+   ],
+   "key": "DemoSaveRemoved_Title",
+   "category": "ui",
+   "masked": "Data Error"
+  },
+  {
+   "id": "string_tables/UI.json::DemoSaveRemoved_Message",
+   "ids": [
+    "string_tables/UI.json::DemoSaveRemoved_Message"
+   ],
+   "key": "DemoSaveRemoved_Message",
+   "category": "dialog",
+   "masked": "Notice: Save data from the demo cannot be used in the full version. We apologize for any inconvenience."
+  }
+ ]
+}

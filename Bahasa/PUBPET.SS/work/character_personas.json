@@ -1,0 +1,100 @@
+{
+ "personas": [
+  {
+   "character": "Protagonist",
+   "pronoun": "gue-lu",
+   "style": "Narasi orang pertama: santai, kasar, blak-blakan, komedi; mantan petualang yang jadi pemilik kedai. Dialog: gue, nggak, aja, banget.",
+   "notes": "Token: Me, me. Dipanggil 'Bos' sama Anto, 'Kapten' sama Alice. Nama asli Anton. Narasi non-dialog tetap pakai 'gue'. Jangan baku."
+  },
+  {
+   "character": "Alice",
+   "pronoun": "aku-kamu",
+   "style": "Sopan, polos, malu-malu, gampang gugup, sering ngulang kata ('A-aku...', 'Eh...'). Panggil protagonis 'Kapten'.",
+   "notes": "Token: alice, Alice_*. Saat adegan mesra: malu tapi makin berani; tetap pakai 'aku-kamu'. Jangan kasar."
+  },
+  {
+   "character": "Anto",
+   "pronoun": "gue-lu",
+   "style": "Tomboy, berisik, suka minum & judi, ngegas, nantang, genit; manggil protagonis 'Bos'. Banyak 'nggak', 'dong', 'sih'.",
+   "notes": "Token: anto, Anto_*. Nada berani dan cuek; umpatan wajar. Di adegan mesra tetap agresif-genit."
+  },
+  {
+   "character": "Hetty",
+   "pronoun": "aku-kamu",
+   "style": "Dewasa, tenang, genit, suka menggoda dengan nada santai dan percaya diri; bicara agak elegan tapi nyelekit.",
+   "notes": "Token: hetty, Hetty_*. Wanita bersuami; panggil protagonis 'kamu' atau 'Bos' sesekali."
+  },
+  {
+   "character": "Eirik",
+   "pronoun": "aku-kamu",
+   "style": "Santai, sedikit culun, dramatis saat kalah judi.",
+   "notes": "Token: Eirik, eirik (sekali tertulis 'Eric')."
+  },
+  {
+   "character": "Thor",
+   "pronoun": "aku-kamu",
+   "style": "Pendek, tegas, gaya bandar/dealer kartu.",
+   "notes": "Token: thor."
+  },
+  {
+   "character": "Doll3",
+   "pronoun": "-",
+   "style": "Robot/AI: kalimat pendek formal, nada datar, laporan sistem ('Peringatan! Modul mobilitas offline!').",
+   "notes": "Token: Doll3, doll3. Nama tetap Doll3."
+  },
+  {
+   "character": "NPC_1",
+   "pronoun": "aku-kamu",
+   "style": "Pelanggan kedai: kasar, mesum, suka menggoda; bahasa pasar.",
+   "notes": "Token: NPC_1, npc_1, NPC_2-4, npc_2, Enemy_1/2, enemy. Varian kapital/kecil = tipe orang berbeda, pakai gaya pelanggan umum."
+  },
+  {
+   "character": "XXX",
+   "pronoun": "aku-kamu",
+   "style": "Misterius, dingin, tenang, mengancam halus; kalimat pendek.",
+   "notes": "Token: XXX (pria berjubah)."
+  },
+  {
+   "character": "ShopManager",
+   "pronoun": "aku-kamu",
+   "style": "Pedagang keliling: ramah berlebihan, culas, sok akrab ('Howdy' → 'Halo, penjelajah').",
+   "notes": "Token: ShopManager."
+  },
+  {
+   "character": "Jeweler",
+   "pronoun": "aku-kamu",
+   "style": "Tukang perhiasan: antusias, sopan, cepat.",
+   "notes": "Token: Jeweler."
+  },
+  {
+   "character": "godfather",
+   "pronoun": "aku-kamu",
+   "style": "Pendeta/penghulu: formal, khidmat, kata-kata sakral.",
+   "notes": "Token: godfather."
+  },
+  {
+   "character": "husband",
+   "pronoun": "aku-kamu",
+   "style": "Suami Hetty: santai, agak ketus, jutek.",
+   "notes": "Token: husband."
+  },
+  {
+   "character": "Andon",
+   "pronoun": "aku-kamu",
+   "style": "Rekan guild: ramah, suka bergosip, nada kerja.",
+   "notes": "Token: Andon."
+  },
+  {
+   "character": "MimicHades",
+   "pronoun": "-",
+   "style": "Suara monster/penanda khusus; kalau ada teks, nada mengancam.",
+   "notes": "Token: MimicHades."
+  },
+  {
+   "character": "Enemy",
+   "pronoun": "aku-kamu",
+   "style": "Musuh/antagonis: sombong, mengancam, kasar.",
+   "notes": "Token: Enemy_1, Enemy_2, enemy."
+  }
+ ]
+}

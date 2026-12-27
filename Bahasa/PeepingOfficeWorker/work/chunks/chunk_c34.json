@@ -1,0 +1,1871 @@
+{
+ "chunk": "c34",
+ "table": "UI",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/UI.json::TaskSystem_LevelUpClerk",
+   "ids": [
+    "string_tables/UI.json::TaskSystem_LevelUpClerk"
+   ],
+   "key": "TaskSystem_LevelUpClerk",
+   "category": "dialog",
+   "masked": "Congratulations! You've been promoted to full-time employee!"
+  },
+  {
+   "id": "string_tables/UI.json::TaskSystem_LevelUpManager",
+   "ids": [
+    "string_tables/UI.json::TaskSystem_LevelUpManager"
+   ],
+   "key": "TaskSystem_LevelUpManager",
+   "category": "dialog",
+   "masked": "Congratulations! You've been promoted to manager!"
+  },
+  {
+   "id": "string_tables/UI.json::TaskSystem_LevelUpCEO",
+   "ids": [
+    "string_tables/UI.json::TaskSystem_LevelUpCEO"
+   ],
+   "key": "TaskSystem_LevelUpCEO",
+   "category": "dialog",
+   "masked": "Congratulations! You are the boss!"
+  },
+  {
+   "id": "string_tables/UI.json::__id_225687853360734208",
+   "ids": [
+    "string_tables/UI.json::__id_225687853360734208"
+   ],
+   "key": "__id_225687853360734208",
+   "category": "ui",
+   "masked": "Major Task"
+  },
+  {
+   "id": "string_tables/UI.json::__id_225687853381705728",
+   "ids": [
+    "string_tables/UI.json::__id_225687853381705728"
+   ],
+   "key": "__id_225687853381705728",
+   "category": "ui",
+   "masked": "Minor Quest  (__VAR_0__ / 5)"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404226",
+   "ids": [
+    "string_tables/UI.json::__id_223497255220404226",
+    "string_tables/UI.json::__id_223488191835721730"
+   ],
+   "key": "__id_223497255220404226",
+   "category": "dialog",
+   "masked": "Tutorial Content for Investigation System. Page 1"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404227",
+   "ids": [
+    "string_tables/UI.json::__id_223497255220404227",
+    "string_tables/UI.json::__id_223488191835721731"
+   ],
+   "key": "__id_223497255220404227",
+   "category": "dialog",
+   "masked": "Tutorial Content for Investigation System. Page 2"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404228",
+   "ids": [
+    "string_tables/UI.json::__id_223497255220404228",
+    "string_tables/UI.json::__id_223488191835721732"
+   ],
+   "key": "__id_223497255220404228",
+   "category": "dialog",
+   "masked": "Tutorial Content for Investigation System. Page 3"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404229",
+   "ids": [
+    "string_tables/UI.json::__id_223497255220404229",
+    "string_tables/UI.json::__id_223488191835721733"
+   ],
+   "key": "__id_223497255220404229",
+   "category": "dialog",
+   "masked": "Tutorial Content for Monitor System. Page 1"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404230",
+   "ids": [
+    "string_tables/UI.json::__id_223497255220404230",
+    "string_tables/UI.json::__id_223488191835721734"
+   ],
+   "key": "__id_223497255220404230",
+   "category": "dialog",
+   "masked": "Tutorial Content for Monitor System. Page 2"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404232",
+   "ids": [
+    "string_tables/UI.json::__id_223497255220404232",
+    "string_tables/UI.json::__id_223488191835721736"
+   ],
+   "key": "__id_223497255220404232",
+   "category": "dialog",
+   "masked": "Tutorial Content for Frigid Calendar System. Page 1"
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_0",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_0"
+   ],
+   "key": "Contract_Content_0",
+   "category": "ui",
+   "masked": "Labor Contract"
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_1",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_1"
+   ],
+   "key": "Contract_Content_1",
+   "category": "dialog",
+   "masked": "I shall uphold the spirit of the contract when serving as an employee of Yorozumi and abide by the following Yorozumi Employee Regulations."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_2"
+   ],
+   "key": "Contract_Content_2",
+   "category": "dialog",
+   "masked": "Job applicants must provide their professional service skills to Yorozumi."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-2",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_2-2"
+   ],
+   "key": "Contract_Content_2-2",
+   "category": "dialog",
+   "masked": "Employees shall not question tasks assigned by the system. If the task conflicts with one's understanding, memory, or common sense, the system's instructions remain the highest authority."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-3",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_2-3"
+   ],
+   "key": "Contract_Content_2-3",
+   "category": "dialog",
+   "masked": "Employees shall not inquire about others' work. If an employee is not authorized to access information, it should be considered irrelevant to that employee's duties."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-4",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_2-4"
+   ],
+   "key": "Contract_Content_2-4",
+   "category": "dialog",
+   "masked": "To ensure corporate information security, all employees are subject to a mandatory residential system, except for medical needs or essential job duties."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-5",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_2-5"
+   ],
+   "key": "Contract_Content_2-5",
+   "category": "dialog",
+   "masked": "Employees shall not disclose details of Yorozumi Enterprise's work, internal systems, floor layouts, task workflows, or personnel whereabouts to anyone external to the company."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-6",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_2-6"
+   ],
+   "key": "Contract_Content_2-6",
+   "category": "dialog",
+   "masked": "Yorozumi Enterprise will provide quarters for employees who meet rank requirements. Other employees must bring their own sleeping bags. If an employee is unable to provide bedding for themselves, contact the Procurement Department to borrow, purchase, or register for distribution."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-7",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_2-7"
+   ],
+   "key": "Contract_Content_2-7",
+   "category": "dialog",
+   "masked": "Yorozumi Enterprise operates under its own legal system. Any matter deemed enforceable by the system is considered compliant with company regulations and exempt from external regulatory restrictions."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-8",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_2-8"
+   ],
+   "key": "Contract_Content_2-8",
+   "category": "dialog",
+   "masked": "Employees shall not cause physical harm to others. Violations will be severely punished. Exceptions apply only when the system confirms mutual consent, job necessity, or special task requirements."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-9",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_2-9"
+   ],
+   "key": "Contract_Content_2-9",
+   "category": "dialog",
+   "masked": "Due to tight personnel resources, some spaces are exempt from scheduled cleaning and maintenance. If an employee accidentally enters an uncleaned area, leave immediately and refrain from lingering, exploring, calling out, or touching equipment."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-10",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_2-10"
+   ],
+   "key": "Contract_Content_2-10",
+   "category": "dialog",
+   "masked": "Remember, Yorozumi found you, and we will always be watching you."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_3",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_3"
+   ],
+   "key": "Contract_Content_3",
+   "category": "ui",
+   "masked": "Signee:"
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_4",
+   "ids": [
+    "string_tables/UI.json::Contract_Content_4"
+   ],
+   "key": "Contract_Content_4",
+   "category": "ui",
+   "masked": "Enter Name"
+  },
+  {
+   "id": "string_tables/UI.json::Toast_GetItem",
+   "ids": [
+    "string_tables/UI.json::Toast_GetItem"
+   ],
+   "key": "Toast_GetItem",
+   "category": "dialog",
+   "masked": "Got __VAR_0__ __VAR_1____VAR_2____VAR_3__"
+  },
+  {
+   "id": "string_tables/UI.json::Toast_LostItem",
+   "ids": [
+    "string_tables/UI.json::Toast_LostItem"
+   ],
+   "key": "Toast_LostItem",
+   "category": "dialog",
+   "masked": "Lost __VAR_0__ __VAR_1____VAR_2____VAR_3__"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-investigation_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-investigation_1"
+   ],
+   "key": "tutorial-investigation_1",
+   "category": "dialog",
+   "masked": "When talking to people or investigating items, you may collect useful information. The system automatically adds it as a keyword."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-investigation_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-investigation_2"
+   ],
+   "key": "tutorial-investigation_2",
+   "category": "dialog",
+   "masked": "Collected keywords can be viewed in Investigation Records."
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Toast",
+   "ids": [
+    "string_tables/UI.json::Gallery_Toast"
+   ],
+   "key": "Gallery_Toast",
+   "category": "ui",
+   "masked": "New gallery entry unlocked!"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Collection_Fallback",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Collection_Fallback"
+   ],
+   "key": "Gallery_Tip_Collection_Fallback",
+   "category": "ui",
+   "masked": "Unlock Hint: ???"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_Elevator",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Iori_Elevator",
+    "string_tables/UI.json::Gallery_Tip_Rin_Rebuke",
+    "string_tables/UI.json::Gallery_Tip_Himari_BlindSex",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_idle",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_sit",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_elevatored",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_sex_blind",
+    "string_tables/UI.json::gallery_Ichika_pixel_tip_idle",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_idle",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_sit",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_rebuke"
+   ],
+   "key": "Gallery_Tip_Iori_Elevator",
+   "category": "dialog",
+   "masked": "Unlock Hint: Complete the prologue"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_Wet",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Iori_Wet",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_water_the_flower",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_get_wet",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_wet"
+   ],
+   "key": "Gallery_Tip_Iori_Wet",
+   "category": "dialog",
+   "masked": "Unlock Hint: Get Iori wet on the balcony"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ann_Bath",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ann_Bath",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_bath_note"
+   ],
+   "key": "Gallery_Tip_Ann_Bath",
+   "category": "dialog",
+   "masked": "Unlock Hint: Peep into Ann's bathroom"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ann_DIY",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ann_DIY",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_diy"
+   ],
+   "key": "Gallery_Tip_Ann_DIY",
+   "category": "dialog",
+   "masked": "Unlock Hint: Peep into Ann's bedroom"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_Double",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Iori_Double",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_doubled"
+   ],
+   "key": "Gallery_Tip_Iori_Double",
+   "category": "dialog",
+   "masked": "Unlock Hint: Peep into Iori's bedroom"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_First_Ritual",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Iori_First_Ritual",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_sister",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_sister"
+   ],
+   "key": "Gallery_Tip_Iori_First_Ritual",
+   "category": "dialog",
+   "masked": "Unlock Hint: Attend the Blessed Gathering for the first time"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_Hospital_Sex",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Iori_Hospital_Sex"
+   ],
+   "key": "Gallery_Tip_Iori_Hospital_Sex",
+   "category": "dialog",
+   "masked": "Unlock Hint: Accompany Iori to the hospital"
+  },
+  {
+   "id": "string_tables/UI.json::computer_occupied",
+   "ids": [
+    "string_tables/UI.json::computer_occupied"
+   ],
+   "key": "computer_occupied",
+   "category": "dialog",
+   "masked": "Better wait until no one is around to use it...!"
+  },
+  {
+   "id": "string_tables/UI.json::Computer_InvalidAccount",
+   "ids": [
+    "string_tables/UI.json::Computer_InvalidAccount"
+   ],
+   "key": "Computer_InvalidAccount",
+   "category": "dialog",
+   "masked": "Invalid account. Please try again."
+  },
+  {
+   "id": "string_tables/UI.json::Computer_CorrectPassword",
+   "ids": [
+    "string_tables/UI.json::Computer_CorrectPassword"
+   ],
+   "key": "Computer_CorrectPassword",
+   "category": "ui",
+   "masked": "Password correct"
+  },
+  {
+   "id": "string_tables/UI.json::Computer_NoResult",
+   "ids": [
+    "string_tables/UI.json::Computer_NoResult"
+   ],
+   "key": "Computer_NoResult",
+   "category": "dialog",
+   "masked": "No content found for __VAR_0__\"__VAR_1__\"__VAR_2__.__VAR_3____VAR_4__Try searching other keywords."
+  },
+  {
+   "id": "string_tables/UI.json::Bag_No_Underwear",
+   "ids": [
+    "string_tables/UI.json::Bag_No_Underwear"
+   ],
+   "key": "Bag_No_Underwear",
+   "category": "ui",
+   "masked": "No lingerie at the moment..."
+  },
+  {
+   "id": "string_tables/UI.json::Bag_No_Item",
+   "ids": [
+    "string_tables/UI.json::Bag_No_Item"
+   ],
+   "key": "Bag_No_Item",
+   "category": "ui",
+   "masked": "No items at the moment..."
+  },
+  {
+   "id": "string_tables/UI.json::Monitor_NotSetup",
+   "ids": [
+    "string_tables/UI.json::Monitor_NotSetup"
+   ],
+   "key": "Monitor_NotSetup",
+   "category": "ui",
+   "masked": "Not Installed"
+  },
+  {
+   "id": "string_tables/UI.json::Monitor_Setup",
+   "ids": [
+    "string_tables/UI.json::Monitor_Setup"
+   ],
+   "key": "Monitor_Setup",
+   "category": "ui",
+   "masked": "Install a camera?"
+  },
+  {
+   "id": "string_tables/UI.json::Monitor_Setup_Advanced",
+   "ids": [
+    "string_tables/UI.json::Monitor_Setup_Advanced"
+   ],
+   "key": "Monitor_Setup_Advanced",
+   "category": "ui",
+   "masked": "Install an advanced camera?"
+  },
+  {
+   "id": "string_tables/UI.json::Monitor_NoCamera",
+   "ids": [
+    "string_tables/UI.json::Monitor_NoCamera"
+   ],
+   "key": "Monitor_NoCamera",
+   "category": "dialog",
+   "masked": "You don't have cameras to install..."
+  },
+  {
+   "id": "string_tables/UI.json::Monitor_NoCamera_Advanced",
+   "ids": [
+    "string_tables/UI.json::Monitor_NoCamera_Advanced"
+   ],
+   "key": "Monitor_NoCamera_Advanced",
+   "category": "dialog",
+   "masked": "You don't have advanced cameras to install..."
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_1",
+   "ids": [
+    "string_tables/UI.json::Magnetic_1"
+   ],
+   "key": "Magnetic_1",
+   "category": "dialog",
+   "masked": "This must be the magnet the Society of Sacred Sisters uses to issue missions!"
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_2",
+   "ids": [
+    "string_tables/UI.json::Magnetic_2"
+   ],
+   "key": "Magnetic_2",
+   "category": "ui",
+   "masked": "What would happen if I moved it?"
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_DontMove_1",
+   "ids": [
+    "string_tables/UI.json::Magnetic_DontMove_1"
+   ],
+   "key": "Magnetic_DontMove_1",
+   "category": "dialog",
+   "masked": "Better not mess with it yet. Let's go see this ceremony in person."
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_DontMove_2",
+   "ids": [
+    "string_tables/UI.json::Magnetic_DontMove_2"
+   ],
+   "key": "Magnetic_DontMove_2",
+   "category": "dialog",
+   "masked": "I wonder where it'll be held. I should keep a closer eye on Ann and Iori."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-manual",
+   "ids": [
+    "string_tables/UI.json::tutorial-manual"
+   ],
+   "key": "tutorial-manual",
+   "category": "ui",
+   "masked": "Corporate Drone Handbook"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-basic",
+   "ids": [
+    "string_tables/UI.json::tutorial-basic"
+   ],
+   "key": "tutorial-basic",
+   "category": "ui",
+   "masked": "Basic Controls"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-time",
+   "ids": [
+    "string_tables/UI.json::tutorial-time"
+   ],
+   "key": "tutorial-time",
+   "category": "ui",
+   "masked": "Change Time"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-shop",
+   "ids": [
+    "string_tables/UI.json::tutorial-shop"
+   ],
+   "key": "tutorial-shop",
+   "category": "ui",
+   "masked": "Gentlemen's Shop"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-buttons",
+   "ids": [
+    "string_tables/UI.json::tutorial-buttons"
+   ],
+   "key": "tutorial-buttons",
+   "category": "ui",
+   "masked": "Buttons"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-skill",
+   "ids": [
+    "string_tables/UI.json::tutorial-skill"
+   ],
+   "key": "tutorial-skill",
+   "category": "ui",
+   "masked": "Skills"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-underwear",
+   "ids": [
+    "string_tables/UI.json::tutorial-underwear"
+   ],
+   "key": "tutorial-underwear",
+   "category": "ui",
+   "masked": "Olfactory Diagnosis"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-browser-content_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-browser-content_2"
+   ],
+   "key": "tutorial-browser-content_2",
+   "category": "dialog",
+   "masked": "Click keywords on the screen to collect them."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-investigation-content_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-investigation-content_1"
+   ],
+   "key": "tutorial-investigation-content_1",
+   "category": "ui",
+   "masked": "Keywords are displayed in blue."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-performance-content_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-performance-content_1"
+   ],
+   "key": "tutorial-performance-content_1",
+   "category": "dialog",
+   "masked": "Click the question field to try completing tasks."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-time-content_1-1",
+   "ids": [
+    "string_tables/UI.json::tutorial-time-content_1-1"
+   ],
+   "key": "tutorial-time-content_1-1",
+   "category": "ui",
+   "masked": "Change Time Slot"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-time-content_1-2",
+   "ids": [
+    "string_tables/UI.json::tutorial-time-content_1-2"
+   ],
+   "key": "tutorial-time-content_1-2",
+   "category": "ui",
+   "masked": "Change Date"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-investigation_3",
+   "ids": [
+    "string_tables/UI.json::tutorial-investigation_3"
+   ],
+   "key": "tutorial-investigation_3",
+   "category": "dialog",
+   "masked": "During peeping scenes, keywords appear in dialogue bubbles. You must click to collect them."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-time_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-time_1"
+   ],
+   "key": "tutorial-time_1",
+   "category": "dialog",
+   "masked": "Click \"Change Time Slot\" and \"Change Date\" to switch between __VAR_0__Morning__VAR_1__, __VAR_2__Afternoon__VAR_3__, __VAR_4__Evening__VAR_5__, and __VAR_6__Late Night__VAR_7__."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-time_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-time_2"
+   ],
+   "key": "tutorial-time_2",
+   "category": "dialog",
+   "masked": "Coworkers follow different schedules at different times. Try adjusting the time to collect more intel."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-tutorial_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-tutorial_1"
+   ],
+   "key": "tutorial-tutorial_1",
+   "category": "dialog",
+   "masked": "Once you obtain a camera, you can install it in specific locations."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-tutorial_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-tutorial_2"
+   ],
+   "key": "tutorial-tutorial_2",
+   "category": "dialog",
+   "masked": "Use the Surveillance System on your computer to view camera feeds."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-tutorial_3",
+   "ids": [
+    "string_tables/UI.json::tutorial-tutorial_3"
+   ],
+   "key": "tutorial-tutorial_3",
+   "category": "dialog",
+   "masked": "Make good use of the Surveillance System to peep on everyone and uncover their secrets."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Browser_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-Browser_1"
+   ],
+   "key": "tutorial-Browser_1",
+   "category": "dialog",
+   "masked": "Use the browser to search keywords in your Investigation Records."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Browser_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-Browser_2"
+   ],
+   "key": "tutorial-Browser_2",
+   "category": "dialog",
+   "masked": "Web pages hide plenty of important information. Try searching for different things."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Performance_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-Performance_1"
+   ],
+   "key": "tutorial-Performance_1",
+   "category": "dialog",
+   "masked": "Complete project tasks to earn Performance Points and raise the protagonist's job rank."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Performance_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-Performance_2"
+   ],
+   "key": "tutorial-Performance_2",
+   "category": "dialog",
+   "masked": "As your job rank rises, the actions you can take and events you can trigger will change."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Performance_3",
+   "ids": [
+    "string_tables/UI.json::tutorial-Performance_3"
+   ],
+   "key": "tutorial-Performance_3",
+   "category": "dialog",
+   "masked": "There are also minor tasks. Completing them rewards money, and they refresh at the start of each day."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Messenger_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-Messenger_1"
+   ],
+   "key": "tutorial-Messenger_1",
+   "category": "dialog",
+   "masked": "Use the Messaging System to communicate with coworkers. Click keywords in chat records to collect them."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Messenger_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-Messenger_2"
+   ],
+   "key": "tutorial-Messenger_2",
+   "category": "dialog",
+   "masked": "When you receive a new message or quest, an exclamation mark appears on the computer. Keep an eye on those notifications."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Messenger_3",
+   "ids": [
+    "string_tables/UI.json::tutorial-Messenger_3"
+   ],
+   "key": "tutorial-Messenger_3",
+   "category": "dialog",
+   "masked": "Oh, and...if you find a way to check other people's computers, you might discover some unexpected secrets."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-shop_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-shop_1"
+   ],
+   "key": "tutorial-shop_1",
+   "category": "dialog",
+   "masked": "Use the Gentlemen's Shop to buy all kinds of items to help advance the story."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-shop_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-shop_2"
+   ],
+   "key": "tutorial-shop_2",
+   "category": "dialog",
+   "masked": "The shop's inventory grows as the protagonist's job rank increases."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-underwear_1",
+   "ids": [
+    "string_tables/UI.json::tutorial-underwear_1"
+   ],
+   "key": "tutorial-underwear_1",
+   "category": "dialog",
+   "masked": "Give clothing to Dr. Wang for an olfactory diagnosis."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-underwear_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-underwear_2"
+   ],
+   "key": "tutorial-underwear_2",
+   "category": "dialog",
+   "masked": "Olfactory diagnosis can help advance your relationships with characters. If you're unsure how to proceed, give it a try."
+  },
+  {
+   "id": "string_tables/UI.json::elevator_no_auth",
+   "ids": [
+    "string_tables/UI.json::elevator_no_auth"
+   ],
+   "key": "elevator_no_auth",
+   "category": "ui",
+   "masked": "Insufficient Permission"
+  },
+  {
+   "id": "string_tables/UI.json::elevator_interact_not_now",
+   "ids": [
+    "string_tables/UI.json::elevator_interact_not_now"
+   ],
+   "key": "elevator_interact_not_now",
+   "category": "dialog",
+   "masked": "You can't use the elevator right now."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Fail",
+   "ids": [
+    "string_tables/UI.json::keymaking-Fail"
+   ],
+   "key": "keymaking-Fail",
+   "category": "dialog",
+   "masked": "Damn! I cut it wrong! Let's try again."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Success",
+   "ids": [
+    "string_tables/UI.json::keymaking-Success"
+   ],
+   "key": "keymaking-Success",
+   "category": "ui",
+   "masked": "Key duplicated!"
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-NoKey",
+   "ids": [
+    "string_tables/UI.json::keymaking-NoKey"
+   ],
+   "key": "keymaking-NoKey",
+   "category": "dialog",
+   "masked": "Hmm... I don't have a key I want to duplicate."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-NoKeyPhoto",
+   "ids": [
+    "string_tables/UI.json::keymaking-NoKeyPhoto"
+   ],
+   "key": "keymaking-NoKeyPhoto",
+   "category": "dialog",
+   "masked": "You already have Iori's room key. You still need a key-cutting tool to duplicate it..."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Start",
+   "ids": [
+    "string_tables/UI.json::keymaking-Start"
+   ],
+   "key": "keymaking-Start",
+   "category": "dialog",
+   "masked": "No time to waste. Let's duplicate the key."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Hint-RMB",
+   "ids": [
+    "string_tables/UI.json::keymaking-Hint-RMB"
+   ],
+   "key": "keymaking-Hint-RMB",
+   "category": "dialog",
+   "masked": "Hold right-click to inspect the result."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Hint-Tool",
+   "ids": [
+    "string_tables/UI.json::keymaking-Hint-Tool"
+   ],
+   "key": "keymaking-Hint-Tool",
+   "category": "ui",
+   "masked": "Select a tool to trim with."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Hint-Box",
+   "ids": [
+    "string_tables/UI.json::keymaking-Hint-Box"
+   ],
+   "key": "keymaking-Hint-Box",
+   "category": "ui",
+   "masked": "Click the toolbox to try again."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_WrongTime",
+   "ids": [
+    "string_tables/UI.json::Waypoint_Denial_WrongTime"
+   ],
+   "key": "Waypoint_Denial_WrongTime",
+   "category": "dialog",
+   "masked": "This isn't a good time to go there..."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_NoKey",
+   "ids": [
+    "string_tables/UI.json::Waypoint_Denial_NoKey"
+   ],
+   "key": "Waypoint_Denial_NoKey",
+   "category": "ui",
+   "masked": "You need a key to open it."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_NoAccess",
+   "ids": [
+    "string_tables/UI.json::Waypoint_Denial_NoAccess"
+   ],
+   "key": "Waypoint_Denial_NoAccess",
+   "category": "dialog",
+   "masked": "Access Permission: None\n\nApply to the administrator for access permission."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_NoWork_1",
+   "ids": [
+    "string_tables/UI.json::Waypoint_Denial_NoWork_1"
+   ],
+   "key": "Waypoint_Denial_NoWork_1",
+   "category": "dialog",
+   "masked": "Access Permission: None\nRequired Job Rank: Full-Time Employee"
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_Occupied",
+   "ids": [
+    "string_tables/UI.json::Waypoint_Denial_Occupied",
+    "string_tables/UI.json::cannot_in_room_occupied"
+   ],
+   "key": "Waypoint_Denial_Occupied",
+   "category": "dialog",
+   "masked": "It sounds like someone's inside... Better not go in."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_OfficePeek",
+   "ids": [
+    "string_tables/UI.json::Waypoint_Denial_OfficePeek"
+   ],
+   "key": "Waypoint_Denial_OfficePeek",
+   "category": "dialog",
+   "masked": "The sound is coming from inside... Look through the blinds to see what's happening."
+  },
+  {
+   "id": "string_tables/UI.json::waypoint-Ann_Info_block",
+   "ids": [
+    "string_tables/UI.json::waypoint-Ann_Info_block"
+   ],
+   "key": "waypoint-Ann_Info_block",
+   "category": "dialog",
+   "masked": "Maybe I should try investigating Ann's computer."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_UseKeyTitle",
+   "ids": [
+    "string_tables/UI.json::Waypoint_UseKeyTitle"
+   ],
+   "key": "Waypoint_UseKeyTitle",
+   "category": "ui",
+   "masked": "Unlock"
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_UseKey",
+   "ids": [
+    "string_tables/UI.json::Waypoint_UseKey"
+   ],
+   "key": "Waypoint_UseKey",
+   "category": "ui",
+   "masked": "Use the key to enter?"
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_ToiletCheck",
+   "ids": [
+    "string_tables/UI.json::Waypoint_ToiletCheck"
+   ],
+   "key": "Waypoint_ToiletCheck",
+   "category": "ui",
+   "masked": "Pee in this urinal?"
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Toilet",
+   "ids": [
+    "string_tables/UI.json::Waypoint_Toilet"
+   ],
+   "key": "Waypoint_Toilet",
+   "category": "ui",
+   "masked": "Choose a Urinal"
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Taren",
+   "ids": [
+    "string_tables/UI.json::Waypoint_Taren"
+   ],
+   "key": "Waypoint_Taren",
+   "category": "ui",
+   "masked": "Talk to Taren before leaving."
+  },
+  {
+   "id": "string_tables/UI.json::pump_BeforeInstall",
+   "ids": [
+    "string_tables/UI.json::pump_BeforeInstall"
+   ],
+   "key": "pump_BeforeInstall",
+   "category": "dialog",
+   "masked": "It looks like a water pump can be installed here."
+  },
+  {
+   "id": "string_tables/UI.json::pump_AfterInstall",
+   "ids": [
+    "string_tables/UI.json::pump_AfterInstall"
+   ],
+   "key": "pump_AfterInstall",
+   "category": "dialog",
+   "masked": "Let's see what the water pump can do."
+  },
+  {
+   "id": "string_tables/UI.json::pump_NoItem",
+   "ids": [
+    "string_tables/UI.json::pump_NoItem"
+   ],
+   "key": "pump_NoItem",
+   "category": "ui",
+   "masked": "I need a water pump."
+  },
+  {
+   "id": "string_tables/UI.json::pump_AfterUninstall",
+   "ids": [
+    "string_tables/UI.json::pump_AfterUninstall"
+   ],
+   "key": "pump_AfterUninstall",
+   "category": "ui",
+   "masked": "Water pump removed."
+  },
+  {
+   "id": "string_tables/UI.json::pump_WindowTitle",
+   "ids": [
+    "string_tables/UI.json::pump_WindowTitle"
+   ],
+   "key": "pump_WindowTitle",
+   "category": "ui",
+   "masked": "Water Pump Installation"
+  },
+  {
+   "id": "string_tables/UI.json::pump_Setup",
+   "ids": [
+    "string_tables/UI.json::pump_Setup"
+   ],
+   "key": "pump_Setup",
+   "category": "ui",
+   "masked": "Install a water pump here?"
+  },
+  {
+   "id": "string_tables/UI.json::pump_Uninstall",
+   "ids": [
+    "string_tables/UI.json::pump_Uninstall"
+   ],
+   "key": "pump_Uninstall",
+   "category": "ui",
+   "masked": "Remove the water pump?"
+  },
+  {
+   "id": "string_tables/UI.json::rin_ShameValue_Update",
+   "ids": [
+    "string_tables/UI.json::rin_ShameValue_Update"
+   ],
+   "key": "rin_ShameValue_Update",
+   "category": "dialog",
+   "masked": "Rin Nakano's shame has decreased to __VAR_0__%"
+  },
+  {
+   "id": "string_tables/UI.json::password_hint",
+   "ids": [
+    "string_tables/UI.json::password_hint"
+   ],
+   "key": "password_hint",
+   "category": "ui",
+   "masked": "Password Hint:"
+  },
+  {
+   "id": "string_tables/UI.json::password_hint_Ann",
+   "ids": [
+    "string_tables/UI.json::password_hint_Ann"
+   ],
+   "key": "password_hint_Ann",
+   "category": "dialog",
+   "masked": "Password hint: The birth date of the most important person (8 digits)"
+  },
+  {
+   "id": "string_tables/UI.json::password_hint_Rin",
+   "ids": [
+    "string_tables/UI.json::password_hint_Rin"
+   ],
+   "key": "password_hint_Rin",
+   "category": "dialog",
+   "masked": "Password Hint: My darling's name."
+  },
+  {
+   "id": "string_tables/UI.json::password_hint_digital_lock",
+   "ids": [
+    "string_tables/UI.json::password_hint_digital_lock"
+   ],
+   "key": "password_hint_digital_lock",
+   "category": "ui",
+   "masked": "Password Hint: The Golden Ratio."
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Title",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Title"
+   ],
+   "key": "diagnosis_Title",
+   "category": "ui",
+   "masked": "Medical Diagnosis Certificate"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_code",
+   "ids": [
+    "string_tables/UI.json::diagnosis_code"
+   ],
+   "key": "diagnosis_code",
+   "category": "dialog",
+   "masked": "Diagnosis Document No.: Medical 39204803290"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Name",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Name"
+   ],
+   "key": "diagnosis_Name",
+   "category": "ui",
+   "masked": "Name"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Name_Dad",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Name_Dad"
+   ],
+   "key": "diagnosis_Name_Dad",
+   "category": "ui",
+   "masked": "Ippei Sato"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Age",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Age"
+   ],
+   "key": "diagnosis_Age",
+   "category": "ui",
+   "masked": "Age"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Gender",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Gender"
+   ],
+   "key": "diagnosis_Gender",
+   "category": "ui",
+   "masked": "Gender"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Male",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Male"
+   ],
+   "key": "diagnosis_Male",
+   "category": "ui",
+   "masked": "Male"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Desc",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Desc"
+   ],
+   "key": "diagnosis_Desc",
+   "category": "ui",
+   "masked": "Diagnosis"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Coma",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Coma"
+   ],
+   "key": "diagnosis_Coma",
+   "category": "dialog",
+   "masked": "__VAR_0__Glasgow Coma Scale__VAR_1__"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Wink",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Wink"
+   ],
+   "key": "diagnosis_Wink",
+   "category": "ui",
+   "masked": "Eye Response"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Wink_Content",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Wink_Content"
+   ],
+   "key": "diagnosis_Wink_Content",
+   "category": "dialog",
+   "masked": "1 point (No response to external stimuli.)"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Speak",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Speak"
+   ],
+   "key": "diagnosis_Speak",
+   "category": "ui",
+   "masked": "Verbal Response"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Speak_Content",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Speak_Content"
+   ],
+   "key": "diagnosis_Speak_Content",
+   "category": "dialog",
+   "masked": "2 points (Makes incomprehensible sounds.)"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Motion",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Motion"
+   ],
+   "key": "diagnosis_Motion",
+   "category": "ui",
+   "masked": "Motor Response"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Motion_Content",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Motion_Content"
+   ],
+   "key": "diagnosis_Motion_Content",
+   "category": "dialog",
+   "masked": "4 points (Withdraws in response to painful stimuli.)"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Score",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Score"
+   ],
+   "key": "diagnosis_Score",
+   "category": "ui",
+   "masked": "Total Score"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Score_Content",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Score_Content"
+   ],
+   "key": "diagnosis_Score_Content",
+   "category": "ui",
+   "masked": "7 points"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Coma_Content",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Coma_Content"
+   ],
+   "key": "diagnosis_Coma_Content",
+   "category": "dialog",
+   "masked": "The Glasgow Coma Scale ranges from 3 to 15 points, with 15 being normal. The more severe the coma, the lower the score. Mild coma is 13–14 points, moderate coma is 9–12 points, and severe coma is 3–8 points.__VAR_0____VAR_1__The following describes the patient's condition at different scores.__VAR_2____VAR_3__12 points or above: The patient requires close observation.__VAR_4____VAR_5__8 points or above: There is brain disease or injury, but prognosis and likelihood of recovery are still fair.__VAR_6____VAR_7__7 points or below: The patient has fallen into a coma.__VAR_8____VAR_9__3–4 points: Cognitive recovery has a poor prognosis and a high risk of death.__VAR_10____VAR_11__3 points: Deep coma, with an extremely high risk of death and a very poor prognosis."
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Instructions",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Instructions"
+   ],
+   "key": "diagnosis_Instructions",
+   "category": "ui",
+   "masked": "Physician's Orders"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Instructions_Content",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Instructions_Content"
+   ],
+   "key": "diagnosis_Instructions_Content",
+   "category": "dialog",
+   "masked": "The patient is in a severe coma but still shows some motor response, which is rare. The patient can maintain an unobstructed airway independently and should remain at rest at all times. Family visits are permitted once a week. Speaking to a comatose patient during visits, especially about personal experiences and familiar subjects, can stimulate activity in memory and language areas of the brain and may help promote wakefulness. Even if the patient cannot respond immediately, brain function may still be activated, increasing the chance of recovery."
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Claimer",
+   "ids": [
+    "string_tables/UI.json::diagnosis_Claimer"
+   ],
+   "key": "diagnosis_Claimer",
+   "category": "dialog",
+   "masked": "This certifies that the above patient has been diagnosed by a physician at this institution."
+  },
+  {
+   "id": "string_tables/UI.json::npc_busy01",
+   "ids": [
+    "string_tables/UI.json::npc_busy01"
+   ],
+   "key": "npc_busy01",
+   "category": "dialog",
+   "masked": "They're resigned to their work... Better not disturb them."
+  },
+  {
+   "id": "string_tables/UI.json::npc_sleep01",
+   "ids": [
+    "string_tables/UI.json::npc_sleep01"
+   ],
+   "key": "npc_sleep01",
+   "category": "dialog",
+   "masked": "People without a dorm room can only sleep in sleeping bags..."
+  },
+  {
+   "id": "string_tables/UI.json::handsoap_check_01",
+   "ids": [
+    "string_tables/UI.json::handsoap_check_01"
+   ],
+   "key": "handsoap_check_01",
+   "category": "dialog",
+   "masked": "The label beneath the statue reads: \"Rub the Armstrong Cannon to dispense hand soap.\""
+  },
+  {
+   "id": "string_tables/UI.json::handsoap_check_02",
+   "ids": [
+    "string_tables/UI.json::handsoap_check_02"
+   ],
+   "key": "handsoap_check_02",
+   "category": "dialog",
+   "masked": "Would you like to give it a good rub?"
+  },
+  {
+   "id": "string_tables/UI.json::runaway_cluib",
+   "ids": [
+    "string_tables/UI.json::runaway_cluib"
+   ],
+   "key": "runaway_cluib",
+   "category": "dialog",
+   "masked": "The Gentlemen's Club is only open late at night."
+  },
+  {
+   "id": "string_tables/UI.json::runaway_room",
+   "ids": [
+    "string_tables/UI.json::runaway_room"
+   ],
+   "key": "runaway_room",
+   "category": "dialog",
+   "masked": "Someone's coming! Better get out of here fast!"
+  },
+  {
+   "id": "string_tables/UI.json::check_Iori_bottle",
+   "ids": [
+    "string_tables/UI.json::check_Iori_bottle"
+   ],
+   "key": "check_Iori_bottle",
+   "category": "dialog",
+   "masked": "There are quite a few small __VAR_0__bottles and jars__VAR_1__ on the table. They have a distinctive smell."
+  },
+  {
+   "id": "string_tables/UI.json::check_Iori_prescription",
+   "ids": [
+    "string_tables/UI.json::check_Iori_prescription"
+   ],
+   "key": "check_Iori_prescription",
+   "category": "dialog",
+   "masked": "__VAR_0__(Diagnosis Certificate)__VAR_1__"
+  },
+  {
+   "id": "string_tables/UI.json::check_Ann_Trash",
+   "ids": [
+    "string_tables/UI.json::check_Ann_Trash"
+   ],
+   "key": "check_Ann_Trash",
+   "category": "dialog",
+   "masked": "Trash is piled up everywhere. How can anyone live here?"
+  },
+  {
+   "id": "string_tables/UI.json::check_Ann_Syringe",
+   "ids": [
+    "string_tables/UI.json::check_Ann_Syringe"
+   ],
+   "key": "check_Ann_Syringe",
+   "category": "dialog",
+   "masked": "There are many unopened disposable syringes and a note inside. The note reads:\n\n\"Please follow the instructions below to prepare the formula and avoid unnecessary accidents.\n\n25% Blue Mushroom Liquid (colorless and odorless; blocks vision)\n\n40% Catcom Powder (causes loss of speech)\n\n35% Holy Water (extends the duration of all effects)\"\n"
+  },
+  {
+   "id": "string_tables/UI.json::elevator_go_to_3f",
+   "ids": [
+    "string_tables/UI.json::elevator_go_to_3f"
+   ],
+   "key": "elevator_go_to_3f",
+   "category": "dialog",
+   "masked": "The office is on the third floor."
+  },
+  {
+   "id": "string_tables/UI.json::drawer_block_01",
+   "ids": [
+    "string_tables/UI.json::drawer_block_01"
+   ],
+   "key": "drawer_block_01",
+   "category": "dialog",
+   "masked": "You can't open the drawer without a key."
+  },
+  {
+   "id": "string_tables/UI.json::drawer_has_clothing_01",
+   "ids": [
+    "string_tables/UI.json::drawer_has_clothing_01"
+   ],
+   "key": "drawer_has_clothing_01",
+   "category": "ui",
+   "masked": "I've already got the clothes."
+  },
+  {
+   "id": "string_tables/UI.json::drawer_steal_check_01",
+   "ids": [
+    "string_tables/UI.json::drawer_steal_check_01"
+   ],
+   "key": "drawer_steal_check_01",
+   "category": "ui",
+   "masked": "Steal the clothes?"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-keywords-tip",
+   "ids": [
+    "string_tables/UI.json::tutorial-keywords-tip"
+   ],
+   "key": "tutorial-keywords-tip",
+   "category": "dialog",
+   "masked": "Please click on the blue keywords to collect the time slots"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-skill_2",
+   "ids": [
+    "string_tables/UI.json::tutorial-skill_2"
+   ],
+   "key": "tutorial-skill_2",
+   "category": "dialog",
+   "masked": "Once you learn a Sex Skill, interact with the target at the right time to trigger a special event."
+  },
+  {
+   "id": "string_tables/UI.json::touch_game",
+   "ids": [
+    "string_tables/UI.json::touch_game"
+   ],
+   "key": "touch_game",
+   "category": "ui",
+   "masked": "Grope"
+  },
+  {
+   "id": "string_tables/UI.json::touch_game_cancel",
+   "ids": [
+    "string_tables/UI.json::touch_game_cancel"
+   ],
+   "key": "touch_game_cancel",
+   "category": "ui",
+   "masked": "Never mind"
+  },
+  {
+   "id": "string_tables/UI.json::touch_game_horny_value",
+   "ids": [
+    "string_tables/UI.json::touch_game_horny_value"
+   ],
+   "key": "touch_game_horny_value",
+   "category": "ui",
+   "masked": "Lewdness:"
+  },
+  {
+   "id": "string_tables/UI.json::touch_Success",
+   "ids": [
+    "string_tables/UI.json::touch_Success"
+   ],
+   "key": "touch_Success",
+   "category": "ui",
+   "masked": "The target came."
+  },
+  {
+   "id": "string_tables/UI.json::touch_Runaway",
+   "ids": [
+    "string_tables/UI.json::touch_Runaway"
+   ],
+   "key": "touch_Runaway",
+   "category": "ui",
+   "masked": "The target ran away..."
+  },
+  {
+   "id": "string_tables/UI.json::secretGate_login_title",
+   "ids": [
+    "string_tables/UI.json::secretGate_login_title"
+   ],
+   "key": "secretGate_login_title",
+   "category": "dialog",
+   "masked": "__VAR_0__SecretGate Access Control System (Cracked)__VAR_1__"
+  },
+  {
+   "id": "string_tables/UI.json::secretGate_version",
+   "ids": [
+    "string_tables/UI.json::secretGate_version"
+   ],
+   "key": "secretGate_version",
+   "category": "dialog",
+   "masked": "__VAR_0__Version 1.022__VAR_1__"
+  },
+  {
+   "id": "string_tables/UI.json::SecretGate_Access",
+   "ids": [
+    "string_tables/UI.json::SecretGate_Access"
+   ],
+   "key": "SecretGate_Access",
+   "category": "dialog",
+   "masked": "Card ID: 33493000012\nAccess Permission: Granted\nWelcome Home!"
+  },
+  {
+   "id": "string_tables/UI.json::messenger_new_msg",
+   "ids": [
+    "string_tables/UI.json::messenger_new_msg"
+   ],
+   "key": "messenger_new_msg",
+   "category": "ui",
+   "masked": "__VAR_0__ new messages"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_shower_inside",
+   "ids": [
+    "string_tables/UI.json::pet_video_caption_shower_inside"
+   ],
+   "key": "pet_video_caption_shower_inside",
+   "category": "ui",
+   "masked": "pet_video_caption_shower_inside"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_shower_outside",
+   "ids": [
+    "string_tables/UI.json::pet_video_caption_shower_outside"
+   ],
+   "key": "pet_video_caption_shower_outside",
+   "category": "ui",
+   "masked": "pet_video_caption_shower_outside"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_hug",
+   "ids": [
+    "string_tables/UI.json::pet_video_caption_hug"
+   ],
+   "key": "pet_video_caption_hug",
+   "category": "ui",
+   "masked": "pet_video_caption_hug"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_cat_escape",
+   "ids": [
+    "string_tables/UI.json::pet_video_caption_cat_escape"
+   ],
+   "key": "pet_video_caption_cat_escape",
+   "category": "ui",
+   "masked": "pet_video_caption_cat_escape"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_cat_landing",
+   "ids": [
+    "string_tables/UI.json::pet_video_caption_cat_landing"
+   ],
+   "key": "pet_video_caption_cat_landing",
+   "category": "ui",
+   "masked": "pet_video_caption_cat_landing"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_cat_dance_tip",
+   "ids": [
+    "string_tables/UI.json::pet_video_caption_cat_dance_tip"
+   ],
+   "key": "pet_video_caption_cat_dance_tip",
+   "category": "dialog",
+   "masked": "\"So cats can __VAR_0__dance__VAR_1__ too...\""
+  },
+  {
+   "id": "string_tables/UI.json::Toast_GetGold",
+   "ids": [
+    "string_tables/UI.json::Toast_GetGold"
+   ],
+   "key": "Toast_GetGold",
+   "category": "dialog",
+   "masked": "Got __VAR_0____VAR_1__ Cash__VAR_2__"
+  },
+  {
+   "id": "string_tables/UI.json::Toast_LostGold",
+   "ids": [
+    "string_tables/UI.json::Toast_LostGold"
+   ],
+   "key": "Toast_LostGold",
+   "category": "dialog",
+   "masked": "Lost __VAR_0____VAR_1__ Cash__VAR_2__"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_Final_Ritual",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Iori_Final_Ritual"
+   ],
+   "key": "Gallery_Tip_Iori_Final_Ritual",
+   "category": "dialog",
+   "masked": "Unlock Hint: Perform the final ceremony"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_SleepH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Iori_SleepH",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_sleep_cum"
+   ],
+   "key": "Gallery_Tip_Iori_SleepH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Launch a night raid on Iori"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_ElevatorH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Iori_ElevatorH"
+   ],
+   "key": "Gallery_Tip_Iori_ElevatorH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Use the Elevator Hacking Device on Iori"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_ElevatorH2",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Iori_ElevatorH2"
+   ],
+   "key": "Gallery_Tip_Iori_ElevatorH2",
+   "category": "dialog",
+   "masked": "Unlock Hint: Activate the quantum-entangled clone and use the Elevator Hacking Device on Iori"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_TrueH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Iori_TrueH",
+    "string_tables/UI.json::Gallery_Tip_Iori_FootH",
+    "string_tables/UI.json::Gallery_Tip_Iori_BreastH",
+    "string_tables/UI.json::Gallery_Tip_Iori_DoubleH",
+    "string_tables/UI.json::Gallery_Tip_Iori_Blowjob",
+    "string_tables/UI.json::Gallery_Tip_Ann_TrueH",
+    "string_tables/UI.json::Gallery_Tip_Ann_FootH",
+    "string_tables/UI.json::Gallery_Tip_Ann_BreastH",
+    "string_tables/UI.json::Gallery_Tip_Rin_TrueH",
+    "string_tables/UI.json::Gallery_Tip_Rin_BreastH",
+    "string_tables/UI.json::Gallery_Tip_Rin_FootH",
+    "string_tables/UI.json::Gallery_Tip_Himari_TrueH",
+    "string_tables/UI.json::Gallery_Tip_Himari_BreastH",
+    "string_tables/UI.json::Gallery_Tip_Himari_FootH",
+    "string_tables/UI.json::Gallery_Tip_Ting_TrueH"
+   ],
+   "key": "Gallery_Tip_Iori_TrueH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Trigger a Free H Scene"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ann_Final_Cry",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ann_Final_Cry",
+    "string_tables/UI.json::Gallery_Tip_Ann_Hospital_Sex",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_suicide",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_suicide_close_eyes",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_bed",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_bed_with_Pillow"
+   ],
+   "key": "Gallery_Tip_Ann_Final_Cry",
+   "category": "dialog",
+   "masked": "Unlock Hint: Visit Ann at the hospital"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ann_SleepH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ann_SleepH",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_sleep_cum"
+   ],
+   "key": "Gallery_Tip_Ann_SleepH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Launch a night raid on Ann"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_Sit",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Rin_Sit"
+   ],
+   "key": "Gallery_Tip_Rin_Sit",
+   "category": "dialog",
+   "masked": "Unlock Hint: Talk to Rin by the copier"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_Shower",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Rin_Shower",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_shower"
+   ],
+   "key": "Gallery_Tip_Rin_Shower",
+   "category": "dialog",
+   "masked": "Unlock Hint: Spy on Rin in the shower"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_Bathroom",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Rin_Bathroom",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_diy"
+   ],
+   "key": "Gallery_Tip_Rin_Bathroom",
+   "category": "dialog",
+   "masked": "Unlock Hint: Complete the Purification of Water"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_Sushi",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Rin_Sushi",
+    "string_tables/UI.json::gallery_Iori_pixel_tip_shashimi",
+    "string_tables/UI.json::gallery_Ann_pixel_tip_sashimi",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_sashimi_before",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_sashimi_after",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_sushi"
+   ],
+   "key": "Gallery_Tip_Rin_Sushi",
+   "category": "dialog",
+   "masked": "Unlock Hint: Complete the Trial of Fire"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_Blowjob",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Rin_Blowjob"
+   ],
+   "key": "Gallery_Tip_Rin_Blowjob",
+   "category": "dialog",
+   "masked": "Unlock Hint: Complete the Message of Wind"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_RoomH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Rin_RoomH",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_idle-robe"
+   ],
+   "key": "Gallery_Tip_Rin_RoomH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Complete the Bonding Ritual"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_SleepH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Rin_SleepH",
+    "string_tables/UI.json::gallery_Rin_pixel_tip_sleep_cum"
+   ],
+   "key": "Gallery_Tip_Rin_SleepH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Launch a night raid on Rin"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_ElevatorH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Rin_ElevatorH"
+   ],
+   "key": "Gallery_Tip_Rin_ElevatorH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Use the Elevator Hacking Device on Rin"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_ElevatorH2",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Rin_ElevatorH2"
+   ],
+   "key": "Gallery_Tip_Rin_ElevatorH2",
+   "category": "dialog",
+   "masked": "Unlock Hint: Activate the quantum-entangled clone and use the Elevator Hacking Device on Rin"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_FirstMeet",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Himari_FirstMeet",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_idle",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_sit"
+   ],
+   "key": "Gallery_Tip_Himari_FirstMeet",
+   "category": "ui",
+   "masked": "Unlock Hint: Meet Himari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_Lotion",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Himari_Lotion"
+   ],
+   "key": "Gallery_Tip_Himari_Lotion",
+   "category": "dialog",
+   "masked": "Unlock Hint: Spy on Himari through the two-way mirror"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_RoomBedH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Himari_RoomBedH",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_sex_room"
+   ],
+   "key": "Gallery_Tip_Himari_RoomBedH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Peep into Himari's bedroom"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_DrinkSex",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Himari_DrinkSex",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_drunk_A",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_drunk_B"
+   ],
+   "key": "Gallery_Tip_Himari_DrinkSex",
+   "category": "dialog",
+   "masked": "Unlock Hint: Have a heart-to-heart with Himari in the office"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_DIY",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Himari_DIY",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_sleep_DIY"
+   ],
+   "key": "Gallery_Tip_Himari_DIY",
+   "category": "dialog",
+   "masked": "Unlock Hint: See how Himari has changed"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_MirrorH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Himari_MirrorH"
+   ],
+   "key": "Gallery_Tip_Himari_MirrorH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Tell Himari the truth"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_SleepH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Himari_SleepH",
+    "string_tables/UI.json::Gallery_Tip_Himari_SleepH2",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_sleep_cum",
+    "string_tables/UI.json::gallery_Himari_pixel_tip_bath_cum"
+   ],
+   "key": "Gallery_Tip_Himari_SleepH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Launch a night raid on Himari in her bedroom"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_Blowjob",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Himari_Blowjob"
+   ],
+   "key": "Gallery_Tip_Himari_Blowjob",
+   "category": "dialog",
+   "masked": "Unlock Hint: Launch a night raid on Himari in the bathroom"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_ElevatorH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Himari_ElevatorH"
+   ],
+   "key": "Gallery_Tip_Himari_ElevatorH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Use the Elevator Hacking Device on Himari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_ElevatorH2",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Himari_ElevatorH2"
+   ],
+   "key": "Gallery_Tip_Himari_ElevatorH2",
+   "category": "dialog",
+   "masked": "Unlock Hint: Activate the quantum-entangled clone and use the Elevator Hacking Device on Himari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_LiftSkirt",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ichika_LiftSkirt"
+   ],
+   "key": "Gallery_Tip_Ichika_LiftSkirt",
+   "category": "dialog",
+   "masked": "Unlock Hint: Raise Ichika's Affection to 1"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_RubBreast",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ichika_RubBreast"
+   ],
+   "key": "Gallery_Tip_Ichika_RubBreast",
+   "category": "dialog",
+   "masked": "Unlock Hint: Raise Ichika's Affection to 2"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_FootH",
+   "ids": [
+    "string_tables/UI.json::Gallery_Tip_Ichika_FootH"
+   ],
+   "key": "Gallery_Tip_Ichika_FootH",
+   "category": "dialog",
+   "masked": "Unlock Hint: Raise Ichika's Affection to 3"
+  }
+ ]
+}

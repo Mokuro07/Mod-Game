@@ -1,0 +1,340 @@
+{
+ "chunk": "c32",
+ "table": "Skill",
+ "count": 37,
+ "items": [
+  {
+   "id": "string_tables/Skill.json::skill_iori_night",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_night"
+   ],
+   "key": "skill_iori_night",
+   "category": "dialog",
+   "masked": "Shadow Step: Iori"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_night_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_night_desc"
+   ],
+   "key": "skill_iori_night_desc",
+   "category": "dialog",
+   "masked": "Enter Iori's room while she's asleep to launch a night raid."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_foot",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_foot"
+   ],
+   "key": "skill_iori_foot",
+   "category": "dialog",
+   "masked": "Industry Perk: Iori"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_foot_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_foot_desc"
+   ],
+   "key": "skill_iori_foot_desc",
+   "category": "dialog",
+   "masked": "Iori gives you a footjob."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_tit",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_tit"
+   ],
+   "key": "skill_iori_tit",
+   "category": "dialog",
+   "masked": "Perfect Fit: Iori"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_tit_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_tit_desc"
+   ],
+   "key": "skill_iori_tit_desc",
+   "category": "dialog",
+   "masked": "Iori gives you a titjob."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_sex",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_sex"
+   ],
+   "key": "skill_iori_sex",
+   "category": "dialog",
+   "masked": "Let's Get Naughty: Iori"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_sex_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_sex_desc"
+   ],
+   "key": "skill_iori_sex_desc",
+   "category": "dialog",
+   "masked": "Have sex with Iori."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_ann_night",
+   "ids": [
+    "string_tables/Skill.json::skill_ann_night"
+   ],
+   "key": "skill_ann_night",
+   "category": "dialog",
+   "masked": "Shadow Step: Ann"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_ann_night_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_ann_night_desc"
+   ],
+   "key": "skill_ann_night_desc",
+   "category": "dialog",
+   "masked": "Enter Ann's room while she's asleep to launch a night raid."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_ann_foot",
+   "ids": [
+    "string_tables/Skill.json::skill_ann_foot"
+   ],
+   "key": "skill_ann_foot",
+   "category": "dialog",
+   "masked": "Industry Perk: Ann"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_ann_foot_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_ann_foot_desc"
+   ],
+   "key": "skill_ann_foot_desc",
+   "category": "dialog",
+   "masked": "Ann gives you a footjob."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_ann_tit",
+   "ids": [
+    "string_tables/Skill.json::skill_ann_tit"
+   ],
+   "key": "skill_ann_tit",
+   "category": "dialog",
+   "masked": "Perfect Fit: Ann"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_ann_tit_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_ann_tit_desc"
+   ],
+   "key": "skill_ann_tit_desc",
+   "category": "dialog",
+   "masked": "Ann gives you a titjob."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_ann_double_mouth",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_ann_double_mouth"
+   ],
+   "key": "skill_iori_ann_double_mouth",
+   "category": "dialog",
+   "masked": "Two Girls, One Cock"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_ann_double_mouth_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_ann_double_mouth_desc"
+   ],
+   "key": "skill_iori_ann_double_mouth_desc",
+   "category": "dialog",
+   "masked": "Iori and Ann blow you together."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_ann_threesome",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_ann_threesome"
+   ],
+   "key": "skill_iori_ann_threesome",
+   "category": "dialog",
+   "masked": "Two Become One"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_ann_threesome_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_ann_threesome_desc"
+   ],
+   "key": "skill_iori_ann_threesome_desc",
+   "category": "dialog",
+   "masked": "Have a threesome with Iori and Ann."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_rin_night",
+   "ids": [
+    "string_tables/Skill.json::skill_rin_night"
+   ],
+   "key": "skill_rin_night",
+   "category": "dialog",
+   "masked": "Shadow Step: Rin"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_rin_night_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_rin_night_desc"
+   ],
+   "key": "skill_rin_night_desc",
+   "category": "dialog",
+   "masked": "Enter Rin's room while she's asleep to launch a night raid."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_rin_foot",
+   "ids": [
+    "string_tables/Skill.json::skill_rin_foot"
+   ],
+   "key": "skill_rin_foot",
+   "category": "dialog",
+   "masked": "Industry Perk: Rin"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_rin_foot_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_rin_foot_desc"
+   ],
+   "key": "skill_rin_foot_desc",
+   "category": "dialog",
+   "masked": "Rin gives you a footjob."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_rin_tit",
+   "ids": [
+    "string_tables/Skill.json::skill_rin_tit"
+   ],
+   "key": "skill_rin_tit",
+   "category": "dialog",
+   "masked": "Perfect Fit: Rin"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_rin_tit_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_rin_tit_desc"
+   ],
+   "key": "skill_rin_tit_desc",
+   "category": "dialog",
+   "masked": "Rin gives you a titjob."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_rin_sex",
+   "ids": [
+    "string_tables/Skill.json::skill_rin_sex"
+   ],
+   "key": "skill_rin_sex",
+   "category": "dialog",
+   "masked": "Let's Get Naughty: Rin"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_rin_sex_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_rin_sex_desc"
+   ],
+   "key": "skill_rin_sex_desc",
+   "category": "dialog",
+   "masked": "Have sex with Rin."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_himari_night",
+   "ids": [
+    "string_tables/Skill.json::skill_himari_night"
+   ],
+   "key": "skill_himari_night",
+   "category": "dialog",
+   "masked": "Shadow Step: Himari"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_himari_night_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_himari_night_desc"
+   ],
+   "key": "skill_himari_night_desc",
+   "category": "dialog",
+   "masked": "Enter Himari's room while she's asleep to launch a night raid."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_himari_foot",
+   "ids": [
+    "string_tables/Skill.json::skill_himari_foot"
+   ],
+   "key": "skill_himari_foot",
+   "category": "dialog",
+   "masked": "Industry Perk: Himari"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_himari_foot_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_himari_foot_desc"
+   ],
+   "key": "skill_himari_foot_desc",
+   "category": "dialog",
+   "masked": "Himari gives you a footjob."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_himari_tit",
+   "ids": [
+    "string_tables/Skill.json::skill_himari_tit"
+   ],
+   "key": "skill_himari_tit",
+   "category": "dialog",
+   "masked": "Perfect Fit: Himari"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_himari_tit_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_himari_tit_desc"
+   ],
+   "key": "skill_himari_tit_desc",
+   "category": "dialog",
+   "masked": "Himari gives you a titjob."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_himari_sex",
+   "ids": [
+    "string_tables/Skill.json::skill_himari_sex"
+   ],
+   "key": "skill_himari_sex",
+   "category": "dialog",
+   "masked": "Let's Get Naughty: Himari"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_himari_sex_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_himari_sex_desc"
+   ],
+   "key": "skill_himari_sex_desc",
+   "category": "dialog",
+   "masked": "Have sex with Himari."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_ann_sex",
+   "ids": [
+    "string_tables/Skill.json::skill_ann_sex"
+   ],
+   "key": "skill_ann_sex",
+   "category": "dialog",
+   "masked": "Let's Get Naughty: Ann"
+  },
+  {
+   "id": "string_tables/Skill.json::skill_ann_sex_desc",
+   "ids": [
+    "string_tables/Skill.json::skill_ann_sex_desc"
+   ],
+   "key": "skill_ann_sex_desc",
+   "category": "dialog",
+   "masked": "Have sex with Ann."
+  },
+  {
+   "id": "string_tables/Skill.json::skill_iori_ann_threesome_special",
+   "ids": [
+    "string_tables/Skill.json::skill_iori_ann_threesome_special"
+   ],
+   "key": "skill_iori_ann_threesome_special",
+   "category": "dialog",
+   "masked": "Two Become One(Quantum Cloning)"
+  }
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "terms": [
+  {
+   "source": "Alice",
+   "target": "Alice",
+   "keep": true,
+   "notes": "nama karakter utama (rute Alice)"
+  },
+  {
+   "source": "Anto",
+   "target": "Anto",
+   "keep": true,
+   "notes": "nama karakter utama (rute Anto)"
+  },
+  {
+   "source": "Hetty",
+   "target": "Hetty",
+   "keep": true,
+   "notes": "nama karakter utama (rute Hetty)"
+  },
+  {
+   "source": "Anton",
+   "target": "Anton",
+   "keep": true,
+   "notes": "nama asli protagonis; dipakai di rute Anto/Alice ('Lord Anton')"
+  },
+  {
+   "source": "Eirik",
+   "target": "Eirik",
+   "keep": true,
+   "notes": "nama karakter (penjudi); sekali tertulis 'Eric' di teks"
+  },
+  {
+   "source": "Eric",
+   "target": "Eric",
+   "keep": true,
+   "notes": "ejaan lain Eirik di teks"
+  },
+  {
+   "source": "Thor",
+   "target": "Thor",
+   "keep": true,
+   "notes": "nama karakter (dealer kartu)"
+  },
+  {
+   "source": "Sol",
+   "target": "Sol",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Chris",
+   "target": "Chris",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Hades",
+   "target": "Hades",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Andon",
+   "target": "Andon",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Doll",
+   "target": "Doll",
+   "keep": true,
+   "notes": "nama karakter boneka/robot"
+  },
+  {
+   "source": "Doll3",
+   "target": "Doll3",
+   "keep": true,
+   "notes": "nama karakter boneka/robot"
+  },
+  {
+   "source": "MimicHades",
+   "target": "MimicHades",
+   "keep": true,
+   "notes": "token/nama karakter"
+  },
+  {
+   "source": "Drunken Dog",
+   "target": "Drunken Dog",
+   "keep": true,
+   "notes": "nama kedai (tempat) — jangan diterjemahkan"
+  },
+  {
+   "source": "Lord Anton",
+   "target": "Lord Anton",
+   "keep": true,
+   "notes": "sapaan Alice ke protagonis"
+  },
+  {
+   "source": "Demonbane",
+   "target": "Demonbane",
+   "keep": true,
+   "notes": "nama pasukan; dipakai di 'Pasukan Demonbane'"
+  },
+  {
+   "source": "Lord",
+   "target": "Lord",
+   "keep": true,
+   "notes": "gelar bangsawan (fantasi) — biarkan Inggris"
+  },
+  {
+   "source": "blackjack",
+   "target": "blackjack",
+   "keep": true,
+   "notes": "istilah permainan kartu"
+  },
+  {
+   "source": "poker",
+   "target": "poker",
+   "keep": true,
+   "notes": "istilah permainan kartu"
+  },
+  {
+   "source": "guild",
+   "target": "guild",
+   "keep": true,
+   "notes": "istilah RPG"
+  },
+  {
+   "source": "rogue",
+   "target": "rogue",
+   "keep": true,
+   "notes": "kelas karakter RPG"
+  },
+  {
+   "source": "dungeon",
+   "target": "dungeon",
+   "keep": true,
+   "notes": "istilah RPG"
+  },
+  {
+   "source": "quest",
+   "target": "quest",
+   "keep": true,
+   "notes": "istilah RPG"
+  },
+  {
+   "source": "slime",
+   "target": "slime",
+   "keep": true,
+   "notes": "monster RPG"
+  },
+  {
+   "source": "mimic",
+   "target": "mimic",
+   "keep": true,
+   "notes": "monster RPG"
+  },
+  {
+   "source": "goblin",
+   "target": "goblin",
+   "keep": true,
+   "notes": "monster RPG"
+  },
+  {
+   "source": "tavern",
+   "target": "kedai",
+   "keep": false,
+   "notes": "112x muncul; 'kedai' bukan 'tavern'/'bar'"
+  },
+  {
+   "source": "tavern keeper",
+   "target": "pemilik kedai",
+   "keep": false
+  },
+  {
+   "source": "Magic Milk",
+   "target": "Susu Ajaib",
+   "keep": false,
+   "notes": "nama minuman racikan Alice"
+  },
+  {
+   "source": "Lust Mark",
+   "target": "Tanda Birahi",
+   "keep": false,
+   "notes": "kutukan/tanda; konsisten di semua rute"
+  },
+  {
+   "source": "Demonbane Squad",
+   "target": "Pasukan Demonbane",
+   "keep": false
+  },
+  {
+   "source": "114th Demonbane Squad",
+   "target": "Pasukan Demonbane ke-114",
+   "keep": false
+  },
+  {
+   "source": "Demon Lord",
+   "target": "Raja Iblis",
+   "keep": false
+  },
+  {
+   "source": "Captain",
+   "target": "Kapten",
+   "keep": false,
+   "notes": "sapaan Alice ke protagonis (77x)"
+  },
+  {
+   "source": "Boss",
+   "target": "Bos",
+   "keep": false,
+   "notes": "sapaan Anto ke protagonis (180x); 'Bos' bukan 'Boss'"
+  },
+  {
+   "source": "Miss",
+   "target": "Nona",
+   "keep": false,
+   "notes": "'Miss Anto' → 'Nona Anto'"
+  },
+  {
+   "source": "adventurer",
+   "target": "petualang",
+   "keep": false
+  },
+  {
+   "source": "card game",
+   "target": "permainan kartu",
+   "keep": false
+  },
+  {
+   "source": "potion",
+   "target": "ramuan",
+   "keep": false
+  },
+  {
+   "source": "stamina potion",
+   "target": "ramuan stamina",
+   "keep": false
+  },
+  {
+   "source": "elixir",
+   "target": "eliksir",
+   "keep": false
+  },
+  {
+   "source": "aphrodisiac",
+   "target": "perangsang",
+   "keep": false,
+   "notes": "hindari istilah medis 'afrodisiak'"
+  },
+  {
+   "source": "pheromone",
+   "target": "feromon",
+   "keep": false
+  },
+  {
+   "source": "pheromones",
+   "target": "feromon",
+   "keep": false
+  },
+  {
+   "source": "coin",
+   "target": "koin",
+   "keep": false
+  },
+  {
+   "source": "gold",
+   "target": "emas",
+   "keep": false
+  },
+  {
+   "source": "Claw-Tongued Frog",
+   "target": "Katak Lidah Cakar",
+   "keep": false,
+   "notes": "nama monster"
+  },
+  {
+   "source": "51st floor",
+   "target": "lantai 51",
+   "keep": false
+  },
+  {
+   "source": "108th floor",
+   "target": "lantai 108",
+   "keep": false
+  },
+  {
+   "source": "capital",
+   "target": "ibu kota",
+   "keep": false
+  },
+  {
+   "source": "goddess",
+   "target": "dewi",
+   "keep": false
+  },
+  {
+   "source": "blessing",
+   "target": "berkat",
+   "keep": false
+  },
+  {
+   "source": "curse",
+   "target": "kutukan",
+   "keep": false
+  },
+  {
+   "source": "love enchantment",
+   "target": "sihir cinta",
+   "keep": false
+  },
+  {
+   "source": "brothel",
+   "target": "rumah bordil",
+   "keep": false
+  },
+  {
+   "source": "drink",
+   "target": "minuman",
+   "keep": false
+  },
+  {
+   "source": "menu",
+   "target": "menu",
+   "keep": true,
+   "notes": "istilah umum"
+  },
+  {
+   "source": "cock",
+   "target": "kontol",
+   "keep": false
+  },
+  {
+   "source": "dick",
+   "target": "kontol",
+   "keep": false
+  },
+  {
+   "source": "pussy",
+   "target": "memek",
+   "keep": false
+  },
+  {
+   "source": "cunt",
+   "target": "memek",
+   "keep": false
+  },
+  {
+   "source": "tits",
+   "target": "toket",
+   "keep": false
+  },
+  {
+   "source": "breast",
+   "target": "dada",
+   "keep": false,
+   "notes": "'susu' kalau konteks menyusui"
+  },
+  {
+   "source": "nipple",
+   "target": "puting",
+   "keep": false
+  },
+  {
+   "source": "nipples",
+   "target": "puting",
+   "keep": false
+  },
+  {
+   "source": "ass",
+   "target": "pantat",
+   "keep": false,
+   "notes": "body part → 'pantat'; sebagai umpatan ('kick his ass') → 'bangsat'/'bokong' sesuai konteks"
+  },
+  {
+   "source": "butt",
+   "target": "pantat",
+   "keep": false
+  },
+  {
+   "source": "thighs",
+   "target": "paha",
+   "keep": false
+  },
+  {
+   "source": "womb",
+   "target": "rahim",
+   "keep": false
+  },
+  {
+   "source": "cervix",
+   "target": "serviks",
+   "keep": false
+  },
+  {
+   "source": "cum",
+   "target": "mani",
+   "keep": false,
+   "notes": "KATA BENDA ('thick cum' → 'mani kental'). Kata kerja pakai entri cumming/to cum/gonna cum → keluar/muncrat"
+  },
+  {
+   "source": "cumming",
+   "target": "muncrat",
+   "keep": false,
+   "notes": "kata kerja; 'I'm cumming!' → 'Aku keluar!'/'Aku muncrat!'"
+  },
+  {
+   "source": "semen",
+   "target": "mani",
+   "keep": false
+  },
+  {
+   "source": "to cum",
+   "target": "keluar",
+   "keep": false,
+   "notes": "frasa kata kerja cum"
+  },
+  {
+   "source": "gonna cum",
+   "target": "mau keluar",
+   "keep": false
+  },
+  {
+   "source": "about to cum",
+   "target": "hampir keluar",
+   "keep": false
+  },
+  {
+   "source": "cum inside",
+   "target": "keluar di dalam",
+   "keep": false
+  },
+  {
+   "source": "cum with me",
+   "target": "keluar bareng aku",
+   "keep": false
+  },
+  {
+   "source": "let's cum",
+   "target": "keluar bareng",
+   "keep": false
+  },
+  {
+   "source": "make me cum",
+   "target": "bikin aku keluar",
+   "keep": false
+  },
+  {
+   "source": "made me cum",
+   "target": "bikin aku keluar",
+   "keep": false
+  },
+  {
+   "source": "want to cum",
+   "target": "pengen keluar",
+   "keep": false
+  },
+  {
+   "source": "creampie",
+   "target": "creampie",
+   "keep": true,
+   "notes": "istilah gamer"
+  },
+  {
+   "source": "blowjob",
+   "target": "blowjob",
+   "keep": true,
+   "notes": "istilah gamer"
+  },
+  {
+   "source": "orgasm",
+   "target": "orgasme",
+   "keep": false
+  },
+  {
+   "source": "climax",
+   "target": "orgasme",
+   "keep": false
+  },
+  {
+   "source": "horny",
+   "target": "bernafsu",
+   "keep": false
+  },
+  {
+   "source": "aroused",
+   "target": "terangsang",
+   "keep": false
+  },
+  {
+   "source": "erection",
+   "target": "ereksi",
+   "keep": false
+  },
+  {
+   "source": "hard-on",
+   "target": "ngaceng",
+   "keep": false
+  },
+  {
+   "source": "love juice",
+   "target": "cairan birahi",
+   "keep": false
+  },
+  {
+   "source": "juices",
+   "target": "cairan",
+   "keep": false
+  },
+  {
+   "source": "lactation",
+   "target": "keluarnya ASI",
+   "keep": false
+  },
+  {
+   "source": "milk",
+   "target": "susu",
+   "keep": false,
+   "notes": "ASI kalau konteks menyusui"
+  },
+  {
+   "source": "slut",
+   "target": "jalang",
+   "keep": false,
+   "notes": "sesuai konteks bisa 'murahan'/'cabul'"
+  },
+  {
+   "source": "bitch",
+   "target": "jalang",
+   "keep": false,
+   "notes": "sebagai umpatan → 'bangsat'"
+  },
+  {
+   "source": "whore",
+   "target": "sundal",
+   "keep": false
+  },
+  {
+   "source": "cum-bucket",
+   "target": "ember mani",
+   "keep": false,
+   "notes": "hinaan vulgar; sejajar dengan sumber"
+  },
+  {
+   "source": "breeding sow",
+   "target": "induk babi",
+   "keep": false,
+   "notes": "hinaan vulgar"
+  },
+  {
+   "source": "lordling",
+   "target": "bangsawan kecil",
+   "keep": false,
+   "notes": "hinaan ke bangsawan muda"
+  },
+  {
+   "source": "fuck",
+   "target": "ngentot",
+   "keep": false
+  },
+  {
+   "source": "fucking",
+   "target": "ngentot",
+   "keep": false,
+   "notes": "sebagai penguat ('fucking amazing') → 'bangsat'/'ngentot' sesuai konteks"
+  },
+  {
+   "source": "damn",
+   "target": "sial",
+   "keep": false
+  },
+  {
+   "source": "hell",
+   "target": "neraka",
+   "keep": false,
+   "notes": "umpatan 'what the hell' → 'apa-apaan'"
+  },
+  {
+   "source": "bastard",
+   "target": "bangsat",
+   "keep": false
+  },
+  {
+   "source": "shit",
+   "target": "sialan",
+   "keep": false
+  },
+  {
+   "source": "brat",
+   "target": "bocah nakal",
+   "keep": false,
+   "notes": "sapaan Anto; bisa 'bocah'"
+  },
+  {
+   "source": "panties",
+   "target": "celana dalam",
+   "keep": false
+  },
+  {
+   "source": "lingerie",
+   "target": "lingerie",
+   "keep": false,
+   "notes": "serapan lazim; boleh 'pakaian dalam seksi'"
+  },
+  {
+   "source": "stockings",
+   "target": "stoking",
+   "keep": false
+  },
+  {
+   "source": "bra",
+   "target": "bra",
+   "keep": true,
+   "notes": "sudah kata Indonesia"
+  },
+  {
+   "source": "pet",
+   "target": "piaraan",
+   "keep": false,
+   "notes": "kalau konteks 'petting' → 'elus'"
+  },
+  {
+   "source": "master",
+   "target": "tuan",
+   "keep": false
+  },
+  {
+   "source": "mistress",
+   "target": "nyonya",
+   "keep": false
+  }
+ ],
+ "do_not_translate_file": "work/do_not_translate.json",
+ "style_guide": [
+  "Bahasa Indonesia kasual, non-baku, natural: nggak/gak, aja, banget, kok, sih, deh, nih, kan, dong, ya. Hindari 'apakah/tidak/tersebut'.",
+  "Konten 18+ diterjemahkan jujur & ekspresif, tanpa sensor/eufemisme/istilah medis. Onomatopoeia (Haaah, Nngh, Mmmph, Hic, *slurp*) dipertahankan apa adanya.",
+  "Simbol ♥ ❤ … ~ ! ? dan tanda kutip di awal/akhir baris WAJIB dipertahankan (dipakai game untuk parsing gaya teks).",
+  "Sapaan: Anto → 'Bos', Alice → 'Kapten', Hetty memanggil protagonis dengan nama/aku-kamu.",
+  "Narasi = sudut pandang orang pertama (gue), mengalir kayak pikiran sendiri, ritme santai; jangan kaku.",
+  "Kategori ui kena batas 120% panjang sumber; kategori dialog/narasi bebas.",
+  "Jangan ubah jumlah baris: 1 id = 1 baris teks."
+ ]
+}

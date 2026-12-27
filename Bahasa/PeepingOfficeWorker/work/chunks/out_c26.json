@@ -1,0 +1,556 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/QuestTip.json::demo_tip_000",
+   "text": "(Rute cerita karakter ini belum tersedia di demo. Nantikan versi lengkapnya)"
+  },
+  {
+   "id": "string_tables/QuestTip.json::demo_tip_001",
+   "text": "(Area ini belum tersedia di demo. Nantikan versi lengkapnya)"
+  },
+  {
+   "id": "string_tables/QuestTip.json::demo_tip_002",
+   "text": "(DEMO sudah berakhir. Nantikan versi lengkapnya!)"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_001",
+   "text": "Beli kamera di Klub Gentleman dan pasang di ruang istirahat. Dengarkan apa yang orang-orang bicarakan di sana"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_002",
+   "text": "Kamu bisa bertemu Iori di balkon pada waktu-waktu tertentu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_003",
+   "text": "Beli tombol yang dibutuhkan Griefer Nolife di Klub Gentleman. Berikan tombol itu untuk mendapatkan pompa penguat tekanan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_004",
+   "text": "Pasang pompa air di balkon. Pada waktu tertentu, kamu bisa membuat Iori basah"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_005",
+   "text": "Sebelum mengembalikan kunci, kamu bisa beli kit pembuat kunci di Klub Gentleman dan diam-diam membuat salinannya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_006",
+   "text": "Dengan kunci di inventaris, klik kit pembuat kunci untuk menggandakannya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_007",
+   "text": "Cari media sosial Iori dan Ann untuk mendapatkan kata kunci penting"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_008",
+   "text": "Periksa komputer Ann dan telusuri kata kunci dengan cermat\nKata sandi komputer bisa disimpulkan dari umur Ann dan ulang tahun Iori"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_009",
+   "text": "Selidiki kamar Iori untuk mendapatkan kata kunci penting"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_010",
+   "text": "Naikkan pangkat karyawanmu ke Karyawan Tetap"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_011",
+   "text": "Kunci yang sama bisa membuka kamar Ann"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_012",
+   "text": "Beli kamera canggih di Klub Gentleman dan pasang di kamar Ann. Intip pertemuan rahasia Ann"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_013",
+   "text": "Intip Ann saat mandi. Kamu mungkin dapat kejutan tak terduga"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_014",
+   "text": "Tahan bel lift, lalu tekan 114514 untuk mengakses lantai tersembunyi"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_015",
+   "text": "Gunakan magnet di kulkas untuk menentukan tanggal Perjamuan Berkah. Bersembunyi dulu di lemari gereja, atau merangkak ke saluran ventilasi saat Perjamuan Berkah untuk mengintipnya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_018",
+   "text": "Pergi ke ruang istirahat dan tempel magnet Perkumpulan Suster Suci pada tanggal pertemuan Ann dan Iori. Setelah itu, kamu bisa menonton Iori dan Ann bertengkar"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_019",
+   "text": "Gunakan kamera keamanan ruang istirahat untuk melihat bagaimana hubungan Iori dan Ann berkembang"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_IoriUnderwear1_wang_desc",
+   "text": "Celana dalam wanita yang sangat polos. Bahan terbaik sering kali hanya butuh bumbu paling sederhana"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_IoriUnderwear2_wang_desc",
+   "text": "Desainnya terinspirasi hewan dan sama lucunya! Kelihatan seperti siap dilahap predator kapan saja"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_IoriUnderwear3_wang_desc",
+   "text": "Memancarkan semangat muda, mengingatkanku pada calon kekasih yang dulu kulewatkan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_IoriUnderwear4_wang_desc",
+   "text": "Tak ada pria yang bisa menolak celana dalam bertali. Sekali tarik pelan, dunia baru terbuka di hadapanmu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_IoriUnderwear5_wang_desc",
+   "text": "Celana dalam berbentuk hati yang penuh pesona gadis, menjaga kedalaman merah muda di bagian paling intim pemiliknya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_IoriUnderwear6_wang_desc",
+   "text": "Celana dalam butuh renda seperti tikus butuh beras"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_IoriUnderwear7_wang_desc",
+   "text": "Pita kecil yang halus menghiasi katun lembut, tepat di tengah. Pada akhirnya, bahkan raja iblis memimpikan kupu-kupu. Kamu adalah kupu-kupu sekaligus simpulnya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_IoriUnderwear8_wang_desc",
+   "text": "Wanginya buah-buahan! Segar sekali, lezat sekali!"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_IoriUnderwear9_wang_desc",
+   "text": "Pola polkadot sederhana mengingatkanku pada sebuah lagu! \"Putar dan putar dan putar! Jilat aku! Jilat aku! Lengket dan manis!\""
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_IoriUnderwear10_wang_desc",
+   "text": "Gaya pelayan klasik dengan ruffle putih bersih. Menunjukkan sisi praktis pemakainya sekaligus keinginan untuk melayani!"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_016",
+   "text": "Mengintip ke kamar Ann. Mungkin ada kejutan menyenangkan menanti"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_017",
+   "text": "Mengintip ke kamar Iori. Mungkin ada kejutan menyenangkan menanti"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_022",
+   "text": "Raba-raba Iori di balkon sampai Nafsu-nya mencapai 100"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_023",
+   "text": "Raba-raba Ann di kantor sampai Nafsu-nya mencapai 100"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_024",
+   "text": "Naikkan pangkat karyawanmu jadi Manajer"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_025",
+   "text": "Kirim pesan ke Iori dan Ann untuk bersiap menghadapi ritual terakhir"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_026",
+   "text": "Beli jubah Pemimpin Tertinggi dan pengubah suara, lalu pergi ke gereja untuk menggelar ritual terakhir"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_027",
+   "text": "Kirim pesan ke Iori untuk tahu posisi hubungan kalian"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_001",
+   "text": "Bicara dengan Rin di dekat mesin fotokopi untuk tahu apa pekerjaannya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_002",
+   "text": "Coba cari halaman media sosialnya. Kamu mungkin bisa tahu lebih banyak tentangnya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_003",
+   "text": "Pergi ke balkon sore hari untuk main game dengan Taren\nKamu mungkin dapat hadiah tak terduga!"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_004",
+   "text": "Selidiki komputer Rin\nKumpulkan semua kata kunci dari komputernya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_005",
+   "text": "Kirim pesan ke Rin soal kemampuanmu berbicara dengan hewan. Yakinkan dia membuka tirai balkon, lalu kembali ke balkon keesokan harinya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_006",
+   "text": "Beli penunjuk laser di Klub Gentleman. Pakai di balkon Rin"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_007",
+   "text": "Gunakan asisten rumah pintar Soli dan tombol hewan bersamaan untuk membuka pintu Rin. Bangunkan Soli dulu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_008",
+   "text": "Cari di kamar Rin dan ambil gantungan kunci cadangan serta tombolnya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_009",
+   "text": "Beli USB Peretas di Klub Gentleman dan pasang di kamar Rin"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_010",
+   "text": "Gunakan sistem pengawasan untuk mengintai Rin di kamar mandi"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_011",
+   "text": "Cari kaca buram untuk menemukan cara melihat jelas ke kamar mandi"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_012",
+   "text": "Beli lakban di Klub Gentleman dan berikan ke Rin"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_013",
+   "text": "Ambil kaus kaki bekas Rin di sudut ruang rapat. Ada di kotak kardus di belakang tanaman pot, kanan bawah"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_014",
+   "text": "Intai Rin di kamar mandi dan klik pinggangnya untuk mengetahui nama hewan peliharaannya yang hilang"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_016",
+   "text": "Beli kamera canggih di Klub Gentleman dan pakai untuk mengintip kamar mandi Rin"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_017",
+   "text": "Temukan mainan seks di kamar mandi Rin dan sambungkan ke asisten rumah pintar"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_018",
+   "text": "Cari Squirting Turtle untuk mengumpulkan kata kunci penting"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_019",
+   "text": "Kirim pesan ke Rin dan peringatkan tentang bencana air yang akan datang"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_020",
+   "text": "Pergi ke balkon Rin Minggu sore untuk menyaksikan bencana itu terjadi"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_021",
+   "text": "Kirim pesan ke Rin untuk melihat seberapa dia percaya padamu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_022",
+   "text": "Gunakan sistem pesan untuk melihat grup chat perusahaan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_023",
+   "text": "Pergi ke ruang rapat Jumat sore untuk rapat mingguan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_024",
+   "text": "Kirim pesan ke Griefer Nolife untuk bersiap menghadapi kompetisi penjualan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_RinSocks1_wang_desc",
+   "text": "Ungu samar dengan sedikit sentuhan merah tua. Memancarkan pesona dewasa yang tak tertahankan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_RinSocks2_wang_desc",
+   "text": "Putih bersih, seperti selembar kertas baru"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_RinSocks3_wang_desc",
+   "text": "Jaring silangnya mencengkeram daging pahanya, seperti sarang laba-laba yang menempel pada mangsanya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_RinSocks4_wang_desc",
+   "text": "Renda klasik menghiasi stoking polos ini. Keanggunan tak pernah ketinggalan zaman"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_RinSocks5_wang_desc",
+   "text": "Merah menyala yang meneteskan pesona menggoda. Pilihan yang sangat berani"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_RinSocks6_wang_desc",
+   "text": "Jauh lebih imut dari yang lain. Seolah dia mencoba menebus penyesalan masa kecil"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_RinSocks7_wang_desc",
+   "text": "Auranya ilahi, seperti malaikat yang turun ke bumi"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_RinSocks8_wang_desc",
+   "text": "Warnanya mengingatkan pada sapi. Tanpa diduga seksi"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_RinSocks9_wang_desc",
+   "text": "Kelihatan betapa pemiliknya sangat menyukai stoking ini. Bahkan sepertinya masih ada bulu kucing yang tertinggal"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_RinSocks10_wang_desc",
+   "text": "Sangat mengilap sampai bisa dipakai sebagai cermin. Mungkin memantulkan hasrat di dalamnya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_HimariUnderwear1_wang_desc",
+   "text": "Desain yang sangat berani. Godaan mematikan mengintai di balik pakaian yang terhormat"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_HimariUnderwear2_wang_desc",
+   "text": "Desain silangnya mengangkat dan memisahkan, mempertegas belahan dada. Pilihan yang punya gravitasi sungguhan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_HimariUnderwear3_wang_desc",
+   "text": "Tali-tali yang bertumpuk cuma hiasan. Fokus sebenarnya adalah belahan dada di bawahnya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_HimariUnderwear4_wang_desc",
+   "text": "Seorang pria hebat pernah berkata, \"Cuma anak-anak yang harus memilih. Aku mau keduanya! Renda dan talinya!\""
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_HimariUnderwear5_wang_desc",
+   "text": "Benang tipis memikul beban lebih berat dari yang seharusnya mampu ditanggung di usia segitu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_HimariUnderwear6_wang_desc",
+   "text": "Motif macan tutulnya liar dan memikat, membangkitkan insting primitif pria"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_HimariUnderwear7_wang_desc",
+   "text": "Gaya yang disukai bangsawan Eropa, mewujudkan romansa Prancis yang panas"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_HimariUnderwear8_wang_desc",
+   "text": "Polkadot itu menyenangkan, garis-garis bahkan lebih baik, tapi siapa yang tak mau melepas keduanya demi sedikit renda?"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_HimariUnderwear9_wang_desc",
+   "text": "Armor yang sudah teruji pertempuran ini selamat dari pertempuran sengit tak terhitung di parit"
+  },
+  {
+   "id": "string_tables/QuestTip.json::item_HimariUnderwear10_wang_desc",
+   "text": "Tanpa penglihatan, hanya tubuh yang tersisa untuk merasakan kehadiran orang lain"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_019_",
+   "text": "(Konten demo sudah berakhir. Nantikan versi lengkapnya)"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_028",
+   "text": "Kirim pesan ke Ann untuk tahu posisi hubungan kalian"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_025",
+   "text": "Kirim pesan ke Rin untuk bersiap menghadapi kompetisi penjualan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_027",
+   "text": "Chat dengan Rin lewat sistem pesan dan suruh dia menyelesaikan Pemurnian Angin (ujian meniup)"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_028",
+   "text": "Pergi ke ruang rapat Jumat sore untuk membantu Rin menyelesaikan Pemurnian Angin (ujian meniup)"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_029",
+   "text": "Raba-raba Rin di dekat mesin fotokopi sampai Nafsu-nya mencapai 100"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_020",
+   "text": "Gunakan kamera pengawas untuk melacak Ann"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_021",
+   "text": "Dapatkan Bantal Tubuh Iori dan selamatkan Ann"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_026",
+   "text": "Pergi ke kantin dan bicara dengan Ting Ting untuk memulai kompetisi penjualan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_031",
+   "text": "Kirim pesan ke Rin dan bilang sudah waktunya ritual ikatan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_032",
+   "text": "Pergi ke kamar Rin malam hari untuk menyelesaikan ritual ikatan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_001",
+   "text": "Bicara dengan manajer dan istrinya di kantor untuk sedikit mengenal mereka"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_002",
+   "text": "Bicara dengan Himari di kantin untuk mengetahui rutinitas harian Itsuki"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_003",
+   "text": "Cari Himari dan Itsuki di media sosial untuk mengumpulkan kata kunci penting"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_004",
+   "text": "Cari Rasio Emas. Deretannya adalah kode sandi kantor manajer"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_005",
+   "text": "Masukkan 1123581321 untuk masuk ke kantor manajer"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_006",
+   "text": "Cari di kantor manajer untuk menemukan barang penting"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_007",
+   "text": "Berikan lingerie misterius ke Dr. Wang untuk tahu lebih banyak"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_009",
+   "text": "Pergi ke kamar tidurmu di lantai empat"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_010",
+   "text": "Lemari di kamar tidurmu sepertinya menuju ruang tersembunyi"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_011",
+   "text": "Intai Himari lewat cermin dua arah di lorong rahasia untuk mengumpulkan kata kunci penting"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_111",
+   "text": "Pada waktu yang tepat, lihat cincin di meja rias lewat cermin dua arah di lorong rahasia untuk mengumpulkan kata kunci penting"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_012",
+   "text": "Cari dengan cermat di komputer manajer untuk mengumpulkan kata kunci penting"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_013",
+   "text": "Cari dengan cermat riwayat chat manajer untuk kata kunci penting. Untuk dapat kode sandi, kurangi berat zamrud dari jam unggahannya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_014",
+   "text": "SecretGate punya celah keamanan. Kamu bisa beli informasinya dari Griefer Nolife, dan tombolnya bisa didapat di kamar Rin atau saat kompetisi penjualan."
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_015",
+   "text": "Cari SQL injection untuk mempelajari lebih lanjut celah keamanannya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_016",
+   "text": "Masukkan kode eksploit di kolom username dan password SecretGate untuk mengakses panel admin"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_017",
+   "text": "Coba masuki kamar Himari di lantai empat, lalu cek SecretGate untuk nomor kartu kuncimu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_018",
+   "text": "Di SecretGate, tambah pengguna dan beri akses ke kartu kuncimu supaya bisa masuk ke kamar manajer"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_019",
+   "text": "Beli kamera canggih di Klub Gentleman dan intai Itsuki di kamar mandi untuk mengumpulkan kata kunci penting"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_020",
+   "text": "Intip kamar tidur Himari. Kamu mungkin dapat kejutan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_021",
+   "text": "Tanaman di kamar Iori mungkin bisa membantumu masuk ke kantor manajer saat jam makan siang"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_022",
+   "text": "Gunakan browser untuk mencari tahu kegunaan tiap tanaman di kamar Iori"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_023",
+   "text": "Berikan jamur ke Himari pagi hari supaya bisa masuk ke kantor manajer siang itu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_024",
+   "text": "Saat makan siang, cek riwayat chat Itsuki dengan Mr. M. Klik \"hapus\" untuk memanipulasi percakapan, lalu cetak sebagai bukti perselingkuhan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_025",
+   "text": "Ambil bukti perselingkuhan dari mesin fotokopi kantor dan berikan ke Himari"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_026",
+   "text": "Saksikan Himari dan Itsuki bertengkar di kantor manajer pada waktu yang tepat"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_027",
+   "text": "Cari waktu yang tepat untuk bicara dari hati ke hati dengan Himari di kantor"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_028",
+   "text": "Raba-raba Himari di kantin sampai Nafsu-nya mencapai 100"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_029",
+   "text": "Intip kamar tidur Himari untuk melihat keadaannya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_031",
+   "text": "Ambil hadiah promosimu di meja komputermu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_032",
+   "text": "Kirim pesan ke Himari dan terima undangannya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_033",
+   "text": "Ancam Itsuki lewat chat supaya dia pergi ke lorong rahasia pada waktu yang ditentukan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_034",
+   "text": "Cabut akses Itsuki di SecretGate supaya dia tidak bisa datang dan mengganggu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_035",
+   "text": "Pergi ke kamar Himari Minggu sore untuk mengatakan yang sebenarnya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::ting_tip_001",
+   "text": "Dekati rekan kerja wanitamu yang lain"
+  },
+  {
+   "id": "string_tables/QuestTip.json::ting_tip_002",
+   "text": "Gelar pesta promosi sore hari"
+  },
+  {
+   "id": "string_tables/QuestTip.json::ting_tip_003",
+   "text": "Periksa generator di laboratorium"
+  },
+  {
+   "id": "string_tables/QuestTip.json::ting_tip_004",
+   "text": "Cari lakban di laboratorium"
+  },
+  {
+   "id": "string_tables/QuestTip.json::ting_tip_005",
+   "text": "Ambil roti panggang mentega dari kulkas di ruang istirahat"
+  },
+  {
+   "id": "string_tables/QuestTip.json::ting_tip_006",
+   "text": "Beli Perangkat Kloning Kuantum di Klub Gentleman dan kloning kucing hitam di laboratorium"
+  },
+  {
+   "id": "string_tables/QuestTip.json::ting_tip_007",
+   "text": "Aktifkan Gerbang Kecantikan"
+  },
+  {
+   "id": "string_tables/QuestTip.json::ting_tip_008",
+   "text": "Pergi ke kantor Chairman untuk bertemu Chairman"
+  },
+  {
+   "id": "string_tables/QuestTip.json::ting_tip_009",
+   "text": "Selamat! Sekarang kamu menguasai Yorozumi sepenuhnya"
+  },
+  {
+   "id": "string_tables/QuestTip.json::iori_tip_000",
+   "text": "Iori Sato dan Ann Shimizu telah menjadi mainanmu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::rin_tip_000",
+   "text": "Rin Nakano telah menjadi mainanmu"
+  },
+  {
+   "id": "string_tables/QuestTip.json::himari_tip_000",
+   "text": "Himari Kimura telah menjadi mainanmu"
+  }
+ ]
+}

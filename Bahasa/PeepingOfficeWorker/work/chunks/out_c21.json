@@ -1,0 +1,88 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Keyword.json::Key_BrownSugar",
+   "text": "Mencuri Omega dan menamainya __VAR_0__Brown Sugar__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BorzoiDog",
+   "text": "Menemukan __VAR_0__Borzoi__VAR_1__ yang ditinggalkan CTO sebelumnya"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AirDuct",
+   "text": "Anjingnya kayaknya sembunyi di __VAR_0__saluran udara__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FireHydrant",
+   "text": "Suruh Itsuki muncul di lorong rahasia belakang __VAR_0__hidran kebakaran__VAR_1__ pas sore akhir pekan"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Remote",
+   "text": "Pakai __VAR_0__remote__VAR_1__ buat buka cerminnya"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Bra",
+   "text": "Manajer meninggalkan __VAR_0__pakaian dalam wanita__VAR_1__ bekasnya di sofa"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Dancing",
+   "text": "Kucingnya bisa __VAR_0__menari__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BirthDate_old",
+   "text": "Ulang tahun: __VAR_0__7/26__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SpecialStaff",
+   "text": "Jabatan: __VAR_0__Rekrutan Khusus__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Blueshroom_desc",
+   "text": "Makan Jamur Biru bikin kamu __VAR_0__sangat mengantuk__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_GodMeat_desc",
+   "text": "Makan Daging Para Dewa bikin kamu __VAR_0__berhalusinasi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_YardShroom_desc",
+   "text": "Jamur Halaman dikenal sebagai \"__VAR_0__Dewa Diare__VAR_1__\""
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_JumpTime",
+   "text": "Kucingnya lompat dari balkon pada __VAR_0__03/14/2026__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SexToySuper",
+   "text": "Motor bertenaga tinggi Squirting Turtle bisa memompa __VAR_0__air dalam jumlah besar__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Gem",
+   "text": "Dapat cincin __VAR_0__tiga karat__VAR_1__ sebagai hadiah"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_ItsukiPassWord",
+   "text": "Kode sandi HP-nya __VAR_0__19970327__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_ItsukiShower",
+   "text": "Setelah ngentot istrinya, dia ke kamar mandi buat __VAR_0__mandi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Forget_BirthDate",
+   "text": "Tiap hari dia __VAR_0__lupa ulang tahun Himari, dia berutang cincin satu karat__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BraSex",
+   "text": "Manajer menyembunyikan __VAR_0__fetish crossdressing__VAR_1__-nya dari Himari"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_MrM",
+   "text": "Orang misterius bernama __VAR_0__M__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Contest",
+   "text": "Perusahaan mengadakan __VAR_0__kompetisi penjualan__VAR_1__ tiap tahun"
+  }
+ ]
+}

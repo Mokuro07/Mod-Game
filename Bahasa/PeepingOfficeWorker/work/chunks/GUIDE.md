@@ -1,0 +1,147 @@
+# GUIDE TERJEMAHAN (Yaku Phase 4) — WAJIB DIBACA SEBELUM MENERJEMAHKAN
+
+## Kontrak output
+- File output per chunk: `work/chunks/out_<chunk>.json`, format `{"strings":[{"id":"...","text":"..."}]}`.
+- `id` PERSIS sama dengan `id` item (field `id` di chunk, bukan `ids`).
+- `text` = terjemahan Indonesia dari `masked`, MASIH PAKAI MASK `__VAR_n__` — jangan diganti `{...}`/`<...>`/`\n`.
+- Jumlah & nomor `__VAR_n__` WAJIB sama persis dengan yang ada di `masked` (termasuk urutan).
+- Jangan tambah/hapus baris newline asli (U+000A) — kalau `masked` multi-baris, terjemahan juga harus punya jumlah newline sama.
+- Kategori `ui`: panjang `text` maksimal 120% panjang `masked` (hitung pakai len() python) — ringkas.
+- Kategori `dialog`: bebas panjang, tapi jangan bertele-tele.
+- Field `ids` di chunk = semua id yang memakai teks yang sama; cukup terjemahkan `id` utama, nanti di-expand otomatis.
+
+## Gaya
+- Indonesia santai-natural buat gamer; BUKAN terjemahan literal. Idiom disesuaikan ("Piece of cake" -> "Gampang banget").
+- Teks berkutip `"..."` = dialog; tanpa kutip = narasi (protagonis orang pertama, pakai 'aku').
+- Umpatan: fuck/fucking -> 'bangsat'/'keparat'/'ngentot' sesuai konteks; jangan dilunakkan.
+- Onomatopoeia erotis (Hyaaah, Mmmph, Gnnnh, *slurp*, *squelch*, *moan* dll): PERTAHANKAN apa adanya, jangan diterjemahkan.
+- Sapaan rekan kerja 'aku-kamu'; Griefer & Rin 'gue-lu'/'aku-kamu' sesuai persona; atasan formal 'saya-Anda'.
+- Teks placeholder `__VAR_0__` kadang berisi nama/tag/nilai — biarkan apa adanya, jangan diterjemahkan.
+
+## Istilah WAJIB diterjemahkan (glossary)
+- Society of Sacred Sisters -> Perkumpulan Suster Suci
+- Sacred Sisters -> Suster Suci
+- Sacred Sister -> Suster Suci
+- Blessed Gathering -> Perjamuan Berkah
+- Supreme Leader -> Pemimpin Tertinggi
+- holy water -> air suci
+- Holy Water -> air suci
+- final ceremony -> ritual terakhir
+- baptismal rite -> ritual baptis
+- Gentlemen's Club -> Klub Gentleman
+- plaything -> mainan
+- Lewdness -> Nafsu
+- Affection -> Afeksi
+- Golden Ratio -> Rasio Emas
+- Fibonacci sequence -> deret Fibonacci
+- Five Elements -> Lima Elemen
+- Beauty Gate -> Gerbang Kecantikan
+- Monkey Economics -> Ekonomi Monyet
+- Blood of Saikyuu -> Darah Saikyuu
+- Glasgow Coma Scale -> Skala Koma Glasgow
+- Nobel Prize -> Hadiah Nobel
+- Performance System -> Sistem Performa
+- Access Control System -> Sistem Kontrol Akses
+- Purification of Water -> Pemurnian Air
+- Purification of Wind -> Pemurnian Angin
+- Seven Mysteries -> Tujuh Misteri
+- Unravel the School Mysteries -> Mengungkap Misteri Sekolah
+- Unravel Yorozumi' Seven Mysteries -> Mengungkap Tujuh Misteri Yorozumi
+- Bozo's Guide to Being a Corporate Drone -> Panduan Bozo Jadi Budak Korporat
+- Corporate Drone Handbook -> Buku Panduan Budak Korporat
+- sales competition -> kompetisi penjualan
+- Promotion Party -> Pesta Promosi
+- Lava Heart -> Hati Lava
+- Celadon Staring Fish -> Ikan Seladon
+- Emperor Polar Bear -> Beruang Kutub Kaisar
+- Sexy Sacred Attire -> Busana Suci Seksi
+- Iori Body Pillow -> Bantal Tubuh Iori
+- God of Diarrhea -> Dewa Diare
+- Invisible Cushion -> Bantal Tak Terlihat
+- Mysterious Button -> Tombol Misterius
+- Key-Cutting Kit -> Kit Pembuat Kunci
+- key-cutting kit -> kit pembuat kunci
+- Water Pump -> Pompa Air
+- water pump -> pompa air
+- Advanced Camera -> Kamera Canggih
+- advanced camera -> kamera canggih
+- UV Flashlight -> Senter UV
+- Laser Pointer -> Penunjuk Laser
+- laser pointer -> penunjuk laser
+- Voice Changer -> Pengubah Suara
+- voice changer -> pengubah suara
+- Hacker USB -> USB Peretas
+- Elevator Hacking Device -> Perangkat Peretasan Lift
+- Pet Camera Hacker USB -> USB Peretas Kamera Hewan
+- Olfactory Diagnosis -> Diagnosis Penciuman
+- smart home assistant -> asisten rumah pintar
+- pet-training buttons -> tombol latihan hewan
+- pet buttons -> tombol hewan
+- employee badge -> lencana karyawan
+- ID card -> kartu identitas
+- magnetic chip -> chip magnetik
+- coins -> koin
+- Trainee -> Magang
+- Full-Time Employee -> Karyawan Tetap
+- Employee -> Karyawan
+- Manager -> Manajer
+- Secretary -> Sekretaris
+- Special Hire -> Rekrutan Khusus
+- Receptionist -> Resepsionis
+- Miss Nakano -> Bu Nakano
+- Miss Ichika -> Bu Ichika
+- cock -> kontol
+- dick -> kontol
+- pussy -> memek
+- tits -> toket
+- boobs -> toket
+- nipple -> puting
+- nipples -> puting
+- cum -> mani
+- cumming -> muncrat
+- orgasm -> orgasme
+- climax -> orgasme
+- horny -> bernafsu
+- masturbate -> coli
+- panties -> celana dalam
+- underwear -> pakaian dalam
+- stockings -> stoking
+- womb -> rahim
+- cervix -> serviks
+- moan -> erangan
+- squirting -> muncrat
+- butt -> pantat
+- sex toy -> mainan seks
+- sexy -> seksi
+- Muffdiving Manager -> Manajer Penyedot
+
+## Istilah WAJIB tetap Inggris (keep)
+Iori Sato, Rin Nakano, Himari Kimura, Ichika Takahashi, Ann Shimizu, Itsuki Kimura, Taren Saikyuu, Griefer Nolife, Ting Ting, Kato Ting, Yuki Watanabe, Dr. Wang, Yajuu Senpai, Mr. M, Snow White, Tony, Ippei Sato, Omega, Angelmon, Brown Sugar, Soli, Cute Coworker, Strict Supervisor, Manager's Wife, Hostile Coworker, Aloof Receptionist, Muscular Coworker, Engineer Coworker, Arrogant Manager, Lunch Lady, Creepy Guy, Dr. Shiba Inu, Mr. Lightbulb, Master of Text Art, Chairman, Coworker, Everyone, System, Protagonist, Yorozumi, Yorozumi Enterprise, Yorozumi Group, Saint Coast, Guangxin Bank, Huge Hero Inc, SecretGate, SG Access Control System, LeafBook, Plantopedia, JizzingNewz, Squirting Turtle, CyberWheel Ultra, Catcom, Supervisor, CTO, MBTI, ESTJ, SQL injection, Tutorial, Senpai, body sushi, creampie, blowjob, handjob, footjob, lingerie, bra, vibrator
+
+## Persona karakter (ringkas)
+- Protagonist: aku-kamu | Narasi orang pertama, santai, komedi, agak narsis dan bejat; dialog lantang, suka bercanda kotor. Nama tampil dari {ProtagonistName}; narasi non-dialog (tanpa tanda kutip) pakai 'aku'. Umpatan wajar: 'bangsat', 'sialan'.
+- Iori Sato: aku-kamu | Malu-malu, sopan, lembut, sering gagap ('A-aku...', 'I-I...'), gampang panik dan tersipu. Saat adegan mesra tetap malu-malu tapi makin berani; jangan pakai kata kasar.
+- Rin Nakano: aku-kamu | Ketus, kasar, bossy, gampang marah, banyak umpatan; atasan yang galak tapi cepat luluh. Panggil pemain dengan nada merendahkan ('kamu', 'dasar'); umpatan 'bangsat/keparat/ngentot' wajar.
+- Himari Kimura: saya-Anda | Formal, dingin, sopan, kaku seperti istri manajer; saat ketahuan jadi panik dan rapuh. Di adegan pribadi bisa luluh jadi 'aku-kamu'. Jangan kasar.
+- Ichika Takahashi: aku-kamu | Datar, singkat, tanpa emosi, sarkastik; makin akrab jadi menggoda, genit, dan menantang. Kalimat pendek-pendek. Nada datar jangan diubah jadi ramah.
+- Ann Shimizu: aku-kamu | Lembut, sopan, alim (Suster Suci), tapi sering menyimpan ketus dan sarkasme halus. Sebut 'Suster Suci' / 'Pemimpin Tertinggi' sesuai glossary.
+- Itsuki Kimura: saya-Anda | Korporat formal, arogan, banyak basa-basi jabatan; setelah lengser jadi lebih santai dan getir. Pakai 'Anda' ke bawahan; setelah akrab boleh 'kamu'.
+- Taren Saikyuu: aku-kamu | Dramatis, lebay, chuunibyou; suka menyebut jurus dan gelar bombastis ('Yin-Yang Delta'). Nama jurus dipertahankan Inggris; nada tetap lebay.
+- Griefer Nolife: gue-lu | Nerd teknis, sarkastik, tukang ngeluh, jutek tapi baik hati. Istilah teknis (SQL injection, backend, server) biarkan Inggris.
+- Ting Ting: aku-kamu | Ceria hiperaktif, ngomong cepat, menyebut diri 'Ting Ting' di orang ketiga, suka masakan. 'Ting Ting' tetap Ting Ting. Mode serius di FinalEpisode: tetap menyebut diri 'Ting Ting'.
+- Dr. Wang: aku-kamu | Bijak, puitis, sok filsuf Timur-Barat, tapi mesum total; kalimat panjang berbunga-bunga. Nama tetap 'Dr. Wang'.
+- Yajuu Senpai: aku-kamu | Aneh, lebay, sok senior; suka memuji berlebihan dan ngobrol mesum. Dipanggil 'Senpai'.
+- Yuki Watanabe: aku-kamu | Santai, iseng, suka main game, agak malas kerja. 
+- Supreme Leader: saya-kalian | Formal kultus, sakral, penuh panggilan iman dan ritual. Gelar diterjemahkan: 'Pemimpin Tertinggi'.
+- Mr. M: saya-Anda | Anonim, dingin, mengancam, kalimat pendek berisi perintah. Nama tetap 'Mr. M'.
+- Snow White: aku-kamu | Manis palsu, puitis, penuh basa-basi akun psikik hewan; postingan media sosial. Nama tetap 'Snow White'.
+- System: - | Netral, singkat, bahasa sistem/UI. Label sistem; kalau muncul di teks, terjemahkan seperlunya.
+- Coworker: aku-kamu | Obrolan kantor biasa, santai. Label pembicara; di dialog pakai gaya karyawan umum.
+- Everyone: aku-kamu | Sahutan rame kolektif, seru. 
+- Kato Ting: aku-kamu | Sama seperti Ting Ting. Nama asli Ting Ting; dipakai di dialog yang lebih serius.
+- Soli: saya-Anda | Suara asisten AI: ramah, formal singkat, khas smart assistant. Nama tetap 'Soli'.
+- Mr. Lightbulb: aku-kamu | Canggung, metaforis soal lampu/terang. Nama tetap 'Mr. Lightbulb'.
+
+## Catatan tabel
+- `0_001` = cerita utama/awal; `Ichika`, `Rin`, `Himari`, `FinalEpisode` = rute karakter; `Messenger` = chat; `Web` = situs web in-game; `X` = postingan medsos; `Item`, `Skill`, `Tasks`, `QuestTip`, `Keyword`, `PromotionParty`, `UI` = informasi game.
+- Jangan menerjemahkan: nama karakter/tempat/merek (lihat daftar keep), label menu/tombol.

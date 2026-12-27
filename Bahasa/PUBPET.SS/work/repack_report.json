@@ -1,0 +1,47 @@
+{
+ "generated": "2026-12-26T02:44:26",
+ "project": "PUBPET.SS",
+ "summary": {
+  "files_ok": 1,
+  "files_failed": 0,
+  "strings_written": 3400,
+  "strings_skipped": 0,
+  "assets_patched": 124,
+  "verify_mismatch": 0,
+  "token_mismatch": 0,
+  "linecount_mismatch": 0,
+  "other_textasset_changed": 0,
+  "out_bytes": 2666184,
+  "out_md5": "d83029f4d10e165f9831139920ce5f3e",
+  "src_bytes": 2669268,
+  "src_md5": "ae4ab95908abaa1f9e90ef6248dd01fb"
+ },
+ "files": [
+  {
+   "file": "PUBPET/PUBPETS_Data/resources.assets",
+   "ok": true,
+   "strings": 3400,
+   "assets": 124
+  }
+ ],
+ "verify": {
+  "textassets_out": 623,
+  "textassets_src": 623,
+  "objects_out": 1011,
+  "objects_src": 1011,
+  "mismatch": 0,
+  "mismatch_sample": [],
+  "token_mismatch": 0,
+  "token_mismatch_sample": [],
+  "linecount_mismatch": 0,
+  "linecount_sample": [],
+  "other_textasset_changed": 0,
+  "other_sample": []
+ },
+ "skipped": [],
+ "syntax_check": {
+  "assets_parse": true,
+  "textasset_count": 623,
+  "line_counts": true
+ }
+}

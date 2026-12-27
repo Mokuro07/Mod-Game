@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Himari.json::Himari_commission_002",
+   "text": "\"Ya, saya __VAR_0__. Siap membantu!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_001",
+   "text": "\"Jadi kau karyawan baru... __VAR_0__, ya?\""
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_give_yardshroom",
+   "text": "Beri Jamur Halaman Belakang (Dimiliki: __VAR_0__)"
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_give_godmeat",
+   "text": "Beri Daging Para Dewa (Dimiliki: __VAR_0__)"
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_give_blueshroom",
+   "text": "Beri Jamur Biru (Dimiliki: __VAR_0__)"
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Daily_001",
+   "text": "\"Intuisi wanita selalu tepat.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Daily_002",
+   "text": "\"Setiap __VAR_0__Senin, Rabu, dan Jumat pagi__VAR_1__, saya ke sini untuk meminjam dapur dan menyiapkan bekal makan siang suami saya untuk beberapa hari ke depan.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_001",
+   "text": "\"Hmm? Anda orang baru?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_003",
+   "text": "\"Saya __VAR_0__sekretaris__VAR_1__ manajer departemen Anda, dan juga __VAR_2__istri__VAR_3__ beliau. Nama saya __VAR_4__Himari Kimura__VAR_5__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_004",
+   "text": "\"Wah. Dia pasti orang yang beruntung punya sekretaris secantik ini... Apalagi istrinya!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_005",
+   "text": "\"Hehe... Anda pintar merangkai kata ya! Sebenarnya ada satu permintaan kecil...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_006",
+   "text": "\"Oh? Saya baru bilang siap membantu, tapi... apa yang bisa Anda minta dari orang seperti saya? Saya masih pemula!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_007",
+   "text": "\"Justru karena itu Anda cocok untuk tugas kecil ini... Karena tidak ada yang tahu pekerjaan Anda sebenarnya, jadi apa pun yang Anda lakukan tidak akan dicurigai!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_008",
+   "text": "\"Jujur saja, saya... curiga __VAR_0__suami saya berselingkuh__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_009",
+   "text": "\"A-apa... Anda benar-benar mau bilang ini ke saya?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_010",
+   "text": "\"Hari itu, saya mencium __VAR_0__parfum__VAR_1__ di sofa kami... Itu bukan punya saya.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_011",
+   "text": "\"Baunya murahan... Saya yakin itu punya perempuan jalang yang sedang main-main dengannya.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_012",
+   "text": "\"Dulu kami tidak terpisahkan... Bahkan kami mandi bersama setiap hari!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_013",
+   "text": "\"Tapi sejak pulang dari perjalanan bisnis terakhir, dia menghindar dari saya... Apalagi saat berganti pakaian. Pasti dia menyembunyikan bekas ciuman atau semacamnya...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_014",
+   "text": "\"Tolong cari __VAR_0__bukti__VAR_1__ untuk membuktikannya... Mungkin saya bisa beri sedikit imbalan.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_015",
+   "text": "\"Imbalan? Imbalan apa...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_016",
+   "text": "\"Jangan pura-pura bodoh! Sejak masuk, mata Anda menempel ke toket saya...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_017",
+   "text": "\"H-hei! Saya... saya gentleman sejati! Saya cuma... semangat membantu!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_018",
+   "text": "\"Terserahlah... Baiklah, saya serahkan pada Anda!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Daily_001",
+   "text": "\"Cuacanya bagus. Hari yang sempurna untuk kerja!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_002",
+   "text": "\"Itu saya! Senang bisa bekerja sama!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_003",
+   "text": "\"Saya Itsuki Kimura. Saya manajer Anda.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_004",
+   "text": "\"Selamat datang di keluarga besar kami!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_005",
+   "text": "\"Saya yakin Anda sudah dengar tentang... keunikan departemen kami.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_006",
+   "text": "\"Saya dengar Anda seorang 'Rekrutan Khusus.'\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_007",
+   "text": "\"Jujur, saya sendiri tidak tahu detailnya...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_008",
+   "text": "\"Tidak apa-apa.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_009",
+   "text": "\"Saya tidak peduli siapa yang Anda kenal di jajaran atas, dan saya nol minat untuk mencari tahu.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_010",
+   "text": "\"Tapi satu hal perlu saya perjelas.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_011",
+   "text": "\"Meski Anda Rekrutan Khusus, tidak ada perlakuan khusus dari saya.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_012",
+   "text": "\"Saya orang berprinsip. Saya hanya percaya satu hal: 'Tanpa aturan, kita tidak akan ke mana-mana!'\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_013",
+   "text": "\"Nanti Anda akan tahu saya sangat menjunjung __VAR_0__aturan__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_014",
+   "text": "\"Dan saya cuma punya satu standar... Kepatuhan tanpa syarat!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_015",
+   "text": "\"Semua tugas Anda lewat saya.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_016",
+   "text": "\"Dan hanya saya yang tahu peran setiap orang di departemen ini.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_017",
+   "text": "\"Tapi kasus Anda sepertinya semacam... pengecualian.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_018",
+   "text": "\"Karena Anda begitu... istimewa... tugas Anda akan turun langsung dari atasan.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_019",
+   "text": "\"Tapi saya tetap yang mengawasi hasilnya!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_020",
+   "text": "\"Dengan kata lain, selama performa Anda memenuhi standar saya, tidak ada masalah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_021",
+   "text": "\"Tapi kalau Anda kurang...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_022",
+   "text": "\"Yah... Itu akan berbalik ke atasan Anda. Anda tidak mau menyusahkan dia, kan?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_023",
+   "text": "\"Kita semua bagian dari sistem yang sama, mengerti?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_024",
+   "text": "\"Jadi selama semua menjalankan tugasnya, semuanya akan lancar.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_025",
+   "text": "\"Jangan ikut campur urusan yang bukan urusan Anda.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_026",
+   "text": "\"Ada hal-hal yang sebaiknya tidak Anda lihat...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_027",
+   "text": "\"Jadi jangan main mengintai-intai!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_028",
+   "text": "\"Siap, Pak! Paham! Percayakan pada saya!\""
+  },
+  {
+   "id": "string_tables/Himari.json::room_intro",
+   "text": "\"Saya tidak tahu siapa yang tinggal di kamar saya sebelumnya, tapi dia pasti orang yang sangat \"elegan\".\""
+  },
+  {
+   "id": "string_tables/Himari.json::room_secret_passage_intro",
+   "text": "Ada semacam ruang tersembunyi di belakang lemari. Masuk dan periksa?"
+  },
+  {
+   "id": "string_tables/Himari.json::room_secret_passage_unlock",
+   "text": "Sedikit cahaya menyinari sebuah kait. Membukanya akan melapangkan jalan. Mau buka?"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_intro",
+   "text": "\"I-ini...kaca dua arah! Siapa yang tega melakukan hal sekeji ini? Menjijikkan! Cabul! Dan...tepat seperti yang saya cari!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_001",
+   "text": "\"Hah? Saya tidak memasang kamera di kamar mandi untuk melihat itu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_002",
+   "text": "\"Tapi kenapa bekas-bekas di tubuh manajer ini mirip... tali bra?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_003",
+   "text": "\"Inikah alasan dia menolak mandi dengan Himari?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_004",
+   "text": "\"Heh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_005",
+   "text": "\"*sigh*... Garis tan yang menyebalkan dari perjalanan ke __VAR_0__Saint Coast__VAR_1__ masih ada...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_006",
+   "text": "\"Istri saya makin lama makin curiga...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_007",
+   "text": "\"Kenapa __VAR_0__Mr. M__VAR_1__ mengirim pesan jam segitu? Hampir ketahuan...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_008",
+   "text": "\"Untung ada kode kami! Kayaknya lolos... Kali ini...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_009",
+   "text": "\"Kita harus sepakati jadwal.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_010",
+   "text": "\"Dia harus kirim pesan cuma saat __VAR_0__istirahat makan siang__VAR_1__ saya.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_011",
+   "text": "\"Tuhan tahu dari mana Mr. M dapat kaus kaki dan pakaian dalam kotor ini... Baunya tak tertahankan tiap saya pakai...\""
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_collected",
+   "text": "Kalau aku petik lagi, aku ketahuan. Mendingan berhenti di sini."
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_001",
+   "text": "\"Oh? Dari mana Anda tahu dia suka jamur?\""
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_blueshroom_react",
+   "text": "\"Kayaknya efek tidur Jamur Biru bekerja. Dia bakal pingsan beberapa saat...\""
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_godmeat_react",
+   "text": "\"Saya tidak menduga efek Daging Para Dewa sekuat ini...\""
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_yardshroom_react",
+   "text": "\"Suara itu... Sepertinya suara manajer. Jamur Halaman Belakang memang sesuai reputasinya.\""
+  },
+  {
+   "id": "string_tables/Himari.json::get_cheating_proof",
+   "text": "Tidak ada waktu untuk disia-siakan. Sebaiknya aku beri tahu istri manajer soal perselingkuhan ini..."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_001",
+   "text": "Aku menyerahkan bukti perselingkuhan itu ke Himari."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_002",
+   "text": "\"Ini... A-apa ini...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_004",
+   "text": "\"Baik. Saya paham.\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_005",
+   "text": "\"Terima kasih atas bantuannya.\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_006",
+   "text": "\"Saya tidak akan melupakan jasa Anda.\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_007",
+   "text": "Nadanya tenang dengan cara yang mengerikan."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_008",
+   "text": "Rasanya seperti roda takdir mulai berputar di kegelapan."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_001",
+   "text": "Apa ini? Jelaskan!"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_002",
+   "text": "I-itu sama sekali bukan maksud saya!"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_003",
+   "text": "Ada yang mencoba menjebak saya!"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_004",
+   "text": "Oh? Dan bagaimana itu bisa terjadi?"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_005",
+   "text": "Siapa yang bikin kamu tegang cuma dengan membayangkannya?"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_006",
+   "text": "Bukan itu maksud saya sama sekali!"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_007",
+   "text": "Tapi... Saya... saya tidak bisa bilang"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_008",
+   "text": "Kamu masih mau bertahan pada sisa martabatmu yang menyedihkan itu?"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_009",
+   "text": "Wanita ini sepenting itu bagimu?!"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_010",
+   "text": "Tidak... Bukan begitu..."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_011",
+   "text": "\"Kayaknya mereka bakal __VAR_0__ribut besar-besaran__VAR_1__...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_001",
+   "text": "\"Hmm? Kamu di sini... *burp*\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_002",
+   "text": "Udara pekat dengan bau alkohol."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_003",
+   "text": "\"Tidak ada orang lain di kantor.\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_004",
+   "text": "\"Dia kasih saya kode kantor supaya saya bisa mengawasi dia.\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_005",
+   "text": "\"Lolos segampang itu terlalu enak buat dia!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_006",
+   "text": "\"Kayaknya dia benar-benar ribut dengan manajer...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_007",
+   "text": "\"Anda kebanyakan minum. Anda perlu istirahat! Biar saya bantu masuk...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_008",
+   "text": "\"Jangan ikut campur! Kamu... kamu tidak kenal dia...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_009",
+   "text": "\"Saya tahu... Saya tahu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_010",
+   "text": "\"Bu Himari? Anda baik-baik saja?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_011",
+   "text": "\"Saya baik! Anda yang saya khawatirkan!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_012",
+   "text": "\"Berkat Anda, kali ini saya bisa melihat jelas kelicikannya!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_013",
+   "text": "\"Hmm... Saya bilang akan memberi imbalan...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_014",
+   "text": "\"Saya wanita yang menepati janji!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_015",
+   "text": "\"Saya wanita yang kuat dan cakap!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_001",
+   "text": "Himari menarikku dan mendorongku ke sofa."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_002",
+   "text": "Sebelum aku sempat bereaksi, kontolku yang tegang sudah masuk ke tubuhnya."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_003",
+   "text": "\"Nnnnghhh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_004",
+   "text": "\"Baru masuk, dan... aku sudah merasa mau muncrat...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_005",
+   "text": "\"Hyaaah... Mmmmh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_006",
+   "text": "Himari memutar pinggulnya, mencari sudut agar kontolku mengenai titik sensitif di dalam memeknya."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_007",
+   "text": "Pinggangnya yang ramping dan lentur berputar di depan mataku. Lekuk pantatnya yang penuh dan keindahan dadanya bagai karya seni yang dipahat halus."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_008",
+   "text": "\"Jangan cuma diam di situ...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_009",
+   "text": "\"Cepat... Gerakkan untukku...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_010",
+   "text": "Fakta bahwa wanita bernafsu seperti dia menginginkan kontolku saja sudah membuatku sangat bergairah."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_011",
+   "text": "\"Memek ini...benar-benar luar biasa...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_012",
+   "text": "\"Baru mulai, tapi sudah melilitku begitu kencang...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_013",
+   "text": "\"Punya tubuh panas dan menggoda seperti ini...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_014",
+   "text": "\"Suamimu pasti sangat beruntung...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_015",
+   "text": "\"Hyaaah... Mmmmph... Nyynngh!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_016",
+   "text": "\"Jangan bikin aku kesal...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_017",
+   "text": "\"Punya istri sepanas aku di rumah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_018",
+   "text": "\"Tega-teganya suamiku masih... cari perempuan lain...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_019",
+   "text": "\"Gyaaaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_020",
+   "text": "\"Menurutmu...ini tidak gila?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_021",
+   "text": "\"Ugh... Unngh...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_022",
+   "text": "Himari mengeluh soal suaminya sambil memantulkan tubuhnya di kontolku."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_023",
+   "text": "\"Sungguh...sayang sekali!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_024",
+   "text": "\"Benar sekali...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_025",
+   "text": "\"Tapi...karena dia boleh keluar cari perempuan lain...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_026",
+   "text": "\"Maka aku juga bisa...! Aku akan cari sebanyak yang kumau...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_027",
+   "text": "\"Hyaaaah... It-itu adil...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_028",
+   "text": "\"Uuuungh... Hyaaah...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_029",
+   "text": "\"Jadi... Bilang padaku...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_030",
+   "text": "\"Lebih enak dikentot suamimu...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_031",
+   "text": "\"Atau olehku?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_032",
+   "text": "\"Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_033",
+   "text": "\"Ya ampun...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_034",
+   "text": "\"Jangan tanya itu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_035",
+   "text": "\"Bagaimana mungkin aku bilang sesuatu yang...memalukan begitu?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_037",
+   "text": "\"Kontol suamiku... T-tidak berguna...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_038",
+   "text": "\"B-belum pernah...s-sedalam ini!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_039",
+   "text": "\"Haaahh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_040",
+   "text": "\"K-kontolnya kecil dan lembek... Staminanya payah...*whimper*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_041",
+   "text": "\"Gynnnnnngh... D-dia sama sekali...tidak sebanding denganmu!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_042",
+   "text": "\"Mmmph... Hyaaah!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_043",
+   "text": "Mendengar Himari memuji kontolku yang tegang itu membuatku makin bergairah."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_044",
+   "text": "\"Nah, karena kamu sangat menyukainya...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_045",
+   "text": "\"Aku tidak akan menahan...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_046",
+   "text": "\"Hyaaah! Aku suka! Aku suka...sekali! *MOAN*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_047",
+   "text": "\"K-kontolmu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_048",
+   "text": "\"*gasp*...Makin besar di dalam aku...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_049",
+   "text": "\"Itu karena kamu mengerang seperti perempuan jalang!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_050",
+   "text": "\"Bisa bikin kontol pria mana pun tegang!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_051",
+   "text": "\"Begitu ya...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_052",
+   "text": "\"A-aku senang sekali... Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_053",
+   "text": "\"Bukan cuma suaramu... Tidak bisa kulupakan sepasang toket besar dan nakal ini!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_054",
+   "text": "\"K-kamu suka toket besar, ya?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_055",
+   "text": "\"Tentu...! *grunt*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_056",
+   "text": "\"Siapa yang tidak...?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_057",
+   "text": "\"Kalau suka...jangan cuma melototin...! *gasp*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_058",
+   "text": "\"S-sentuh... Sentuh aku! *MOOOAN!*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_059",
+   "text": "Tanpa ragu aku meraih sepenuh tangan toketnya yang besar dan meluap."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_060",
+   "text": "\"Nnnyyyaaagghhh...!!! *whimper*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_061",
+   "text": "\"T-tenang...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_062",
+   "text": "\"Toketku tidak akan ke mana-mana...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_063",
+   "text": "\"*moannnn*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_064",
+   "text": "\"Cara kamu meremasnya... E-enak banget...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_065",
+   "text": "\"Kamu suka itu?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_066",
+   "text": "\"E-enak...sekali!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_067",
+   "text": "\"Main-main denganku dari dua arah sekaligus...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_068",
+   "text": "\"*gasp*... Terlalu enak!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_070",
+   "text": "\"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_071",
+   "text": "\"*gasp*...Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_072",
+   "text": "\"Haa...! Haa...! HAAAA!!! Mmmmmph... *moooan*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_073",
+   "text": "\"Gymmmmph...! Nuuugh... Mmmmph! Hyaaah... Hyaaah...*whimper*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_074",
+   "text": "\"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN!!!*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_075",
+   "text": "\"Kalau terus begini...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_076",
+   "text": "\"Aku akan...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_077",
+   "text": "\"*grunt*... Aku juga sudah tidak bisa menahan lama...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_078",
+   "text": "\"Kamu mau aku muncrat di dalam?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_079",
+   "text": "\"T-tunggu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_080",
+   "text": "\"Di dalam... Itu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_081",
+   "text": "\"Hyaaaah! Mmmmph! Gyah!!! Mmmmph... Ah!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_082",
+   "text": "\"M-muncrat!!!!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_083",
+   "text": "\"Mmmmmmaaaaaannnghhhhhh....!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_084",
+   "text": "Di detik terakhir, aku tarik kontolku yang membengkak keluar dari memek Himari yang bergetar dan menyemburkan mani ke seluruh paha putihnya yang lembut."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_085",
+   "text": "Otot pahanya yang lentur menjepit kontolku, dan mani kental itu menyembur seperti air mancur, memercik sampai ke toketnya yang meluap dan bergoyang."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_086",
+   "text": "\"Haaaaa... Ooooo...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_087",
+   "text": "\"L-luar biasa... S-sampai ke dadaku...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_088",
+   "text": "Maniku menetes di lekuk payudaranya yang penuh, memenuhi udara dengan bau perselingkuhan kami."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_089",
+   "text": "\"Sebelum pulang...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_090",
+   "text": "\"Saya perlu bersih-bersih...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_091",
+   "text": "\"Tapi...biar saya istirahat sebentar dulu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_092",
+   "text": "\"Kaki saya masih agak lemas...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_093",
+   "text": "Terhanyut dalam sisa orgasmenya, Himari jatuh lemas ke pelukanku."
+  },
+  {
+   "id": "string_tables/Himari.json::No_bother_manager",
+   "text": "\"Kayaknya manajer sedang tidur di dalam. Sebaiknya jangan masuk dan mengganggunya...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_touch_001",
+   "text": "\"Kalau Anda tidak mau manajer tahu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_001",
+   "text": "Ada kotak kecil berisi __VAR_0__remote control__VAR_1__ dan sebuah catatan di atas meja"
+  }
+ ]
+}

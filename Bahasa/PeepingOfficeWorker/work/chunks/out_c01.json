@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_3",
+   "text": "\"Halo, aku karyawan baru. Namaku __VAR_0__. Senang bisa kerja bareng kamu!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_33",
+   "text": "\"Namaku __VAR_0__. Aku karyawan baru.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_1",
+   "text": "Yorozumi itu perusahaan aneh, penuh misteri..."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_4",
+   "text": "Gak ada yang benar-benar tahu apa yang mereka kerjakan."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_5",
+   "text": "Gak ada yang bisa tahu layanan apa yang mereka jual, berapa harganya, bahkan siapa pemilik perusahaannya."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_6",
+   "text": "Sepertinya semua detail sudah disembunyikan dari publik."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_7",
+   "text": "Katanya perusahaan itu juga gak pernah aktif merekrut orang berbakat."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_8",
+   "text": "Cuma orang yang dipilih langsung oleh Yorozumi,"
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_11",
+   "text": "elit dari kalangan elit, yang dapat undangan...seperti aku."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_15",
+   "text": "\"Jadi ini gedung kantor __VAR_0__Yorozumi__VAR_1__...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_16",
+   "text": "\"Katanya sih mereka gak benar-benar merekrut orang paling berbakat, tapi semua orang punya sesuatu yang unik.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_17",
+   "text": "\"Tapi aku masih gak ngerti... Selain IQ-ku yang gila tinggi dan muka ganteng, pengalaman kerjaku gak banyak.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_18",
+   "text": "\"Syukurlah aku beli buku \\\"Panduan Bozo Jadi Budak Korporat\\\" ini!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_19",
+   "text": "Tutorial"
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_20",
+   "text": "Buku \\\"Panduan Bozo Jadi Budak Korporat\\\" yang ada di dalam tasmu berisi semua tutorial dan panduan yang kamu butuhkan. Buka kalau kamu lupa cara main."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_22",
+   "text": "\"Coba lihat... Sikat gigi, perlengkapan mandi, baju ganti, kantong tidur... Yap, lengkap semua.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_23",
+   "text": "\"Oke! Dengan otak brilian dan badan aduhai ini...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_24",
+   "text": "\"...gak lama lagi aku naik tangga karier, jadi CEO, nikah sama cewek kaya bertoket raksasa, dan jadi pria bernilai tinggi! Baru dipikirin aja udah bikin semangat!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_26",
+   "text": "\"Mending ikuti instruksi di surat penerimaan dan lapor ke resepsionis.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_2",
+   "text": "\"Halo! Aku mau lapor, hari pertama kerja.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_4",
+   "text": "\"Wah. Ini baru namanya kepribadian...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_5",
+   "text": "Papan nama di meja resepsionis bertuliskan \"Resepsionis: __VAR_0__Ichika Takahashi__VAR_1__.\" Pasti itu namanya."
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_6",
+   "text": "\"Bu Ichika?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_8",
+   "text": "\"Isi ini.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_11",
+   "text": "\"Ugh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_14",
+   "text": "\"Selamat bergabung! __VAR_0____VAR_1__, mulai hari ini kamu resmi jadi __VAR_2__Magang__VAR_3__ di Yorozumi!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_15",
+   "text": "\"Ini lencana karyawanmu. __VAR_0__chip magnetik__VAR_1__ di dalam lencana memberi izin berbeda sesuai peringkatmu!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_24",
+   "text": "\"Ada yang jemput kamu! Semoga lancar giliran kerjamu!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_32",
+   "text": "Tolong! Ada yang tolong aku!!!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_4",
+   "text": "\"Mungkin bukan waktu yang pas buat perkenalan. Cepat tarik aku keluar!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_5",
+   "text": "\"Aku belum pernah lihat lift yang makan orang... Kasih tanganmu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_6",
+   "text": "\"Satu, dua...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_7",
+   "text": "\"Ahh... Aduh... Sakit...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_8",
+   "text": "\"Tahan dulu! Sebentar lagi gak sakit! Satu, dua, tiga...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_18",
+   "text": "\"Aduh, aduh, aduh!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_19",
+   "text": "\"Maaf ya! Sekarang giliranku memperkenalkan diri! Aku __VAR_0__Iori Sato__VAR_1__. Atasan minta aku antar kamu ke atas.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_20",
+   "text": "\"Senang kenal kamu. Wah... Beruntung banget dapat __VAR_0__rekan kerja cantik__VAR_1__ kayak kamu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_21",
+   "text": "\"C-c-cantik? Aku... Aku b-bukan cantik...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_23",
+   "text": "\"Tapi... Ehm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_24",
+   "text": "\"Hah?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_26",
+   "text": "\"Mungkin kamu turun dulu dari aku sebelum kita lanjut ngobrol? Semua orang melotot...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_27",
+   "text": "\"AHHH!!!!! MAAF!! M-M-MAAF!!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_32",
+   "text": "A-ayo! Atasan udah nunggu."
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_33",
+   "text": "Siap!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_13",
+   "text": "Argh! Kenapa angka bulan ini masih aja payah?!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_17",
+   "text": "\"Atasan teriak-teriak lagi... Kasihan Taren...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_18",
+   "text": "\"Selalu kayak gini ya di sini? Dia benar-benar ngijak karyawan itu...?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_19",
+   "text": "\"Dia galak banget sama karyawan... Semua takut sama dia.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_26",
+   "text": "\"Kamu! Dasar! Gak guna!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_27",
+   "text": "\"Otak otot!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_28",
+   "text": "\"Kalau targetmu gak tercapai sampai hari ini juga, aku sumpah akan...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_29",
+   "text": "\"Ehm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_30",
+   "text": "\"Maksudku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_31",
+   "text": "\"Menurutmu ini gak kelewatan?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_32",
+   "text": "\"Apa?! Siapa bangsat kamu, dan kamu datang dari mana?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_34",
+   "text": "\"Kamu gak tahu apa-apa soal ini! Sini, kamu bilang ke dia. Apa aku berlebihan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_35",
+   "text": "\"Aku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_39",
+   "text": "\"Sebaiknya kamu jangan ikut campur...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_46",
+   "text": "\"Jadi...kamu karyawan baru, ya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_47",
+   "text": "\"Ya. Senang bertemu denganmu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_48",
+   "text": "\"Namaku __VAR_0__Rin Nakano__VAR_1__. Aku jelaskan tugas kerjamu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_49",
+   "text": "\"Di departemen ini, semua orang punya __VAR_0__target KPI__VAR_1__ masing-masing, walau kerjaannya beda-beda.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_50",
+   "text": "\"Aku __VAR_0__atasan__VAR_1__ tim, bertugas memantau performamu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_51",
+   "text": "\"Sebagai karyawan, tugas kerjamu sangat rahasia. Kamu dilarang membocorkannya ke siapa pun. Cuma atasan sepertiku yang punya izin melihat catatan performa karyawan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_52",
+   "text": "\"Jadi, menurutmu...aku kerja apa di sini?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_53",
+   "text": "\"Kembali ke mejamu. __VAR_0__sistem__VAR_1__ akan memberimu tugas otomatis.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_54",
+   "text": "\"Selama kamu menyelesaikan kerjaanmu, kamu dapat promosi, kenaikan gaji, dan izin akses yang makin tinggi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_55",
+   "text": "\"Dan kalau performamu jelek... Percaya deh, kamu gak mau tahu apa yang terjadi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_2",
+   "text": "\"Jadi ini mejaku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_3",
+   "text": "\"Rekan kerjaku mungkin agak aneh, tapi setidaknya aku duduk di sebelah cewek seksi. Lumayan juga.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_4",
+   "text": "\"Coba lihat apa kerjaanku sebenarnya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_7",
+   "text": "\"Jadi...aku cuma perlu jawab pertanyaan buat dapat poin performa? Kerjaan aneh banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_block",
+   "text": "\"Kamu belum menyelesaikan tugasnya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_hearing_sound_2",
+   "text": "\"Hah? Suara aneh apa itu?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_1",
+   "text": "\"Eh? Iori... Kamu... dengar sesuatu yang aneh?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_2",
+   "text": "\"Aku... Aku gak tahu. Aku gak dengar apa-apa.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_3",
+   "text": "Mungkin aku harus cari dari mana suara itu berasal. Bisa jadi ada hubungannya dengan metrik performaku."
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_4",
+   "text": "Mmh... Oooo... Yeaahh..."
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_5",
+   "text": "\"Iri banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_6",
+   "text": "\"Mereka gak sadar ya kalau celah tirai itu bisa kelihatan? Nekat banget orangnya...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_7",
+   "text": "\"Suaranya dari arah sini...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_8",
+   "text": "\"Canggung kalau langsung nyerobot. Aku intip lewat jendela dulu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_0",
+   "text": "Gak bisa nahan rasa penasaran, aku diam-diam merayap mendekati jendela ruang manajer."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_1",
+   "text": "Biar kelihatan lebih jelas, aku pakai jariku membuka celah kecil di tirai."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_2",
+   "text": "\"Yang kelihatan cuma cewek seksi bertutup mata, terbaring di meja manajer.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_3",
+   "text": "\"Haaahh...*moan*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_4",
+   "text": "\"Kamu yakin...t-tidak ada yang bakal masuk?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_5",
+   "text": "\"Tenang!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_6",
+   "text": "\"Pintunya udah aku kunci.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_7",
+   "text": "\"__VAR_0__Sayang__VAR_1__, santai aja dan nikmatin. Gahahaha!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_8",
+   "text": "Jadi itu manajer dan istrinya?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_9",
+   "text": "Gak percaya aku lihat hal segila ini di hari pertama kerja..."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_10",
+   "text": "\"Mmm… pakai __VAR_0__tutup mata__VAR_1__ kayak gini… Aku gak bisa lihat apa-apa…\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_11",
+   "text": "\"Perasaan yang...aneh... Ooooo~\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_12",
+   "text": "Walau istri manajer itu kelihatan gugup, tubuhnya gak pernah berhenti bergerak."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_13",
+   "text": "\"Mmm... Sial...memekmu lebih sempit dari biasanya...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_14",
+   "text": "\"Salah siapa... *MOAN*... Kamu gak pernah memuaskanku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_15",
+   "text": "\"I-itu karena aku sibuk banget di...awww...kantor...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_16",
+   "text": "\"Kalau gitu hari ini...yaaaaa...kamu harus ganti rugi ke aku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_17",
+   "text": "Begitu selesai bicara, istri manajer itu mulai menggoyangkan pinggulnya lebih cepat."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_18",
+   "text": "\"Nnngh!!! Yaaaa... E-enak banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_19",
+   "text": "\"A-aku butuh lebih keras... Hnggg... Lagi...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_20",
+   "text": "\"Istri manajer itu kelihatan lembut banget. Gak percaya dia jadi beginian kalau sedang bernafsu...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_21",
+   "text": "\"Kontol suamiku...*groan*...dalem banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_22",
+   "text": "\"Haaaaa... Ya, hajar keras dan dalem...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_23",
+   "text": "Istri manajer itu sedikit mengangkat pantatnya yang padat, berusaha menyesuaikan sudut kontol suaminya."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_24",
+   "text": "\"Di situ... Yessss... Enak banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_25",
+   "text": "\"Haaahh... Gak perlu lembut-lembut banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_26",
+   "text": "\"Aku mau suamiku...*gasp*...ngentot aku keras-keras~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_27",
+   "text": "\"Ughh... Memekmu nguncup lagi...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_28",
+   "text": "\"K-kita...istirahat sebentar...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_29",
+   "text": "\"G-gak~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_30",
+   "text": "\"Aku...*moan*...hampir muncrat...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_31",
+   "text": "\"Kamu gak boleh...berhenti sekarang...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_32",
+   "text": "Istri manajer itu mempercepat pinggulnya lagi. Suara daging bertepuk yang cabul bergema di ruangan."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_33",
+   "text": "\"Haaahh! Kontol suamiku... Yaaaa, hantam aku pakai kontol itu~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_34",
+   "text": "\"Udah lama banget...ohhhhh...sejak suamiku ngentot aku kayak gini...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_35",
+   "text": "\"Lebih cepat... Lebih cepat... Gynghhh!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_36",
+   "text": "\"Aku gak bisa... K-kalau kita l-lanjut sekeras ini...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_37",
+   "text": "\"Aku...mau muncrat...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_38",
+   "text": "\"Waaaaahhh! Jangan dulu...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_39",
+   "text": "\"Tahan...sedikit lagi... Gynghhh~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_40",
+   "text": "\"Kontol suamiku gede banget! *moannn*... Yaaaaa!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_41",
+   "text": "Hantaman manajer makin keras, dan erangan istrinya mulai lepas kendali."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_42",
+   "text": "\"Aku mau muncrat!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_43",
+   "text": "\"Haaahhhh! Yaaaaaa~~~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_44",
+   "text": "\"Haaah...*GASP*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_45",
+   "text": "\"Ugh... Hampir aja tadi...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_46",
+   "text": "Saat manajer menarik keluar kontolnya yang lemas, mani putih kental meluber dari memeknya dan memercik di meja."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_47",
+   "text": "\"Haaahh... Memekku penuh banget sama mani suamiku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_48",
+   "text": "\"Maaf... Memekmu enak banget. Aku gak bisa nahan...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_49",
+   "text": "\"G-gak apa-apa...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_50",
+   "text": "\"Ganti rugi aja nanti di rumah~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_51",
+   "text": "Istri manajer itu terengah pelan, jelas belum puas. Walau pakai tutup mata, aku tahu dia masih ingin lebih."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_52",
+   "text": "\"Keparat? Ada orang di situ?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_53",
+   "text": "\"BANGSAT!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_54",
+   "text": "Saat manajer menaikkan celananya, dia seperti sadar ada celah di tirai. Untungnya aku kabur sebelum dia menoleh."
+  },
+  {
+   "id": "string_tables/0_001.json::0_1_manager_sex_1",
+   "text": "\"Manajer kelihatan serius banget. Gak percaya dia segila itu di balik pintu tertutup.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_6",
+   "text": "\"Wah... Udah malem banget.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_7",
+   "text": "\"Karena masih magang, aku gak dapat akses ke asrama. Untung aku bawa kantong tidur.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_8",
+   "text": "\"Mending ke kamar mandi dulu sebelum tidur.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_12",
+   "text": "\"Aku hampir kencing di celana. Cepat ke kamar mandi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_14",
+   "text": "\"Karena gak ada orang, sekalian pakai __VAR_0__urinal__VAR_1__ tengah.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_16",
+   "text": "\"Ah, bangsat ya! Aku suka pakai urinal tengah! Sial, ada yang lebih mantap dari urinal tengah?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_24",
+   "text": "\"Apa-apaan...? Tadi gempa ya?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_29",
+   "text": "\"Mending cek dulu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_0",
+   "text": "\"Para gentleman, beri sambutan hangat untuk anggota terbaru kami!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_1",
+   "text": "\"D-di mana aku?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_2",
+   "text": "\"Selamat datang. Aku Presiden __VAR_0__Klub Gentleman__VAR_1__, __VAR_2__Taren Saikyuu__VAR_3__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_3",
+   "text": "\"Taren? Apa-apaan ini?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_4",
+   "text": "\"Bwahahaha! Aku tahu kamu pasti menemukan tempat ini.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_5",
+   "text": "\"Kenapa begitu?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_6",
+   "text": "\"Kalau kamu di toilet yang cuma punya tiga urinal, kamu pilih yang mana?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_7",
+   "text": "\"Aturan pertama 'Kode Toilet Pria' adalah urinal bernomor ganjil yang diprioritaskan. Itu kebenaran aksiomatis yang sudah diketahui semua gentleman sejak lahir.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_8",
+   "text": "\"Begitu kamu memilih urinal tengah, kamu menerima kemungkinan adu kontol sungguhan yang bisa berujung aib...atau maut.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_9",
+   "text": "\"Namun kamu gak menunjukkan sedikit pun keraguan. Dengan penuh sikap melecehkan aturan masyarakat sopan, kamu dengan berani memilih urinal tengah yang berkilau, sehingga membuka gerbang suci menuju Klub Gentleman.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_10",
+   "text": "\"Aku, eh, cuma pilih itu karena nyala... Terserah. Lagian apa sih 'Klub Gentleman' ini?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_11",
+   "text": "\"Silakan bergaul dengan gentleman lainnya, dan sebentar lagi aku akan menjawab semua pertanyaanmu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_0",
+   "text": "\"Silakan duduk, Tuan yang baik.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_1",
+   "text": "Sinar laser memindai pantatku."
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_2",
+   "text": "\"Apa-apaan?! Ngapain ada cahaya di pantatku?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_3",
+   "text": "\"Aku __VAR_0__Dr. Wang__VAR_1__, praktisi berlisensi pengobatan Timur dan Barat...sekaligus ahli teknik tantra.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_4",
+   "text": "\"Dari cara jalanmu, aku bisa tahu sendi kedua kelingking kakimu kanan menekuk keluar lima belas derajat, membuat kontolmu miring ke kiri.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_5",
+   "text": "\"__VAR_0__Bantal Tak Terlihat__VAR_1__ ini penemuanku yang terbaru. Alat ini memindai struktur panggulmu dengan diam-diam.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_6",
+   "text": "\"Demi kesehatanmu, izinkan aku memberimu pemeriksaan medis gratis. Gak perlu malu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_7",
+   "text": "\"Seperti dugaanku. Anusmu agak longgar, tapi untungnya ambeienmu menutupi kelemahan itu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_8",
+   "text": "\"Kalau kamu bawa __VAR_0__pakaian__VAR_1__, aku bisa melakukan Diagnosis Penciuman dan meramal masa depan pemiliknya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_9",
+   "text": "\"...Gak, makasih.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_10",
+   "text": "\"Ayolah, gak perlu ragu. Ini teknik rahasia turun-temurun keluargaku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_11",
+   "text": "\"Sayangnya, setelah aku memeriksa salah satu rekan kerja perempuanku, gratis lagi, polisi malah mengeluarkan surat penangkapan untukku. Sejak itu aku jarang dapat kesempatan praktik.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_12",
+   "text": "\"Kalau kamu bawa __VAR_0__barang pakaian__VAR_1__ supaya aku bisa melakukan 'diagnosis penciuman,' aku bisa meramal masa depan pemiliknya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_0",
+   "text": "Seorang pria bermata tajam duduk di sofa dalam studio foto darurat. Begitu dia sadar kedatanganku, bau busuk langsung menyerang hidungku."
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_1",
+   "text": "\"Pada 2005, seorang ekonom perilaku dari Yale melakukan eksperimen bernama __VAR_0__'Ekonomi Monyet__VAR_1__.'\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_2",
+   "text": "Orang ini tiba-tiba ngomong sendiri..."
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_3",
+   "text": "\"Setelah enam bulan pelatihan, ketujuh monyet belajar konsep dasar mata uang dengan menukar token untuk makanan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_4",
+   "text": "\"Tapi mereka melewatkan satu variabel penting di antara tujuh monyet itu...\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_5",
+   "text": "\"Cuma ada dua monyet betina.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_6",
+   "text": "\"Memasuki bulan kesembilan, dua monyet jantan berkelahi memperebutkan hak kawin dengan betina, satu lumpuh dan satu mati, keduanya dikeluarkan dari eksperimen.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_7",
+   "text": "Bulan kesepuluh, dua jantan lain menghabiskan terlalu banyak token untuk seks dengan betina, sampai uangnya gak cukup buat beli makanan. Mereka hampir mati dan dikeluarkan dari eksperimen."
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_8",
+   "text": "Bulan kedua belas, jantan terakhir begitu dikuasai nafsu sampai gak punya tenaga buat mengambil token dan ikut transaksi."
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_9",
+   "text": "Akhirnya, eksperimen itu berakhir lebih cepat. Kedua betina menyimpan sebagian besar token, yang ternyata gak terpakai bahkan setelah eksperimen selesai. Hasilnya begitu konyol sampai tim riset cuma merilis data delapan bulan pertama ke publik. Namun, mereka mendapat satu kesimpulan penting dari eksperimen itu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_10",
+   "text": "\"Hasrat seksual bisa menghancurkan sistem ekonomi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_11",
+   "text": "\"Luar biasa.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_12",
+   "text": "\"Namaku __VAR_0__ Yajuu Senpai __VAR_1__. Semua orang di sini memanggilku __VAR_2__Senpai__VAR_3__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_13",
+   "text": "\"Aku __VAR_0__24 tahun__VAR_1__, dan seorang __VAR_2__mahasiswa__VAR_3__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_14",
+   "text": "\"Mahasiswa? Terus kenapa kamu di sini?\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_15",
+   "text": "\"Itu setting karakternya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_16",
+   "text": "\"Sejak mulai kerja di sini, aku mendedikasikan diri menyempurnakan teknik seksualku supaya gak mengulangi kesalahan para monyet.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_17",
+   "text": "\"Kalau aku bisa mendorong kemampuan seksualku sampai batas maksimal, aku bisa melewati tembok kapitalisme yang mustahil dipanjat.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_18",
+   "text": "\"Seorang filsuf kuno pernah berkata, 'Kehendak mudah pudar, dan aku pun akan pudar.' Seberapa pun kuat tekad seseorang, kehendak selalu bisa hilang, dan bersamanya, jati dirinya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_19",
+   "text": "\"Sebagai senpai-mu, aku ingin mewariskan kehendakku ke murid-muridku. Aku cuma butuh sedikit __VAR_0__uang tunai__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_0",
+   "text": "\"Jadi, sekarang bisa jawab pertanyaanku?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_1",
+   "text": "\"Pada awalnya...kami cuma sekelompok gentleman yang mencari kebenaran.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_2",
+   "text": "\"Namun, setelah direkrut di sini, kami menanggung penindasan dan pengkhianatan sistematis tanpa akhir.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_3",
+   "text": "\"...Setiap dari kami dilaporkan karena __VAR_0__pelecehan seksual__VAR_1__ di tempat kerja.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_4",
+   "text": "(Kayaknya kalian juga gak sepenuhnya polos deh...)"
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_5",
+   "text": "\"Setelah penyelidikan yang berlangsung berabad-abad, akhirnya kami menemukan semua ini didalangi oleh '__VAR_0__perkumpulan rahasia__VAR_1__'!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_6",
+   "text": "\"Tapi tribunal kesetaraan gender sudah mendekat. Kami gak punya cukup waktu mengumpulkan bukti untuk membuktikan ketidakbersalahan kami.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_7",
+   "text": "\"Untungnya, sistem memberi kami markas rahasia ini...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_8",
+   "text": "\"Dan dari benteng ini, kami bersumpah membalas dendam pada perkumpulan rahasia yang menindas kami tanpa dasar!\""
+  }
+ ]
+}

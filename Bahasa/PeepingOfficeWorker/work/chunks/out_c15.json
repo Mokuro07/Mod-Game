@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_0",
+   "text": "\"Oh? Jadi kamu balik lagi, anak baru.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_1",
+   "text": "\"Sudah mulai kerasa culture shock kerja di sini?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_2",
+   "text": "\"Aku tadi memang lihat ada orang yang 'syok'.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_3",
+   "text": "\"Perusahaan ini sebenarnya kenapa sih?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_4",
+   "text": "\"Buat perusahaan ini, omongan kamu itu pujian.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_5",
+   "text": "\"Kata CEO kami, 'Singularitas itu tempat uangnya berputar!'\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_6",
+   "text": "\"Itu mungkin sebabnya tempat ini penuh orang aneh.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_7",
+   "text": "\"Jadi...kamu juga salah satu orang aneh itu?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_8",
+   "text": "\"Kalau kamu nggak aneh, gimana kamu bisa masuk ke sini?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_9",
+   "text": "\"Ada benarnya...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_10",
+   "text": "\"Tapi biasanya kamu di sini sendirian. Nggak bosan?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_11",
+   "text": "\"Hah? Kamu tahu aku ini resepsionis, kan?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_12",
+   "text": "\"Aku selalu punya bocoran gosip kantor terbaru... Aku kayak agen intelijen!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_13",
+   "text": "\"Siapa yang lembur... Siapa yang pulang cepat... Siapa yang...ngentot sama siapa...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_14",
+   "text": "\"Nggak ada yang lolos dari mataku!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_15",
+   "text": "\"Kerja di meja depan, pada dasarnya tugasku ya mengamati orang!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_16",
+   "text": "\"Tapi tahu nggak apa yang lebih menarik buatku daripada drama manusia receh itu? Hal-hal yang...bukan manusia.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_17",
+   "text": "\"Hal-hal yang bukan manusia...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_18",
+   "text": "\"Kamu tahu __VAR_0__'Tujuh Misteri'__VAR_1__ Yorozumi?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_19",
+   "text": "\"Bu, aku masih baru di sini...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_20",
+   "text": "\"Yah, seperti kubilang, banyak orang aneh di Yorozumi...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_21",
+   "text": "\"Tapi misteri yang sebenarnya adalah...insiden supranatural.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_22",
+   "text": "\"Kamu bikin kedengarannya serem banget.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_23",
+   "text": "\"Sebenarnya, tiap ada waktu luang di meja depan, aku pakai buat menulis bukuku soal itu!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_24",
+   "text": "\"Bukuku, 'Mengungkap Misteri Kampus', sampai habis di toko buku!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_25",
+   "text": "\"Mengungkap...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_26",
+   "text": "\"Betul. Aku percaya setiap misteri punya prinsip dasar yang bisa diidentifikasi.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_27",
+   "text": "\"Dan kalau nggak...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_28",
+   "text": "\"Justru makin menarik! Heheheee!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_29",
+   "text": "\"Tapi aku agak mentok...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_30",
+   "text": "\"Buku berikutku, 'Mengungkap Misteri Yorozumi', nggak jalan-jalan...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_31",
+   "text": "\"Perusahaan ini aneh banget...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_32",
+   "text": "\"Jadi...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_33",
+   "text": "\"Jadi...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_34",
+   "text": "\"Gimana kalau kamu bantu aku menyelidiki?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_35",
+   "text": "\"Itu bakal sangat membantu... Anggap saja mendukung seni kreatif!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_36",
+   "text": "\"Aku dapat apa?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_37",
+   "text": "\"Hmm... Tentu saja aku nggak akan minta kamu kerja gratis!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_38",
+   "text": "\"Aku bisa kasih kamu...hadiah spesial...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_39",
+   "text": "\"Ini bukan pelecehan seksual di tempat kerja?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_40",
+   "text": "\"Anggap saja paket tunjangan khusus karyawan, oke?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_41",
+   "text": "\"Yorozumi sangat menghargai bakat.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_42",
+   "text": "\"Kalau kamu bayar pakai pisang, yang kebeli cuma monyet.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_43",
+   "text": "\"Itu aku tahu...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_44",
+   "text": "\"Hmm... Yah, sebagai anak baru, kurasa mengenal perusahaan itu bagian dari kerjaan. Aku ikut.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_Intro_45",
+   "text": "\"Mantap! Sepakat, ya!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_0",
+   "text": "\"Jujur, aku sebenarnya nggak menyangka kamu bisa menemukan sesuatu...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_1",
+   "text": "\"Tapi...sepakat ya sepakat!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_2",
+   "text": "(Aku menyelidiki misteri rahasia untuknya, dan sebagai gantinya, dia mengungkap satu rahasia. CG menampilkan roknya.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_3",
+   "text": "(Dia mengangkat roknya, memperlihatkan remote control dan vibrator di dalam celana dalamnya.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_4",
+   "text": "(Aku kaget dia memakainya di kantor. Aku pura-pura nggak tahu lalu menekan tombol percepatan di remote, membuat Ichika berkedut.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_5",
+   "text": "(Aku menyampingkan celana dalamnya untuk melihat lebih jelas. Ichika mencapai orgasme, bergetar hebat.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_1_6",
+   "text": "(Aku bantu Ichika menarik vibratornya keluar. Nanti, aku ke kamar mandi buat coli.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_2_0",
+   "text": "\"Kamu lebih tajam dari dugaanku. Mengesankan.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_2_1",
+   "text": "\"Jadi, soal hadiah itu...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_2_2",
+   "text": "(CG menampilkan kemejanya terbuka memperlihatkan toketnya. Dia memakai tindik puting. Dia menyebut dia melihat betapa kerasnya aku kemarin, dan aku harus coli sendirian. Dia bilang kali ini aku boleh menyentuhnya. Dia menyebut betapa besarnya aku.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_2_3",
+   "text": "(Interaksi pemain: Kendalikan aksinya. Setelah menekan tombol ejakulasi, pemain muncrat ke dadanya.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_0",
+   "text": "\"Bukuku maju pesat, berkat bantuanmu.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_1",
+   "text": "\"Aku mulai menantikan kunjunganmu ke meja depan...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_2",
+   "text": "\"Dulu cuma kopi, kamera pengawas, dan pekerja lembur yang kelihatan kayak zombie.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_3",
+   "text": "\"Sekarang, setidaknya ada yang bisa diajak ngobrol... Aku suka ngobrol soal misteri denganmu!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_4",
+   "text": "\"Dan aku belum lupa soal...hadiahnya...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_3_5",
+   "text": "(Dia menginjak kontolku dengan sepatunya, lalu melepasnya dan terus menggosoknya. Dia membuka resleting celanaku, kontolku keluar, dan dia mulai footjob.)\n\n1. Injak dan goda lewat celana sambil tetap bersepatu.\n2. Lepas sepatu, buka resleting celana > kontol keluar.\n3. Footjob pakai stoking.\n4. Ejakulasi."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_0",
+   "text": "\"Tahu nggak, aku ditolak banyak perusahaan karena cara berpakaianku. Katanya aku terlalu...alternatif.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_1",
+   "text": "\"Yorozumi berani ambil risiko denganku. Aku akan selalu menghargai mereka karena itu...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_2",
+   "text": "\"Dan tentu saja, karena kamu sudah banyak membantu, aku juga menghargaimu!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_3",
+   "text": "\"Sekarang, kalau aku kasih tahu satu rahasia kecil, kamu nggak boleh benci aku...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_4",
+   "text": "(CG oral seks: Dia melepas maskernya, membuka mulut memperlihatkan lidah bercabang.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_5",
+   "text": "(Dia bertanya apakah itu menakutkan, menjelaskan bahwa seorang pewawancara ketakutan karenanya, makanya sekarang dia memakai masker. Aku bilang itu seksi dan aku suka.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_6",
+   "text": "(Aku bilang nggak bisa nahan lagi; kontolku mendekat. Mode H bebas: menjilat atau mengisap.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_4_7",
+   "text": "(Apa pun pilihannya, setelah menekan ejakulasi, dia menelannya dalam-dalam, mani mengalir dari lidah bercabangnya.)"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_5_0",
+   "text": "\"Sebenarnya, aku pernah minta bantuan orang lain, tapi mereka nggak pernah menganggapku serius.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_5_1",
+   "text": "\"Kamu satu-satunya yang benar-benar berusaha membantuku...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_5_2",
+   "text": "\"Jadi hari ini aku akan...sedikit lebih baik padamu.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_6_0",
+   "text": "\"Tahu nggak, orang-orang di perusahaan belakangan ini membicarakan kita...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_6_1",
+   "text": "\"Katanya gadis meja depan lagi ceria belakangan ini.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_6_2",
+   "text": "\"Mereka berusaha mencari tahu apakah kamu pacarku...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_6_3",
+   "text": "\"Tapi aku nggak keberatan dengan salah paham kecil kayak gitu!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_6_4",
+   "text": "\"Kamu beda dari yang lain... Ada sesuatu yang istimewa darimu!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_0",
+   "text": "\"Selamat!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_1",
+   "text": "\"Kita sudah mengungkap ketujuh misteri Yorozumi!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_2",
+   "text": "\"Sekarang aku bisa menyelesaikan bukuku...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_3",
+   "text": "\"Gimana ya ngomongnya...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_4",
+   "text": "\"Aku agak merasa kesepian...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_5",
+   "text": "\"Kamu nggak perlu datang ke sini lagi...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_6",
+   "text": "\"Ini akan jadi...hadiah terakhirmu...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_level_7_7",
+   "text": "Ichika perlahan melepas pakaiannya dan dengan lembut mengangkangiku."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_0",
+   "text": "\"Karena kamu sudah membantuku mengungkap rahasia itu...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_1",
+   "text": "\"Aku akan kasih tahu satu rahasia juga...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_2",
+   "text": "Ichika tersenyum dan perlahan mengangkat ujung roknya."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_3",
+   "text": "\"Kamu...memakai vibrator itu di dalam dari tadi? Di kantor?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_4",
+   "text": "\"Kamu nggak takut ada yang tahu?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_6",
+   "text": "\"Yah, bagiku itu...menginspirasi\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_7",
+   "text": "\"Kamu menatapnya dengan sangat intens...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_8",
+   "text": "\"Ini pertama kalinya kamu melihat gadis cantik dengan...vibrator di memeknya?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_9",
+   "text": "\"Y-ya... Luar biasa...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_10",
+   "text": "\"Hmm? Tombol ini fungsinya apa?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_11",
+   "text": "\"Uhhnnnn...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_12",
+   "text": "Waktu aku menaikkan kecepatannya, Ichika berkedut dan mengeluarkan desah imut yang nggak sengaja."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_13",
+   "text": "\"Aneh...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_14",
+   "text": "\"Nggak terjadi apa-apa...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_17",
+   "text": "Mengabaikan protes Ichika, aku menekan tombol-tombol di remote berulang kali."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_18",
+   "text": "\"Hyaaah... Nyaaangh!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_19",
+   "text": "\"Kamu...sengaja, kan...?!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_20",
+   "text": "\"Gyaaah... Hyaaah!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_21",
+   "text": "\"Maksudmu apa?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_22",
+   "text": "\"Aku bahkan belum ngerti cara kerja remote ini...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_23",
+   "text": "Sebelum Ichika bisa bereaksi, aku putar vibratornya ke setelan maksimal!"
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_24",
+   "text": "\"*moooan*... Gyaaaah...! Hynnnghh! Nyaahhh...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_25",
+   "text": "\"Gyaaaanngh... Hya! HYA! K-kamu...goblok...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_26",
+   "text": "\"L-lihat... Nyaaang...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_27",
+   "text": "\"M-memekku...sudah... Hyaaangh!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_28",
+   "text": "\"B-basah banget...g-gara-gara...kamu! *whimper*...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_29",
+   "text": "\"Hehe... *whimper*... Mmmph... Hyaaahhh...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_30",
+   "text": "Ichika perlahan menyampingkan celana dalamnya yang basah dengan jari-jarinya, memperlihatkan memeknya yang merah muda dan rakus."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_31",
+   "text": "\"Warna merah mudanya cantik banget...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_32",
+   "text": "\"Heh... Kamu santai banget...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_33",
+   "text": "\"Tapi kamu...menatapku dengan sangat tajam...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_34",
+   "text": "Saat suara Ichika mulai lepas kendali, tonjolan di selangkangan celanaku mulai membesar."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_35",
+   "text": "\"Hehe... Kayaknya kamu juga cukup terangsang... Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_36",
+   "text": "Sesekali mata Ichika melirik ke selangkanganku, dan dia memberiku senyum menggoda."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_37",
+   "text": "\"Rasanya... Mmmph... Gyaaah... Aneh banget...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_38",
+   "text": "\"S-sial... Hyaah...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_40",
+   "text": "\"Uhhnnnngh...! Mmmph... Aaaah!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_41",
+   "text": "Dengan erangan bernafsu yang kosong, tubuh Ichika mulai bergetar."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_42",
+   "text": "\"Gyuuuh... Nyaaaagh!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_43",
+   "text": "\"Ini semua salahmu... Kamu set ke maksimal...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_44",
+   "text": "\"Aku nggak bisa nahan buat muncrat...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_45",
+   "text": "Ichika menatapku dengan mata berkabut sebelum menyunggingkan seringai nakal."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_46",
+   "text": "\"Jangan cuma...berdiri nonton...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_47",
+   "text": "\"Aku baru muncrat... Badanku lemas banget! Kamu menguras aku...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_48",
+   "text": "\"Bisa bantu aku tarik vibratornya keluar?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_49",
+   "text": "\"Yah, karena kamu minta dengan manis...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_50",
+   "text": "\"Gyah!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_52",
+   "text": "\"Jadi, itu hadiahmu... Kali ini...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_53",
+   "text": "\"Aku mau kerja kejar deadline sekarang. Lain kali aku harus minta bantuanmu lagi\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_54",
+   "text": "\"Kalau kamu menemukan misteri yang lebih seru, mungkin hadiahnya juga lebih seru...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_vibrator_55",
+   "text": "\"Hehehe...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_0",
+   "text": "\"Kamu lebih tajam dari dugaanku. Aku terkesan.\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_1",
+   "text": "\"Jadi, soal hadiahmu...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_2",
+   "text": "Ichika perlahan melepas pita di kerahnya dan mulai membuka kemejanya pelan-pelan, satu kancing demi satu kancing."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_3",
+   "text": "\"Hehehe... Kamu tahu apa yang kamu lakukan, kan?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_4",
+   "text": "Setelah kancing terakhir terbuka, sepasang toket penuh dan montok keluar dari kemejanya yang terbuka."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_5",
+   "text": "\"Matamu... Penuh...nafsu...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_6",
+   "text": "\"Kamu benar-benar suka toketku yang besar ini...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_7",
+   "text": "Puting merah muda yang tegak bertengger di atas toketnya yang montok dan putih berseri. Keduanya ditindik dengan cincin logam mungil."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_8",
+   "text": "\"Itu...tindik puting?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_9",
+   "text": "\"Ya... Seksi banget, kan?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_10",
+   "text": "\"Mau sentuh?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_11",
+   "text": "\"Siapa yang nggak mau...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_12",
+   "text": "\"Hehehe... Lihat kamu... Nyaris meleleh liurnya!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_13",
+   "text": "\"Jadi silakan...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_14",
+   "text": "\"Ini hadiahmu!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_15",
+   "text": "\"Tapi... Cuma menyentuh kayaknya nggak cukup...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_16",
+   "text": "\"Kamu...sudah keras banget!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_17",
+   "text": "Ichika meraih selangkanganku dan membuka resleting celanaku dengan satu gerakan cepat."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_18",
+   "text": "\"Whoa...*gasp*...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_19",
+   "text": "\"Ini bahkan lebih besar...dari yang pernah kubayangkan...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_20",
+   "text": "Melihat kontolku yang keras dan menonjol, wajah Ichika berseri-seri kegirangan."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_21",
+   "text": "\"Waktu aku lihat kamu mainin vibrator itu, kontolku berdenyut keras sampai hampir sakit...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_22",
+   "text": "\"Kali ini aku harus benar-benar menikmatinya...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_23",
+   "text": "\"Heheee... *whimper*...K-kedengarannya asyik...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_24",
+   "text": "\"Kemarin kamu cukup tersiksa, kan...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_25",
+   "text": "\"Kali ini, biar aku yang bikin kamu enak...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_27",
+   "text": "\"Gosok sesukamu!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_29",
+   "text": "\"Kamu ngentot toketku keras banget...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_30",
+   "text": "\"Hmmm... Nyaaah!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_31",
+   "text": "\"Hyaaah... Gyugh...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_32",
+   "text": "Kehangatan toketnya merambat ke telapak tanganku, bikin aku ingin menenggelamkan kontolku makin dalam ke daging lembutnya."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_33",
+   "text": "\"C-cara kamu menyentuhku... Hyaaagh!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_34",
+   "text": "\"N-nakal banget...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_35",
+   "text": "\"Hyaaah... Kamu cuma...mainin toketku!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_36",
+   "text": "\"K-kok bisa...hynnngh...e-enak banget?!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_37",
+   "text": "\"Hyaah... Mmmm! Ah! Gyah!!!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_38",
+   "text": "\"K-kontolmu... Panasnya meluap-luap!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_39",
+   "text": "\"Hyaaah... Aku merasakannya... Aku bisa merasakannya di toketku!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_40",
+   "text": "\"Hehehe... Panas banget...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_41",
+   "text": "\"Mmmh... Aaah... Pria memang nggak bisa menolak godaan toket besar kayak gini, ya?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_43",
+   "text": "\"K-kamu boleh lebih kasar...kalau mau... Mmmph...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_45",
+   "text": "Saat kenikmatannya perlahan menumpuk, aku perlahan menambah tekanan jari-jariku."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_46",
+   "text": "\"Uuugh... Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_47",
+   "text": "\"Enak banget... Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_48",
+   "text": "\"Aku merasa... Hynngh... Aku jadi sangat terinspirasi!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_49",
+   "text": "\"K-kalau kamu sudah selesai... Hnnnngyh!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_50",
+   "text": "\"A-aku pasti bisa menulis! Gyaaah! *whimper*...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_51",
+   "text": "\"Kamu memberiku ide untuk...kerangka cerita yang bagus!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_52",
+   "text": "Saat toketnya bergoyang keras, cincin puting logamnya mengeluarkan bunyi berdenting pelan."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_53",
+   "text": "Karena penasaran, aku meraih cincin putingnya."
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_54",
+   "text": "\"Gyaaah...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_55",
+   "text": "\"Oh?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_56",
+   "text": "\"Bunyinya imut banget...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_57",
+   "text": "\"T-tiba-tiba... Hyaaah... K-kenapa kamu tiba-tiba menarik cincinku...?!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_58",
+   "text": "\"Kamu nggak suka?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_60",
+   "text": "\"Bukan karena aku...nggak suka...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_61",
+   "text": "\"Mmmh... Tapi setidaknya...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_62",
+   "text": "\"Hyaaah... K-kasih aku waktu buat...pemanasan dulu!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_63",
+   "text": "\"Mmmyaaaagh...! Gyuuuugh...!\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_64",
+   "text": "\"Suaramu kelihatan lebih terangsang dari sebelumnya...\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_65",
+   "text": "\"Mungkinkah...?\""
+  },
+  {
+   "id": "string_tables/Ichika.json::Ichika_handjob_66",
+   "text": "\"Putingmu benar-benar sensitif begitu?\""
+  }
+ ]
+}

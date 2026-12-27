@@ -1,0 +1,724 @@
+{
+ "strings": [
+  {
+   "id": "E_Alice_CG_10_4::line_009",
+   "text": "Soal cincin bisa nunggu. Masih bakal ada kesempatan lain."
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_011",
+   "text": "\"Kapten...\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_013",
+   "text": "Dia nunduk dan narik napas panjang. Kayaknya dia akhirnya udah bulat tekad."
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_015",
+   "text": "\"Tolong... biarin aku selesai ngomong dulu.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_017",
+   "text": "\"Ini pengakuan terakhir aku. Kalau Kapten nggak bisa nerima, anggap aja aku nggak pernah ngomong apa-apa.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_019",
+   "text": "\"Aku nggak bakal bahas ini lagi...\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_021",
+   "text": "\"Oho?\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_025",
+   "text": "\"Aku tahu kenyataannya. Setelah Ayah meninggal, keluarga aku buang aku.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_027",
+   "text": "\"Kakakku ngirim aku ke Pasukan Demonbane cuma karena dia berharap aku mati di sana.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_029",
+   "text": "\"Aku udah lama kehilangan alasan buat terus hidup...\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_031",
+   "text": "\"Tapi waktu goblin hampir bikin aku jadi mainan mereka, dan waktu slime hampir melelehkan aku...\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_033",
+   "text": "\"Tiap kali, Kapten yang selalu dateng buat aku.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_035",
+   "text": "\"Kapten marahin aku habis-habisan sesudahnya... tapi...\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_037",
+   "text": "\"Waktu aku jatuh ke pelukan Kapten, rasanya kayak pelukan ayah. Hangat dan lembut.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_039",
+   "text": "\"Bahkan setelah mereka mencap aku dengan Tanda Birahi itu dan bikin aku jadi mainan wanita, Kapten nggak pernah nyerah sama aku.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_041",
+   "text": "\"Jadi walaupun cewek kayak aku udah nggak pantas dapet cinta Kapten... aku tetap pengen berterima kasih buat semuanya.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_043",
+   "text": "\"...Aku pengen jadi istri Kapten.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_045",
+   "text": "\"Aku pengen Kapten jagain aku seumur hidup aku...\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_047",
+   "text": "\"Walaupun aku cuma jadi piaraan Kapten...\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_049",
+   "text": "\"...Itu semua yang pengen aku bilang, Kapten.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_051",
+   "text": "\"...\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_053",
+   "text": "\"...Tadi gue udah ngomong sama Anto. Dia bilang nggak keberatan.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_055",
+   "text": "\"...Hah? Kapten, ngomongin apa sih...?\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_057",
+   "text": "\"Dan Hetty bilang di hukum nggak ada aturan yang ngelarang punya dua istri...\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_059",
+   "text": "Gue ngeluarin cincin yang dari tadi gue bawa."
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_061",
+   "text": "Itu cincin yang persis bikin dia berhenti dan merhatiin lama banget waktu kita jalan bareng di kota."
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_063",
+   "text": "Malam ini akhirnya jadi momen yang pas."
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_065",
+   "text": "\"Gue tahu. Mau mereka ngapain juga ke lu, hati lu yang manis dan lembut itu tetap sama.\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_067",
+   "text": "\"Mulai sekarang gue yang bakal jagain lu. Alice... mau nikah sama gue?\""
+  },
+  {
+   "id": "E_Alice_CG_10_4::line_069",
+   "text": "\"Mau... aku mau banget ♥ !!!!!\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_001",
+   "text": "\"Hic... Gue nggak mabuk, kok! Bawa lagi minumannya.\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_003",
+   "text": "\"Lu udah kebanyakan! Pulang sana, tidur sampe sadar.\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_005",
+   "text": "\"Kita belum main sama sekali! Mana mau gue pulang sendirian!\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_007",
+   "text": "Gue nggak punya pilihan lain selain biarin dia duduk di meja judi."
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_009",
+   "text": "\"Inget taruhan kita? Yang kalah... harus turutin satu permintaan yang menang, tanpa banyak tanya!\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_011",
+   "text": "\"Dan kalau gue kalah, tentu aja gue nggak keberatan bayar pakai badan gue.\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_013",
+   "text": "\"Jangan nangis-nangis ke gue kalau nanti nyesel.\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_015",
+   "text": "\"Hei, semua, liat nih orang! Main permainan kartu doang takut!\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_017",
+   "text": "Suara Anto langsung bikin semua petualang cowok di kedai noleh. Pas banget, temen-temen judinya langsung ngumpul."
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_019",
+   "text": "\"Minggir lu! Bukannya kemarin udah gue kuras abis?\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_021",
+   "text": "\"Ngeles kayak kalah yang nggak terima cuma bikin lu keliatan menyedihkan!\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_023",
+   "text": "\"Kalau gue menang, besok gue adain turnamen judi di sini dan ngundang kalian semua!\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_025",
+   "text": "\"Dan kalau lu menang... gimana kalau gue turutin apa pun yang lu minta, tanpa banyak tanya?\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_027",
+   "text": "\"Tentu aja, apa pun yang nggak bisa gue bayar pakai koin, gue bayar pakai badan gue!\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_029",
+   "text": "\"Hmph! Jangan nangis kalau lu kalah!\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_031",
+   "text": "\"Ooh, sekarang jadi seru...!\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_033",
+   "text": "\"Ayo, mulai aja udah!\""
+  },
+  {
+   "id": "E_Anto_CG_01_1::line_035",
+   "text": "\"Jangan sampe bikin gue bosen, ngerti?\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_001",
+   "text": "\"Kayaknya gue yang menang hari ini. Lu sendiri yang bikin aturan, jadi sekarang lu harus turutin satu permintaan gue.\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_003",
+   "text": "\"Lu mau apa dari gue?\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_005",
+   "text": "\"Ajak gue ke dungeon.\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_007",
+   "text": "\"...Hah?\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_009",
+   "text": "\"Serius? Dungeon? ...Gue kirain lu bakal minta yang lebih menarik.\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_011",
+   "text": "\"...Yaudah. Jangan nangis kalau nanti nyesel, ya?\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_013",
+   "text": "Pagi berikutnya, gue udah bangun sebelum subuh dan langsung ke kedai buat masang papan \"Tutup Hari Ini\" di depan."
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_015",
+   "text": "Begitu liat jambul yang nggak asing nongol dari balik tembok gang, gue langsung tahu siapa."
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_017",
+   "text": "\"Anto, gue tahu lu ngumpet di situ. Berhenti main petak umpet.\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_019",
+   "text": "\"Heheh. Liat lu, Bos! Baru juga pakai armor itu, insting lama lu langsung balik, ya?\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_021",
+   "text": "\"Bisa-bisa aja lu masuk kedai. Ngapain ngendap-ngendap di gang belakang?\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_023",
+   "text": "\"Jangan salah paham, Bos! Gue cuma janji sama bocah-bocah jalanan di sini mau beliin roti fresh hari ini, itu aja!\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_025",
+   "text": "\"Anak yatim, ya... Kayaknya makin lama makin banyak aja.\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_027",
+   "text": "\"Bon lu di sini aja belum kebayar, jadi lu dapet koin segitu dari mana...?\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_029",
+   "text": "\"Hei, gue emang bokek, tapi kantong orang kaya itu anget banget.\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_031",
+   "text": "\"Gue cuma minjem. Tanpa batas waktu.\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_033",
+   "text": "\"Kalau gitu sekalian bayar bon lu yang udah tiga bulan di sini, gimana?\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_035",
+   "text": "\"Ah... Maaf, nggak bisa! Tembaga terakhir juga udah kepake buat beli roti.\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_037",
+   "text": "\"Artinya gue bokek total lagi.\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_039",
+   "text": "\"Gue udah siap bayar kekalahan gue pakai badan juga... (bisik)\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_041",
+   "text": "\"Ya ampun. Baiknya tetap kayak dulu. Lega juga liat lu nggak berubah.\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_043",
+   "text": "\"Oke, sesuai kesepakatan: ayo masuk dungeon dan cari bahan-bahan langka!\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_045",
+   "text": "\"Gue juga udah tumpul... Hei, lu ngomong apa sih di situ?\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_047",
+   "text": "\"Hmph! Bos, lu bego banget! Gue nggak ngomong apa-apa!\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_049",
+   "text": "\"Kalau lu udah mantep, ayo gerak sekarang!\""
+  },
+  {
+   "id": "E_Anto_CG_01_2::line_051",
+   "text": "\"Dungeon kecil kayak gitu bisa gue taklukin sendirian!\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_001",
+   "text": "Gue nyapa petualang-petualang lain yang udah ngumpul di depan pintu masuk dungeon."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_003",
+   "text": "Anto balik lagi ke mood ceria, dan dia juga nyapa mereka dengan ramah."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_005",
+   "text": "\"Pagi, semua! Nggak nyangka ketemu kalian semua di sini!\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_007",
+   "text": "\"Tau nih siapa? Dia bos Drunken Dog! Tapi dulu dia Ksatria Kerajaan, dan petualang legendaris juga!\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_009",
+   "text": "\"Ada yang mau gabung satu tim?\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_011",
+   "text": "Anto ngelirik gue, sambil tetap awas ngeliatin anggota lain di tim."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_013",
+   "text": "\"Kalau gitu beres! Ayo jalan bareng...\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_015",
+   "text": "Gue nyelonong ke belakang Anto, pelan-pelan ngulurin tangan."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_017",
+   "text": "\"Smack!\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_019",
+   "text": "\"—Hyah!\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_021",
+   "text": "(Kenapa sih dia nyentuh gue pas gini amat...?)"
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_023",
+   "text": "Anto kaget banget sampe nggak bisa ngomong apa-apa."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_025",
+   "text": "Dia ngeluh napas, dan badannya kaku kayak kesamber petir. Kayak ada setrum nikmat yang ngalir ke seluruh tubuhnya."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_027",
+   "text": "Tangan gue jalan bolak-balik di antara paha telanjangnya dan pantatnya yang lembut. Daging yang lentur plus tekstur kulit yang kasar... Dua-duanya sama menggoda."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_029",
+   "text": "Anto mati-matian berusaha keliatan tenang, sambil berdoa nggak ada yang lain yang nyadar."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_031",
+   "text": "\"Anto... Gue kirain lu suka kalau semua orang merhatiin lu dengan mata penuh napsu, ya kan?\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_033",
+   "text": "\"Bos, jangan yang itu... ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_035",
+   "text": "\"Jangan di depan orang-orang yang kita kenal—aaah ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_037",
+   "text": "Anto nyoba nahan suaranya, mukanya merah panas banget."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_039",
+   "text": "Napasnya makin cepet dan cepet."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_040",
+   "text": "Dia jelas ngerasain semuanya. Telapak gue nempel ke bagian paling sensitif dan paling bikin malu di belakangnya lewat kain tipis—tempat rahasia yang belum pernah beneran disentuh siapa pun, sekarang ditaklukin dan ditandai habis-habisan."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_042",
+   "text": "\"Bos, tolong... ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_044",
+   "text": "\"Gue udah... di batas... ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_046",
+   "text": "\"Anggap ini hukuman buat kelakuan lu, Anto.\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_048",
+   "text": "\"Lu nggak mau kan orgasme di depan semua orang?\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_050",
+   "text": "\"Itu... yang lagi lu lakuin...?\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_052",
+   "text": "\"Lu cuma... main-main sama badan gue...?\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_054",
+   "text": "Dia nyenderin bibirnya pas ke kuping gue dan bisik dengan suara manis penuh kebutuhan—"
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_056",
+   "text": "\"Enak banget... ♥ Gue bahkan udah nggak peduli... sama rasa malunya... ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_058",
+   "text": "\"T-tolong, jangan berhenti... ah ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_060",
+   "text": "Gue kasih kode biar dia terus ngobrol sama para petualang dan pura-pura nggak ada yang aneh."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_062",
+   "text": "Mereka merhatiin dia dengan muka bingung."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_064",
+   "text": "\"Anto, lu aneh banget hari ini. Lagi nggak enak badan?\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_066",
+   "text": "\"J-jangan khawatirin gue... Ayo masuk dungeon aja udah... ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_068",
+   "text": "\"Kalau nggak, gue... aah ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_070",
+   "text": "\"Kenapa? Lu ngos-ngosan, dan keringetan banget...?\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_072",
+   "text": "(Aaaah, jarinya makin cepet dan cepet... ♥)"
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_074",
+   "text": "(Bos... tolong... ♥ Jangan di depan semua orang... ♥)"
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_076",
+   "text": "(Stop... Gue udah di batas... ah ♥)"
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_078",
+   "text": "(Gue nggak bisa... nahan lagi... ♥)"
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_080",
+   "text": "Dia mulai gemetar hebat."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_082",
+   "text": "\"—Mnnnnnghh ♥♥♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_084",
+   "text": "\"Anto, lu nggak apa-apa?!\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_086",
+   "text": "\"Haaah... haaah... ♥ Haaah... haaah... ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_088",
+   "text": "\"Gue aman... Cuma agak capek... ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_090",
+   "text": "\"Ayo... buruan beresin dungeon ini... ngh ♥\""
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_092",
+   "text": "Gue cepet-cepet narik jari gue dari dalemnya, dan dia bergetar pelan kayak kehabisan tenaga."
+  },
+  {
+   "id": "E_Anto_CG_01_3::line_094",
+   "text": "Pipinya masih merah padam, kita masuk lebih dalam ke dungeon bareng temen-temen."
+  },
+  {
+   "id": "E_Anto_CG_01_4::line_001",
+   "text": "Hawa panas malam masih nggantung di kedai setelah tutup, dan tawa para pelanggan pelan-pelan memudar ke jalan di luar."
+  },
+  {
+   "id": "E_Anto_CG_01_4::line_003",
+   "text": "Anto dan para petualang masih ngobrol sambil ketawa, sementara Bos bersiap-siap tutup tempat."
+  },
+  {
+   "id": "E_Anto_CG_01_4::line_005",
+   "text": "\"Hei, Bos, gue udah bayar minuman gue, lho.\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_001",
+   "text": "Gue nemuin dia ngumpet di pojokan paling jauh di kedai."
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_003",
+   "text": "\"...Akhirnya nemuin gue juga? Habis main-main kemarin, gue kirain nggak bakal liat lu lagi.\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_005",
+   "text": "\"Gue bukan tipe yang gampang ngaku kalah.\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_007",
+   "text": "\"Kalau gitu ayo main lagi! Gue mau balikin semua yang gue kalahin!\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_009",
+   "text": "\"Kalau lu menang lagi, Bos... lu mau nyuruh gue ngantar ke dungeon lagi? Itu mah gue jadi anak suruhan pribadi lu!\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_011",
+   "text": "\"Lu nggak mau?\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_013",
+   "text": "\"...Gue nggak bilang gitu. Tapi, hei, sesekali lu bisa lah minta yang lebih... pribadi, gitu?\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_015",
+   "text": "\"...Tiap lu ngelakuin permintaan serius gitu dengan muka datar, jujur agak bikin kecewa.\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_017",
+   "text": "\"Lu ngarepin gue ngelakuin hal mesum ke lu?\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_019",
+   "text": "\"Gue cuma ngasih aba-aba—kalau lu tetep begoblok gini, lu bakal ketinggalan hal yang enak!\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_021",
+   "text": "\"Atau lu cuma napsu liat muka gue pas kalah? Jangan bilang lu suka yang kayak gituan. ♥\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_023",
+   "text": "\"Kalau gitu, mau kalah dari gue sekali lagi?\""
+  },
+  {
+   "id": "E_Anto_CG_02_1::line_025",
+   "text": "\"Nah gitu dong! Ronde dua—dan kali ini nggak mungkin gue kalah!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_001",
+   "text": "\"...Hei, Bos! Di sini nggak ada orang lain, dan gue ada yang mau gue bilang ke lu!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_003",
+   "text": "\"...Jawab jujur ya! Lu nggak... beneran ngeliat gue cuma sebagai keledai angkut yang bisa disuruh-suruh, kan?\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_005",
+   "text": "\"Kenapa? Lu yang kalah taruhan—ya gini aturannya... Jangan bilang lu mau mundur?\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_007",
+   "text": "\"...Gue nggak pernah bilang nggak mau. Cuma... gue agak ngarep lu minta yang lebih... privat, gitu.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_009",
+   "text": "\"Gue tau gue bilang bakal nurut perintah apa pun, tapi perintah yang biasa banget dan serius gitu... Jujur... kecewa banget.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_011",
+   "text": "\"Kecewa? Masuk dungeon itu lumayan cuan. Bahan-bahan yang kita dapet bakal cukup sebulan lebih...\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_013",
+   "text": "\"Bukan itu maksud gue! Bos, lu bego banget!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_015",
+   "text": "\"Jauh banget dari yang gue omongin!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_017",
+   "text": "\"Lu beneran harus bikin gue ngomong terus terang?! ...Yang kejadian... di dungeon kemarin!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_019",
+   "text": "\"Yang lu lakuin ke gue kemarin... gue sebenernya nggak marah.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_021",
+   "text": "\"Cari bahan itu salah satunya... tapi gue juga pengen liat udah sejauh apa lu berkembang sejak terakhir kita satu tim.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_023",
+   "text": "\"Eh... jadi itu maksud lu?\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_025",
+   "text": "\"Kalau gitu... ada yang mau gue minta dari lu, Bos.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_027",
+   "text": "\"Asal nggak nganggu jalanin kedai atau bikin masalah buat petualang lain, silakan minta.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_029",
+   "text": "\"Gue mau turun ke dungeon sama lu... tapi kali ini harus cuma kita berdua.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_031",
+   "text": "\"Apa, itu doang? Level gue juga udah balik sebagian besar. Tanpa mage atau healer juga kita bisa ngadepin.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_033",
+   "text": "\"Akhirnya lega juga udah ngomong.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_035",
+   "text": "\"Tapi gue tetep harus ngasih peringatan.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_037",
+   "text": "\"Jangan buru-buru, tapi juga jangan biarin kesempatan sempurna lewat gitu aja!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_039",
+   "text": "Gue biarin dia nginep di kedai malam itu. Pas pagi, kita siapin perlengkapan lagi buat turun ke dungeon."
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_041",
+   "text": "Pagi itu gue dan Anto ketemuan di depan pintu kedai."
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_043",
+   "text": "\"Oke. Kalau lu udah siap, kita jalan. Lu yang di depan.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_045",
+   "text": "\"Tch... Yaudah, gue yang depan.\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_047",
+   "text": "\"Hah? Ngapain sok jutek? Gue kirain lu bakal nurut perintah gue mentah-mentah...\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_049",
+   "text": "\"Tiap kalah lu gini. Atau lu sengaja ngalahin diri biar bisa \"disuruh-suruh\" sama gue?\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_051",
+   "text": "\"Lu sendiri yang manfaatin kesalahan gue. Muka lu juga sombong banget!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_053",
+   "text": "\"Tapi kalah ya kalah... dan gue selalu nepatin janji!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_055",
+   "text": "\"Petualangan kali ini cuma kita berdua... dan gue nggak bakal biarin siapa pun ngalangin kita!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_057",
+   "text": "\"Artinya lu bisa ngelakuin apa aja yang lu mau, tau!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_059",
+   "text": "Kita ninggalin kota dan langsung menuju dungeon."
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_061",
+   "text": "Nggak lama kemudian kita nyampe di pintu masuknya."
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_063",
+   "text": "Pas kita lagi nyusurin koridor yang lembap, Anto tiba-tiba berhenti."
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_065",
+   "text": "\"Jangan-jangan...? Nggak mungkin salah! Itu peti tersembunyi yang dari tadi gue cari!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_067",
+   "text": "\"Akhirnyaaa gue nemuin juga! Gue bakal bisa beli habis seluruh kedai! Nggak perlu menangin permainan itu lagi!\""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_069",
+   "text": "\"Tunggu aja gue, harta karunku sayang♥ \""
+  },
+  {
+   "id": "E_Anto_CG_02_2::line_071",
+   "text": "\"Awas! Bisa jadi itu mimic!\""
+  },
+  {
+   "id": "E_Anto_CG_02_3::line_001",
+   "text": "Kayak binatang buas, mimic itu ngangain rahangnya lebar-lebar."
+  },
+  {
+   "id": "E_Anto_CG_02_3::line_003",
+   "text": "Anto membeku waktu kain di dadanya ditarik. Lalu, makhluk itu nyeret badan atasnya masuk ke dalem."
+  },
+  {
+   "id": "E_Anto_CG_02_3::line_005",
+   "text": "\"Ehh, aaah—?! T-tunggu dulu...?!\""
+  },
+  {
+   "id": "E_Anto_CG_02_3::line_007",
+   "text": "\"Kenapa sih peti harta karun punya tentakel?!\""
+  },
+  {
+   "id": "E_Anto_CG_02_3::line_009",
+   "text": "\"Nggak mungkin... Ini beneran mimic?!\""
+  },
+  {
+   "id": "E_Anto_CG_02_3::line_011",
+   "text": "\"Ngh... aaaaah!\""
+  }
+ ]
+}

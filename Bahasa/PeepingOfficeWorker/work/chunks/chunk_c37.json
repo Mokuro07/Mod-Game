@@ -1,0 +1,1810 @@
+{
+ "chunk": "c37",
+ "table": "Web",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-enterprise",
+   "ids": [
+    "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-enterprise"
+   ],
+   "key": "webpage-Nozoki-OfficiaWebsite-enterprise",
+   "category": "dialog",
+   "masked": "Yorozumi Enterprise"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-slogan01",
+   "ids": [
+    "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-slogan01"
+   ],
+   "key": "webpage-Nozoki-OfficiaWebsite-slogan01",
+   "category": "dialog",
+   "masked": "Everything in Order"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-slogan02",
+   "ids": [
+    "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-slogan02"
+   ],
+   "key": "webpage-Nozoki-OfficiaWebsite-slogan02",
+   "category": "dialog",
+   "masked": "Insight in Detail"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-recruitmentChannels",
+   "ids": [
+    "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-recruitmentChannels"
+   ],
+   "key": "webpage-Nozoki-OfficiaWebsite-recruitmentChannels",
+   "category": "dialog",
+   "masked": "Yorozumi Enterprise does not have public recruitment channels. We do not accept resumes, conduct interviews, or post job openings."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-keyPoints",
+   "ids": [
+    "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-keyPoints"
+   ],
+   "key": "webpage-Nozoki-OfficiaWebsite-keyPoints",
+   "category": "dialog",
+   "masked": "If you have the talent, we will find you."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-termsService",
+   "ids": [
+    "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-termsService"
+   ],
+   "key": "webpage-Nozoki-OfficiaWebsite-termsService",
+   "category": "dialog",
+   "masked": "Terms of Service"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-aboutUs",
+   "ids": [
+    "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-aboutUs"
+   ],
+   "key": "webpage-Nozoki-OfficiaWebsite-aboutUs",
+   "category": "dialog",
+   "masked": "About Us"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-reserved",
+   "ids": [
+    "string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-reserved"
+   ],
+   "key": "webpage-Nozoki-OfficiaWebsite-reserved",
+   "category": "dialog",
+   "masked": "© 2026 All Rights Reserved."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-SalesChampionship-subtitle",
+   "ids": [
+    "string_tables/Web.json::webpage-SalesChampionship-subtitle"
+   ],
+   "key": "webpage-SalesChampionship-subtitle",
+   "category": "dialog",
+   "masked": "Wanjian Enterprise Official Website | 2025 Sales Competition Review"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-SalesChampionship-content",
+   "ids": [
+    "string_tables/Web.json::webpage-SalesChampionship-content"
+   ],
+   "key": "webpage-SalesChampionship-content",
+   "category": "dialog",
+   "masked": "To strengthen the sales skills and market responsiveness of colleagues across all departments, Wanjian Enterprise held an annual__VAR_0__ \"Sales Competition\"__VAR_1__ last year, utilizing a competitive format to deepen practical training. The event centered on the theme of__VAR_2__ \"Light Bulb Sales,\"__VAR_3__requiring participating teams to uncover the core value of seemingly everyday products, integrate scenario creation, demand guidance, and closing techniques to demonstrate a complete sales process. Through this competition, colleagues successfully accumulated practical experience—from insight into needs to closing the deal—laying a solid foundation for more advanced sales training this year.\nAdditionally, regarding the medical incident that occurred during this sales competition, the Activity Department has issued relevant disciplinary measures. In the future, participants are urged to pay greater attention to safety considerations in their sales activities. Offenders will be disqualified for minor infractions, while serious violations may lead to dismissal and public censure."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-Rank-title",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-Rank-title"
+   ],
+   "key": "webpage-Pet-Communicator-Rank-title",
+   "category": "dialog",
+   "masked": "The Best Pet Psychics on the Internet"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-Rank-mainTitle",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-Rank-mainTitle"
+   ],
+   "key": "webpage-Pet-Communicator-Rank-mainTitle",
+   "category": "dialog",
+   "masked": "2026 Top 3 Best Pet Psychics on the Internet"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-subTitle",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-subTitle"
+   ],
+   "key": "webpage-Pet-Communicator-subTitle",
+   "category": "dialog",
+   "masked": "Hearing Your Voice — Pet Communication"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-1st Place",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-1st Place"
+   ],
+   "key": "webpage-Pet-Communicator-1st Place",
+   "category": "dialog",
+   "masked": "1st Place (Urban Shaman)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-Introduction_01",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-Introduction_01"
+   ],
+   "key": "webpage-Pet-Communicator-Introduction_01",
+   "category": "dialog",
+   "masked": "Originating from an ancient culture, they use themself as a medium to communicate directly with souls, acting as a translator that transcends the barriers between species."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-comment"
+   ],
+   "key": "webpage-Pet-Communicator-comment",
+   "category": "dialog",
+   "masked": "Reviews"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_01",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-comment_01"
+   ],
+   "key": "webpage-Pet-Communicator-comment_01",
+   "category": "dialog",
+   "masked": "\"Unbelievable! My turtle was depressed because it lost a race to a rabbit in a past life. I gave it a skateboard, and it cheered right up.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_02",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-comment_02"
+   ],
+   "key": "webpage-Pet-Communicator-comment_02",
+   "category": "dialog",
+   "masked": "\"Every time I go to poop, my dog follows me. Turns out it thinks I'm sneaking snacks behind its back!\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_03",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-comment_03"
+   ],
+   "key": "webpage-Pet-Communicator-comment_03",
+   "category": "dialog",
+   "masked": "\"I knew it! The stone I keep as a pet said it wanted to fly. They told me to buy a slingshot!\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-2nd Place",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-2nd Place"
+   ],
+   "key": "webpage-Pet-Communicator-2nd Place",
+   "category": "dialog",
+   "masked": "2nd Place (Snow White)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-Introduction_02",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-Introduction_02"
+   ],
+   "key": "webpage-Pet-Communicator-Introduction_02",
+   "category": "dialog",
+   "masked": "Rumor has it that she sacrificed seven dwarfs to gain the ability to communicate with animals by singing to them. She also accepts Apple Pay."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_04",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-comment_04"
+   ],
+   "key": "webpage-Pet-Communicator-comment_04",
+   "category": "dialog",
+   "masked": "\"My parrot used to only say 'Chicken!' Ever since the pet psychic sang to it, it learned to say 'Shut up!'\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_05",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-comment_05"
+   ],
+   "key": "webpage-Pet-Communicator-comment_05",
+   "category": "dialog",
+   "masked": "\"My rabbit hasn't had much of an appetite since it lost a race to a turtle. Turns out it wanted to switch to turtle food.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_06",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-comment_06"
+   ],
+   "key": "webpage-Pet-Communicator-comment_06",
+   "category": "dialog",
+   "masked": "\"My pet pig likes to crawl into the stove. Turns out it's not because it wants to be bacon, but because it's afraid of the Big Bad Wolf.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-3rd Place",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-3rd Place"
+   ],
+   "key": "webpage-Pet-Communicator-3rd Place",
+   "category": "dialog",
+   "masked": "3rd Place (Shoal Tucker)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-Introduction_03",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-Introduction_03"
+   ],
+   "key": "webpage-Pet-Communicator-Introduction_03",
+   "category": "dialog",
+   "masked": "He once served as a pet psychic for a national agency, where he solved multiple cases involving the supernatural. Hailed as the \"Mother of Beast-Girls,\" rumor has it that he successfully created the first beast-eared girl capable of communicating with humans. He has his own exclusive tag on Pixiv (P-station)."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_07",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-comment_07"
+   ],
+   "key": "webpage-Pet-Communicator-comment_07",
+   "category": "dialog",
+   "masked": "\"I've been getting attacked by a duck lately, and the communicator asked me if I rescued a fox in the snowy mountains. That's incredible!\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_08",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-comment_08"
+   ],
+   "key": "webpage-Pet-Communicator-comment_08",
+   "category": "dialog",
+   "masked": "\"My pet roach passed away recently. It said we depended on each other, and it was afraid I'd be lonely, so it gave birth to a whole nest inside my wardrobe.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-comment_09",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-comment_09"
+   ],
+   "key": "webpage-Pet-Communicator-comment_09",
+   "category": "dialog",
+   "masked": "\"So funny! I thought my girlfriend was making me breakfast. Turns out my pet rat was doing it. I can't believe I thought I had a girlfriend!\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Pet-Communicator-reserved",
+   "ids": [
+    "string_tables/Web.json::webpage-Pet-Communicator-reserved"
+   ],
+   "key": "webpage-Pet-Communicator-reserved",
+   "category": "dialog",
+   "masked": "© 2026 Pet Communicator All Rights Reserved."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-bookStore",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-bookStore"
+   ],
+   "key": "webpage-CampusGhostStories-bookStore",
+   "category": "dialog",
+   "masked": "E-Bookstore"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-discount",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-discount"
+   ],
+   "key": "webpage-CampusGhostStories-discount",
+   "category": "dialog",
+   "masked": "Platinum Member: 10% Off Nationwide"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-chineseBooks",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-chineseBooks"
+   ],
+   "key": "webpage-CampusGhostStories-chineseBooks",
+   "category": "dialog",
+   "masked": "Chinese Books"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-productDescription",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-productDescription"
+   ],
+   "key": "webpage-CampusGhostStories-productDescription",
+   "category": "dialog",
+   "masked": "Product Description"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-bookTitle",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-bookTitle"
+   ],
+   "key": "webpage-CampusGhostStories-bookTitle",
+   "category": "dialog",
+   "masked": "Debunking Campus Urban Legends"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-bestSelling",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-bestSelling"
+   ],
+   "key": "webpage-CampusGhostStories-bestSelling",
+   "category": "dialog",
+   "masked": "Best-selling champion, the highly discussed campus mystery novel"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-suspenseNovel",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-suspenseNovel",
+    "string_tables/Web.json::webpage-CrackingNozoki-mysteryNovel"
+   ],
+   "key": "webpage-CampusGhostStories-suspenseNovel",
+   "category": "dialog",
+   "masked": "Mystery Novel"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-author",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-author"
+   ],
+   "key": "webpage-CampusGhostStories-author",
+   "category": "dialog",
+   "masked": "Author:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-authorName",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-authorName"
+   ],
+   "key": "webpage-CampusGhostStories-authorName",
+   "category": "dialog",
+   "masked": "Hanako"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-publicationDate",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-publicationDate"
+   ],
+   "key": "webpage-CampusGhostStories-publicationDate",
+   "category": "dialog",
+   "masked": "Publication Date:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-language",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-language"
+   ],
+   "key": "webpage-CampusGhostStories-language",
+   "category": "dialog",
+   "masked": "Language:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-chinese",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-chinese"
+   ],
+   "key": "webpage-CampusGhostStories-chinese",
+   "category": "dialog",
+   "masked": "Chinese"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-promotionPeriod",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-promotionPeriod"
+   ],
+   "key": "webpage-CampusGhostStories-promotionPeriod",
+   "category": "dialog",
+   "masked": "Promotion Period:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-synopsis",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-synopsis"
+   ],
+   "key": "webpage-CampusGhostStories-synopsis",
+   "category": "dialog",
+   "masked": "Synopsis:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-content",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-content"
+   ],
+   "key": "webpage-CampusGhostStories-content",
+   "category": "dialog",
+   "masked": "Written by the author Hanako, who personally visited multiple campuses to investigate the truth behind those long-circulating urban legends among students. Does the midnight piano music really come from an empty music room? Is the knocking sound from the third stall of the restroom just an echo caused by aging water pipes? Through interviews, on-site observations, and data verification, Hanako dismantles the most common and unsettling campus urban legends one by one. Behind many rumors, it turns out to be just misunderstandings, coincidences, pranks, or student gossip distorted over time. However, as one urban legend after another is proven to be an ordinary event, Hanako begins to notice certain unexplainable details. Debunking Campus Urban Legends is not just an investigative novel that reveals the truth behind rumors. This is a book that uses rationality to dismantle fear, yet allows fear to creep back in through the cracks of rationality. Are those stories that students thought were urban legends really just misunderstandings? Or is the misunderstanding itself exactly how the urban legend hides?"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-copyright©",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-copyright©"
+   ],
+   "key": "webpage-CampusGhostStories-copyright©",
+   "category": "dialog",
+   "masked": "Copyright © 2026 Book Shop"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-CIS",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-CIS"
+   ],
+   "key": "webpage-CampusGhostStories-CIS",
+   "category": "dialog",
+   "masked": "BOOK\nSHOP"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-hot",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-hot"
+   ],
+   "key": "webpage-CampusGhostStories-hot",
+   "category": "dialog",
+   "masked": "Hot"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-bookcontent",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-bookcontent"
+   ],
+   "key": "webpage-CampusGhostStories-bookcontent",
+   "category": "dialog",
+   "masked": "Was the midnight piano music really coming from an empty music classroom?\n\nWas the knocking on the third toilet stall just an echo from aging water pipes?"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CampusGhostStories-classification:",
+   "ids": [
+    "string_tables/Web.json::webpage-CampusGhostStories-classification:"
+   ],
+   "key": "webpage-CampusGhostStories-classification:",
+   "category": "dialog",
+   "masked": "Classification:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-popular",
+   "ids": [
+    "string_tables/Web.json::webpage-CrackingNozoki-popular"
+   ],
+   "key": "webpage-CrackingNozoki-popular",
+   "category": "dialog",
+   "masked": "Popular"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-bookTitle",
+   "ids": [
+    "string_tables/Web.json::webpage-CrackingNozoki-bookTitle"
+   ],
+   "key": "webpage-CrackingNozoki-bookTitle",
+   "category": "dialog",
+   "masked": "Debunking Wanjian Urban Legends"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-subtitle",
+   "ids": [
+    "string_tables/Web.json::webpage-CrackingNozoki-subtitle"
+   ],
+   "key": "webpage-CrackingNozoki-subtitle",
+   "category": "dialog",
+   "masked": "The latest investigative novel Debunking Mami Urban Legends by Hanako, the author of Debunking Campus Urban Legends"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-valueBundle",
+   "ids": [
+    "string_tables/Web.json::webpage-CrackingNozoki-valueBundle"
+   ],
+   "key": "webpage-CrackingNozoki-valueBundle",
+   "category": "dialog",
+   "masked": "Value Bundle"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-discount",
+   "ids": [
+    "string_tables/Web.json::webpage-CrackingNozoki-discount"
+   ],
+   "key": "webpage-CrackingNozoki-discount",
+   "category": "dialog",
+   "masked": "25% Off"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-disclaimer",
+   "ids": [
+    "string_tables/Web.json::webpage-CrackingNozoki-disclaimer"
+   ],
+   "key": "webpage-CrackingNozoki-disclaimer",
+   "category": "dialog",
+   "masked": "* Actual price is subject to the shopping cart checkout"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-content",
+   "ids": [
+    "string_tables/Web.json::webpage-CrackingNozoki-content"
+   ],
+   "key": "webpage-CrackingNozoki-content",
+   "category": "dialog",
+   "masked": "The latest investigative novel Debunking Mami Urban Legends by Hanako, the author of Debunking Campus Urban Legends. This time, the author collaborates with a mysterious man to delve into the mysterious Mami Company. They investigate anomalous events rumored privately among employees but never recorded in any official documents. Step by step, they unravel the events known as urban legends. Along the way, what kind of encounter will the author have with this mysterious man?"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-CrackingNozoki-packagePrice",
+   "ids": [
+    "string_tables/Web.json::webpage-CrackingNozoki-packagePrice"
+   ],
+   "key": "webpage-CrackingNozoki-packagePrice",
+   "category": "dialog",
+   "masked": "Special offer package price:"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_author",
+   "ids": [
+    "string_tables/Web.json::mysteries_author"
+   ],
+   "key": "mysteries_author",
+   "category": "dialog",
+   "masked": "I"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_investigation",
+   "ids": [
+    "string_tables/Web.json::mysteries_investigation"
+   ],
+   "key": "mysteries_investigation",
+   "category": "dialog",
+   "masked": "Seven Mysteries"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_inProgress",
+   "ids": [
+    "string_tables/Web.json::mysteries_inProgress"
+   ],
+   "key": "mysteries_inProgress",
+   "category": "dialog",
+   "masked": "In Progress"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_highestOrder",
+   "ids": [
+    "string_tables/Web.json::mysteries_highestOrder"
+   ],
+   "key": "mysteries_highestOrder",
+   "category": "dialog",
+   "masked": "High Order"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_questions",
+   "ids": [
+    "string_tables/Web.json::mysteries_questions"
+   ],
+   "key": "mysteries_questions",
+   "category": "dialog",
+   "masked": "Questions and Answers"
+  },
+  {
+   "id": "string_tables/Web.json::mysteries_answerAgain",
+   "ids": [
+    "string_tables/Web.json::mysteries_answerAgain"
+   ],
+   "key": "mysteries_answerAgain",
+   "category": "dialog",
+   "masked": "Answer Again"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-name",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-name"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-name",
+   "category": "dialog",
+   "masked": "Three Wise Monkeys Investigative Agency"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-title",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-title"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-title",
+   "category": "dialog",
+   "masked": "The Most Powerful Detective Agency - Three Wise Monkeys"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-subtitle",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-subtitle"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-subtitle",
+   "category": "dialog",
+   "masked": "We have three principles: See no evil, hear no evil, speak no evil"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-ad",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-ad"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-ad",
+   "category": "dialog",
+   "masked": "But if you pay, principles are easily broken. Highly rated services for catching cheaters, stalking, and debt collection."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-slogan",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-slogan"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-slogan",
+   "category": "dialog",
+   "masked": "No.1 Case Resolution Rate in the Industry"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-inputBox",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-inputBox"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-inputBox",
+   "category": "dialog",
+   "masked": "Enter license plate number"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-No results found",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-No results found"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-No results found",
+   "category": "dialog",
+   "masked": "\"No results found for __VAR_0__\"Shinagawa 403 90-88\"__VAR_1__.\nTry searching with other keywords."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-inputAds",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-inputAds"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-inputAds",
+   "category": "dialog",
+   "masked": "Enter License Plate Number / Enter license plate to instantly check subject's personal data. Free trial available now!"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-driver",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-driver"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-driver",
+   "category": "dialog",
+   "masked": "【Driver】"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-driverName",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-driverName"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-driverName",
+   "category": "dialog",
+   "masked": "__VAR_0__Kato Ting__VAR_1__"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-vehicleNumber",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-vehicleNumber"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-vehicleNumber",
+   "category": "dialog",
+   "masked": "__VAR_0__Shinagawa 403 90-77__VAR_1__"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-licenseIssuanceDate",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-licenseIssuanceDate"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-licenseIssuanceDate",
+   "category": "dialog",
+   "masked": "【Issue Date】"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-brand",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-brand"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-brand",
+   "category": "dialog",
+   "masked": "【Make】"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-nissan",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-nissan"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-nissan",
+   "category": "dialog",
+   "masked": "Nissan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-vehicleType",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-vehicleType"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-vehicleType",
+   "category": "dialog",
+   "masked": "【Type】"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-commercialTruck",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-commercialTruck"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-commercialTruck",
+   "category": "dialog",
+   "masked": "Commercial Van"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-color",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-color"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-color",
+   "category": "dialog",
+   "masked": "【Color】"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-threeMonkeysInvestigation-white",
+   "ids": [
+    "string_tables/Web.json::webpage-threeMonkeysInvestigation-white"
+   ],
+   "key": "webpage-threeMonkeysInvestigation-white",
+   "category": "dialog",
+   "masked": "White"
+  },
+  {
+   "id": "string_tables/Web.json::GoddessWhoControlsTime_nobelPrizeInChemistry",
+   "ids": [
+    "string_tables/Web.json::GoddessWhoControlsTime_nobelPrizeInChemistry"
+   ],
+   "key": "GoddessWhoControlsTime_nobelPrizeInChemistry",
+   "category": "dialog",
+   "masked": "Chemistry nobel Prize"
+  },
+  {
+   "id": "string_tables/Web.json::GoddessWhoControlsTime_geniusScientistTitle",
+   "ids": [
+    "string_tables/Web.json::GoddessWhoControlsTime_geniusScientistTitle"
+   ],
+   "key": "GoddessWhoControlsTime_geniusScientistTitle",
+   "category": "dialog",
+   "masked": "Genius Scientist\nTsubasa Kato"
+  },
+  {
+   "id": "string_tables/Web.json::GoddessWhoControlsTime_title",
+   "ids": [
+    "string_tables/Web.json::GoddessWhoControlsTime_title"
+   ],
+   "key": "GoddessWhoControlsTime_title",
+   "category": "dialog",
+   "masked": "The Fall of the \"Goddess Who Controls Time\" — Genius __VAR_0__Kato Ting__VAR_1__"
+  },
+  {
+   "id": "string_tables/Web.json::GoddessWhoControlsTime_hashtags",
+   "ids": [
+    "string_tables/Web.json::GoddessWhoControlsTime_hashtags"
+   ],
+   "key": "GoddessWhoControlsTime_hashtags",
+   "category": "dialog",
+   "masked": "#Kato Ting #WhiteningGate #GoddessWhoControlsTime"
+  },
+  {
+   "id": "string_tables/Web.json::GoddessWhoControlsTime_article",
+   "ids": [
+    "string_tables/Web.json::GoddessWhoControlsTime_article"
+   ],
+   "key": "GoddessWhoControlsTime_article",
+   "category": "dialog",
+   "masked": "News Report\nRecently, according to sources close to the matter, __VAR_0__Kato Ting__VAR_1__, a genius scientist who won the __VAR_2__Nobel Prize in Chemistry__VAR_3__ in her early twenties, suffered a major __VAR_4__laboratory accident__VAR_5__ while researching a revolutionary cosmetic technology, __VAR_6__\"Beauty Gate\"__VAR_7__.\nRumor has it that \"Beauty Gate\" originally aimed to break through the limits of current whitening technology, realizing the dream of \"changing skin from the inside out at a molecular level.\" However, during the final human clinical trial phase, an accident occurred, forcing the research project to a halt. Although Kato Ting managed to survive, her appearance rapidly aged overnight due to unknown reasons. Once hailed as the \"Goddess Who Controls Time,\" she is now completely unrecognizable, sending shockwaves through both academia and the cosmetics industry.\nTo make matters worse, the company responsible for developing the \"Beauty Gate\" technology was exposed for long-term wage theft, delaying research funds, and wrongfully terminating employees under various pretexts. Following the failure of the core technology and the withdrawal of investors, the company's operations deteriorated rapidly. It now faces multiple labor disputes and lawsuits. The former star enterprise that once claimed it would change the future of humanity now leaves behind nothing but locked gates and a floor covered with resignation letters.\nAs of now, Kato Ting herself has not made any public appearances, nor has she responded to external rumors. The \"Beauty Gate\" project, which once symbolized infinite possibilities, has now become a lamentable scientific tragedy, bringing a thought-provoking end to this highly controversial legend."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-DMs",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-DMs"
+   ],
+   "key": "webpage-OnlyFun-DMs",
+   "category": "dialog",
+   "masked": "Messages"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Collections",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-Collections"
+   ],
+   "key": "webpage-OnlyFun-Collections",
+   "category": "dialog",
+   "masked": "Collections"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-AddCreditCard",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-AddCreditCard"
+   ],
+   "key": "webpage-OnlyFun-AddCreditCard",
+   "category": "dialog",
+   "masked": "Add Card"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-OnlyfunUser",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-OnlyfunUser"
+   ],
+   "key": "webpage-OnlyFun-OnlyfunUser",
+   "category": "dialog",
+   "masked": "Rin2899"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Bio",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-Bio"
+   ],
+   "key": "webpage-OnlyFun-Bio",
+   "category": "dialog",
+   "masked": "Rin2899 Profile"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-PurchaseGoods",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-PurchaseGoods"
+   ],
+   "key": "webpage-OnlyFun-PurchaseGoods",
+   "category": "dialog",
+   "masked": "Purchase Goods https:// onlyfuns.com/Rin2899"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Posts",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-Posts"
+   ],
+   "key": "webpage-OnlyFun-Posts",
+   "category": "dialog",
+   "masked": "Posts"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Media",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-Media"
+   ],
+   "key": "webpage-OnlyFun-Media",
+   "category": "dialog",
+   "masked": "Media"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-PostContent01",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-PostContent01",
+    "string_tables/Web.json::webpage-OnlyFun-PostContent02"
+   ],
+   "key": "webpage-OnlyFun-PostContent01",
+   "category": "dialog",
+   "masked": "Post Content"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Followers",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-Followers"
+   ],
+   "key": "webpage-OnlyFun-Followers",
+   "category": "dialog",
+   "masked": "Followers"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-mazing01",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-mazing01",
+    "string_tables/Web.json::webpage-OnlyFun-mazing02"
+   ],
+   "key": "webpage-OnlyFun-mazing01",
+   "category": "dialog",
+   "masked": "This is amazing!"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Dates01",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-Dates01"
+   ],
+   "key": "webpage-OnlyFun-Dates01",
+   "category": "dialog",
+   "masked": "23 Sep"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Dates02",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-Dates02"
+   ],
+   "key": "webpage-OnlyFun-Dates02",
+   "category": "dialog",
+   "masked": "Aug"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_POCE",
+   "ids": [
+    "string_tables/Web.json::webpage-ultrapatent_POCE"
+   ],
+   "key": "webpage-ultrapatent_POCE",
+   "category": "dialog",
+   "masked": "Test Report No. POCE16072613BRE"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-OnlyFun-Subscribed",
+   "ids": [
+    "string_tables/Web.json::webpage-OnlyFun-Subscribed"
+   ],
+   "key": "webpage-OnlyFun-Subscribed",
+   "category": "dialog",
+   "masked": "Subscribed"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_PW",
+   "ids": [
+    "string_tables/Web.json::webpage_SQLInjection_PW"
+   ],
+   "key": "webpage_SQLInjection_PW",
+   "category": "dialog",
+   "masked": "__VAR_0__' OR '1'='1__VAR_1__"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Title",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Title"
+   ],
+   "key": "WhiteningGate_Title",
+   "category": "dialog",
+   "masked": "Beauty Gate Project"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day1",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day1"
+   ],
+   "key": "WhiteningGate_Day1",
+   "category": "dialog",
+   "masked": "Day 1 | Concept Approved"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day1_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day1_content"
+   ],
+   "key": "WhiteningGate_Day1_content",
+   "category": "dialog",
+   "masked": "Today, the research strategy for Beauty Gate was formally established. The goal is to create an energy-conversion device that can reverse skin hyperpigmentation and aging. The preliminary theory combines high-frequency spectra with bioelectric fields to redistribute melanin and intervene in cellular aging signals, returning cells to a youthful state. Modeling indicates feasibility, but energy stability remains the key variable."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day43",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day43"
+   ],
+   "key": "WhiteningGate_Day43",
+   "category": "dialog",
+   "masked": "Day 43 | Prototype Design Complete"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day43_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day43_content"
+   ],
+   "key": "WhiteningGate_Day43_content",
+   "category": "dialog",
+   "masked": "The first-generation Beauty Gate device has been assembled. Its core consists of a spectral ring and an energy stabilizer. Tests on inorganic materials show clear lightening of color without damage to the surface structure. Team morale is high."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day117",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day117"
+   ],
+   "key": "WhiteningGate_Day117",
+   "category": "dialog",
+   "masked": "Day 117 | Animal Testing Phase"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day117_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day117_content"
+   ],
+   "key": "WhiteningGate_Day117_content",
+   "category": "dialog",
+   "masked": "Testing has been conducted on small mammals. After brief exposure, their fur lightened evenly, with no obvious tissue necrosis or inflammatory response.\nHowever, in the third batch of experiments, some subjects showed an adverse reaction after being subjected to energy overload. Their fur darkened and became coarse, accompanied by mild signs of aging. The most likely cause is cellular instability induced by energy fluctuations."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day186",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day186"
+   ],
+   "key": "WhiteningGate_Day186",
+   "category": "dialog",
+   "masked": "Day 186 | Human Testing (External Volunteers)"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day186_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day186_content"
+   ],
+   "key": "WhiteningGate_Day186_content",
+   "category": "dialog",
+   "masked": "Small-scale human trials have commenced. Most participants achieved excellent results with low-intensity exposure. Not only did their skin tone brighten and even out, but they also experienced a palpable sense of cellular revitalization—as if time were being reversed.\n\nHowever, there were isolated cases where the effects were reversed. Skin became dull, and wrinkles deepened rapidly. This likely occurred when energy demands fluctuated, pushing the process beyond the stable energy range.\n\nThere was no buffer, no warning.\nThere was only success...or a price to pay."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day243",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day243"
+   ],
+   "key": "WhiteningGate_Day243",
+   "category": "dialog",
+   "masked": "Day 243 | Investor Meeting"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day243_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day243_content"
+   ],
+   "key": "WhiteningGate_Day243_content",
+   "category": "dialog",
+   "masked": "Once the data was released, the funding poured in. There were discussions of the Nobel Prize in the conference room. I was ushered onto the stage and hailed as \"the Goddess of Time.\"\n\nThe applause was louder than the risks. They cared about scalability, patents, and market potential. They were less concerned about the energy threshold teetering on the brink of collapse. As an aside, the investors did not look at me kindly. One even made an outrageous demand after the meeting: \"I want your eggs. Name your price.\" I know I'm attractive, but I don't want to have a child with a fool."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day346",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day346"
+   ],
+   "key": "WhiteningGate_Day346",
+   "category": "dialog",
+   "masked": "Day 346 | Decision to Conduct Self-Experimentation"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day346_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day346_content"
+   ],
+   "key": "WhiteningGate_Day346_content",
+   "category": "dialog",
+   "masked": "To speed up progress, I decided to enter the Beauty Gate myself for high-intensity testing. I adjusted the device to its theoretically optimal settings and attempted to stabilize the energy output manually.\n\nIf I succeed, I will become the proof.\nIf I fail, I will at least know the limit."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day412",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day412"
+   ],
+   "key": "WhiteningGate_Day412",
+   "category": "dialog",
+   "masked": "Day 412 | Self-Experimentation Record"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day412_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day412_content"
+   ],
+   "key": "WhiteningGate_Day412_content",
+   "category": "dialog",
+   "masked": "At startup, everything proceeded as expected. My body felt lighter. My vision washed white, as though time were washing me away.\n\nAt thirty seconds, the energy became unstable.\nAt forty seconds, the phases fell out of sync.\n\nThe reversal occurred. I watched in the mirror as my skin became unnaturally rough and dull. Fine lines splintered rapidly across my face, as though time had been compressed and accelerated.\nThe energy was insufficient to complete the conversion and instead triggered a degradation response."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day417",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day417"
+   ],
+   "key": "WhiteningGate_Day417",
+   "category": "dialog",
+   "masked": "Day 417 | Consequence Assessment"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day417_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day417_content"
+   ],
+   "key": "WhiteningGate_Day417_content",
+   "category": "dialog",
+   "masked": "My physical condition remains unstable. The changes to my appearance have not fully reversed. I have even noticed a surge in my own libido—something I didn't include in the report, leaving me to handle it on my own at night.\n\nTeam morale has plummeted. The investors responded swiftly. Just yesterday, we were discussing a Nobel Prize nomination. Today there is only risk assessment. But they're not disappointed in the experiment. I can tell from the look in their eyes. They're disgusted by my face."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day422",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day422"
+   ],
+   "key": "WhiteningGate_Day422",
+   "category": "dialog",
+   "masked": "Day 422 | Divestment Notice"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day422_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day422_content"
+   ],
+   "key": "WhiteningGate_Day422_content",
+   "category": "dialog",
+   "masked": "The formal document arrived. The tone is precise and cool. Not a word wasted. Back then, they said it would change the world. Now, they say it doesn't fit the model.\n\nApplause and divestment…\n\nMerely the same logic playing out at different points in time."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day443",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day443"
+   ],
+   "key": "WhiteningGate_Day443",
+   "category": "dialog",
+   "masked": "Day 443 | Divestment Complete"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day443_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day443_content"
+   ],
+   "key": "WhiteningGate_Day443_content",
+   "category": "dialog",
+   "masked": "All funding has officially been withdrawn.\n\nThe speed at which the balance sheet hit zero was even more impressive than the initial growth curve. Those who once spoke of Nobel Prizes in meetings now economize on words even when replying to emails. Trust, it turns out, is the variable that capital optimizes most easily."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day489",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day489"
+   ],
+   "key": "WhiteningGate_Day489",
+   "category": "dialog",
+   "masked": "Day 489 | Team Disbanded"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day489_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day489_content"
+   ],
+   "key": "WhiteningGate_Day489_content",
+   "category": "dialog",
+   "masked": "The core members left one by one. Some were poached by larger companies, some changed roles, and some left the field entirely. It wasn't a betrayal. They simply returned to reality. All that remained were the equipment, the data, and one error that had yet to be resolved.\n\nThe lab fell silent. So quiet that I could hear the hum of the machinery. It seemed to remind me that I hadn't given up yet."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day503",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day503"
+   ],
+   "key": "WhiteningGate_Day503",
+   "category": "dialog",
+   "masked": "Day 503 | Record of Physical Condition"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day503_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day503_content"
+   ],
+   "key": "WhiteningGate_Day503_content",
+   "category": "dialog",
+   "masked": "The effects of the experimentation on myself persist. The affected areas have not fully recovered and show signs of spreading; agitation even exacerbates the condition. I still need at least seven orgasms a day just to sleep.\n\nFor now, I can only suppress the abnormal cellular response with medication. Its effect is limited, and the cost is extremely high. Every day, I lose money just making sure things don't get worse. This feeling is an even higher price to pay than my failure."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day517",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day517"
+   ],
+   "key": "WhiteningGate_Day517",
+   "category": "dialog",
+   "masked": "Day 517 | Reality Check"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day517_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day517_content"
+   ],
+   "key": "WhiteningGate_Day517_content",
+   "category": "dialog",
+   "masked": "Maintaining the status quo requires money.\n\nRestoring my body requires money.\n\nContinuing research on the Beauty Gate requires even more money."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day532",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day532"
+   ],
+   "key": "WhiteningGate_Day532",
+   "category": "dialog",
+   "masked": "Day 532 | Decision"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day532_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day532_content"
+   ],
+   "key": "WhiteningGate_Day532_content",
+   "category": "dialog",
+   "masked": "I won't give up on the Beauty Gate. If it can destroy me, then it should also be able to fix me.\n\nThe question has never been whether the gate should exist, but who can make it all the way through."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day548",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day548"
+   ],
+   "key": "WhiteningGate_Day548",
+   "category": "dialog",
+   "masked": "Day 548 | An Unusual Letter"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day548_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day548_content"
+   ],
+   "key": "WhiteningGate_Day548_content",
+   "category": "dialog",
+   "masked": "Today, I received a letter from Yorozumi.\n\nThe subject line was brief:\n\"Special Hire Notice\"\nThe contents were even simpler:\nAn invitation to join them,\nwith only one term…\nTo do whatever I want.\nNo mention of risk.\nNo mention of returns.\nNot even a mention of restrictions.\nTerms like these are more dangerous than oversight.\nAnd more telling."
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day550",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day550"
+   ],
+   "key": "WhiteningGate_Day550",
+   "category": "dialog",
+   "masked": "Day 550 | Assessment"
+  },
+  {
+   "id": "string_tables/Web.json::WhiteningGate_Day550_content",
+   "ids": [
+    "string_tables/Web.json::WhiteningGate_Day550_content"
+   ],
+   "key": "WhiteningGate_Day550_content",
+   "category": "dialog",
+   "masked": "They know about the Beauty Gate. Both its successes and its failures. But they don't want the data. \n\nIs that trust?\nOr do they simply not care?\nWhat do they want?\n\nEither way, I have no choice. I need a chance to prove myself. Whatever it takes."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist"
+   ],
+   "key": "WanJian_Specialist",
+   "category": "dialog",
+   "masked": "Yorozumi Special Hire"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day1",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day1"
+   ],
+   "key": "WanJian_Specialist_Day1",
+   "category": "dialog",
+   "masked": "Day 1 | Arrival"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day1_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day1_content"
+   ],
+   "key": "WanJian_Specialist_Day1_content",
+   "category": "dialog",
+   "masked": "I joined Yorozumi.\nThere was no onboarding, no introductions, not even any superfluous formalities.\n\nAfter I checked in, the System automatically notified me:\n\"This company encourages the acquisition of capital by any means, including—but not limited to—appropriating the salaries of others.\"\n\nThere were very few rules. Or rather, only a single rule remained. I suddenly realized that they wanted to see what I was capable of.\n\nBring it on."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day3",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day3"
+   ],
+   "key": "WanJian_Specialist_Day3",
+   "category": "dialog",
+   "masked": "Day 3 | Observing the Environment"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day3_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day3_content"
+   ],
+   "key": "WanJian_Specialist_Day3_content",
+   "category": "dialog",
+   "masked": "\"Bizarre\" is the only word to describe this company. I have no idea what anyone does. There is no pattern to anyone's behavior. There was a time when investors used clauses in contracts to put constraints on my work. Here, they cannot even be bothered to write down the rules."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day5",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day5"
+   ],
+   "key": "WanJian_Specialist_Day5",
+   "category": "dialog",
+   "masked": "Day 5 | Job Assignment"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day5_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day5_content"
+   ],
+   "key": "WanJian_Specialist_Day5_content",
+   "category": "dialog",
+   "masked": "The System assigned me a role.\nI'm now the cafeteria lunch lady.\nThere was no room for negotiation.\nNo explanation given.\nThere was a single note attached:\n\"You are free to use the kitchen.\"\nI stood before the boiler and watched the steam rise.\nThat was not the smell of food.\nIt was the smell of opportunity."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day22",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day22"
+   ],
+   "key": "WanJian_Specialist_Day22",
+   "category": "dialog",
+   "masked": "Day 22 | Experiment Restarted"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day22_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day22_content"
+   ],
+   "key": "WanJian_Specialist_Day22_content",
+   "category": "dialog",
+   "masked": "I started some small-scale experiments in the kitchen. Using the equipment on hand, I modified the energy output. I used the gas stove for heat, and metal containers became makeshift resonance chambers. A scaled-down version of the first-generation Beauty Gate began to take shape—unstable, but familiar.\n\nPeople assumed I was cooking. In a way, they weren't wrong. The ingredients were just a little bit different."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day30",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day30"
+   ],
+   "key": "WanJian_Specialist_Day30",
+   "category": "dialog",
+   "masked": "Day 30 | Understanding the System"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day30_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day30_content"
+   ],
+   "key": "WanJian_Specialist_Day30_content",
+   "category": "dialog",
+   "masked": "Yorozumi does not care about results.\nIt simply provides an environment.\nAn environment that lays bare one's true nature."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day82",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day82"
+   ],
+   "key": "WanJian_Specialist_Day82",
+   "category": "dialog",
+   "masked": "Day 82 | Personnel Record"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day82_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day82_content"
+   ],
+   "key": "WanJian_Specialist_Day82_content",
+   "category": "dialog",
+   "masked": "Every day, I repeat the same routine. I cook, and I serve meals. I'm constantly overhearing workplace gossip. People seem less guarded with their words around the \"lunch lady\" persona I've adopted.\n\nIori is gentle, naive, and sweet. She is easily swayed and has a very close relationship with her father. Ann has a fiery personality and intense feelings for Iori. I can do something with that. Itsuki is a department manager. I once caught him picking out and wearing dirty underwear that people had left behind in the laundry room. A total pervert. A while back, an investor mentioned something called \"Corpus Coast.\" It could be an opening. Himari is the manager's wife and secretary. She comes into my kitchen to make boxed lunches for her husband every day. It makes me envy and resent her. Rin is a department supervisor. She keeps two cats at home and loses all judgment when it comes to them. Perhaps I can steer her towards my goals by using...unconventional means.\n\nI haven't fully sussed out the other colleagues yet, but there is talk among the men of a secret group that they call the \"Gentlemen's Club.\" It could become an obstacle. I need to deal with that first."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day112",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day112"
+   ],
+   "key": "WanJian_Specialist_Day112",
+   "category": "dialog",
+   "masked": "Day 112 | Stealing Smiles"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day112_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day112_content"
+   ],
+   "key": "WanJian_Specialist_Day112_content",
+   "category": "dialog",
+   "masked": "While getting their meals, two employees got into an argument over someone cutting in line. I stepped in and finally got them to quiet down. To my surprise, they seemed to redirect their anger at me and began making jokes about my body and age...\n\nAh! I think I still have some __VAR_0__muscle relaxant__VAR_1__ left. I've been looking for a chance to experiment on a…live subject. How serendipitous..."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day277",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day277"
+   ],
+   "key": "WanJian_Specialist_Day277",
+   "category": "dialog",
+   "masked": "Day 277 | Sales Competition"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day277_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day277_content"
+   ],
+   "key": "WanJian_Specialist_Day277_content",
+   "category": "dialog",
+   "masked": "Today, at the System's request, I hosted a sales competition. The company gave me a bonus for doing it. It was a substantial amount. The event ran smoothly. However, a medical incident occurred, so some of my bonus was deducted. I will need to pay more attention next time."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day326",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day326"
+   ],
+   "key": "WanJian_Specialist_Day326",
+   "category": "dialog",
+   "masked": "Day 326 | CTO"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day326_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day326_content"
+   ],
+   "key": "WanJian_Specialist_Day326_content",
+   "category": "dialog",
+   "masked": "The CTO is highly capable. He is a lecherous man, and he's always accompanied by his dog. Had I not ruined him, he would likely hold a position of some standing at the Gentlemen's Club. Given his expertise, if he could help me write a consumption model, it might greatly reduce the Beauty Gate's energy requirements.\n\nFor the first time, I told him the truth about my condition. I had hoped for some sympathy, but he was only interested in applying his skills to things like invisible seat cushions. Even my attempts to seduce him with old photos proved futile. If he could restore me, what would it matter if it cost me my body and soul? But if I cannot have that, then someone who knows my secret simply cannot be allowed to exist."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day433",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day433"
+   ],
+   "key": "WanJian_Specialist_Day433",
+   "category": "dialog",
+   "masked": "Day 433 | Special Hire"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day433_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day433_content"
+   ],
+   "key": "WanJian_Specialist_Day433_content",
+   "category": "dialog",
+   "masked": "I heard that another \"special hire\" would arrive today. As a special hire myself, I understand what that means. I have been here for over a year. Things have calmed down, and my plans are on track. I have a bad feeling. Should I get rid of him?"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day478",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day478"
+   ],
+   "key": "WanJian_Specialist_Day478",
+   "category": "dialog",
+   "masked": "Day 478 | Strange Noises"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day478_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day478_content"
+   ],
+   "key": "WanJian_Specialist_Day478_content",
+   "category": "dialog",
+   "masked": "Something isn't right. All my plans for monetization have gone haywire. If it were just one, it might be an accident, but with everything going wrong, someone must be behind it."
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day492",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day492"
+   ],
+   "key": "WanJian_Specialist_Day492",
+   "category": "dialog",
+   "masked": "Day 492 | Die"
+  },
+  {
+   "id": "string_tables/Web.json::WanJian_Specialist_Day492_content",
+   "ids": [
+    "string_tables/Web.json::WanJian_Specialist_Day492_content"
+   ],
+   "key": "WanJian_Specialist_Day492_content",
+   "category": "dialog",
+   "masked": "DieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDieDie!\n\nHow dare you get in my way? I won't stop at merely getting you fired."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project"
+   ],
+   "key": "Sisters_Project",
+   "category": "dialog",
+   "masked": "Society of Sacred Sisters Project"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day1",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day1"
+   ],
+   "key": "Sisters_Project_Day1",
+   "category": "dialog",
+   "masked": "Day 1 | Religion"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day1_content",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day1_content"
+   ],
+   "key": "Sisters_Project_Day1_content",
+   "category": "dialog",
+   "masked": "The Gentlemen's Club gave me an idea. Religion has always been a spiritual refuge. If I destroyed the Gentlemen's Club, their refuge would vanish. Libido is a powerful lure, and the very thing that generates my revenue. Ann also needs a way to advance her relationship, and I can give her that."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day5",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day5"
+   ],
+   "key": "Sisters_Project_Day5",
+   "category": "dialog",
+   "masked": "Day 5 | Society of Sacred Sisters"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day5_content",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day5_content"
+   ],
+   "key": "Sisters_Project_Day5_content",
+   "category": "dialog",
+   "masked": "A good religious leader needs to have charisma. I have set up a website and written some fictional history. Before I reveal my miracles, I need to make the people desperate for them."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day12",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day12"
+   ],
+   "key": "Sisters_Project_Day12",
+   "category": "dialog",
+   "masked": "Day 12 | Ann"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day12_content",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day12_content"
+   ],
+   "key": "Sisters_Project_Day12_content",
+   "category": "dialog",
+   "masked": "I used a cloak and a voice changer to slip into Ann's room. It was dim and cluttered, with photos of Iori plastered all over the walls. It seemed she had been pulling strings behind the scenes for quite some time. I didn't mind that at all.\n\nAnn is just like me. She's someone who will stop at nothing to get what she wants. Iori's father was bound to become a casualty of her ambition. I gave Ann the prescription. She was startled, but once I explained the pros and cons, she immediately understood what to do. I loved the look in her eyes at that moment."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day22",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day22"
+   ],
+   "key": "Sisters_Project_Day22",
+   "category": "dialog",
+   "masked": "Day 22 | First Blessed Assembly"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day22_content",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day22_content"
+   ],
+   "key": "Sisters_Project_Day22_content",
+   "category": "dialog",
+   "masked": "The first Blessed Assembly was a huge success. It drew a larger crowd than expected. Ann proved to be an excellent assistant. She promoted the gathering discreetly within the company. People really like her Society of Sacred Sisters robes. But one Sacred Sister won't be enough if we want to keep up this momentum. I hope what she's planning at the hospital goes smoothly, too."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day45",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day45"
+   ],
+   "key": "Sisters_Project_Day45",
+   "category": "dialog",
+   "masked": "Day 45 | Two Sacred Sisters"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day45_content",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day45_content"
+   ],
+   "key": "Sisters_Project_Day45_content",
+   "category": "dialog",
+   "masked": "It seems the plan was a success. Iori has joined the ranks of the Sacred Sisters. Having both a black and white Sacred Sister is an excellent marketing gimmick. With their \"holy water,\" the Society of Sacred Sisters can generate a steady stream of cash, and Ann can have her…reward. A win-win."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day92",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day92"
+   ],
+   "key": "Sisters_Project_Day92",
+   "category": "dialog",
+   "masked": "Day 92 | Miracle"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day92_content",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day92_content"
+   ],
+   "key": "Sisters_Project_Day92_content",
+   "category": "dialog",
+   "masked": "In just three short months, the Society of Sacred Sisters has brought in considerable profit. But to secure the people's faith, I need to pull off a few miracles. I'm going to have to stage some magic with the short-range teleportation device that won me the Nobel Prize, plus a little light show. That'll be enough to make the whole thing look convincing."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day125",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day125"
+   ],
+   "key": "Sisters_Project_Day125",
+   "category": "dialog",
+   "masked": "Day 125 | Holy Water Supply Cut Off"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day125_content",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day125_content"
+   ],
+   "key": "Sisters_Project_Day125_content",
+   "category": "dialog",
+   "masked": "Why has the supply of holy water been cut off? Even when I question her directly, she refuses to tell me."
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day144",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day144"
+   ],
+   "key": "Sisters_Project_Day144",
+   "category": "dialog",
+   "masked": "Day 144 | Something's Wrong"
+  },
+  {
+   "id": "string_tables/Web.json::Sisters_Project_Day144_content",
+   "ids": [
+    "string_tables/Web.json::Sisters_Project_Day144_content"
+   ],
+   "key": "Sisters_Project_Day144_content",
+   "category": "dialog",
+   "masked": "Ann seems to have held a Blessed Assembly behind my back while I was away. What exactly did she do?"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project"
+   ],
+   "key": "Snowwhite_Project",
+   "category": "dialog",
+   "masked": "Snow White Project"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day1",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day1"
+   ],
+   "key": "Snowwhite_Project_Day1",
+   "category": "dialog",
+   "masked": "Day 1 | Rin Nakano"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day1_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day1_content"
+   ],
+   "key": "Snowwhite_Project_Day1_content",
+   "category": "dialog",
+   "masked": "Today, I ran into Rin Nakano at the serving window. The moment she walked in, the people around her instantly moved aside. It wasn't out of politeness, but habit. I greeted her with my usual smile and said, \"The stew is delicious today.\" She glanced at it and replied flatly, \"Eating too much meat will make you fat. I don't want to end up like you.\"\n\nHer tone was cool. Like a knife slicing through vegetables. She was devoid of emotion. I didn't respond. I simply served her her meal. But that remark lingered at the bottom of the pot. Simmering slowly."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day4",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day4"
+   ],
+   "key": "Snowwhite_Project_Day4",
+   "category": "dialog",
+   "masked": "Day 4 | Target Analysis"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day4_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day4_content"
+   ],
+   "key": "Snowwhite_Project_Day4_content",
+   "category": "dialog",
+   "masked": "Rin Nakano. Supervisor.\n\nStrong need for control and an inflated sense of self-importance. I occasionally see her \"punish\" male colleagues. Despite the seemingly harsh treatment, the recipients wear smiles on their faces.\n\nObservations:\nOutwardly domineering, yet emotionally guarded. Has a weakness for cats. Direct pressure is ineffective. I have to find a crack to exploit. The more successful people like this are at work, the more fragile they are inside."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day8",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day8"
+   ],
+   "key": "Snowwhite_Project_Day8",
+   "category": "dialog",
+   "masked": "Day 8 | Preparing the Bait"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day8_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day8_content"
+   ],
+   "key": "Snowwhite_Project_Day8_content",
+   "category": "dialog",
+   "masked": "I've discovered that her cat often spends time on the balcony. Meanwhile, the Society of Sacred Sisters project is progressing smoothly. The catnip discovered in Iori's room is exceptionally potent. Tests show it is far more effective than alternatives currently on the market. The materials are ready. The opening has been identified."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day32",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day32"
+   ],
+   "key": "Snowwhite_Project_Day32",
+   "category": "dialog",
+   "masked": "Day 32 | Plan Execution"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day32_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day32_content"
+   ],
+   "key": "Snowwhite_Project_Day32_content",
+   "category": "dialog",
+   "masked": "I pulled the car up to the company entrance, disguised as a delivery driver. I parked directly below the balcony. From the driver's seat, I remotely controlled a drone with the catnip tied to it. As expected, the cat made contact and landed safely on the roof of the car. I made a quick getaway.\n\nOn a later inspection, I discovered a camera hidden inside the cat's collar. Fortunately, the camera's feed cut out as soon as it was outside of signal range. After dismantling the device, I traced the signal back to its source. I successfully accessed the indoor video feed. \n\nThis is a golden opportunity. Proceeding to the next phase."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day35",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day35"
+   ],
+   "key": "Snowwhite_Project_Day35",
+   "category": "dialog",
+   "masked": "Day 35 | Pet Communicator"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day35_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day35_content"
+   ],
+   "key": "Snowwhite_Project_Day35_content",
+   "category": "dialog",
+   "masked": "I created a website for \"pet psychics.\"\n\nI came up with three accounts and used bots to flood the system with reviews and dominate the rankings. The goal was to ensure that whichever profile the target chose, they would ultimately reach me. \n\nAt night, when no one was around, I inserted a USB drive with a Trojan horse into the target's personal computer. Every web ad that pops up will lead to the pet communicator site I created. To prevent them from simply searching for alternatives, I boosted my visibility and optimized keywords to make sure my plan was foolproof.\n\nThe problem is, I also received messages from random strangers. This scam site won't hold up forever. This step is crucial. She'll only trust me if she finds me of her own accord."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day45",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day45"
+   ],
+   "key": "Snowwhite_Project_Day45",
+   "category": "dialog",
+   "masked": "Day 45 | The Cat"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day45_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day45_content"
+   ],
+   "key": "Snowwhite_Project_Day45_content",
+   "category": "dialog",
+   "masked": "This black cat is called Omega and has beautiful heterochromia. Terrible taste in names.\n\nI keep it in the kitchen (my laboratory), and it's surprisingly well-behaved. It usually just eats leftovers and doesn't make much noise at all. But my funds are limited. If things don't go to plan... Well, don't blame me if I have to sell it off. Before that, though, I should probably pick up some cat litter and a cat tree."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day55",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day55"
+   ],
+   "key": "Snowwhite_Project_Day55",
+   "category": "dialog",
+   "masked": "Day 55 | Hooked"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day55_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day55_content"
+   ],
+   "key": "Snowwhite_Project_Day55_content",
+   "category": "dialog",
+   "masked": "The Snow White account received a message from Rin Nakano. Using the black cat and surveillance information, I quickly established trust. Only one thing remains: I have to tell a story."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day66",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day66"
+   ],
+   "key": "Snowwhite_Project_Day66",
+   "category": "dialog",
+   "masked": "Day 66 | Omega"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day66_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day66_content"
+   ],
+   "key": "Snowwhite_Project_Day66_content",
+   "category": "dialog",
+   "masked": "I was just sitting there, exhausted after today's experiment. It came over to me on its own.\n\n...\n\nI petted it. Hey, I'm the bad guy who kidnapped you, remember? Hmm... This little cutie is actually pretty nice. After everything I've been through, maybe even I could use a little comfort for the soul. Maybe I am not as cold-blooded as I thought…"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day82",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day82"
+   ],
+   "key": "Snowwhite_Project_Day82",
+   "category": "dialog",
+   "masked": "Day 82 | Vampire"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day82_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day82_content"
+   ],
+   "key": "Snowwhite_Project_Day82_content",
+   "category": "dialog",
+   "masked": "Rin Nakano has started trying to haggle. It looks like I have drained most of her funds already. I gave her a bit of devilish advice. I told her to start an OF account. With her body, she shouldn't have any trouble making a little cash."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day102",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day102"
+   ],
+   "key": "Snowwhite_Project_Day102",
+   "category": "dialog",
+   "masked": "Day 102 | OF"
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day102_content",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day102_content"
+   ],
+   "key": "Snowwhite_Project_Day102_content",
+   "category": "dialog",
+   "masked": "In just twenty days, her follower count has skyrocketed. She's amassed a large following without ever even showing her face. She posts photos of her feet and legs, and even sells used underwear and socks. It seems like she'll stop at nothing, without realizing that all that money will end up in my pocket."
+  },
+  {
+   "id": "string_tables/Web.json::Snowwhite_Project_Day130",
+   "ids": [
+    "string_tables/Web.json::Snowwhite_Project_Day130"
+   ],
+   "key": "Snowwhite_Project_Day130",
+   "category": "dialog",
+   "masked": "Day 130 | The Manager"
+  }
+ ]
+}

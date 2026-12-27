@@ -1,0 +1,1860 @@
+{
+ "chunk": "c11",
+ "table": "Himari",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Himari.json::Himari_commission_002",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_002"
+   ],
+   "key": "Himari_commission_002",
+   "category": "dialog",
+   "masked": "\"Yes, I'm __VAR_0__. At your service!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_001",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_001"
+   ],
+   "key": "Itsuki_Intro_001",
+   "category": "dialog",
+   "masked": "\"So you're the new hire... __VAR_0__, was it?\""
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_give_yardshroom",
+   "ids": [
+    "string_tables/Himari.json::mushroom_give_yardshroom"
+   ],
+   "key": "mushroom_give_yardshroom",
+   "category": "dialog",
+   "masked": "Give Backyard Mushroom (Owned: __VAR_0__)"
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_give_godmeat",
+   "ids": [
+    "string_tables/Himari.json::mushroom_give_godmeat"
+   ],
+   "key": "mushroom_give_godmeat",
+   "category": "dialog",
+   "masked": "Give Flesh of the Gods (Owned: __VAR_0__)"
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_give_blueshroom",
+   "ids": [
+    "string_tables/Himari.json::mushroom_give_blueshroom"
+   ],
+   "key": "mushroom_give_blueshroom",
+   "category": "dialog",
+   "masked": "Give Blue Mushroom (Owned: __VAR_0__)"
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Daily_001",
+   "ids": [
+    "string_tables/Himari.json::Himari_Daily_001"
+   ],
+   "key": "Himari_Daily_001",
+   "category": "dialog",
+   "masked": "\"A woman's intuition is always spot on.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Daily_002",
+   "ids": [
+    "string_tables/Himari.json::Himari_Daily_002"
+   ],
+   "key": "Himari_Daily_002",
+   "category": "dialog",
+   "masked": "\"Every __VAR_0__Monday, Wednesday, and Friday morning__VAR_1__, I come here to borrow the kitchen and prepare lunch boxes for my husband for the next few days.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_001",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_001"
+   ],
+   "key": "Himari_commission_001",
+   "category": "dialog",
+   "masked": "\"Hmm? Are you the new guy?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_003",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_003"
+   ],
+   "key": "Himari_commission_003",
+   "category": "dialog",
+   "masked": "\"I'm the __VAR_0__secretary__VAR_1__ to your department manager, and I'm also his __VAR_2__wife__VAR_3__. My name is __VAR_4__Himari Kimura__VAR_5__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_004",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_004"
+   ],
+   "key": "Himari_commission_004",
+   "category": "dialog",
+   "masked": "\"Wow. He must be a pretty lucky man to have such a beautiful woman as his secretary... Let alone his wife!\" "
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_005",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_005"
+   ],
+   "key": "Himari_commission_005",
+   "category": "dialog",
+   "masked": "\"Hehe... You've got quite a way with words! Actually, there is a small favor I wanted to ask you...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_006",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_006"
+   ],
+   "key": "Himari_commission_006",
+   "category": "dialog",
+   "masked": "\"Oh? I know I just said I'm at your service, but...what could you need from a guy like me? I'm just a rookie!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_007",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_007"
+   ],
+   "key": "Himari_commission_007",
+   "category": "dialog",
+   "masked": "\"Actually, that's exactly why you're perfect for this little task... Since nobody knows what your job actually is, they won't think anything you're up to is suspicious!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_008",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_008"
+   ],
+   "key": "Himari_commission_008",
+   "category": "dialog",
+   "masked": "\"To be honest, I...suspect __VAR_0__my husband is having an affair__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_009",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_009"
+   ],
+   "key": "Himari_commission_009",
+   "category": "dialog",
+   "masked": "\"Sh-should...you really be telling me this?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_010",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_010"
+   ],
+   "key": "Himari_commission_010",
+   "category": "dialog",
+   "masked": "\"The other day, I smelled __VAR_0__perfume__VAR_1__ on our sofa... It didn't belong to me.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_011",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_011"
+   ],
+   "key": "Himari_commission_011",
+   "category": "dialog",
+   "masked": "\"It smelled cheap... I just know it belonged to some tramp he's been messing around with.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_012",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_012"
+   ],
+   "key": "Himari_commission_012",
+   "category": "dialog",
+   "masked": "\"You know, we used to be inseparable... We'd even shower together every single day!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_013",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_013"
+   ],
+   "key": "Himari_commission_013",
+   "category": "dialog",
+   "masked": "\"But ever since he came back from his last business trip, he's avoided me... Especially when he's getting dressed. I bet he's hiding a hickey or something...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_014",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_014"
+   ],
+   "key": "Himari_commission_014",
+   "category": "dialog",
+   "masked": "\"Help me find some piece of __VAR_0__evidence__VAR_1__ to prove it... Maybe I can offer you a little reward.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_015",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_015"
+   ],
+   "key": "Himari_commission_015",
+   "category": "dialog",
+   "masked": "\"A reward? What kind of reward...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_016",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_016"
+   ],
+   "key": "Himari_commission_016",
+   "category": "dialog",
+   "masked": "\"Don't play dumb! Your eyes have been glued to my rack since the moment you walked in here...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_017",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_017"
+   ],
+   "key": "Himari_commission_017",
+   "category": "dialog",
+   "masked": "\"H-hey! I... I'm a complete gentleman! I'm just...eager to help!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_018",
+   "ids": [
+    "string_tables/Himari.json::Himari_commission_018"
+   ],
+   "key": "Himari_commission_018",
+   "category": "dialog",
+   "masked": "\"Whatever... Alright then, I'll leave it to you!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Daily_001",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Daily_001"
+   ],
+   "key": "Itsuki_Daily_001",
+   "category": "dialog",
+   "masked": "\"The weather is great. What a perfect day for work!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_002",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_002"
+   ],
+   "key": "Itsuki_Intro_002",
+   "category": "dialog",
+   "masked": "\"That's me! Looking forward to working with you!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_003",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_003"
+   ],
+   "key": "Itsuki_Intro_003",
+   "category": "dialog",
+   "masked": "\"I'm Itsuki Kimura. I'll be your manager.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_004",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_004"
+   ],
+   "key": "Itsuki_Intro_004",
+   "category": "dialog",
+   "masked": "\"Welcome to our big family!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_005",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_005"
+   ],
+   "key": "Itsuki_Intro_005",
+   "category": "dialog",
+   "masked": "\"I assume you have already heard about the...unique nature of our department.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_006",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_006"
+   ],
+   "key": "Itsuki_Intro_006",
+   "category": "dialog",
+   "masked": "\"I'm told that you're a 'special recruit.' \""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_007",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_007"
+   ],
+   "key": "Itsuki_Intro_007",
+   "category": "dialog",
+   "masked": "\"Honestly, I'm not sure of the details myself...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_008",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_008"
+   ],
+   "key": "Itsuki_Intro_008",
+   "category": "dialog",
+   "masked": "\"That's fine.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_009",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_009"
+   ],
+   "key": "Itsuki_Intro_009",
+   "category": "dialog",
+   "masked": "\"I couldn't care less who you know from upper management, and I have zero interest in finding out.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_010",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_010"
+   ],
+   "key": "Itsuki_Intro_010",
+   "category": "dialog",
+   "masked": "\"But let me be clear about one thing.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_011",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_011"
+   ],
+   "key": "Itsuki_Intro_011",
+   "category": "dialog",
+   "masked": "\"Even if you are a special recruit, there'll be no special treatment from me.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_012",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_012"
+   ],
+   "key": "Itsuki_Intro_012",
+   "category": "dialog",
+   "masked": "\"I'm a man of principles. I've always believed only one thing: 'Without rules, we'll get nowhere!'\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_013",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_013"
+   ],
+   "key": "Itsuki_Intro_013",
+   "category": "dialog",
+   "masked": "\"You'll come to learn I place great importance on __VAR_0__rules__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_014",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_014"
+   ],
+   "key": "Itsuki_Intro_014",
+   "category": "dialog",
+   "masked": "\"And I only have one standard... Unconditional obedience!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_015",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_015"
+   ],
+   "key": "Itsuki_Intro_015",
+   "category": "dialog",
+   "masked": "\"All your assignments will go through me.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_016",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_016"
+   ],
+   "key": "Itsuki_Intro_016",
+   "category": "dialog",
+   "masked": "\"And I'm the only one who knows everyone's roles in this department.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_017",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_017"
+   ],
+   "key": "Itsuki_Intro_017",
+   "category": "dialog",
+   "masked": "\"But your case seems to be somewhat of an...exception.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_018",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_018"
+   ],
+   "key": "Itsuki_Intro_018",
+   "category": "dialog",
+   "masked": "\"Because you're so...special...your tasks will be handed down directly from the higher-ups.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_019",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_019"
+   ],
+   "key": "Itsuki_Intro_019",
+   "category": "dialog",
+   "masked": "\"But I'm still the one overseeing the results!\" "
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_020",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_020"
+   ],
+   "key": "Itsuki_Intro_020",
+   "category": "dialog",
+   "masked": "\"In other words, as long as your performance meets my standard, we won't have a problem...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_021",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_021"
+   ],
+   "key": "Itsuki_Intro_021",
+   "category": "dialog",
+   "masked": "\"But if you fall short...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_022",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_022"
+   ],
+   "key": "Itsuki_Intro_022",
+   "category": "dialog",
+   "masked": "\"Well... That'll blow back on your supervisor. You wouldn't want to make things difficult for her now, would you?\"  "
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_023",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_023"
+   ],
+   "key": "Itsuki_Intro_023",
+   "category": "dialog",
+   "masked": "\"We're all part of the same system, you see.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_024",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_024"
+   ],
+   "key": "Itsuki_Intro_024",
+   "category": "dialog",
+   "masked": "\"So as long as everyone does their job, things will go smoothly.\" "
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_025",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_025"
+   ],
+   "key": "Itsuki_Intro_025",
+   "category": "dialog",
+   "masked": "\"Don't go sticking your nose in anything that doesn't concern you.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_026",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_026"
+   ],
+   "key": "Itsuki_Intro_026",
+   "category": "dialog",
+   "masked": "\"There are certain things you shouldn't see...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_027",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_027"
+   ],
+   "key": "Itsuki_Intro_027",
+   "category": "dialog",
+   "masked": "\"So don't go snooping around!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Intro_028",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_Intro_028"
+   ],
+   "key": "Itsuki_Intro_028",
+   "category": "dialog",
+   "masked": "\"Yes, sir! Understood! You can count on me!\""
+  },
+  {
+   "id": "string_tables/Himari.json::room_intro",
+   "ids": [
+    "string_tables/Himari.json::room_intro"
+   ],
+   "key": "room_intro",
+   "category": "dialog",
+   "masked": "\"I don't know who lived in my room before me, but they must've been a very \"elegant\" person.\""
+  },
+  {
+   "id": "string_tables/Himari.json::room_secret_passage_intro",
+   "ids": [
+    "string_tables/Himari.json::room_secret_passage_intro"
+   ],
+   "key": "room_secret_passage_intro",
+   "category": "dialog",
+   "masked": "There's some kind of hidden compartment behind the wardrobe. Go in and check it out?"
+  },
+  {
+   "id": "string_tables/Himari.json::room_secret_passage_unlock",
+   "ids": [
+    "string_tables/Himari.json::room_secret_passage_unlock"
+   ],
+   "key": "room_secret_passage_unlock",
+   "category": "dialog",
+   "masked": "A little bit of light is shining through onto a latch. Opening it will clear the way. Do you want to open it?"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_intro",
+   "ids": [
+    "string_tables/Himari.json::double_mirror_intro"
+   ],
+   "key": "double_mirror_intro",
+   "category": "dialog",
+   "masked": "\"Th-this is...a two-way mirror! Who would do something so vile? It's sick! It's obscene! It's...exactly what I was looking for!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_001",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_001"
+   ],
+   "key": "Itsuki_shower_001",
+   "category": "dialog",
+   "masked": "\"Huh? I didn't install a camera in the bathroom to see that...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_002",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_002"
+   ],
+   "key": "Itsuki_shower_002",
+   "category": "dialog",
+   "masked": "\"But why do these marks on the manager's body look like...bra straps?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_003",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_003"
+   ],
+   "key": "Itsuki_shower_003",
+   "category": "dialog",
+   "masked": "\"Is this why he refuses to shower with Himari?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_004",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_004"
+   ],
+   "key": "Itsuki_shower_004",
+   "category": "dialog",
+   "masked": "\"Heh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_005",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_005"
+   ],
+   "key": "Itsuki_shower_005",
+   "category": "dialog",
+   "masked": "\"*sigh*... I've still got these annoying tan lines from the trip to the __VAR_0__Saint Coast__VAR_1__...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_006",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_006"
+   ],
+   "key": "Itsuki_shower_006",
+   "category": "dialog",
+   "masked": "\"My wife is getting more and more suspicious...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_007",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_007"
+   ],
+   "key": "Itsuki_shower_007",
+   "category": "dialog",
+   "masked": "\"Why would __VAR_0__Mr. M__VAR_1__ message me at that hour? I almost got caught...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_008",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_008"
+   ],
+   "key": "Itsuki_shower_008",
+   "category": "dialog",
+   "masked": "\"Thank God for our code! I think I got away with it... This time... \""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_009",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_009"
+   ],
+   "key": "Itsuki_shower_009",
+   "category": "dialog",
+   "masked": "\"We need to agree on a schedule.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_010",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_010"
+   ],
+   "key": "Itsuki_shower_010",
+   "category": "dialog",
+   "masked": "\"He should only message me during my __VAR_0__lunch break__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_shower_011",
+   "ids": [
+    "string_tables/Himari.json::Itsuki_shower_011"
+   ],
+   "key": "Itsuki_shower_011",
+   "category": "dialog",
+   "masked": "\"God knows where Mr. M got these dirty socks and underwear... The smell is unbearable whenever I wear them...\""
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_collected",
+   "ids": [
+    "string_tables/Himari.json::mushroom_collected"
+   ],
+   "key": "mushroom_collected",
+   "category": "dialog",
+   "masked": "If I pull any more, I'll be discovered. Better stop here."
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_001",
+   "ids": [
+    "string_tables/Himari.json::mushroom_001"
+   ],
+   "key": "mushroom_001",
+   "category": "dialog",
+   "masked": "\"Oh? How did you know he likes mushrooms?\""
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_blueshroom_react",
+   "ids": [
+    "string_tables/Himari.json::mushroom_blueshroom_react"
+   ],
+   "key": "mushroom_blueshroom_react",
+   "category": "dialog",
+   "masked": "\"It seems the Blue Mushroom's sleep-inducing effect is working. He'll be knocked out for a while now...\""
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_godmeat_react",
+   "ids": [
+    "string_tables/Himari.json::mushroom_godmeat_react"
+   ],
+   "key": "mushroom_godmeat_react",
+   "category": "dialog",
+   "masked": "\"I didn't expect the effect of the Flesh of the Gods to be so strong...\""
+  },
+  {
+   "id": "string_tables/Himari.json::mushroom_yardshroom_react",
+   "ids": [
+    "string_tables/Himari.json::mushroom_yardshroom_react"
+   ],
+   "key": "mushroom_yardshroom_react",
+   "category": "dialog",
+   "masked": "\"That voice... It sounds like the manager. The Backyard Mushrooms certainly live up to their reputation.\""
+  },
+  {
+   "id": "string_tables/Himari.json::get_cheating_proof",
+   "ids": [
+    "string_tables/Himari.json::get_cheating_proof"
+   ],
+   "key": "get_cheating_proof",
+   "category": "dialog",
+   "masked": "No time to lose. I guess I'd better let the manager's wife know about this affair... "
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_001",
+   "ids": [
+    "string_tables/Himari.json::himari_got_cheating_copy_001"
+   ],
+   "key": "himari_got_cheating_copy_001",
+   "category": "dialog",
+   "masked": "I hand the evidence of the affair to Himari."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_002",
+   "ids": [
+    "string_tables/Himari.json::himari_got_cheating_copy_002"
+   ],
+   "key": "himari_got_cheating_copy_002",
+   "category": "dialog",
+   "masked": "\"This... I-is this...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_004",
+   "ids": [
+    "string_tables/Himari.json::himari_got_cheating_copy_004"
+   ],
+   "key": "himari_got_cheating_copy_004",
+   "category": "dialog",
+   "masked": "\"Alright. I understand.\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_005",
+   "ids": [
+    "string_tables/Himari.json::himari_got_cheating_copy_005"
+   ],
+   "key": "himari_got_cheating_copy_005",
+   "category": "dialog",
+   "masked": "\"Thank you for your help.\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_006",
+   "ids": [
+    "string_tables/Himari.json::himari_got_cheating_copy_006"
+   ],
+   "key": "himari_got_cheating_copy_006",
+   "category": "dialog",
+   "masked": "\"I won't forget what you've done for me.\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_007",
+   "ids": [
+    "string_tables/Himari.json::himari_got_cheating_copy_007"
+   ],
+   "key": "himari_got_cheating_copy_007",
+   "category": "dialog",
+   "masked": "Her tone is terrifyingly calm."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_got_cheating_copy_008",
+   "ids": [
+    "string_tables/Himari.json::himari_got_cheating_copy_008"
+   ],
+   "key": "himari_got_cheating_copy_008",
+   "category": "dialog",
+   "masked": "It feels like the gears of fate are turning in the shadows."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_001",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_001"
+   ],
+   "key": "himari_couple_fight_001",
+   "category": "dialog",
+   "masked": "What is this? Explain yourself!"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_002",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_002"
+   ],
+   "key": "himari_couple_fight_002",
+   "category": "dialog",
+   "masked": "Th-that's not at all what I meant!"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_003",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_003"
+   ],
+   "key": "himari_couple_fight_003",
+   "category": "dialog",
+   "masked": "Someone's trying to frame me!"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_004",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_004"
+   ],
+   "key": "himari_couple_fight_004",
+   "category": "dialog",
+   "masked": "Oh? And how did that happen?"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_005",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_005"
+   ],
+   "key": "himari_couple_fight_005",
+   "category": "dialog",
+   "masked": "Who makes you get hard just thinking about them?"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_006",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_006"
+   ],
+   "key": "himari_couple_fight_006",
+   "category": "dialog",
+   "masked": "That's not what I meant at all!"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_007",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_007"
+   ],
+   "key": "himari_couple_fight_007",
+   "category": "dialog",
+   "masked": "But... I... I can't tell you"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_008",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_008"
+   ],
+   "key": "himari_couple_fight_008",
+   "category": "dialog",
+   "masked": "Are you really still trying to cling to your last pathetic shred of dignity?"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_009",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_009"
+   ],
+   "key": "himari_couple_fight_009",
+   "category": "dialog",
+   "masked": "Is this woman that important to you?!"
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_010",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_010"
+   ],
+   "key": "himari_couple_fight_010",
+   "category": "dialog",
+   "masked": "No... It's not like that..."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_couple_fight_011",
+   "ids": [
+    "string_tables/Himari.json::himari_couple_fight_011"
+   ],
+   "key": "himari_couple_fight_011",
+   "category": "dialog",
+   "masked": "\"Looks like they're in for a __VAR_0__massive falling out__VAR_1__...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_001",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_001"
+   ],
+   "key": "himari_office_H_001",
+   "category": "dialog",
+   "masked": "\"Hmm? You're here... *burp*\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_002",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_002"
+   ],
+   "key": "himari_office_H_002",
+   "category": "dialog",
+   "masked": "The air is thick with the smell of alcohol."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_003",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_003"
+   ],
+   "key": "himari_office_H_003",
+   "category": "dialog",
+   "masked": "\"There's no one else in the office.\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_004",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_004"
+   ],
+   "key": "himari_office_H_004",
+   "category": "dialog",
+   "masked": "\"He gave me the office passcode so I can keep an eye on him.\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_005",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_005"
+   ],
+   "key": "himari_office_H_005",
+   "category": "dialog",
+   "masked": "\"Getting off that easily would be way too good a deal!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_006",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_006"
+   ],
+   "key": "himari_office_H_006",
+   "category": "dialog",
+   "masked": "\"It seems she really has fallen out with the manager...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_007",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_007"
+   ],
+   "key": "himari_office_H_007",
+   "category": "dialog",
+   "masked": "\"You've had too much to drink. You need to rest! Let me help you inside...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_008",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_008"
+   ],
+   "key": "himari_office_H_008",
+   "category": "dialog",
+   "masked": "\"Stay out of this! You... You don't know the guy...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_009",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_009",
+    "string_tables/Himari.json::himari_touch_002"
+   ],
+   "key": "himari_office_H_009",
+   "category": "dialog",
+   "masked": "\"I know... I know...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_010",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_010"
+   ],
+   "key": "himari_office_H_010",
+   "category": "dialog",
+   "masked": "\"Ms. Himari? Are you okay?\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_011",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_011"
+   ],
+   "key": "himari_office_H_011",
+   "category": "dialog",
+   "masked": "\"I'm fine! It's you I'm worried about!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_012",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_012"
+   ],
+   "key": "himari_office_H_012",
+   "category": "dialog",
+   "masked": "\"Thanks to you, I was able to see right through him this time!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_013",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_013"
+   ],
+   "key": "himari_office_H_013",
+   "category": "dialog",
+   "masked": "\"Hmm... I said I'd reward you...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_014",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_014"
+   ],
+   "key": "himari_office_H_014",
+   "category": "dialog",
+   "masked": "\"I am a woman of my word!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_office_H_015",
+   "ids": [
+    "string_tables/Himari.json::himari_office_H_015"
+   ],
+   "key": "himari_office_H_015",
+   "category": "dialog",
+   "masked": "\"I'm a powerful, capable woman!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_001",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_001"
+   ],
+   "key": "sofa_revenge_001",
+   "category": "dialog",
+   "masked": "Himari grabs me and pulls me onto the sofa."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_002",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_002"
+   ],
+   "key": "sofa_revenge_002",
+   "category": "dialog",
+   "masked": "Before I can react, my hard cock is already inside her body."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_003",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_003",
+    "string_tables/Himari.json::blind_h_bed_052",
+    "string_tables/Himari.json::himari_DIY_008",
+    "string_tables/Ichika.json::Ichika_level_6_47",
+    "string_tables/Ichika.json::Ichika_level_7_43"
+   ],
+   "key": "sofa_revenge_003",
+   "category": "dialog",
+   "masked": "\"Nnnnghhh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_004",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_004"
+   ],
+   "key": "sofa_revenge_004",
+   "category": "dialog",
+   "masked": "\"Just slipping it in, and...I already feel like I'm going to cum...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_005",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_005",
+    "string_tables/Himari.json::sofa_revenge_036",
+    "string_tables/Himari.json::sofa_revenge_069",
+    "string_tables/Himari.json::himari_elevatorH_023",
+    "string_tables/Himari.json::himari_elevatorH_065",
+    "string_tables/Ichika.json::Ichika_level_5_69",
+    "string_tables/Ichika.json::Ichika_level_6_66"
+   ],
+   "key": "sofa_revenge_005",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Mmmmh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_006",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_006"
+   ],
+   "key": "sofa_revenge_006",
+   "category": "dialog",
+   "masked": "Himari rolls her hips, trying to find an angle where my cock hits the sensitive spots deep inside her pussy."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_007",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_007"
+   ],
+   "key": "sofa_revenge_007",
+   "category": "dialog",
+   "masked": "Her slender, supple waist twists before my eyes. The curve of her full ass and the delicate beauty of her chest are like finely carved works of art."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_008",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_008"
+   ],
+   "key": "sofa_revenge_008",
+   "category": "dialog",
+   "masked": "\"Don't just stand there...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_009",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_009"
+   ],
+   "key": "sofa_revenge_009",
+   "category": "dialog",
+   "masked": "\"Hurry... Move for me...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_010",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_010"
+   ],
+   "key": "sofa_revenge_010",
+   "category": "dialog",
+   "masked": "The fact that such a horny woman craves my cock is enough to make me incredibly excited."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_011",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_011"
+   ],
+   "key": "sofa_revenge_011",
+   "category": "dialog",
+   "masked": "\"This pussy is...really something...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_012",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_012"
+   ],
+   "key": "sofa_revenge_012",
+   "category": "dialog",
+   "masked": "\"We've only just started, and it's already wrapped so tightly around me...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_013",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_013"
+   ],
+   "key": "sofa_revenge_013",
+   "category": "dialog",
+   "masked": "\"To have such a hot, seductive body...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_014",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_014"
+   ],
+   "key": "sofa_revenge_014",
+   "category": "dialog",
+   "masked": "\"Your husband must be thrilled...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_015",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_015",
+    "string_tables/Ichika.json::Ichika_level_7_25"
+   ],
+   "key": "sofa_revenge_015",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Mmmmph... Nyynngh!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_016",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_016"
+   ],
+   "key": "sofa_revenge_016",
+   "category": "dialog",
+   "masked": "\"Don't piss me off...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_017",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_017"
+   ],
+   "key": "sofa_revenge_017",
+   "category": "dialog",
+   "masked": "\"With a wife as hot as me at home...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_018",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_018"
+   ],
+   "key": "sofa_revenge_018",
+   "category": "dialog",
+   "masked": "\"To think my husband would still...go out looking for other women...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_019",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_019",
+    "string_tables/Himari.json::two_way_mirror_009",
+    "string_tables/Himari.json::himari_DIY_003",
+    "string_tables/Ichika.json::Ichika_vibrator_5",
+    "string_tables/Ichika.json::Ichika_level_6_51",
+    "string_tables/Ichika.json::Ichika_level_6_73"
+   ],
+   "key": "sofa_revenge_019",
+   "category": "dialog",
+   "masked": "\"Gyaaaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_020",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_020"
+   ],
+   "key": "sofa_revenge_020",
+   "category": "dialog",
+   "masked": "\"Don't you think...it's insane?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_021",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_021"
+   ],
+   "key": "sofa_revenge_021",
+   "category": "dialog",
+   "masked": "\"Ugh... Unngh...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_022",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_022"
+   ],
+   "key": "sofa_revenge_022",
+   "category": "dialog",
+   "masked": "Himari whines about her husband as she bounces on my cock."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_023",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_023"
+   ],
+   "key": "sofa_revenge_023",
+   "category": "dialog",
+   "masked": "\"It's such a...waste!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_024",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_024"
+   ],
+   "key": "sofa_revenge_024",
+   "category": "dialog",
+   "masked": "\"Exactly...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_025",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_025"
+   ],
+   "key": "sofa_revenge_025",
+   "category": "dialog",
+   "masked": "\"But...since he can go out and find other women...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_026",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_026"
+   ],
+   "key": "sofa_revenge_026",
+   "category": "dialog",
+   "masked": "\"Then I can, too...! I'll find as many other men as I want...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_027",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_027"
+   ],
+   "key": "sofa_revenge_027",
+   "category": "dialog",
+   "masked": "\"Hyaaaah... Th-that's fair...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_028",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_028"
+   ],
+   "key": "sofa_revenge_028",
+   "category": "dialog",
+   "masked": "\"Uuuungh... Hyaaah...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_029",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_029"
+   ],
+   "key": "sofa_revenge_029",
+   "category": "dialog",
+   "masked": "\"So... Tell me...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_030",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_030"
+   ],
+   "key": "sofa_revenge_030",
+   "category": "dialog",
+   "masked": "\"Does it feel better to get fucked by your husband...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_031",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_031"
+   ],
+   "key": "sofa_revenge_031",
+   "category": "dialog",
+   "masked": "\"Or by me?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_032",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_032",
+    "string_tables/Himari.json::himari_footH_020",
+    "string_tables/Himari.json::himari_breastH_020",
+    "string_tables/Himari.json::himari_breastH_024",
+    "string_tables/Himari.json::himari_breastH_027",
+    "string_tables/Rin.json::rin_trueH_005"
+   ],
+   "key": "sofa_revenge_032",
+   "category": "dialog",
+   "masked": "\"Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_033",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_033",
+    "string_tables/Himari.json::himari_footH_022",
+    "string_tables/Himari.json::himari_footH_025",
+    "string_tables/Himari.json::himari_footH_028"
+   ],
+   "key": "sofa_revenge_033",
+   "category": "dialog",
+   "masked": "\"Oh my...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_034",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_034"
+   ],
+   "key": "sofa_revenge_034",
+   "category": "dialog",
+   "masked": "\"You can't ask that...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_035",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_035"
+   ],
+   "key": "sofa_revenge_035",
+   "category": "dialog",
+   "masked": "\"How could I possibly say something so... embarrassing?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_037",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_037"
+   ],
+   "key": "sofa_revenge_037",
+   "category": "dialog",
+   "masked": "\"My husband's cock... I-it's useless...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_038",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_038"
+   ],
+   "key": "sofa_revenge_038",
+   "category": "dialog",
+   "masked": "\"I-it's never...g-gone this deep before!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_039",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_039",
+    "string_tables/Himari.json::two_way_mirror_025",
+    "string_tables/Himari.json::two_way_mirror_059",
+    "string_tables/Himari.json::two_way_mirror_092",
+    "string_tables/Rin.json::life_connection_057"
+   ],
+   "key": "sofa_revenge_039",
+   "category": "dialog",
+   "masked": "\"Haaahh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_040",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_040"
+   ],
+   "key": "sofa_revenge_040",
+   "category": "dialog",
+   "masked": "\"H-h-his soft little prick... His weak stamina...*whimper*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_041",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_041"
+   ],
+   "key": "sofa_revenge_041",
+   "category": "dialog",
+   "masked": "\"Gynnnnnngh... H-he doesn't measure up to you...at all!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_042",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_042"
+   ],
+   "key": "sofa_revenge_042",
+   "category": "dialog",
+   "masked": "\"Mmmph... Hyaaah!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_043",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_043"
+   ],
+   "key": "sofa_revenge_043",
+   "category": "dialog",
+   "masked": "Hearing Himari lavish such high praise on my rock-hard cock makes me even more excited."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_044",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_044"
+   ],
+   "key": "sofa_revenge_044",
+   "category": "dialog",
+   "masked": "\"Well, since you like it so much...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_045",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_045",
+    "string_tables/Ichika.json::Ichika_blowjob_21",
+    "string_tables/Ichika.json::Ichika_level_7_10",
+    "string_tables/Ichika.json::Ichika_blowjob_total_21",
+    "string_tables/Rin.json::rin_sleepH_008"
+   ],
+   "key": "sofa_revenge_045",
+   "category": "dialog",
+   "masked": "\"I won't hold back...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_046",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_046"
+   ],
+   "key": "sofa_revenge_046",
+   "category": "dialog",
+   "masked": "\"Hyaaah! I love it! I love it...so much! *MOAN*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_047",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_047"
+   ],
+   "key": "sofa_revenge_047",
+   "category": "dialog",
+   "masked": "\"Y-your cock...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_048",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_048"
+   ],
+   "key": "sofa_revenge_048",
+   "category": "dialog",
+   "masked": "\"*gasp*...It's getting even bigger inside me...!\" "
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_049",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_049"
+   ],
+   "key": "sofa_revenge_049",
+   "category": "dialog",
+   "masked": "\"It's because you're moaning like such a slut!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_050",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_050"
+   ],
+   "key": "sofa_revenge_050",
+   "category": "dialog",
+   "masked": "\"It'd get any man hard as a rock!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_051",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_051"
+   ],
+   "key": "sofa_revenge_051",
+   "category": "dialog",
+   "masked": "\"Is that so...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_052",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_052"
+   ],
+   "key": "sofa_revenge_052",
+   "category": "dialog",
+   "masked": "\"I'm s-so happy... Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_053",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_053"
+   ],
+   "key": "sofa_revenge_053",
+   "category": "dialog",
+   "masked": "\"Not just your voice... Can't forget this pair of big, slutty tits!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_054",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_054"
+   ],
+   "key": "sofa_revenge_054",
+   "category": "dialog",
+   "masked": "\"Y-you like big tits, huh?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_055",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_055"
+   ],
+   "key": "sofa_revenge_055",
+   "category": "dialog",
+   "masked": "\"Of course...! *grunt*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_056",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_056"
+   ],
+   "key": "sofa_revenge_056",
+   "category": "dialog",
+   "masked": "\"Who doesn't...?!\" "
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_057",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_057"
+   ],
+   "key": "sofa_revenge_057",
+   "category": "dialog",
+   "masked": "\"If you like them then...don't just stare at them...! *gasp*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_058",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_058"
+   ],
+   "key": "sofa_revenge_058",
+   "category": "dialog",
+   "masked": "\"T-touch them... Touch me! *MOOOAN!*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_059",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_059"
+   ],
+   "key": "sofa_revenge_059",
+   "category": "dialog",
+   "masked": "I grab a handful of her huge, overflowing boobs without hesitation. "
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_060",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_060"
+   ],
+   "key": "sofa_revenge_060",
+   "category": "dialog",
+   "masked": "\"Nnnyyyaaagghhh...!!! *whimper*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_061",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_061"
+   ],
+   "key": "sofa_revenge_061",
+   "category": "dialog",
+   "masked": "\"C-calm down...\" "
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_062",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_062"
+   ],
+   "key": "sofa_revenge_062",
+   "category": "dialog",
+   "masked": "\"My boobs aren't going anywhere...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_063",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_063",
+    "string_tables/Himari.json::two_way_mirror_002",
+    "string_tables/Himari.json::two_way_mirror_024",
+    "string_tables/Rin.json::water_cleanse_064"
+   ],
+   "key": "sofa_revenge_063",
+   "category": "dialog",
+   "masked": "\"*moannnn*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_064",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_064"
+   ],
+   "key": "sofa_revenge_064",
+   "category": "dialog",
+   "masked": "\"The way you squeeze them... I-it feels so good...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_065",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_065"
+   ],
+   "key": "sofa_revenge_065",
+   "category": "dialog",
+   "masked": "\"You like that?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_066",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_066"
+   ],
+   "key": "sofa_revenge_066",
+   "category": "dialog",
+   "masked": "\"I-it...feels great!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_067",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_067"
+   ],
+   "key": "sofa_revenge_067",
+   "category": "dialog",
+   "masked": "\"Playing with me from both ends at the same time...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_068",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_068",
+    "string_tables/Ichika.json::Ichika_licking_16",
+    "string_tables/Ichika.json::Ichika_level_7_55"
+   ],
+   "key": "sofa_revenge_068",
+   "category": "dialog",
+   "masked": "\"*gasp*... It's too good!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_070",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_070",
+    "string_tables/Himari.json::himari_elevatorH_024",
+    "string_tables/Himari.json::himari_elevatorH_066",
+    "string_tables/Ichika.json::Ichika_level_5_70",
+    "string_tables/Ichika.json::Ichika_level_6_67"
+   ],
+   "key": "sofa_revenge_070",
+   "category": "dialog",
+   "masked": "\"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_071",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_071"
+   ],
+   "key": "sofa_revenge_071",
+   "category": "dialog",
+   "masked": "\"*gasp*...Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_072",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_072"
+   ],
+   "key": "sofa_revenge_072",
+   "category": "dialog",
+   "masked": "\"Haa...! Haa...! HAAAA!!! Mmmmmph... *moooan*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_073",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_073"
+   ],
+   "key": "sofa_revenge_073",
+   "category": "dialog",
+   "masked": "\"Gymmmmph...! Nuuugh... Mmmmph! Hyaaah... Hyaaah...*whimper*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_074",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_074"
+   ],
+   "key": "sofa_revenge_074",
+   "category": "dialog",
+   "masked": "\"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN!!!*\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_075",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_075",
+    "string_tables/Ichika.json::Ichika_level_5_73"
+   ],
+   "key": "sofa_revenge_075",
+   "category": "dialog",
+   "masked": "\"If this keeps up...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_076",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_076"
+   ],
+   "key": "sofa_revenge_076",
+   "category": "dialog",
+   "masked": "\"I'm going to...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_077",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_077"
+   ],
+   "key": "sofa_revenge_077",
+   "category": "dialog",
+   "masked": "\"*grunt*... I can't hold back much longer, either...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_078",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_078"
+   ],
+   "key": "sofa_revenge_078",
+   "category": "dialog",
+   "masked": "\"You want my load inside you?\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_079",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_079",
+    "string_tables/Ichika.json::Ichika_vibrator_15",
+    "string_tables/Ichika.json::Ichika_level_5_31",
+    "string_tables/Ichika.json::Ichika_level_7_51",
+    "string_tables/Rin.json::life_connection_026",
+    "string_tables/Rin.json::rin_elevatorH_049",
+    "string_tables/Rin.json::rin_elevatorH_055"
+   ],
+   "key": "sofa_revenge_079",
+   "category": "dialog",
+   "masked": "\"W-wait...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_080",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_080"
+   ],
+   "key": "sofa_revenge_080",
+   "category": "dialog",
+   "masked": "\"Inside... It's...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_081",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_081"
+   ],
+   "key": "sofa_revenge_081",
+   "category": "dialog",
+   "masked": "\"Hyaaaah! Mmmmph! Gyah!!! Mmmmph... Ah!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_082",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_082",
+    "string_tables/Rin.json::meeting_room_bj_079"
+   ],
+   "key": "sofa_revenge_082",
+   "category": "dialog",
+   "masked": "\"C-cumming!!!!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_083",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_083",
+    "string_tables/Rin.json::rin_trueH_020"
+   ],
+   "key": "sofa_revenge_083",
+   "category": "dialog",
+   "masked": "\"Mmmmmmaaaaaannnghhhhhh....!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_084",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_084"
+   ],
+   "key": "sofa_revenge_084",
+   "category": "dialog",
+   "masked": "At the last second, I pull my engorged cock out of Himari's quivering pussy and spray my jizz all over her soft, white thighs."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_085",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_085"
+   ],
+   "key": "sofa_revenge_085",
+   "category": "dialog",
+   "masked": "Her supple thigh muscles clamp around my cock, and thick, creamy cum shoots out like a fountain, splashing her all the way up to her overflowing, jiggling tits."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_086",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_086",
+    "string_tables/Himari.json::two_way_mirror_107",
+    "string_tables/Rin.json::water_cleanse_087"
+   ],
+   "key": "sofa_revenge_086",
+   "category": "dialog",
+   "masked": "\"Haaaaa... Ooooo...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_087",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_087"
+   ],
+   "key": "sofa_revenge_087",
+   "category": "dialog",
+   "masked": "\"I-incredible... A-all over my chest...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_088",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_088"
+   ],
+   "key": "sofa_revenge_088",
+   "category": "dialog",
+   "masked": "My load drips down the curves of her full breasts, filling the air with the scent of our affair."
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_089",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_089"
+   ],
+   "key": "sofa_revenge_089",
+   "category": "dialog",
+   "masked": "\"Before I go home...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_090",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_090"
+   ],
+   "key": "sofa_revenge_090",
+   "category": "dialog",
+   "masked": "\"I need to wash up...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_091",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_091"
+   ],
+   "key": "sofa_revenge_091",
+   "category": "dialog",
+   "masked": "\"But...let me rest for a moment first...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_092",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_092"
+   ],
+   "key": "sofa_revenge_092",
+   "category": "dialog",
+   "masked": "\"My legs are still a bit weak...\""
+  },
+  {
+   "id": "string_tables/Himari.json::sofa_revenge_093",
+   "ids": [
+    "string_tables/Himari.json::sofa_revenge_093"
+   ],
+   "key": "sofa_revenge_093",
+   "category": "dialog",
+   "masked": "Lost in the afterglow of her climax, Himari falls weakly into my arms."
+  },
+  {
+   "id": "string_tables/Himari.json::No_bother_manager",
+   "ids": [
+    "string_tables/Himari.json::No_bother_manager"
+   ],
+   "key": "No_bother_manager",
+   "category": "dialog",
+   "masked": "\"Looks like the manager is asleep in there. I'd better not go in and disturb him...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_touch_001",
+   "ids": [
+    "string_tables/Himari.json::himari_touch_001"
+   ],
+   "key": "himari_touch_001",
+   "category": "dialog",
+   "masked": "\"If you don't want the manager to find out...\""
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_001",
+   "ids": [
+    "string_tables/Himari.json::promoted_gift_001"
+   ],
+   "key": "promoted_gift_001",
+   "category": "dialog",
+   "masked": "There's a small box containing a __VAR_0__remote control__VAR_1__ and a note on the table"
+  }
+ ]
+}

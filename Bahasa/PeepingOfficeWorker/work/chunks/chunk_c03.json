@@ -1,0 +1,1809 @@
+{
+ "chunk": "c03",
+ "table": "0_001",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_6",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_6"
+   ],
+   "key": "1_Iori_Ann_Fight_6",
+   "category": "dialog",
+   "masked": "\"Whatever. Are you coming or not? If you won't go, then I'll go by myself!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_7",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_7"
+   ],
+   "key": "1_Iori_Ann_Fight_7",
+   "category": "dialog",
+   "masked": "\"Iori... I...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_8",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_8"
+   ],
+   "key": "1_Iori_Ann_Fight_8",
+   "category": "dialog",
+   "masked": "\"What's wrong, Iori?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_10",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_10"
+   ],
+   "key": "1_Iori_Ann_Fight_10",
+   "category": "dialog",
+   "masked": "\"I'm going to visit my dad at the hospital. Will you come with me?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_11",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_11"
+   ],
+   "key": "1_Iori_Ann_Fight_11",
+   "category": "dialog",
+   "masked": "\"Of course I will.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_12",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_12"
+   ],
+   "key": "1_Iori_Ann_Fight_12",
+   "category": "dialog",
+   "masked": "\"Okay, let's go.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_13",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_Ann_Fight_13"
+   ],
+   "key": "1_Iori_Ann_Fight_13",
+   "category": "dialog",
+   "masked": "Iori!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_0",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_0"
+   ],
+   "key": "1_iori_seedad_0",
+   "category": "dialog",
+   "masked": "We enter a dimly lit hospital room. Monitors are everywhere, emitting beeping sounds at odd intervals. Her father lies quietly in the bed with his eyes closed, breathing weakly but steadily."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_1",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_1"
+   ],
+   "key": "1_iori_seedad_1",
+   "category": "dialog",
+   "masked": "\"Dad... I'm here.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_2",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_2"
+   ],
+   "key": "1_iori_seedad_2",
+   "category": "dialog",
+   "masked": "\"...You'll get better, right?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_3",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_3"
+   ],
+   "key": "1_iori_seedad_3",
+   "category": "dialog",
+   "masked": "Her shoulders tremble slightly as her fingertips tighten. Tears quietly fall onto the back of her father's hand."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_4",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_4"
+   ],
+   "key": "1_iori_seedad_4",
+   "category": "dialog",
+   "masked": "I walk beside her and gently take her hand."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_5",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_5"
+   ],
+   "key": "1_iori_seedad_5",
+   "category": "dialog",
+   "masked": "\"He'll understand.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_6",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_6"
+   ],
+   "key": "1_iori_seedad_6",
+   "category": "dialog",
+   "masked": "Her father still shows no response, but his breathing remains steady."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_7",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_7"
+   ],
+   "key": "1_iori_seedad_7",
+   "category": "dialog",
+   "masked": "\"Dad, I'll stay with you forever... So please wake up, okay?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_8",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_8"
+   ],
+   "key": "1_iori_seedad_8",
+   "category": "dialog",
+   "masked": "\"And I'll stay with you, too.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_9",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_9"
+   ],
+   "key": "1_iori_seedad_9",
+   "category": "dialog",
+   "masked": "Iori turns toward me, a soft light flickering in her eyes. She gently nods, then a faint smile appears at the corners of her lips."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_10",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_10",
+    "string_tables/0_001.json::1_iori_seedad_51"
+   ],
+   "key": "1_iori_seedad_10",
+   "category": "dialog",
+   "masked": "\"...Thank you.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_11",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_11"
+   ],
+   "key": "1_iori_seedad_11",
+   "category": "dialog",
+   "masked": "She lowers her head. Her hands are clasped tightly on her lap. After several seconds of silence, she finally speaks."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_12",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_12"
+   ],
+   "key": "1_iori_seedad_12",
+   "category": "dialog",
+   "masked": "\"Thank you for coming with me today.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_13",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_13"
+   ],
+   "key": "1_iori_seedad_13",
+   "category": "dialog",
+   "masked": "Looking up, her gaze drifts to the wall on the other side of the room. Her eyes seem hollow and distant, like she's reliving old memories."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_14",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_14"
+   ],
+   "key": "1_iori_seedad_14",
+   "category": "dialog",
+   "masked": "\"He used to be really healthy. He barely ever got sick. Then one day after work, he came home saying he felt a little dizzy. I even joked that maybe he was getting old, but then...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_15",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_15"
+   ],
+   "key": "1_iori_seedad_15",
+   "category": "dialog",
+   "masked": "\"The next morning...I found him collapsed in the kitchen, completely unconscious. I was so terrified I could barely scream. After we rushed him to the hospital, the doctors said it was a brain hemorrhage...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_17",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_17"
+   ],
+   "key": "1_iori_seedad_17",
+   "category": "dialog",
+   "masked": "\"He was sent straight into intensive care. His condition rapidly deteriorated, and the doctors even said he might...never wake up again.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_18",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_18"
+   ],
+   "key": "1_iori_seedad_18",
+   "category": "dialog",
+   "masked": "\"At that time, I really thought I was gonna lose him...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_19",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_19"
+   ],
+   "key": "1_iori_seedad_19",
+   "category": "dialog",
+   "masked": "\"And then...the Supreme Leader approached me.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_20",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_20"
+   ],
+   "key": "1_iori_seedad_20",
+   "category": "dialog",
+   "masked": "\"The Supreme Leader?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_21",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_21"
+   ],
+   "key": "1_iori_seedad_21",
+   "category": "dialog",
+   "masked": "\"Yeah... Though I guess technically, he didn't come personally. He spoke to me through Ann.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_22",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_22"
+   ],
+   "key": "1_iori_seedad_22",
+   "category": "dialog",
+   "masked": "\"He said if I wanted to save my dad, I had to become a 'sacred sister' and perform rituals to heal him. With like, spiritual power or something...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_23",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_23"
+   ],
+   "key": "1_iori_seedad_23",
+   "category": "dialog",
+   "masked": "\"Back then, I couldn't think straight. I was willing to try absolutely anything.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_24",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_24"
+   ],
+   "key": "1_iori_seedad_24",
+   "category": "dialog",
+   "masked": "\"So I participated in this, um, really weird ritual.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_25",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_25"
+   ],
+   "key": "1_iori_seedad_25",
+   "category": "dialog",
+   "masked": "\"What kind of ritual?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_26",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_26"
+   ],
+   "key": "1_iori_seedad_26",
+   "category": "dialog",
+   "masked": "\"I...can't really talk about it. But the thing is, he actually woke up.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_27",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_27"
+   ],
+   "key": "1_iori_seedad_27",
+   "category": "dialog",
+   "masked": "\"That's incredible!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_28",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_28"
+   ],
+   "key": "1_iori_seedad_28",
+   "category": "dialog",
+   "masked": "\"When he woke up, he looked at me, called my name, and asked why I looked so tired... In that moment, I honestly thought everything was finally over.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_29",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_29"
+   ],
+   "key": "1_iori_seedad_29",
+   "category": "dialog",
+   "masked": "\"...What happened after that?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_30",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_30"
+   ],
+   "key": "1_iori_seedad_30",
+   "category": "dialog",
+   "masked": "She lowers her head, her voice trembling faintly."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_31",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_31"
+   ],
+   "key": "1_iori_seedad_31",
+   "category": "dialog",
+   "masked": "\"But...it only lasted several minutes. After just a few sentences, he suddenly lost consciousness again...and never woke up after that.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_32",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_32"
+   ],
+   "key": "1_iori_seedad_32",
+   "category": "dialog",
+   "masked": "\"The Supreme Leader said the ritual's power isn't permanent...but if I was able to complete the final ritual, he might wake up forever.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_33",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_33"
+   ],
+   "key": "1_iori_seedad_33",
+   "category": "dialog",
+   "masked": "\"So that's why you... I see.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_34",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_34"
+   ],
+   "key": "1_iori_seedad_34",
+   "category": "dialog",
+   "masked": "\"But when exactly is this 'final ritual' even supposed to happen?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_35",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_35"
+   ],
+   "key": "1_iori_seedad_35",
+   "category": "dialog",
+   "masked": "\"Every time I did it, it just made me more and more anxious.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_36",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_36"
+   ],
+   "key": "1_iori_seedad_36",
+   "category": "dialog",
+   "masked": "\"But I was too scared to risk it. What if I stopped going, and he never woke up?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_37",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_37"
+   ],
+   "key": "1_iori_seedad_37",
+   "category": "dialog",
+   "masked": "\"When the time of the ritual finally overlapped with my hospital visit... I made my decision.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_38",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_38"
+   ],
+   "key": "1_iori_seedad_38",
+   "category": "dialog",
+   "masked": "Her expression is deep as she gazes at me."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_39",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_39"
+   ],
+   "key": "1_iori_seedad_39",
+   "category": "dialog",
+   "masked": "\"No... Maybe it's because you were there too.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_40",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_40"
+   ],
+   "key": "1_iori_seedad_40",
+   "category": "dialog",
+   "masked": "\"Rather than waiting for this 'miracle' to happen, I'd rather stay with my dad when he needs me most.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_41",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_41"
+   ],
+   "key": "1_iori_seedad_41",
+   "category": "dialog",
+   "masked": "\"You've already done enough.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_42",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_42"
+   ],
+   "key": "1_iori_seedad_42",
+   "category": "dialog",
+   "masked": "She freezes for a moment and looks up at me."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_43",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_43"
+   ],
+   "key": "1_iori_seedad_43",
+   "category": "dialog",
+   "masked": "\"You've sacrificed so much for him. You've had to carry a heavy burden. Nobody has the right to ask more from you.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_44",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_44"
+   ],
+   "key": "1_iori_seedad_44",
+   "category": "dialog",
+   "masked": "Iori's eyes tremble faintly. Her lips quiver before she lowers her head again, tears slipping down her cheeks."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_45",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_45"
+   ],
+   "key": "1_iori_seedad_45",
+   "category": "dialog",
+   "masked": "\"But...I really don't know if what I'm doing is right...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_46",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_46"
+   ],
+   "key": "1_iori_seedad_46",
+   "category": "dialog",
+   "masked": "\"Nobody knows the answer. But I do know this... If he does wake up, the person he'd want to see the most is definitely you.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_47",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_47"
+   ],
+   "key": "1_iori_seedad_47",
+   "category": "dialog",
+   "masked": "\"You chose to stay by his side. That means more than anything else, and it's from the heart.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_48",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_48"
+   ],
+   "key": "1_iori_seedad_48",
+   "category": "dialog",
+   "masked": "\"...Yeah.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_49",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_49"
+   ],
+   "key": "1_iori_seedad_49",
+   "category": "dialog",
+   "masked": "I gently wipe the tears from her face."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_50",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_50"
+   ],
+   "key": "1_iori_seedad_50",
+   "category": "dialog",
+   "masked": "As she stares at me, I see the vulnerability and gratitude shimmering in her eyes."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_52",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_52"
+   ],
+   "key": "1_iori_seedad_52",
+   "category": "dialog",
+   "masked": "\"No problem.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_53",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_53"
+   ],
+   "key": "1_iori_seedad_53",
+   "category": "dialog",
+   "masked": "I let out a small laugh as our eyes meet."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_54",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_54"
+   ],
+   "key": "1_iori_seedad_54",
+   "category": "dialog",
+   "masked": "Her expression softens, and I see the faint light of hope flicker within her."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_55",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_55"
+   ],
+   "key": "1_iori_seedad_55",
+   "category": "dialog",
+   "masked": "Her breathing grows softer and steadier as her eyes slowly drift toward my lips."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_56",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_56"
+   ],
+   "key": "1_iori_seedad_56",
+   "category": "dialog",
+   "masked": "I hold her hand a little tighter."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_57",
+   "ids": [
+    "string_tables/0_001.json::1_iori_seedad_57"
+   ],
+   "key": "1_iori_seedad_57",
+   "category": "dialog",
+   "masked": "Her face gradually leans closer, our breaths intertwining as the air turns silent and still."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_can_touch",
+   "ids": [
+    "string_tables/0_001.json::iori_can_touch"
+   ],
+   "key": "iori_can_touch",
+   "category": "dialog",
+   "masked": "\"Someone might see us...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_1",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_1"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_1",
+   "category": "dialog",
+   "masked": "Iori...are you still angry?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_2",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_2"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_2",
+   "category": "dialog",
+   "masked": "I finally realized something"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_3",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_3"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_3",
+   "category": "dialog",
+   "masked": "You kept telling me my dad would get better after the final ritual"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_4",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_4"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_4",
+   "category": "dialog",
+   "masked": "But aside from those first five minutes..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_5",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_5"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_5",
+   "category": "dialog",
+   "masked": "...he's never opened his eyes again"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_6",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_6"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_6",
+   "category": "dialog",
+   "masked": "The Supreme Leader never intended to heal my father"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_7",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_7"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_7",
+   "category": "dialog",
+   "masked": "N-no... That's not true! The time just hasn't come yet"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_8",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_8"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_8",
+   "category": "dialog",
+   "masked": "I'm sick of hearing that!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_9",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_9"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_9",
+   "category": "dialog",
+   "masked": "Come talk to me when something actually happens"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_10",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_10"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_10",
+   "category": "dialog",
+   "masked": "As for this \"sacred sister\" bullshit, someone else can do it"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_11",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_11"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_11",
+   "category": "dialog",
+   "masked": "Iori, I'm your best friend. You don't seriously think I'd hurt you, do you?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_12",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_12"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_12",
+   "category": "dialog",
+   "masked": "You're not my __VAR_0__friend__VAR_1__. A real friend is there when I need them most"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_13",
+   "ids": [
+    "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_13"
+   ],
+   "key": "1_Iori_fight_Ann_TeaRoom_13",
+   "category": "dialog",
+   "masked": "Goodbye"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_1",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Suicide_1"
+   ],
+   "key": "1_Ann_Suicide_1",
+   "category": "dialog",
+   "masked": "Iori..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_2",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Suicide_2"
+   ],
+   "key": "1_Ann_Suicide_2",
+   "category": "dialog",
+   "masked": "How did things end up like this..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_3",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Suicide_3"
+   ],
+   "key": "1_Ann_Suicide_3",
+   "category": "dialog",
+   "masked": "I just wanted to stay with you forever"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_4",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Suicide_4"
+   ],
+   "key": "1_Ann_Suicide_4",
+   "category": "dialog",
+   "masked": "If you're gone, then my life means nothing..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_5",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Suicide_5"
+   ],
+   "key": "1_Ann_Suicide_5",
+   "category": "dialog",
+   "masked": "(Placeholder: Add sound effect and visual of a blade cutting flesh.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_6",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Suicide_6"
+   ],
+   "key": "1_Ann_Suicide_6",
+   "category": "dialog",
+   "masked": "Ann lies silently in a bathtub filled with crimson liquid, one arm hanging over the edge while blood pours from her wrist."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_7",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Suicide_7"
+   ],
+   "key": "1_Ann_Suicide_7",
+   "category": "dialog",
+   "masked": "\"Shit! I've got to take Ann to the hospital!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_8",
+   "ids": [
+    "string_tables/0_001.json::1_Ann_Suicide_8"
+   ],
+   "key": "1_Ann_Suicide_8",
+   "category": "dialog",
+   "masked": "Take her to the hospital"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_0",
+   "ids": [
+    "string_tables/0_001.json::1_ann_sick_0"
+   ],
+   "key": "1_ann_sick_0",
+   "category": "dialog",
+   "masked": "Thankfully, after rushing Ann to the hospital, her condition gradually improves."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_1",
+   "ids": [
+    "string_tables/0_001.json::1_ann_sick_1"
+   ],
+   "key": "1_ann_sick_1",
+   "category": "dialog",
+   "masked": "However, due to severe anemia and major depression, she needs to remain hospitalized for observation."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_2",
+   "ids": [
+    "string_tables/0_001.json::1_ann_sick_2"
+   ],
+   "key": "1_ann_sick_2",
+   "category": "dialog",
+   "masked": "Ann is conscious, but the life in her eyes has disappeared."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_4",
+   "ids": [
+    "string_tables/0_001.json::1_ann_sick_4"
+   ],
+   "key": "1_ann_sick_4",
+   "category": "dialog",
+   "masked": "\"Um... Are you okay?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_6",
+   "ids": [
+    "string_tables/0_001.json::1_ann_sick_6"
+   ],
+   "key": "1_ann_sick_6",
+   "category": "dialog",
+   "masked": "\"Aren't you gonna ask how I got into your room?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_8",
+   "ids": [
+    "string_tables/0_001.json::1_ann_sick_8"
+   ],
+   "key": "1_ann_sick_8",
+   "category": "dialog",
+   "masked": "Looks like Ann's mental state is so bad she isn't responding to anyone."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_9",
+   "ids": [
+    "string_tables/0_001.json::1_ann_sick_9"
+   ],
+   "key": "1_ann_sick_9",
+   "category": "dialog",
+   "masked": "\"Maybe I should bring her something that could stimulate a reaction.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_10",
+   "ids": [
+    "string_tables/0_001.json::1_ann_sick_10"
+   ],
+   "key": "1_ann_sick_10",
+   "category": "dialog",
+   "masked": "\"...There might be something in Ann's room that could cheer her up\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_getPillow_0",
+   "ids": [
+    "string_tables/0_001.json::1_ann_getPillow_0"
+   ],
+   "key": "1_ann_getPillow_0",
+   "category": "dialog",
+   "masked": "\"Is this...?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_getPillow_1",
+   "ids": [
+    "string_tables/0_001.json::1_ann_getPillow_1"
+   ],
+   "key": "1_ann_getPillow_1",
+   "category": "dialog",
+   "masked": "\"I remember Ann saying this was her most treasured possession\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_getPillow_2",
+   "ids": [
+    "string_tables/0_001.json::1_ann_getPillow_2"
+   ],
+   "key": "1_ann_getPillow_2",
+   "category": "dialog",
+   "masked": "Bring the body pillow to the hospital for Ann?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_0",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_0"
+   ],
+   "key": "1_ann_recover_0",
+   "category": "dialog",
+   "masked": "After I give Ann the body pillow, light slowly returns to her eyes."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_1",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_1"
+   ],
+   "key": "1_ann_recover_1",
+   "category": "dialog",
+   "masked": "She seems to be thinking back on all the memories she shared with Iori."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_2",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_2"
+   ],
+   "key": "1_ann_recover_2",
+   "category": "dialog",
+   "masked": "As she stares at Iori's face printed on the pillow, she finally breaks down."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_3_Temp",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_3_Temp"
+   ],
+   "key": "1_ann_recover_3_Temp",
+   "category": "dialog",
+   "masked": "(CG of Ann crying)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_3",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_3"
+   ],
+   "key": "1_ann_recover_3",
+   "category": "dialog",
+   "masked": "\"I'm sorry... I'm so sorry!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_4",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_4"
+   ],
+   "key": "1_ann_recover_4",
+   "category": "dialog",
+   "masked": "Ann clutches the body pillow and erupts into a fit of sobbing."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_5",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_5"
+   ],
+   "key": "1_ann_recover_5",
+   "category": "dialog",
+   "masked": "She keeps apologizing,"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_6",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_6"
+   ],
+   "key": "1_ann_recover_6",
+   "category": "dialog",
+   "masked": "saying I'm sorry over and over again."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_7",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_7"
+   ],
+   "key": "1_ann_recover_7",
+   "category": "dialog",
+   "masked": "It's as if she's trying to purge every ounce of negativity she's been carrying around."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_8",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_8"
+   ],
+   "key": "1_ann_recover_8",
+   "category": "dialog",
+   "masked": "Her crying makes her words uneven and rushed, and her sentences are occasionally interrupted by coughing."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_9",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_9"
+   ],
+   "key": "1_ann_recover_9",
+   "category": "dialog",
+   "masked": "I stand silently beside her as she processes her emotions."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_10",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_10"
+   ],
+   "key": "1_ann_recover_10",
+   "category": "dialog",
+   "masked": "The sound of her sobbing and the steady beeping of the monitors quietly echo through the room."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_11",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_11"
+   ],
+   "key": "1_ann_recover_11",
+   "category": "dialog",
+   "masked": "Eventually, she starts to calm down."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_12",
+   "ids": [
+    "string_tables/0_001.json::1_ann_recover_12",
+    "string_tables/FinalEpisode.json::final_058"
+   ],
+   "key": "1_ann_recover_12",
+   "category": "dialog",
+   "masked": "\"Are you okay?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_0",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_0"
+   ],
+   "key": "1_ann_firstsex_0",
+   "category": "dialog",
+   "masked": "She turns and stares at me with a sharp gaze."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_1",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_1"
+   ],
+   "key": "1_ann_firstsex_1",
+   "category": "dialog",
+   "masked": "\"I'm terrible.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_2",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_2"
+   ],
+   "key": "1_ann_firstsex_2",
+   "category": "dialog",
+   "masked": "\"How did you get into my room?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_3",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_3"
+   ],
+   "key": "1_ann_firstsex_3",
+   "category": "dialog",
+   "masked": "\"...Whatever. You probably won't tell me anyway. How much do you know?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_4",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_4"
+   ],
+   "key": "1_ann_firstsex_4",
+   "category": "dialog",
+   "masked": "\"I know everything I need to. Including about the Society of Sacred Sisters.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_5",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_5"
+   ],
+   "key": "1_ann_firstsex_5",
+   "category": "dialog",
+   "masked": "\"Why did you drug Iori's father?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_6",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_6"
+   ],
+   "key": "1_ann_firstsex_6",
+   "category": "dialog",
+   "masked": "A flicker of hesitation crosses her eyes. She slowly hugs the body pillow tighter and quietly speaks."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_7",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_7"
+   ],
+   "key": "1_ann_firstsex_7",
+   "category": "dialog",
+   "masked": "\"Everything I did was for Iori.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_8",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_8"
+   ],
+   "key": "1_ann_firstsex_8",
+   "category": "dialog",
+   "masked": "\"You know, we used to work together, hang out, and chat in the break room.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_9",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_9"
+   ],
+   "key": "1_ann_firstsex_9",
+   "category": "dialog",
+   "masked": "\"She was so kind. She treated everyone so well... But I wanted to be more than just good friends.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_10",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_10"
+   ],
+   "key": "1_ann_firstsex_10",
+   "category": "dialog",
+   "masked": "\"I wanted her. I wanted to kiss her, sleep next to her...and enjoy her naked body touching mine.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_11",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_11"
+   ],
+   "key": "1_ann_firstsex_11",
+   "category": "dialog",
+   "masked": "\"So I needed...an opportunity.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_12",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_12"
+   ],
+   "key": "1_ann_firstsex_12",
+   "category": "dialog",
+   "masked": "\"That's when the Supreme Leader appeared and told me about his plan. He wanted us to become Sacred Sisters.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_13",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_13"
+   ],
+   "key": "1_ann_firstsex_13",
+   "category": "dialog",
+   "masked": "\"I knew her inside and out. She'd do absolutely anything to save her father.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_14",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_14"
+   ],
+   "key": "1_ann_firstsex_14",
+   "category": "dialog",
+   "masked": "\"The ritual was our only option. And that required two people.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_15",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_15"
+   ],
+   "key": "1_ann_firstsex_15",
+   "category": "dialog",
+   "masked": "\"It was obviously fake. The ritual was just a cover for producing 'holy water.'\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_16",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_16"
+   ],
+   "key": "1_ann_firstsex_16",
+   "category": "dialog",
+   "masked": "\"I got Iori's body, the Supreme Leader got rich from selling holy water, and Iori got the emotional support she needed.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_17",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_17"
+   ],
+   "key": "1_ann_firstsex_17",
+   "category": "dialog",
+   "masked": "\"It was supposed to be a win for all three of us...until you ruined everything.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_18",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_18"
+   ],
+   "key": "1_ann_firstsex_18",
+   "category": "dialog",
+   "masked": "\"Th-that's insane... That's absolutely psycho!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_19",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_19"
+   ],
+   "key": "1_ann_firstsex_19",
+   "category": "dialog",
+   "masked": "\"What?! Look who's talking. You're not exactly a saint, are you? My intuition is always right.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_20",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_20"
+   ],
+   "key": "1_ann_firstsex_20",
+   "category": "dialog",
+   "masked": "\"Hm... Well then, how about we work together?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_21",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_21"
+   ],
+   "key": "1_ann_firstsex_21",
+   "category": "dialog",
+   "masked": "\"Work together? I don't even give a shit if I live or die. What could you even possibly offer me?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_22",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_22"
+   ],
+   "key": "1_ann_firstsex_22",
+   "category": "dialog",
+   "masked": "\"I can get Iori to reconcile with you.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_23",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_23"
+   ],
+   "key": "1_ann_firstsex_23",
+   "category": "dialog",
+   "masked": "A look of pure shock flashes across Ann's face before she quickly forces herself to control her expression."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_24",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_24"
+   ],
+   "key": "1_ann_firstsex_24",
+   "category": "dialog",
+   "masked": "\"And why should I believe you?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_25",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_25"
+   ],
+   "key": "1_ann_firstsex_25",
+   "category": "dialog",
+   "masked": "\"Let's just say I'm pretty confident in my abilities.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_26",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_26"
+   ],
+   "key": "1_ann_firstsex_26",
+   "category": "dialog",
+   "masked": "\"Besides, you don't have anything left to lose, do you?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_27",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_27"
+   ],
+   "key": "1_ann_firstsex_27",
+   "category": "dialog",
+   "masked": "\"What do you get out of this?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_28",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_28"
+   ],
+   "key": "1_ann_firstsex_28",
+   "category": "dialog",
+   "masked": "Still on guard, she presses me cautiously."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_29",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_29"
+   ],
+   "key": "1_ann_firstsex_29",
+   "category": "dialog",
+   "masked": "I adjust my glasses and glance at the loose band holding her hospital gown together. A faint smile crosses my face."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_30",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_30"
+   ],
+   "key": "1_ann_firstsex_30",
+   "category": "dialog",
+   "masked": "Ann shivers slightly from the obvious malice hidden in that smile."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_31",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_31"
+   ],
+   "key": "1_ann_firstsex_31",
+   "category": "dialog",
+   "masked": "\"You and I both want the same thing.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_32",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_32"
+   ],
+   "key": "1_ann_firstsex_32",
+   "category": "dialog",
+   "masked": "\"But before helping you, I need to collect a little 'down payment.'\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_33",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_33"
+   ],
+   "key": "1_ann_firstsex_33",
+   "category": "dialog",
+   "masked": "\"Pervert.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_34",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_34"
+   ],
+   "key": "1_ann_firstsex_34",
+   "category": "dialog",
+   "masked": "\"Coming from you, that's hilarious.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_36",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_36"
+   ],
+   "key": "1_ann_firstsex_36",
+   "category": "dialog",
+   "masked": "After a long silence, she finally makes up her mind and slowly removes her clothes."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_37",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_37"
+   ],
+   "key": "1_ann_firstsex_37",
+   "category": "dialog",
+   "masked": "\"Hurry up. The doctor will come in to check on me eventually.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_38",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_38"
+   ],
+   "key": "1_ann_firstsex_38",
+   "category": "dialog",
+   "masked": "(Describe sex scene on hospital bed) (HCG)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_39",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_39"
+   ],
+   "key": "1_ann_firstsex_39",
+   "category": "dialog",
+   "masked": "(Describe Ann feeling better than she ever did during masturbation or lesbian sex. This was far more pleasurable than she imagined.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_40",
+   "ids": [
+    "string_tables/0_001.json::1_ann_firstsex_40"
+   ],
+   "key": "1_ann_firstsex_40",
+   "category": "dialog",
+   "masked": "(After climaxing, describe Ann lying there limp while asking about reconciling with Iori. Mention the phrase Ann always uses: \"The time just hasn't come yet.\")"
+  },
+  {
+   "id": "string_tables/0_001.json::ann_can_touch",
+   "ids": [
+    "string_tables/0_001.json::ann_can_touch"
+   ],
+   "key": "ann_can_touch",
+   "category": "dialog",
+   "masked": "\"Bastard. Keep your hands to yourself.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_0",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_0"
+   ],
+   "key": "1_fake_ceremony_0",
+   "category": "dialog",
+   "masked": "I stand on the center stage."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_1",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_1"
+   ],
+   "key": "1_fake_ceremony_1",
+   "category": "dialog",
+   "masked": "The Supreme Leader's robe completely conceals my face and figure, and the voice changer makes my voice hollow and unrecognizable."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_2",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_2"
+   ],
+   "key": "1_fake_ceremony_2",
+   "category": "dialog",
+   "masked": "This is totally going to work."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_3",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_3"
+   ],
+   "key": "1_fake_ceremony_3",
+   "category": "dialog",
+   "masked": "From the stage, I watch Iori and Ann praying below."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_4",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_4"
+   ],
+   "key": "1_fake_ceremony_4",
+   "category": "dialog",
+   "masked": "They're dressed in nun outfits, but they're probably the most profane thing I've ever seen."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_5",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_5"
+   ],
+   "key": "1_fake_ceremony_5",
+   "category": "dialog",
+   "masked": "Like lambs led knowingly onto an altar,"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_6",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_6"
+   ],
+   "key": "1_fake_ceremony_6",
+   "category": "dialog",
+   "masked": "neither of them speaks."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_7",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_7"
+   ],
+   "key": "1_fake_ceremony_7",
+   "category": "dialog",
+   "masked": "The tension in the air feels suffocating,"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_8",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_8"
+   ],
+   "key": "1_fake_ceremony_8",
+   "category": "dialog",
+   "masked": "and sweat gathers on my forehead and palms."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_9",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_9"
+   ],
+   "key": "1_fake_ceremony_9",
+   "category": "dialog",
+   "masked": "Just imagining what we're about to do sends blood rushing straight toward my crotch."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_10",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_10"
+   ],
+   "key": "1_fake_ceremony_10",
+   "category": "dialog",
+   "masked": "No, not yet. I can't start grinning now. Time for my performance."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_11",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_11"
+   ],
+   "key": "1_fake_ceremony_11",
+   "category": "dialog",
+   "masked": "\"...*A-hem*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_12",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_12"
+   ],
+   "key": "1_fake_ceremony_12",
+   "category": "dialog",
+   "masked": "The entire hall falls silent the instant they hear my cough."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_13",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_13"
+   ],
+   "key": "1_fake_ceremony_13",
+   "category": "dialog",
+   "masked": "\"Today is a day of great importance.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_14",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_14"
+   ],
+   "key": "1_fake_ceremony_14",
+   "category": "dialog",
+   "masked": "\"The Sacred Sisters have stood before us all, bearing witness to countless miracles.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_15",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_15"
+   ],
+   "key": "1_fake_ceremony_15",
+   "category": "dialog",
+   "masked": "\"Only through their blessings and mercy does the Society of Sacred Sisters exist today.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_16",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_16"
+   ],
+   "key": "1_fake_ceremony_16",
+   "category": "dialog",
+   "masked": "\"And now, the embodiment of the divine feminine longs for her own miracle.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_17",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_17"
+   ],
+   "key": "1_fake_ceremony_17",
+   "category": "dialog",
+   "masked": "Iori presses her lips together slightly."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_18",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_18"
+   ],
+   "key": "1_fake_ceremony_18",
+   "category": "dialog",
+   "masked": "The anticipation in her eyes is impossible to hide."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_19",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_19"
+   ],
+   "key": "1_fake_ceremony_19",
+   "category": "dialog",
+   "masked": "I raise my voice."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_20",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_20"
+   ],
+   "key": "1_fake_ceremony_20",
+   "category": "dialog",
+   "masked": "\"But even still...the time has yet to come!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_21",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_21"
+   ],
+   "key": "1_fake_ceremony_21",
+   "category": "dialog",
+   "masked": "\"The energy required to baptize a Sacred Sister far surpasses that of any ordinary sinner!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_22",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_22"
+   ],
+   "key": "1_fake_ceremony_22",
+   "category": "dialog",
+   "masked": "The crowd erupts into confusion."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_23",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_23"
+   ],
+   "key": "1_fake_ceremony_23",
+   "category": "dialog",
+   "masked": "Iori instinctively lifts her head and looks toward the stage."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_24",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_24"
+   ],
+   "key": "1_fake_ceremony_24",
+   "category": "dialog",
+   "masked": "\"'The time has yet to come?! Then why are we all gathered here today?\" I can read Iori's thoughts through her confused expression."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_25",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_25"
+   ],
+   "key": "1_fake_ceremony_25",
+   "category": "dialog",
+   "masked": "Even Ann furrows her brows, clearly unable to understand what I'm planning."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_26",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_26"
+   ],
+   "key": "1_fake_ceremony_26",
+   "category": "dialog",
+   "masked": "\"But there is no need for concern.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_27",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_27"
+   ],
+   "key": "1_fake_ceremony_27",
+   "category": "dialog",
+   "masked": "\"Today, I shall offer my own body as a sacrifice and directly transmit the energy required to complete the Sacred Sister's final baptism.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_28",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_28"
+   ],
+   "key": "1_fake_ceremony_28",
+   "category": "dialog",
+   "masked": "The color drains instantly from Iori's face."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_29",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_29"
+   ],
+   "key": "1_fake_ceremony_29",
+   "category": "dialog",
+   "masked": "She understands exactly what those words imply."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_30",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_30"
+   ],
+   "key": "1_fake_ceremony_30",
+   "category": "dialog",
+   "masked": "\"Supreme Leader, I've never heard of a baptism that's performed this way!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_31",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_31"
+   ],
+   "key": "1_fake_ceremony_31",
+   "category": "dialog",
+   "masked": "I can tell she's panicking."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_32",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_32"
+   ],
+   "key": "1_fake_ceremony_32",
+   "category": "dialog",
+   "masked": "The Iori she loves is about to be fucked by another man right in front of her."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_33",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_33"
+   ],
+   "key": "1_fake_ceremony_33",
+   "category": "dialog",
+   "masked": "Nobody would just accept that."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_34",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_34"
+   ],
+   "key": "1_fake_ceremony_34",
+   "category": "dialog",
+   "masked": "\"You may choose.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_35",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_35"
+   ],
+   "key": "1_fake_ceremony_35",
+   "category": "dialog",
+   "masked": "\"But in order to complete the ritual, your assistance is required.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_36",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_36"
+   ],
+   "key": "1_fake_ceremony_36",
+   "category": "dialog",
+   "masked": "I look down at her from above."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_37",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_37"
+   ],
+   "key": "1_fake_ceremony_37",
+   "category": "dialog",
+   "masked": "\"As Sacred Sisters, your energies have already intertwined.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_38",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_38"
+   ],
+   "key": "1_fake_ceremony_38",
+   "category": "dialog",
+   "masked": "\"Only through simultaneous baptism will the miracle reveal itself.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_39",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_39"
+   ],
+   "key": "1_fake_ceremony_39",
+   "category": "dialog",
+   "masked": "\"That's bullshit! You...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_40",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_40"
+   ],
+   "key": "1_fake_ceremony_40",
+   "category": "dialog",
+   "masked": "I can feel Ann's agitation and irritation, but she doesn't dare destroy the situation."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_41",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_41"
+   ],
+   "key": "1_fake_ceremony_41",
+   "category": "dialog",
+   "masked": "...Because she's relying on me to reconcile her relationship with Iori."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_42",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_42"
+   ],
+   "key": "1_fake_ceremony_42",
+   "category": "dialog",
+   "masked": "And even now, this gives her a legitimate excuse to touch Iori's body again."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_43",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_43"
+   ],
+   "key": "1_fake_ceremony_43",
+   "category": "dialog",
+   "masked": "\"I accept.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_44",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_44"
+   ],
+   "key": "1_fake_ceremony_44",
+   "category": "dialog",
+   "masked": "\"Iori!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_45",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_45"
+   ],
+   "key": "1_fake_ceremony_45",
+   "category": "dialog",
+   "masked": "\"I'm sorry, Ann.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_46",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_46"
+   ],
+   "key": "1_fake_ceremony_46",
+   "category": "dialog",
+   "masked": "\"I can't let this opportunity slip away.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_47",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_47"
+   ],
+   "key": "1_fake_ceremony_47",
+   "category": "dialog",
+   "masked": "\"I must save my father.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_48",
+   "ids": [
+    "string_tables/0_001.json::1_fake_ceremony_48"
+   ],
+   "key": "1_fake_ceremony_48",
+   "category": "dialog",
+   "masked": "\"And...there's also someone I want to be with now.\""
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "personas": [
+  {
+   "character": "Protagonist",
+   "pronoun": "aku-kamu",
+   "style": "Narasi orang pertama, santai, komedi, agak narsis dan bejat; dialog lantang, suka bercanda kotor.",
+   "notes": "Nama tampil dari {ProtagonistName}; narasi non-dialog (tanpa tanda kutip) pakai 'aku'. Umpatan wajar: 'bangsat', 'sialan'."
+  },
+  {
+   "character": "Iori Sato",
+   "pronoun": "aku-kamu",
+   "style": "Malu-malu, sopan, lembut, sering gagap ('A-aku...', 'I-I...'), gampang panik dan tersipu.",
+   "notes": "Saat adegan mesra tetap malu-malu tapi makin berani; jangan pakai kata kasar."
+  },
+  {
+   "character": "Rin Nakano",
+   "pronoun": "aku-kamu",
+   "style": "Ketus, kasar, bossy, gampang marah, banyak umpatan; atasan yang galak tapi cepat luluh.",
+   "notes": "Panggil pemain dengan nada merendahkan ('kamu', 'dasar'); umpatan 'bangsat/keparat/ngentot' wajar."
+  },
+  {
+   "character": "Himari Kimura",
+   "pronoun": "saya-Anda",
+   "style": "Formal, dingin, sopan, kaku seperti istri manajer; saat ketahuan jadi panik dan rapuh.",
+   "notes": "Di adegan pribadi bisa luluh jadi 'aku-kamu'. Jangan kasar."
+  },
+  {
+   "character": "Ichika Takahashi",
+   "pronoun": "aku-kamu",
+   "style": "Datar, singkat, tanpa emosi, sarkastik; makin akrab jadi menggoda, genit, dan menantang.",
+   "notes": "Kalimat pendek-pendek. Nada datar jangan diubah jadi ramah."
+  },
+  {
+   "character": "Ann Shimizu",
+   "pronoun": "aku-kamu",
+   "style": "Lembut, sopan, alim (Suster Suci), tapi sering menyimpan ketus dan sarkasme halus.",
+   "notes": "Sebut 'Suster Suci' / 'Pemimpin Tertinggi' sesuai glossary."
+  },
+  {
+   "character": "Itsuki Kimura",
+   "pronoun": "saya-Anda",
+   "style": "Korporat formal, arogan, banyak basa-basi jabatan; setelah lengser jadi lebih santai dan getir.",
+   "notes": "Pakai 'Anda' ke bawahan; setelah akrab boleh 'kamu'."
+  },
+  {
+   "character": "Taren Saikyuu",
+   "pronoun": "aku-kamu",
+   "style": "Dramatis, lebay, chuunibyou; suka menyebut jurus dan gelar bombastis ('Yin-Yang Delta').",
+   "notes": "Nama jurus dipertahankan Inggris; nada tetap lebay."
+  },
+  {
+   "character": "Griefer Nolife",
+   "pronoun": "gue-lu",
+   "style": "Nerd teknis, sarkastik, tukang ngeluh, jutek tapi baik hati.",
+   "notes": "Istilah teknis (SQL injection, backend, server) biarkan Inggris."
+  },
+  {
+   "character": "Ting Ting",
+   "pronoun": "aku-kamu",
+   "style": "Ceria hiperaktif, ngomong cepat, menyebut diri 'Ting Ting' di orang ketiga, suka masakan.",
+   "notes": "'Ting Ting' tetap Ting Ting. Mode serius di FinalEpisode: tetap menyebut diri 'Ting Ting'."
+  },
+  {
+   "character": "Dr. Wang",
+   "pronoun": "aku-kamu",
+   "style": "Bijak, puitis, sok filsuf Timur-Barat, tapi mesum total; kalimat panjang berbunga-bunga.",
+   "notes": "Nama tetap 'Dr. Wang'."
+  },
+  {
+   "character": "Yajuu Senpai",
+   "pronoun": "aku-kamu",
+   "style": "Aneh, lebay, sok senior; suka memuji berlebihan dan ngobrol mesum.",
+   "notes": "Dipanggil 'Senpai'."
+  },
+  {
+   "character": "Yuki Watanabe",
+   "pronoun": "aku-kamu",
+   "style": "Santai, iseng, suka main game, agak malas kerja.",
+   "notes": ""
+  },
+  {
+   "character": "Supreme Leader",
+   "pronoun": "saya-kalian",
+   "style": "Formal kultus, sakral, penuh panggilan iman dan ritual.",
+   "notes": "Gelar diterjemahkan: 'Pemimpin Tertinggi'."
+  },
+  {
+   "character": "Mr. M",
+   "pronoun": "saya-Anda",
+   "style": "Anonim, dingin, mengancam, kalimat pendek berisi perintah.",
+   "notes": "Nama tetap 'Mr. M'."
+  },
+  {
+   "character": "Snow White",
+   "pronoun": "aku-kamu",
+   "style": "Manis palsu, puitis, penuh basa-basi akun psikik hewan; postingan media sosial.",
+   "notes": "Nama tetap 'Snow White'."
+  },
+  {
+   "character": "System",
+   "pronoun": "-",
+   "style": "Netral, singkat, bahasa sistem/UI.",
+   "notes": "Label sistem; kalau muncul di teks, terjemahkan seperlunya."
+  },
+  {
+   "character": "Coworker",
+   "pronoun": "aku-kamu",
+   "style": "Obrolan kantor biasa, santai.",
+   "notes": "Label pembicara; di dialog pakai gaya karyawan umum."
+  },
+  {
+   "character": "Everyone",
+   "pronoun": "aku-kamu",
+   "style": "Sahutan rame kolektif, seru.",
+   "notes": ""
+  },
+  {
+   "character": "Kato Ting",
+   "pronoun": "aku-kamu",
+   "style": "Sama seperti Ting Ting.",
+   "notes": "Nama asli Ting Ting; dipakai di dialog yang lebih serius."
+  },
+  {
+   "character": "Soli",
+   "pronoun": "saya-Anda",
+   "style": "Suara asisten AI: ramah, formal singkat, khas smart assistant.",
+   "notes": "Nama tetap 'Soli'."
+  },
+  {
+   "character": "Mr. Lightbulb",
+   "pronoun": "aku-kamu",
+   "style": "Canggung, metaforis soal lampu/terang.",
+   "notes": "Nama tetap 'Mr. Lightbulb'."
+  }
+ ]
+}

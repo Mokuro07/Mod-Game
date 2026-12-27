@@ -1,0 +1,1492 @@
+{
+ "chunk": "c33",
+ "table": "Tasks",
+ "count": 165,
+ "items": [
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_1",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_1"
+   ],
+   "key": "Task_Main_Iori_Content_1",
+   "category": "dialog",
+   "masked": "What is the name of the company you work for?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_2",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_2"
+   ],
+   "key": "Task_Main_Iori_Content_2",
+   "category": "dialog",
+   "masked": "Who is your supervisor?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_3",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_3"
+   ],
+   "key": "Task_Main_Iori_Content_3",
+   "category": "dialog",
+   "masked": "What pet did Rin Nakano used to have?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_4",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_4"
+   ],
+   "key": "Task_Main_Iori_Content_4",
+   "category": "dialog",
+   "masked": "What is the name of the coworker to your left?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_5"
+   ],
+   "key": "Task_Main_Iori_Content_5",
+   "category": "dialog",
+   "masked": "Who is Iori Sato's friend?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_6",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_6"
+   ],
+   "key": "Task_Main_Iori_Content_6",
+   "category": "dialog",
+   "masked": "When does Iori water the flower bed?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_7",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_7"
+   ],
+   "key": "Task_Main_Iori_Content_7",
+   "category": "dialog",
+   "masked": "Where does Iori keep her clothes?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_8",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_8"
+   ],
+   "key": "Task_Main_Iori_Content_8",
+   "category": "dialog",
+   "masked": "What is the secret gathering attended by Iori and Ann?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_9",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_9"
+   ],
+   "key": "Task_Main_Iori_Content_9",
+   "category": "dialog",
+   "masked": "Get Iori wet"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_9.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_9.5"
+   ],
+   "key": "Task_Main_Iori_Content_9.5",
+   "category": "dialog",
+   "masked": "Investigate the Society of Sacred Sisters"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_10",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_10"
+   ],
+   "key": "Task_Main_Iori_Content_10",
+   "category": "dialog",
+   "masked": "How old is Ann?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_10.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_10.5"
+   ],
+   "key": "Task_Main_Iori_Content_10.5",
+   "category": "dialog",
+   "masked": "Investigate the magnet on the fridge"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_11",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_11"
+   ],
+   "key": "Task_Main_Iori_Content_11",
+   "category": "dialog",
+   "masked": "What is Iori's father's total Glasgow Coma Scale score?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_12",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_12"
+   ],
+   "key": "Task_Main_Iori_Content_12",
+   "category": "dialog",
+   "masked": "When does Iori visit her father?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_12.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_12.5"
+   ],
+   "key": "Task_Main_Iori_Content_12.5",
+   "category": "dialog",
+   "masked": "Stop Ann from accompanying Iori to the hospital"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_13",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_13"
+   ],
+   "key": "Task_Main_Iori_Content_13",
+   "category": "dialog",
+   "masked": "How are things between Iori and Ann?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_1_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_1_Content"
+   ],
+   "key": "Task_Daily_1_Content",
+   "category": "dialog",
+   "masked": "Use hand soap and report it that day"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_2_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_2_Content"
+   ],
+   "key": "Task_Daily_2_Content",
+   "category": "dialog",
+   "masked": "Steal an article of clothing from the laundry room and report it that day"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_3_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_3_Content"
+   ],
+   "key": "Task_Daily_3_Content",
+   "category": "dialog",
+   "masked": "What is Iori Sato's job title?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_4_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_4_Content"
+   ],
+   "key": "Task_Daily_4_Content",
+   "category": "dialog",
+   "masked": "What day is Iori Sato out of the office?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_5_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_5_Content"
+   ],
+   "key": "Task_Daily_5_Content",
+   "category": "dialog",
+   "masked": "The original Society of Sacred Sisters went underground in 190_. What's the missing digit?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_6_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_6_Content"
+   ],
+   "key": "Task_Daily_6_Content",
+   "category": "dialog",
+   "masked": "How old is Rin Nakano's black cat?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_1",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_1"
+   ],
+   "key": "Task_Main_Iori_1",
+   "category": "dialog",
+   "masked": "Get to Know the Company"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_2",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_2"
+   ],
+   "key": "Task_Main_Iori_2",
+   "category": "dialog",
+   "masked": "Get to Know Your Supervisor"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_3",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_3"
+   ],
+   "key": "Task_Main_Iori_3",
+   "category": "dialog",
+   "masked": "Get to Know Your Supervisor (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_4",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_4"
+   ],
+   "key": "Task_Main_Iori_4",
+   "category": "dialog",
+   "masked": "Get to Know Your Coworkers"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_5"
+   ],
+   "key": "Task_Main_Iori_5",
+   "category": "dialog",
+   "masked": "Get to Know Your Coworkers (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_6",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_6"
+   ],
+   "key": "Task_Main_Iori_6",
+   "category": "dialog",
+   "masked": "Little Garden"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_7",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_7"
+   ],
+   "key": "Task_Main_Iori_7",
+   "category": "dialog",
+   "masked": "Investigate Iori"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_8",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_8"
+   ],
+   "key": "Task_Main_Iori_8",
+   "category": "dialog",
+   "masked": "Secret Gathering"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_9",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_9"
+   ],
+   "key": "Task_Main_Iori_9",
+   "category": "dialog",
+   "masked": "Hero Service"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_9.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_9.5"
+   ],
+   "key": "Task_Main_Iori_9.5",
+   "category": "dialog",
+   "masked": "Investigate Society of Sacred Sisters"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_10",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_10"
+   ],
+   "key": "Task_Main_Iori_10",
+   "category": "dialog",
+   "masked": "Investigate Ann"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_10.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_10.5"
+   ],
+   "key": "Task_Main_Iori_10.5",
+   "category": "dialog",
+   "masked": "Preparations"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_11",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_11"
+   ],
+   "key": "Task_Main_Iori_11",
+   "category": "dialog",
+   "masked": "Medical Report"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_12",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_12"
+   ],
+   "key": "Task_Main_Iori_12",
+   "category": "dialog",
+   "masked": "Investigate Iori (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_12.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_12.5"
+   ],
+   "key": "Task_Main_Iori_12.5",
+   "category": "dialog",
+   "masked": "Confidant"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_13",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_13"
+   ],
+   "key": "Task_Main_Iori_13",
+   "category": "dialog",
+   "masked": "Rift"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_1",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_1"
+   ],
+   "key": "Task_Daily_1",
+   "category": "dialog",
+   "masked": "Good Habit"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_2",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_2"
+   ],
+   "key": "Task_Daily_2",
+   "category": "dialog",
+   "masked": "Fresh Food"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_3",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_3"
+   ],
+   "key": "Task_Daily_3",
+   "category": "dialog",
+   "masked": "Best Friend"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_4",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_4"
+   ],
+   "key": "Task_Daily_4",
+   "category": "dialog",
+   "masked": "Important Appointment"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_5"
+   ],
+   "key": "Task_Daily_5",
+   "category": "dialog",
+   "masked": "Going Underground"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_6",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_6"
+   ],
+   "key": "Task_Daily_6",
+   "category": "dialog",
+   "masked": "Sweetheart"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_13_demo",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_13_demo"
+   ],
+   "key": "Task_Main_Iori_Content_13_demo",
+   "category": "dialog",
+   "masked": "(Story unavailable in the demo)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_10.75",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_10.75"
+   ],
+   "key": "Task_Main_Iori_Content_10.75",
+   "category": "dialog",
+   "masked": "How many shaped magnets are on the refrigerator?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_11.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_11.5"
+   ],
+   "key": "Task_Main_Iori_Content_11.5",
+   "category": "dialog",
+   "masked": "Investigate the ingredients of the holy water"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_11.75",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_11.75"
+   ],
+   "key": "Task_Main_Iori_Content_11.75",
+   "category": "dialog",
+   "masked": "What is Ann's treasure?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_0.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_0.5"
+   ],
+   "key": "Task_Main_Rin_Content_0.5",
+   "category": "dialog",
+   "masked": "What are the opening hours of the Gentlemen's Club?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_10.75",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_10.75"
+   ],
+   "key": "Task_Main_Iori_10.75",
+   "category": "dialog",
+   "masked": "Preparations (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_11.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_11.5"
+   ],
+   "key": "Task_Main_Iori_11.5",
+   "category": "dialog",
+   "masked": "Investigate the holy water"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_11.75",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_11.75"
+   ],
+   "key": "Task_Main_Iori_11.75",
+   "category": "dialog",
+   "masked": "Investigate Ann (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_0.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_0.5"
+   ],
+   "key": "Task_Main_Rin_0.5",
+   "category": "dialog",
+   "masked": "Gate of Truth"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_5.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_5.5"
+   ],
+   "key": "Task_Main_Iori_Content_5.5",
+   "category": "dialog",
+   "masked": "Enter the 4th floor bedroom"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_14",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_14"
+   ],
+   "key": "Task_Main_Iori_Content_14",
+   "category": "dialog",
+   "masked": "Get handsy with Iori Sato until her lewdness reaches its maximum"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_15",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_15"
+   ],
+   "key": "Task_Main_Iori_Content_15",
+   "category": "dialog",
+   "masked": "Get handsy with Ann Shimizu until her lewdness reaches its maximum"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_16",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_16"
+   ],
+   "key": "Task_Main_Iori_Content_16",
+   "category": "dialog",
+   "masked": "Replace the Society of Sacred Sisters' leader and hold the final ritual for Iori Sato"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_1",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_1"
+   ],
+   "key": "Task_Main_Rin_Content_1",
+   "category": "dialog",
+   "masked": "Where does Rin Nakano have a tattoo? "
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_2",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_2"
+   ],
+   "key": "Task_Main_Rin_Content_2",
+   "category": "dialog",
+   "masked": "Play a game with Taren Saikyuu on the balcony"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_3",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_3"
+   ],
+   "key": "Task_Main_Rin_Content_3",
+   "category": "dialog",
+   "masked": "Open the curtains on the 4th-floor balcony"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_4",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_4"
+   ],
+   "key": "Task_Main_Rin_Content_4",
+   "category": "dialog",
+   "masked": "Enter Rin Nakano's room"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_5"
+   ],
+   "key": "Task_Main_Rin_Content_5",
+   "category": "dialog",
+   "masked": "What is the name of Rin Nakano's missing pet?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_6",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_6"
+   ],
+   "key": "Task_Main_Rin_Content_6",
+   "category": "dialog",
+   "masked": "Connect Rin Nakano's Squirting Turtle to the Smart Home Assistant and cause a disaster with water"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_7",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_7"
+   ],
+   "key": "Task_Main_Rin_Content_7",
+   "category": "dialog",
+   "masked": "Make Rin Nakano give you a blowjob during Friday's meeting"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_8",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_8"
+   ],
+   "key": "Task_Main_Rin_Content_8",
+   "category": "dialog",
+   "masked": "Get handsy with Rin Nakano until her lewdness reaches the maximum level"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_9",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_9"
+   ],
+   "key": "Task_Main_Rin_Content_9",
+   "category": "dialog",
+   "masked": "Perform the bonding ritual"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_1",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_1"
+   ],
+   "key": "Task_Main_Himari_Content_1",
+   "category": "dialog",
+   "masked": "When does the manager usually eat lunch?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_2",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_2"
+   ],
+   "key": "Task_Main_Himari_Content_2",
+   "category": "dialog",
+   "masked": "Enter the manager's office"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_3",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_3"
+   ],
+   "key": "Task_Main_Himari_Content_3",
+   "category": "dialog",
+   "masked": "Where is the scent of perfume coming from? "
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_4",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_4"
+   ],
+   "key": "Task_Main_Himari_Content_4",
+   "category": "dialog",
+   "masked": "Enter the secret passage in your own room"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_5"
+   ],
+   "key": "Task_Main_Himari_Content_5",
+   "category": "dialog",
+   "masked": "Hack the access control system in the manager's room"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_6",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_6"
+   ],
+   "key": "Task_Main_Himari_Content_6",
+   "category": "dialog",
+   "masked": "What's Itsuki Kimura's favorite food?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_7",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_7"
+   ],
+   "key": "Task_Main_Himari_Content_7",
+   "category": "dialog",
+   "masked": "Investigate Itsuki and Himari Kimura's private lives"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_8",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_8"
+   ],
+   "key": "Task_Main_Himari_Content_8",
+   "category": "dialog",
+   "masked": "Where did Itsuki Kimura's underwear marks come from?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_7_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_7_Content"
+   ],
+   "key": "Task_Daily_7_Content",
+   "category": "dialog",
+   "masked": "Where did Snow White rank among the top pet psychics of 2026?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_8_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_8_Content"
+   ],
+   "key": "Task_Daily_8_Content",
+   "category": "dialog",
+   "masked": "Which episode of Detective Conan describes how tape can be applied to frosted glass and made transparent?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_9_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_9_Content"
+   ],
+   "key": "Task_Daily_9_Content",
+   "category": "dialog",
+   "masked": "What is Rin Nakano selling? "
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_10_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_10_Content"
+   ],
+   "key": "Task_Daily_10_Content",
+   "category": "dialog",
+   "masked": "What role is best suited to an ESTJ?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_11_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_11_Content"
+   ],
+   "key": "Task_Daily_11_Content",
+   "category": "dialog",
+   "masked": "What is Itsuki Kimura's hidden hobby?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_12_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_12_Content"
+   ],
+   "key": "Task_Daily_12_Content",
+   "category": "dialog",
+   "masked": "What is the version number of Itsuki Kimura's room access system?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_13_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_13_Content"
+   ],
+   "key": "Task_Daily_13_Content",
+   "category": "dialog",
+   "masked": "In which month was the SG Access Control System released?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_14_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_14_Content"
+   ],
+   "key": "Task_Daily_14_Content",
+   "category": "dialog",
+   "masked": "What is Griefer Nolife looking for?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_15_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_15_Content"
+   ],
+   "key": "Task_Daily_15_Content",
+   "category": "dialog",
+   "masked": "What mount does Griefer Nolife want?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_16_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_16_Content"
+   ],
+   "key": "Task_Daily_16_Content",
+   "category": "dialog",
+   "masked": "Which red flower does Iori Sato grow in her room?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_17_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_17_Content"
+   ],
+   "key": "Task_Daily_17_Content",
+   "category": "dialog",
+   "masked": "What makes up 40% of the medication Ann Shimizu uses?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_18_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_18_Content"
+   ],
+   "key": "Task_Daily_18_Content",
+   "category": "dialog",
+   "masked": "Which dish won this year's sales competition?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_19_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_19_Content"
+   ],
+   "key": "Task_Daily_19_Content",
+   "category": "dialog",
+   "masked": "What is Corpus Coast known for?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_20_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_20_Content"
+   ],
+   "key": "Task_Daily_20_Content",
+   "category": "dialog",
+   "masked": "Where do esteem needs fall in Maslow's hierarchy of needs?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_5.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_5.5"
+   ],
+   "key": "Task_Main_Iori_5.5",
+   "category": "dialog",
+   "masked": "Private Space"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_14",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_14"
+   ],
+   "key": "Task_Main_Iori_14",
+   "category": "dialog",
+   "masked": "Get Closer to Iori"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_15",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_15"
+   ],
+   "key": "Task_Main_Iori_15",
+   "category": "dialog",
+   "masked": "Get Closer to Ann"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_16",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_16"
+   ],
+   "key": "Task_Main_Iori_16",
+   "category": "dialog",
+   "masked": "The Final Ceremony"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_1",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_1"
+   ],
+   "key": "Task_Main_Rin_1",
+   "category": "dialog",
+   "masked": "Investigate Rin (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_2",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_2"
+   ],
+   "key": "Task_Main_Rin_2",
+   "category": "dialog",
+   "masked": "Childhood Memories"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_3",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_3"
+   ],
+   "key": "Task_Main_Rin_3",
+   "category": "dialog",
+   "masked": "Guidance of Light"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_4",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_4"
+   ],
+   "key": "Task_Main_Rin_4",
+   "category": "dialog",
+   "masked": "Little Helper"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_5"
+   ],
+   "key": "Task_Main_Rin_5",
+   "category": "dialog",
+   "masked": "Urban Shaman"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_6",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_6"
+   ],
+   "key": "Task_Main_Rin_6",
+   "category": "dialog",
+   "masked": "Purification of Water"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_7",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_7"
+   ],
+   "key": "Task_Main_Rin_7",
+   "category": "dialog",
+   "masked": "Message of Wind"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_8",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_8"
+   ],
+   "key": "Task_Main_Rin_8",
+   "category": "dialog",
+   "masked": "Get Closer to Rin"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_9",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_9"
+   ],
+   "key": "Task_Main_Rin_9",
+   "category": "dialog",
+   "masked": "Bonding Ritual"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_1",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_1"
+   ],
+   "key": "Task_Main_Himari_1",
+   "category": "dialog",
+   "masked": "Investigate Itsuki"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_2",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_2"
+   ],
+   "key": "Task_Main_Himari_2",
+   "category": "dialog",
+   "masked": "Plan Ahead"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_3",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_3"
+   ],
+   "key": "Task_Main_Himari_3",
+   "category": "dialog",
+   "masked": "Follow Your Nose?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_4",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_4"
+   ],
+   "key": "Task_Main_Himari_4",
+   "category": "dialog",
+   "masked": "Secret Passage"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_5"
+   ],
+   "key": "Task_Main_Himari_5",
+   "category": "dialog",
+   "masked": "Tech Intrusion"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_6",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_6"
+   ],
+   "key": "Task_Main_Himari_6",
+   "category": "dialog",
+   "masked": "Investigate Itsuki (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_7",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_7"
+   ],
+   "key": "Task_Main_Himari_7",
+   "category": "dialog",
+   "masked": "Kinky?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_8",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_8"
+   ],
+   "key": "Task_Main_Himari_8",
+   "category": "dialog",
+   "masked": "Mysterious Marks"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_7",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_7"
+   ],
+   "key": "Task_Daily_7",
+   "category": "dialog",
+   "masked": "Second Foreign Language"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_8",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_8"
+   ],
+   "key": "Task_Daily_8",
+   "category": "dialog",
+   "masked": "Science of Animation"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_9",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_9"
+   ],
+   "key": "Task_Daily_9",
+   "category": "dialog",
+   "masked": "Small Investment, Big Returns"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_10",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_10"
+   ],
+   "key": "Task_Daily_10",
+   "category": "dialog",
+   "masked": "Modern Fortune-Telling"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_11",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_11"
+   ],
+   "key": "Task_Daily_11",
+   "category": "dialog",
+   "masked": "Private Time"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_12",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_12"
+   ],
+   "key": "Task_Daily_12",
+   "category": "dialog",
+   "masked": "Optimized for the Worse"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_13",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_13"
+   ],
+   "key": "Task_Daily_13",
+   "category": "dialog",
+   "masked": "Update Log"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_14",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_14"
+   ],
+   "key": "Task_Daily_14",
+   "category": "dialog",
+   "masked": "Mutual Benefit"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_15",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_15"
+   ],
+   "key": "Task_Daily_15",
+   "category": "dialog",
+   "masked": "Grinder's Final Stop"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_16",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_16"
+   ],
+   "key": "Task_Daily_16",
+   "category": "dialog",
+   "masked": "World 1-1 Hidden Block"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_17",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_17"
+   ],
+   "key": "Task_Daily_17",
+   "category": "dialog",
+   "masked": "Luxury Goods"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_18",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_18"
+   ],
+   "key": "Task_Daily_18",
+   "category": "dialog",
+   "masked": "Top-Tier Sales"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_19",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_19"
+   ],
+   "key": "Task_Daily_19",
+   "category": "dialog",
+   "masked": "Sacred Fashion Week"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_20",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_20"
+   ],
+   "key": "Task_Daily_20",
+   "category": "dialog",
+   "masked": "Man or Beast?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_11",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_11"
+   ],
+   "key": "Task_Main_Himari_Content_11",
+   "category": "dialog",
+   "masked": "Photocopy and obtain the \"evidence\" of the affair and hand it to Himari Kimura"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_15",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_15"
+   ],
+   "key": "Task_Main_Himari_Content_15",
+   "category": "dialog",
+   "masked": "Send Itsuki Kimura into the secret passage, then use the two-way mirror switch to show Himari Kimura the truth"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_4.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_4.5"
+   ],
+   "key": "Task_Main_Iori_Content_4.5",
+   "category": "dialog",
+   "masked": "Meet the Yorozumi lunch lady"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_13.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_13.5"
+   ],
+   "key": "Task_Main_Iori_Content_13.5",
+   "category": "dialog",
+   "masked": "Find Ann"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_0.75",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_0.75"
+   ],
+   "key": "Task_Main_Rin_Content_0.75",
+   "category": "dialog",
+   "masked": "See what Rin Nakano does at work"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_4.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_4.5"
+   ],
+   "key": "Task_Main_Rin_Content_4.5",
+   "category": "dialog",
+   "masked": "What time does Rin Nakano shower?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_4.75",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_4.75"
+   ],
+   "key": "Task_Main_Rin_Content_4.75",
+   "category": "dialog",
+   "masked": "Get Rin Nakano's recently worn over-the-knee socks"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_6.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_Content_6.5"
+   ],
+   "key": "Task_Main_Rin_Content_6.5",
+   "category": "dialog",
+   "masked": "Hold the sales competition"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_1.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_1.5"
+   ],
+   "key": "Task_Main_Himari_Content_1.5",
+   "category": "dialog",
+   "masked": "What's bothering the manager's wife?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_9",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_9"
+   ],
+   "key": "Task_Main_Himari_Content_9",
+   "category": "dialog",
+   "masked": "What day of the week does Himari Kimura shower?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_10",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_10"
+   ],
+   "key": "Task_Main_Himari_Content_10",
+   "category": "dialog",
+   "masked": "Enter the manager's office when Itsuki Kimura is eating"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_12",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_12"
+   ],
+   "key": "Task_Main_Himari_Content_12",
+   "category": "dialog",
+   "masked": "Peep on Himari Kimura and Itsuki Kimura's argument, and have a heart-to-heart with Himari"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_13",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_13"
+   ],
+   "key": "Task_Main_Himari_Content_13",
+   "category": "dialog",
+   "masked": "Get handsy with Himari Kimura until her Lewdness is maxed out"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_14",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_Content_14"
+   ],
+   "key": "Task_Main_Himari_Content_14",
+   "category": "dialog",
+   "masked": "Find out how Himari Kimura is doing"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Final_Content_01",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Final_Content_01"
+   ],
+   "key": "Task_Main_Final_Content_01",
+   "category": "dialog",
+   "masked": "Throw a party to celebrate your promotion to manager"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Final_Content_02",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Final_Content_02"
+   ],
+   "key": "Task_Main_Final_Content_02",
+   "category": "dialog",
+   "masked": "Complete the Beauty Gate experiment"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Final_Content_03",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Final_Content_03"
+   ],
+   "key": "Task_Main_Final_Content_03",
+   "category": "dialog",
+   "masked": "Meet with the chairman"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_21_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_21_Content"
+   ],
+   "key": "Task_Daily_21_Content",
+   "category": "dialog",
+   "masked": "Sell the photo of Iori's panties to Dr. Wang"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_22_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_22_Content"
+   ],
+   "key": "Task_Daily_22_Content",
+   "category": "dialog",
+   "masked": "Sell the photo of Himari's panties to Dr. Wang"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_23_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_23_Content"
+   ],
+   "key": "Task_Daily_23_Content",
+   "category": "dialog",
+   "masked": "Sell the photo of Rin's panties to Dr. Wang"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_24_Content",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_24_Content"
+   ],
+   "key": "Task_Daily_24_Content",
+   "category": "dialog",
+   "masked": "Sell the photo of Ann's panties to Dr. Wang"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_4.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_4.5"
+   ],
+   "key": "Task_Main_Iori_4.5",
+   "category": "dialog",
+   "masked": "Meet the lunch lady"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_13.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_13.5"
+   ],
+   "key": "Task_Main_Iori_13.5",
+   "category": "dialog",
+   "masked": "Emergency"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_0.75",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_0.75"
+   ],
+   "key": "Task_Main_Rin_0.75",
+   "category": "dialog",
+   "masked": "Investigate Rin"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_4.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_4.5"
+   ],
+   "key": "Task_Main_Rin_4.5",
+   "category": "dialog",
+   "masked": "Frosted Beauty"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_4.75",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_4.75"
+   ],
+   "key": "Task_Main_Rin_4.75",
+   "category": "dialog",
+   "masked": "Underground Deal"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_6.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Rin_6.5"
+   ],
+   "key": "Task_Main_Rin_6.5",
+   "category": "dialog",
+   "masked": "Trial of Fire"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_1.5",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_1.5"
+   ],
+   "key": "Task_Main_Himari_1.5",
+   "category": "dialog",
+   "masked": "Secret Mission"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_9",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_9"
+   ],
+   "key": "Task_Main_Himari_9",
+   "category": "dialog",
+   "masked": "Investigate Himari"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_10",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_10"
+   ],
+   "key": "Task_Main_Himari_10",
+   "category": "dialog",
+   "masked": "The Critical Moment"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_12",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_12"
+   ],
+   "key": "Task_Main_Himari_12",
+   "category": "dialog",
+   "masked": "Close Friends"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_13",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_13"
+   ],
+   "key": "Task_Main_Himari_13",
+   "category": "dialog",
+   "masked": "Get Closer to Himari"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_14",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_14"
+   ],
+   "key": "Task_Main_Himari_14",
+   "category": "dialog",
+   "masked": "Investigate Himari (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_15",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Himari_15"
+   ],
+   "key": "Task_Main_Himari_15",
+   "category": "dialog",
+   "masked": "The Truth"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Final_01",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Final_01"
+   ],
+   "key": "Task_Main_Final_01",
+   "category": "dialog",
+   "masked": "Revelry"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Final_02",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Final_02"
+   ],
+   "key": "Task_Main_Final_02",
+   "category": "dialog",
+   "masked": "A Miracle"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_21",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_21"
+   ],
+   "key": "Task_Daily_21",
+   "category": "dialog",
+   "masked": "Seasons of Yorozumi: Spring"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_22",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_22"
+   ],
+   "key": "Task_Daily_22",
+   "category": "dialog",
+   "masked": "Seasons of Yorozumi: Summer"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_23",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_23"
+   ],
+   "key": "Task_Daily_23",
+   "category": "dialog",
+   "masked": "Seasons of Yorozumi: Fall"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_24",
+   "ids": [
+    "string_tables/Tasks.json::Task_Daily_24"
+   ],
+   "key": "Task_Daily_24",
+   "category": "dialog",
+   "masked": "Seasons of Yorozumi: Winter"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_Buttons",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Iori_Content_Buttons"
+   ],
+   "key": "Task_Main_Iori_Content_Buttons",
+   "category": "dialog",
+   "masked": "Use the button to trade for Griefer Nolife's Elevator Hacking Device"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Buttons",
+   "ids": [
+    "string_tables/Tasks.json::Task_Main_Buttons"
+   ],
+   "key": "Task_Main_Buttons",
+   "category": "dialog",
+   "masked": "Technical Support"
+  }
+ ]
+}

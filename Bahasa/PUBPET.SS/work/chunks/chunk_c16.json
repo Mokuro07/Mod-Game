@@ -1,0 +1,1996 @@
+{
+ "chunk": "c16",
+ "assets": [
+  "E_Hetty_CG_05_1",
+  "E_Hetty_CG_05_2",
+  "E_Hetty_CG_05_3",
+  "E_Hetty_CG_05_4",
+  "E_Hetty_CG_06_1",
+  "E_Hetty_CG_06_2",
+  "E_Hetty_CG_06_3"
+ ],
+ "count": 180,
+ "items": [
+  {
+   "id": "E_Hetty_CG_05_1::line_011",
+   "ids": [
+    "E_Hetty_CG_05_1::line_011"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I never saw it myself, but from what I heard later there was no room left for doubt."
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_013",
+   "ids": [
+    "E_Hetty_CG_05_1::line_013"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 13,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "They had treated her like nothing more than a plaything for their wicked fantasies."
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_015",
+   "ids": [
+    "E_Hetty_CG_05_1::line_015"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 15,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "...No. If I'm honest, I'm just as bad. I've been using her to keep this place afloat."
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_017",
+   "ids": [
+    "E_Hetty_CG_05_1::line_017"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 17,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She must hate me for caring only about the business."
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_019",
+   "ids": [
+    "E_Hetty_CG_05_1::line_019"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 19,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"I'm truly sorry about last time. I never thought they'd treat you that way...\""
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_021",
+   "ids": [
+    "E_Hetty_CG_05_1::line_021"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 21,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Today will probably go exactly the same... so if you don't want to do it, just say so.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_023",
+   "ids": [
+    "E_Hetty_CG_05_1::line_023"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 23,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"My, are you actually worried about me? Who would've thought you had a soft side after all.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_025",
+   "ids": [
+    "E_Hetty_CG_05_1::line_025"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 25,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I'd prepared myself for a scolding, but her words came out surprisingly gentle."
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_027",
+   "ids": [
+    "E_Hetty_CG_05_1::line_027"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 27,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"Last time, when you mentioned they were lordlings, I already had a pretty good idea what was coming. Besides, I'm used to it. It wasn't anything I couldn't handle.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_029",
+   "ids": [
+    "E_Hetty_CG_05_1::line_029"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 29,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Th-then... does that mean...?\""
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_031",
+   "ids": [
+    "E_Hetty_CG_05_1::line_031"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 31,
+   "token": "Hetty_03",
+   "category": "dialog",
+   "masked": "\"...Still, taking a job without even knowing what it entails? That's careless on your part, don't you think?\""
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_033",
+   "ids": [
+    "E_Hetty_CG_05_1::line_033"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 33,
+   "token": "Hetty_04",
+   "category": "dialog",
+   "masked": "\"It only turned out fine because you had me there. What if you'd sent one of your regular girls into a room like that? What do you think would've happened to her?\""
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_035",
+   "ids": [
+    "E_Hetty_CG_05_1::line_035"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 35,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She was completely right. I'd been so focused on earning quick money that I'd put my girl in danger. What a pathetic excuse for a manager."
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_037",
+   "ids": [
+    "E_Hetty_CG_05_1::line_037"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 37,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"I... I'm really sorry. I've learned my lesson.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_039",
+   "ids": [
+    "E_Hetty_CG_05_1::line_039"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 39,
+   "token": "Hetty_04",
+   "category": "dialog",
+   "masked": "\"You apologized so much afterward it was almost embarrassing, so let's just drop it.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_041",
+   "ids": [
+    "E_Hetty_CG_05_1::line_041"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 41,
+   "token": "Hetty_08",
+   "category": "dialog",
+   "masked": "\"...That said, whether I take the job tonight... let's leave that to the cards ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_1::line_043",
+   "ids": [
+    "E_Hetty_CG_05_1::line_043"
+   ],
+   "asset": "E_Hetty_CG_05_1",
+   "line": 43,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She held out the deck. Once again everything rested on those thin pieces of paper."
+  },
+  {
+   "id": "E_Hetty_CG_05_2::line_001",
+   "ids": [
+    "E_Hetty_CG_05_2::line_001"
+   ],
+   "asset": "E_Hetty_CG_05_2",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Since I'd already decided not to drag her into this, it was my turn to step up."
+  },
+  {
+   "id": "E_Hetty_CG_05_2::line_003",
+   "ids": [
+    "E_Hetty_CG_05_2::line_003"
+   ],
+   "asset": "E_Hetty_CG_05_2",
+   "line": 3,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"I know I asked you to come, but leave this one to me.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_2::line_005",
+   "ids": [
+    "E_Hetty_CG_05_2::line_005"
+   ],
+   "asset": "E_Hetty_CG_05_2",
+   "line": 5,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"I'll go settle the deal myself.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_2::line_007",
+   "ids": [
+    "E_Hetty_CG_05_2::line_007"
+   ],
+   "asset": "E_Hetty_CG_05_2",
+   "line": 7,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"My, how manly of you. I'll wait here then, and see how much you mess this up.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_2::line_009",
+   "ids": [
+    "E_Hetty_CG_05_2::line_009"
+   ],
+   "asset": "E_Hetty_CG_05_2",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "With that bold claim I headed off to negotiate with the lordlings."
+  },
+  {
+   "id": "E_Hetty_CG_05_2::line_011",
+   "ids": [
+    "E_Hetty_CG_05_2::line_011"
+   ],
+   "asset": "E_Hetty_CG_05_2",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "To my surprise things went smoothly, and I managed to secure the funding."
+  },
+  {
+   "id": "E_Hetty_CG_05_2::line_013",
+   "ids": [
+    "E_Hetty_CG_05_2::line_013"
+   ],
+   "asset": "E_Hetty_CG_05_2",
+   "line": 13,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Had last time's hospitality really satisfied them that much?"
+  },
+  {
+   "id": "E_Hetty_CG_05_2::line_015",
+   "ids": [
+    "E_Hetty_CG_05_2::line_015"
+   ],
+   "asset": "E_Hetty_CG_05_2",
+   "line": 15,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I sighed in relief and started back toward the hall... but then..."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_001",
+   "ids": [
+    "E_Hetty_CG_05_3::line_001"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 1,
+   "token": "Hetty_CG_01_Loop_Tease",
+   "category": "narasi",
+   "masked": "Hetty moved with easy, practiced rhythm, matching the middle-aged man's thrusts."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_003",
+   "ids": [
+    "E_Hetty_CG_05_3::line_003"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 3,
+   "token": "npc_2",
+   "category": "dialog",
+   "masked": "\"Hetty... you're so soft... and you smell so damn good!\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_005",
+   "ids": [
+    "E_Hetty_CG_05_3::line_005"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 5,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"My, my... Hehe ♥ You really are a greedy one, aren't you? ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_007",
+   "ids": [
+    "E_Hetty_CG_05_3::line_007"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 7,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Before I even realized it, things had already gotten underway. The potbellied noble pressed tight against her, kissing her greedily all over."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_009",
+   "ids": [
+    "E_Hetty_CG_05_3::line_009"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 9,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Mmph, nggh ♥ ... Hey... honestly...\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_011",
+   "ids": [
+    "E_Hetty_CG_05_3::line_011"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 11,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Going right for my weak spots... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_013",
+   "ids": [
+    "E_Hetty_CG_05_3::line_013"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 13,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Watching her get worked over so thoroughly, a short, fat middle-aged lordling stepped forward."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_015",
+   "ids": [
+    "E_Hetty_CG_05_3::line_015"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 15,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Hahaha.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_017",
+   "ids": [
+    "E_Hetty_CG_05_3::line_017"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 17,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Hetty, you've been our mistress for years. We know exactly what you like and where.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_019",
+   "ids": [
+    "E_Hetty_CG_05_3::line_019"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 19,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Hah... I'm not anyone's mistress ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_021",
+   "ids": [
+    "E_Hetty_CG_05_3::line_021"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 21,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"This is just business... all for my husband ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_023",
+   "ids": [
+    "E_Hetty_CG_05_3::line_023"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 23,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "A delicate shiver ran through her body with each suckle on her nipple, leaving fresh red marks across her pale skin."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_025",
+   "ids": [
+    "E_Hetty_CG_05_3::line_025"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 25,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"All we care about is you, and how delicious you are.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_027",
+   "ids": [
+    "E_Hetty_CG_05_3::line_027"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 27,
+   "token": "Hetty_CG_05_Loop_moan",
+   "category": "narasi",
+   "masked": "Hickeys already covered her chest and sweat kept running down between her breasts."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_029",
+   "ids": [
+    "E_Hetty_CG_05_3::line_029"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 29,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Her breath grew feverishly hot as she began working her hips and thighs."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_031",
+   "ids": [
+    "E_Hetty_CG_05_3::line_031"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 31,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Hehe... I'm so soft inside, aren't I? It feels good, doesn't it? ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_033",
+   "ids": [
+    "E_Hetty_CG_05_3::line_033"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 33,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Please... approve this loan... ♥ In exchange, you can use me however you want ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_035",
+   "ids": [
+    "E_Hetty_CG_05_3::line_035"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 35,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "While I was supposed to be negotiating, Hetty was conducting a completely different kind of deal. The thought hit me then as she served them right in front of me—she was the one closing the deal, not me."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_037",
+   "ids": [
+    "E_Hetty_CG_05_3::line_037"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 37,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Doing this for someone other than your husband for once? What's this brat to you?\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_039",
+   "ids": [
+    "E_Hetty_CG_05_3::line_039"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 39,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"...He's someone very important to me ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_041",
+   "ids": [
+    "E_Hetty_CG_05_3::line_041"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 41,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Not that our relationship matters to you... Just keep your eyes on me ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_043",
+   "ids": [
+    "E_Hetty_CG_05_3::line_043"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 43,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "She stood there panting, sweat sliding from her neck down between her breasts. Her eyes drifted toward me. Flushed and sultry, she gave me a soft, almost motherly smile. Yet something felt off—like she wasn't really looking at me, but staring straight through me, pouring that heavy, suffocating affection into empty air."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_045",
+   "ids": [
+    "E_Hetty_CG_05_3::line_045"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 45,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Mmph... ♥ Hehe ♥...\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_047",
+   "ids": [
+    "E_Hetty_CG_05_3::line_047"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 47,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Hmph, would you look at that! She's fallen head over heels for this pretty boy, soul and all!\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_049",
+   "ids": [
+    "E_Hetty_CG_05_3::line_049"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 49,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Nnh-aah... ❤ No... My body... and my soul... belong only to my husband... Mmh-nnh ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_051",
+   "ids": [
+    "E_Hetty_CG_05_3::line_051"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 51,
+   "token": "npc_2",
+   "category": "dialog",
+   "masked": "\"Big talk for a cheating slut... ♥ You're here getting gangbanged while giving this brat bedroom eyes, and you still have the nerve to say that?\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_053",
+   "ids": [
+    "E_Hetty_CG_05_3::line_053"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 53,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"If he saw you like this, it'd break Dmitry's heart so bad he'd probably throw himself off the balcony.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_055",
+   "ids": [
+    "E_Hetty_CG_05_3::line_055"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 55,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The second her beloved's name was spoken, the usual elegance on her face melted into something sickeningly sweet and glassy."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_057",
+   "ids": [
+    "E_Hetty_CG_05_3::line_057"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 57,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Nnh-haah... ♥ Ah ♥ Aaah-haaah... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_059",
+   "ids": [
+    "E_Hetty_CG_05_3::line_059"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 59,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Don't... don't say his name...! Ahhh... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_061",
+   "ids": [
+    "E_Hetty_CG_05_3::line_061"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 61,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Hetty squirted the moment Dmitry's name crossed his lips."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_063",
+   "ids": [
+    "E_Hetty_CG_05_3::line_063"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 63,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Her calm composure of a wife, of a mother, shattered, replaced by the blank, lewd trance of pure female instinct."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_065",
+   "ids": [
+    "E_Hetty_CG_05_3::line_065"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 65,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Hahaha, works like a charm every fucking time.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_067",
+   "ids": [
+    "E_Hetty_CG_05_3::line_067"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 67,
+   "token": "npc_2",
+   "category": "dialog",
+   "masked": "\"See that, kid? Remember that trick when you take her to bed.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_069",
+   "ids": [
+    "E_Hetty_CG_05_3::line_069"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 69,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Ah-haaah... ♥ Mmh... ♥ Nn-aaahhh ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_071",
+   "ids": [
+    "E_Hetty_CG_05_3::line_071"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 71,
+   "token": "Hetty_CG_05_Loop_moanLoud",
+   "category": "narasi",
+   "masked": "Sweat slid down the soft curves of her breasts, gathering at the tips of her nipples into heavy, trembling beads."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_073",
+   "ids": [
+    "E_Hetty_CG_05_3::line_073"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 73,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The faint lines of her abdominal muscles tightened, her entire body shivering with pleasure."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_075",
+   "ids": [
+    "E_Hetty_CG_05_3::line_075"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 75,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "She wore a flushed, wanton expression she would never show her husband, squirming as if in pain."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_077",
+   "ids": [
+    "E_Hetty_CG_05_3::line_077"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 77,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Even so, she seemed to have some twisted sense of pride."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_079",
+   "ids": [
+    "E_Hetty_CG_05_3::line_079"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 79,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Not once did she beg for them to stop."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_081",
+   "ids": [
+    "E_Hetty_CG_05_3::line_081"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 81,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"There's... no need for this... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_083",
+   "ids": [
+    "E_Hetty_CG_05_3::line_083"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 83,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"If you want to get me pregnant, Boss... ♥ You can go right ahead... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_085",
+   "ids": [
+    "E_Hetty_CG_05_3::line_085"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 85,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Her eyes were glazed with pleasure, yet she still looked at me with tender warmth—part motherly affection, part pure female lust."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_087",
+   "ids": [
+    "E_Hetty_CG_05_3::line_087"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 87,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Man... after all these years we've been fooling around...\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_089",
+   "ids": [
+    "E_Hetty_CG_05_3::line_089"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 89,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"You really let yourself get won over so easily by that brat...?\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_091",
+   "ids": [
+    "E_Hetty_CG_05_3::line_091"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 91,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Nnh... ♥ What do you mean \"win me over\"...? I already told you it's not like that... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_093",
+   "ids": [
+    "E_Hetty_CG_05_3::line_093"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 93,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"...♥ It's just... ❤ ... mmh...\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_095",
+   "ids": [
+    "E_Hetty_CG_05_3::line_095"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 95,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"You shameless slut. Get that pussy ready for my load!\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_097",
+   "ids": [
+    "E_Hetty_CG_05_3::line_097"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 97,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Hetty convulsed as he emptied his load inside her. As the hot strings of cum hit her, a fresh wave of love juices gushed forth."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_099",
+   "ids": [
+    "E_Hetty_CG_05_3::line_099"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 99,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"—Nnnghoooaaah?! ... ♥ Haaahhh ♥♥♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_101",
+   "ids": [
+    "E_Hetty_CG_05_3::line_101"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 101,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Pinned in the lordling's grip, she trembled without stopping. No longer able to maintain her composure, she let out low, animalistic sounds, like a sow in heat."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_103",
+   "ids": [
+    "E_Hetty_CG_05_3::line_103"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 103,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "He kept grinding his thick cock against her cervix. Pounded in that oversensitive spot, she was pushed far past her limit until her mind went blank with ecstasy."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_105",
+   "ids": [
+    "E_Hetty_CG_05_3::line_105"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 105,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "But the man didn't stop there. He kept working her, as if eager to get started on round two."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_107",
+   "ids": [
+    "E_Hetty_CG_05_3::line_107"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 107,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Wait... ♥ I'm fertile today... ♥ Haah... ♥ Stop... nnngh... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_109",
+   "ids": [
+    "E_Hetty_CG_05_3::line_109"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 109,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Be my mistress, Hetty! Bear my children!!\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_111",
+   "ids": [
+    "E_Hetty_CG_05_3::line_111"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 111,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Thick white cum overflowed from where they were joined, running down her thighs and dripping onto the floor."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_113",
+   "ids": [
+    "E_Hetty_CG_05_3::line_113",
+    "E_Hetty_CG_07_3::line_101"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 113,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"—Oooaaahhh, nghhh... ♥♥♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_115",
+   "ids": [
+    "E_Hetty_CG_05_3::line_115"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 115,
+   "token": "Hetty_CG_05_Loop_Afterglow",
+   "category": "narasi",
+   "masked": "She convulsed even harder than before as another climax ripped through her."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_117",
+   "ids": [
+    "E_Hetty_CG_05_3::line_117"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 117,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Haaah... ♥ Haaah... haaah... ♥ Haaah... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_119",
+   "ids": [
+    "E_Hetty_CG_05_3::line_119"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 119,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "She was barely managing to stay upright, but the men were too far gone to notice how exhausted she was."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_121",
+   "ids": [
+    "E_Hetty_CG_05_3::line_121"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 121,
+   "token": "npc_2",
+   "category": "dialog",
+   "masked": "\"Hey, hey! Don't start confessing to her!\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_123",
+   "ids": [
+    "E_Hetty_CG_05_3::line_123"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 123,
+   "token": "npc_2",
+   "category": "dialog",
+   "masked": "\"Just because you're decent in bed doesn't mean you get to act like you own her.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_125",
+   "ids": [
+    "E_Hetty_CG_05_3::line_125"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 125,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"It's all right, everyone... ♥ There's still plenty of time... I'll make sure every one of you is satisfied... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_127",
+   "ids": [
+    "E_Hetty_CG_05_3::line_127"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 127,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "After that she kept going, taking the rest of the lordlings one after another."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_129",
+   "ids": [
+    "E_Hetty_CG_05_3::line_129"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 129,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "By the time they'd all had their fill, even Hetty was spent and gasping for breath."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_131",
+   "ids": [
+    "E_Hetty_CG_05_3::line_131"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 131,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "My head was a mess. She was still a complete mystery to me. I felt like she was leading me by the nose."
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_133",
+   "ids": [
+    "E_Hetty_CG_05_3::line_133"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 133,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Hahaha! I'll make an exception today and let you all finish inside my mistress! But at the end of the day, her heart and body belong only to me! That goes for all of you—including you.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_137",
+   "ids": [
+    "E_Hetty_CG_05_3::line_137"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 137,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Aaaahhh... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_05_3::line_139",
+   "ids": [
+    "E_Hetty_CG_05_3::line_139"
+   ],
+   "asset": "E_Hetty_CG_05_3",
+   "line": 139,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "His grand declaration went right over Hetty's head."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_001",
+   "ids": [
+    "E_Hetty_CG_05_4::line_001"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 1,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "I've lost count of how many times she's beaten me."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_003",
+   "ids": [
+    "E_Hetty_CG_05_4::line_003"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 3,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "She didn't belong at an establishment like mine. She should have turned professional years ago."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_005",
+   "ids": [
+    "E_Hetty_CG_05_4::line_005"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 5,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "She played with such ease it was almost unfair, and before I knew what had happened, I'd lost again."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_007",
+   "ids": [
+    "E_Hetty_CG_05_4::line_007"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 7,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"It seems the goddess of cards is telling you to stop for the day.\""
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_009",
+   "ids": [
+    "E_Hetty_CG_05_4::line_009"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 9,
+   "token": "Hetty_08",
+   "category": "dialog",
+   "masked": "\"There's nothing for it but to heed his command, wouldn't you agree?\""
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_011",
+   "ids": [
+    "E_Hetty_CG_05_4::line_011"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 11,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "By now I was convinced she could decide the outcome whenever she wished."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_013",
+   "ids": [
+    "E_Hetty_CG_05_4::line_013"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 13,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "Yet here she was, claiming she wasn't in the mood and setting the matter aside."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_015",
+   "ids": [
+    "E_Hetty_CG_05_4::line_015"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 15,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "...For all I knew, the \"goddess of cards\" was sitting right across from me."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_017",
+   "ids": [
+    "E_Hetty_CG_05_4::line_017"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 17,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "...No. Enough. I'd lost so many rounds my thoughts were beginning to fray."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_019",
+   "ids": [
+    "E_Hetty_CG_05_4::line_019"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 19,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "Still, she was right. Trying to force service under these conditions was unwise."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_021",
+   "ids": [
+    "E_Hetty_CG_05_4::line_021"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 21,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "Even for the sake of the tavern, we couldn't simply accept every request without thought."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_023",
+   "ids": [
+    "E_Hetty_CG_05_4::line_023"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 23,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "Today's loss was a useful lesson. I needed to clear my head and reconsider our approach."
+  },
+  {
+   "id": "E_Hetty_CG_05_4::line_025",
+   "ids": [
+    "E_Hetty_CG_05_4::line_025"
+   ],
+   "asset": "E_Hetty_CG_05_4",
+   "line": 25,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "...Though looking at the accounts... seeing that income slip away still stung."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_001",
+   "ids": [
+    "E_Hetty_CG_06_1::line_001"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I already knew this would be awkward before the words left my mouth."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_003",
+   "ids": [
+    "E_Hetty_CG_06_1::line_003"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 3,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Hetty. I know I've asked a great deal of you lately.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_005",
+   "ids": [
+    "E_Hetty_CG_06_1::line_005"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 5,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"...Have you? From a boss' point of view, perhaps.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_007",
+   "ids": [
+    "E_Hetty_CG_06_1::line_007"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 7,
+   "token": "Hetty_02",
+   "category": "dialog",
+   "masked": "\"Though it's not as if I'm forcing myself. It truly hasn't been that difficult.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_009",
+   "ids": [
+    "E_Hetty_CG_06_1::line_009"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I couldn't tell whether she was merely being polite or speaking in earnest."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_011",
+   "ids": [
+    "E_Hetty_CG_06_1::line_011"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Still, as the boss of this place it would be shameful if I couldn't offer even a simple word of thanks."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_013",
+   "ids": [
+    "E_Hetty_CG_06_1::line_013"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 13,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...What I mean is... you've been doing an excellent job.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_015",
+   "ids": [
+    "E_Hetty_CG_06_1::line_015"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 15,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "A sudden wave of embarrassment struck me the moment I spoke."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_017",
+   "ids": [
+    "E_Hetty_CG_06_1::line_017"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 17,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "It ought to have been the most natural thing in the world for a proprietor to thank his staff. My mind understood that, yet the awkwardness lingered."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_019",
+   "ids": [
+    "E_Hetty_CG_06_1::line_019"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 19,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"What's this? Are you trying to show a little appreciation and thank me for once?\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_021",
+   "ids": [
+    "E_Hetty_CG_06_1::line_021"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 21,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Leave it to Hetty to see straight through me."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_023",
+   "ids": [
+    "E_Hetty_CG_06_1::line_023"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 23,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "...Or am I simply that transparent? Either way, things became far simpler now that she raised the matter herself."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_025",
+   "ids": [
+    "E_Hetty_CG_06_1::line_025"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 25,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...Yes. Exactly. So if there's anything you want from me, or anything you'd like, you need only say so.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_027",
+   "ids": [
+    "E_Hetty_CG_06_1::line_027"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 27,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"Well then...\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_029",
+   "ids": [
+    "E_Hetty_CG_06_1::line_029"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 29,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Her lips curved into a small, mischievous smile."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_031",
+   "ids": [
+    "E_Hetty_CG_06_1::line_031"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 31,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"If you can defeat me in a game, Boss, I might just allow you to thank me.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_033",
+   "ids": [
+    "E_Hetty_CG_06_1::line_033"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 33,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Typical Hetty. Just a few words was all she needed to overturn the balance between us."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_035",
+   "ids": [
+    "E_Hetty_CG_06_1::line_035"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 35,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Only moments earlier I had been the one offering thanks. Now I was left pleading for the chance to give it."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_037",
+   "ids": [
+    "E_Hetty_CG_06_1::line_037"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 37,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"...Heh, Boss? What's wrong? You're making the strangest face.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_039",
+   "ids": [
+    "E_Hetty_CG_06_1::line_039"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 39,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"Aren't you eager to show your gratitude? All I said was that if you win our little game, I'll allow you the privilege.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_041",
+   "ids": [
+    "E_Hetty_CG_06_1::line_041"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 41,
+   "token": "Hetty_02",
+   "category": "dialog",
+   "masked": "\"Nothing odd about that, is there?\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_043",
+   "ids": [
+    "E_Hetty_CG_06_1::line_043"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 43,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...There's no need to turn it into such a big deal. I can simply thank you like any ordinary person.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_045",
+   "ids": [
+    "E_Hetty_CG_06_1::line_045"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 45,
+   "token": "Hetty_02",
+   "category": "dialog",
+   "masked": "\"Where would be the fun in that? ...Very well, then. How about this?\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_047",
+   "ids": [
+    "E_Hetty_CG_06_1::line_047"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 47,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"Why not treat the game itself as part of your thanks? That way you can hardly refuse, can you?\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_049",
+   "ids": [
+    "E_Hetty_CG_06_1::line_049"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 49,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I felt as though I were dancing entirely in her palm. I had never expected to be drawn into her game so easily..."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_051",
+   "ids": [
+    "E_Hetty_CG_06_1::line_051"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 51,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Still, if that was what she desired, I had little choice."
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_053",
+   "ids": [
+    "E_Hetty_CG_06_1::line_053"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 53,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...Very well. If I win, you must allow me to thank you properly.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_055",
+   "ids": [
+    "E_Hetty_CG_06_1::line_055"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 55,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"And if I lose, the whole thing is void. Go easy on me, won't you?\""
+  },
+  {
+   "id": "E_Hetty_CG_06_1::line_057",
+   "ids": [
+    "E_Hetty_CG_06_1::line_057"
+   ],
+   "asset": "E_Hetty_CG_06_1",
+   "line": 57,
+   "token": "Hetty_01",
+   "category": "dialog",
+   "masked": "\"Come now... we won't know until we try, will we?\""
+  },
+  {
+   "id": "E_Hetty_CG_06_2::line_001",
+   "ids": [
+    "E_Hetty_CG_06_2::line_001"
+   ],
+   "asset": "E_Hetty_CG_06_2",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "At the time I had no idea how deeply I would come to regret that decision."
+  },
+  {
+   "id": "E_Hetty_CG_06_2::line_003",
+   "ids": [
+    "E_Hetty_CG_06_2::line_003"
+   ],
+   "asset": "E_Hetty_CG_06_2",
+   "line": 3,
+   "token": "Hetty_07",
+   "category": "dialog",
+   "masked": "\"As promised, it is time for you to show your gratitude. Now then...\""
+  },
+  {
+   "id": "E_Hetty_CG_06_2::line_005",
+   "ids": [
+    "E_Hetty_CG_06_2::line_005"
+   ],
+   "asset": "E_Hetty_CG_06_2",
+   "line": 5,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Her request was simple enough: she wanted me to take her into a dungeon."
+  },
+  {
+   "id": "E_Hetty_CG_06_2::line_007",
+   "ids": [
+    "E_Hetty_CG_06_2::line_007"
+   ],
+   "asset": "E_Hetty_CG_06_2",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She claimed she wished to experience a little of the world I live in..."
+  },
+  {
+   "id": "E_Hetty_CG_06_2::line_009",
+   "ids": [
+    "E_Hetty_CG_06_2::line_009"
+   ],
+   "asset": "E_Hetty_CG_06_2",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "If that was all it required to settle the debt, I decided I would bring her to the safest dungeon I could find."
+  },
+  {
+   "id": "E_Hetty_CG_06_2::line_011",
+   "ids": [
+    "E_Hetty_CG_06_2::line_011"
+   ],
+   "asset": "E_Hetty_CG_06_2",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "But in a moment of carelessness, a tentacle monster caught Hetty and left her unable to move."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_001",
+   "ids": [
+    "E_Hetty_CG_06_3::line_001"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 1,
+   "token": "Hetty_CG_01_Loop_Tease",
+   "category": "narasi",
+   "masked": "The tentacles slipped under her skirt, easing the fabric aside as they traced along her entrance."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_003",
+   "ids": [
+    "E_Hetty_CG_06_3::line_003"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 3,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"Are you all right?! Hang on, I'm coming!\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_005",
+   "ids": [
+    "E_Hetty_CG_06_3::line_005"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 5,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"I'm all right. There's no need to panic... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_007",
+   "ids": [
+    "E_Hetty_CG_06_3::line_007"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 7,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"I can't move much, but that's all ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_009",
+   "ids": [
+    "E_Hetty_CG_06_3::line_009"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 9,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Though... these tentacles seem determined to mate ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_011",
+   "ids": [
+    "E_Hetty_CG_06_3::line_011"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 11,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Rather than letting some filthy creature take me... ♥ you know what you've got to do.\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_013",
+   "ids": [
+    "E_Hetty_CG_06_3::line_013"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 13,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The tentacles pushed her clothes higher, searching for any way inside."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_015",
+   "ids": [
+    "E_Hetty_CG_06_3::line_015"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 15,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Her butt was already filled, and there was nothing for it."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_017",
+   "ids": [
+    "E_Hetty_CG_06_3::line_017"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 17,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Her front, however, remained completely open and unprotected."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_019",
+   "ids": [
+    "E_Hetty_CG_06_3::line_019"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 19,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Come on...♥ Hurry and get over here... nn ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_021",
+   "ids": [
+    "E_Hetty_CG_06_3::line_021"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 21,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Or else... this monster will have its way with me... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_023",
+   "ids": [
+    "E_Hetty_CG_06_3::line_023"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 23,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Slick tentacles slid up her thighs, pushing the fabric aside with every movement and exposing more of her pale skin."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_025",
+   "ids": [
+    "E_Hetty_CG_06_3::line_025"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 25,
+   "token": "Hetty_CG_01_Loop_moan",
+   "category": "narasi",
+   "masked": "Though she kept her composure, her eyes shimmered with quiet anticipation."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_027",
+   "ids": [
+    "E_Hetty_CG_06_3::line_027"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 27,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Mmh... nn-aah ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_029",
+   "ids": [
+    "E_Hetty_CG_06_3::line_029"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 29,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "I pressed my fingers gently against her."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_031",
+   "ids": [
+    "E_Hetty_CG_06_3::line_031"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 31,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "She was already soaked; the tentacles would be able to slide in with ease."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_033",
+   "ids": [
+    "E_Hetty_CG_06_3::line_033"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 33,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Don't leave any gap for them to use... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_035",
+   "ids": [
+    "E_Hetty_CG_06_3::line_035"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 35,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"These things... ♥ seem eager to slip right inside me... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_037",
+   "ids": [
+    "E_Hetty_CG_06_3::line_037"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 37,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"I'd have to use my whole fist... Are you sure you can take that?\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_039",
+   "ids": [
+    "E_Hetty_CG_06_3::line_039"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 39,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Heh, just do it ♥ I told you it's fine. Now get over here already ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_041",
+   "ids": [
+    "E_Hetty_CG_06_3::line_041"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 41,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "She clenched and spasmed the moment my fist was fully inside."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_043",
+   "ids": [
+    "E_Hetty_CG_06_3::line_043"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 43,
+   "token": "Hetty_CG_06_Loop_moanFist",
+   "category": "narasi",
+   "masked": "The muscles of her stomach drew taut as she trembled under the intense pressure."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_045",
+   "ids": [
+    "E_Hetty_CG_06_3::line_045"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 45,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Nn-aagh... ♥ Haaah ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_047",
+   "ids": [
+    "E_Hetty_CG_06_3::line_047"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 47,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "I pushed my fist all the way to the wrist. She took it without resistance."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_049",
+   "ids": [
+    "E_Hetty_CG_06_3::line_049"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 49,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Even so the tentacles kept searching, writhing around looking for any opening."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_051",
+   "ids": [
+    "E_Hetty_CG_06_3::line_051"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 51,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Don't leave them any room... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_053",
+   "ids": [
+    "E_Hetty_CG_06_3::line_053"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 53,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Just like that... ♥ push it in... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_055",
+   "ids": [
+    "E_Hetty_CG_06_3::line_055"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 55,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "She arched her hips slightly, her body pulsing and squeezing around my fist without pause."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_057",
+   "ids": [
+    "E_Hetty_CG_06_3::line_057"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 57,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Nn-aaagh ♥ Haaah ♥ Nn-ooohhh ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_059",
+   "ids": [
+    "E_Hetty_CG_06_3::line_059"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 59,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"So good... ♥ Just like that... ♥ ...Give it to me... harder ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_061",
+   "ids": [
+    "E_Hetty_CG_06_3::line_061"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 61,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "With my fist working in and out, the tentacles found no opening at all."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_063",
+   "ids": [
+    "E_Hetty_CG_06_3::line_063"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 63,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"B-But like this... ♥ I'm going to cum... ♥ I'm cumming, I'm cumming... nn-nghh ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_065",
+   "ids": [
+    "E_Hetty_CG_06_3::line_065"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 65,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"—Nn-haaaahhhhh... ♥♥♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_067",
+   "ids": [
+    "E_Hetty_CG_06_3::line_067"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 67,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "When I withdrew my fist, her soaked entrance released it with a wet sound."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_069",
+   "ids": [
+    "E_Hetty_CG_06_3::line_069"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 69,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Sensing something was wrong, the tentacles finally gave up trying to force their way in."
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_071",
+   "ids": [
+    "E_Hetty_CG_06_3::line_071"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 71,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"Aah, honestly... ♥ You made such a mess of me... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_073",
+   "ids": [
+    "E_Hetty_CG_06_3::line_073"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 73,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"My ass next... ♥ I want your fist there... ♥\""
+  },
+  {
+   "id": "E_Hetty_CG_06_3::line_075",
+   "ids": [
+    "E_Hetty_CG_06_3::line_075"
+   ],
+   "asset": "E_Hetty_CG_06_3",
+   "line": 75,
+   "token": "hetty",
+   "category": "dialog",
+   "masked": "\"This is... ♥ your way of thanking me... ♥ isn't it? ♥\""
+  }
+ ]
+}

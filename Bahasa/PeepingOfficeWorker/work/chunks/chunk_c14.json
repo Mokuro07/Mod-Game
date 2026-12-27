@@ -1,0 +1,845 @@
+{
+ "chunk": "c14",
+ "table": "Himari",
+ "count": 93,
+ "items": [
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_020",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_020"
+   ],
+   "key": "blind_h_bed_020",
+   "category": "dialog",
+   "masked": "But once I'm sure they haven't noticed me, I can relax. I'm even starting to feel a little...excited."
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_021",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_021"
+   ],
+   "key": "blind_h_bed_021",
+   "category": "dialog",
+   "masked": "\"You're super sensitive right now.\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_022",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_022"
+   ],
+   "key": "blind_h_bed_022",
+   "category": "dialog",
+   "masked": "\"Don't worry...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_023",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_023"
+   ],
+   "key": "blind_h_bed_023",
+   "category": "dialog",
+   "masked": "\"You may not be able to see, but I can see everything just fine.\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_024",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_024"
+   ],
+   "key": "blind_h_bed_024",
+   "category": "dialog",
+   "masked": "\"There's no way anyone else could be in here with us.\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_025",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_025"
+   ],
+   "key": "blind_h_bed_025",
+   "category": "dialog",
+   "masked": "The manager doesn't have a doubt in his mind."
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_027",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_027"
+   ],
+   "key": "blind_h_bed_027",
+   "category": "dialog",
+   "masked": "\"If someone were watching...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_028",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_028"
+   ],
+   "key": "blind_h_bed_028",
+   "category": "dialog",
+   "masked": "\"That would be...kinda hot, wouldn't it?\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_029",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_029"
+   ],
+   "key": "blind_h_bed_029",
+   "category": "dialog",
+   "masked": "\"It wouldn't b-be hot at all!\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_030",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_030"
+   ],
+   "key": "blind_h_bed_030",
+   "category": "dialog",
+   "masked": "\"Nyaaaangh... If someone saw me...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_031",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_031"
+   ],
+   "key": "blind_h_bed_031",
+   "category": "dialog",
+   "masked": "\"Like this...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_033",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_033"
+   ],
+   "key": "blind_h_bed_033",
+   "category": "dialog",
+   "masked": "\"They'd think... Hyaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_034",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_034"
+   ],
+   "key": "blind_h_bed_034",
+   "category": "dialog",
+   "masked": "\"Th-they'd think I'm some kind of s-slut...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_035",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_035"
+   ],
+   "key": "blind_h_bed_035",
+   "category": "dialog",
+   "masked": "\"But even then...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_036",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_036"
+   ],
+   "key": "blind_h_bed_036",
+   "category": "dialog",
+   "masked": "\"You'd still be my woman. All mine...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_037",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_037"
+   ],
+   "key": "blind_h_bed_037",
+   "category": "dialog",
+   "masked": "\"Hyaaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_038",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_038"
+   ],
+   "key": "blind_h_bed_038",
+   "category": "dialog",
+   "masked": "\"S-stop saying such... Mmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_039",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_039"
+   ],
+   "key": "blind_h_bed_039",
+   "category": "dialog",
+   "masked": "\"S-such ridiculous things...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_040",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_040"
+   ],
+   "key": "blind_h_bed_040",
+   "category": "dialog",
+   "masked": "\"Fucking you with everyone watching...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_041",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_041"
+   ],
+   "key": "blind_h_bed_041",
+   "category": "dialog",
+   "masked": "\"Now that would be a unique thrill.\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_042",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_042"
+   ],
+   "key": "blind_h_bed_042",
+   "category": "dialog",
+   "masked": "\"Uuuungh... Hyaaah!\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_043",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_043"
+   ],
+   "key": "blind_h_bed_043",
+   "category": "dialog",
+   "masked": "\"Your pussy is dripping so much...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_044",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_044"
+   ],
+   "key": "blind_h_bed_044",
+   "category": "dialog",
+   "masked": "\"It's because you...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_045",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_045"
+   ],
+   "key": "blind_h_bed_045",
+   "category": "dialog",
+   "masked": "\"Mmmh... K-keep saying...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_046",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_046"
+   ],
+   "key": "blind_h_bed_046",
+   "category": "dialog",
+   "masked": "\"Hyaaaaaah... All these weird things...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_047",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_047"
+   ],
+   "key": "blind_h_bed_047",
+   "category": "dialog",
+   "masked": "\"I can't help it... Hynnngh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_048",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_048"
+   ],
+   "key": "blind_h_bed_048",
+   "category": "dialog",
+   "masked": "\"I-I can't stop...picturing it... Hyaaaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_049",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_049"
+   ],
+   "key": "blind_h_bed_049",
+   "category": "dialog",
+   "masked": "\"Just imagining it gets you this wet?\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_050",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_050"
+   ],
+   "key": "blind_h_bed_050",
+   "category": "dialog",
+   "masked": "\"I've got such a whore for a wife...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_051",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_051"
+   ],
+   "key": "blind_h_bed_051",
+   "category": "dialog",
+   "masked": "\"As your husband, it's my duty to teach you a lesson... *grunt*... A hard lesson...with my cock!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_054",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_054"
+   ],
+   "key": "blind_h_bed_054",
+   "category": "dialog",
+   "masked": "\"Harder...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_055",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_055"
+   ],
+   "key": "blind_h_bed_055",
+   "category": "dialog",
+   "masked": "\"Hynnngh... You're a-almost...hitting it! Almost...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_056",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_056"
+   ],
+   "key": "blind_h_bed_056",
+   "category": "dialog",
+   "masked": "\"Hyaaah... D-deeper... Deeeeeeper!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_057",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_057"
+   ],
+   "key": "blind_h_bed_057",
+   "category": "dialog",
+   "masked": "\"Y-yesss... Gyaahaaa!\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_058",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_058"
+   ],
+   "key": "blind_h_bed_058",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Y-yesss...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_059",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_059"
+   ],
+   "key": "blind_h_bed_059",
+   "category": "dialog",
+   "masked": "\"Mmm... Hyaaah... Gyaaah... Aah... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_060",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_060"
+   ],
+   "key": "blind_h_bed_060",
+   "category": "dialog",
+   "masked": "\"Nngh... Hyaaah... Mmmph... Nyaaaaaangh... Hah! *gasp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_061",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_061"
+   ],
+   "key": "blind_h_bed_061",
+   "category": "dialog",
+   "masked": "\"*mooooooan*... Hyaaah... Nngh... Mmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_062",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_062"
+   ],
+   "key": "blind_h_bed_062",
+   "category": "dialog",
+   "masked": "\"Hyaaaa... Hyaaaaaaww... Y-y-yeeeeah... *whiiiiiiiiine*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_063",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_063"
+   ],
+   "key": "blind_h_bed_063",
+   "category": "dialog",
+   "masked": "\"Mmmph... Hyaaah... Aaaaah! ...*gasp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_064",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_064"
+   ],
+   "key": "blind_h_bed_064",
+   "category": "dialog",
+   "masked": "\"Honey... I-I'm about to cum...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_065",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_065"
+   ],
+   "key": "blind_h_bed_065",
+   "category": "dialog",
+   "masked": "\"Gyaaaaaangh... W-wait...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_066",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_066"
+   ],
+   "key": "blind_h_bed_066",
+   "category": "dialog",
+   "masked": "\"Hold on a little longer... I haven't...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_067",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_067"
+   ],
+   "key": "blind_h_bed_067",
+   "category": "dialog",
+   "masked": "\"Nnngh! ...*grunt*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_068",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_068"
+   ],
+   "key": "blind_h_bed_068",
+   "category": "dialog",
+   "masked": "The manager's body convulses violently as milky-white cum splatters out from where his dick stretches open her little pussy."
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_069",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_069"
+   ],
+   "key": "blind_h_bed_069",
+   "category": "dialog",
+   "masked": "\"S-sorry... I'm going to wash up...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_070",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_070"
+   ],
+   "key": "blind_h_bed_070",
+   "category": "dialog",
+   "masked": "\"...*pant*... Hyaaah... W-wait...*gasp*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_071",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_071"
+   ],
+   "key": "blind_h_bed_071",
+   "category": "dialog",
+   "masked": "The manager pulls out hastily and scurries to the bathroom. He strips off the women's underwear he's wearing, leaving his unsatisfied wife lying dejectedly on the bed."
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_073",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_073"
+   ],
+   "key": "blind_h_bed_073",
+   "category": "dialog",
+   "masked": "\"It's bad enough he didn't make me cum. He can't even cuddle me afterward?\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_074",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_074"
+   ],
+   "key": "blind_h_bed_074",
+   "category": "dialog",
+   "masked": "\"How did I end up with such an inconsiderate loser for a husband?\""
+  },
+  {
+   "id": "string_tables/Himari.json::blind_h_bed_075",
+   "ids": [
+    "string_tables/Himari.json::blind_h_bed_075"
+   ],
+   "key": "blind_h_bed_075",
+   "category": "dialog",
+   "masked": "Himari grumbles quietly, thinking she's sharing private thoughts with no one but the empty bedroom. I catch every word."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_002",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_002"
+   ],
+   "key": "himari_DIY_002",
+   "category": "dialog",
+   "masked": "With faint wet sounds, Himari slowly slides her fingers into her already-soaked pussy."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_004",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_004"
+   ],
+   "key": "himari_DIY_004",
+   "category": "dialog",
+   "masked": "\"Ever since last time...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_005",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_005"
+   ],
+   "key": "himari_DIY_005",
+   "category": "dialog",
+   "masked": "\"My pussy has felt...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_006",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_006"
+   ],
+   "key": "himari_DIY_006",
+   "category": "dialog",
+   "masked": "\"Mmmyaaah... S-so strange...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_007",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_007"
+   ],
+   "key": "himari_DIY_007",
+   "category": "dialog",
+   "masked": "\"Even more...than usual...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_009",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_009"
+   ],
+   "key": "himari_DIY_009",
+   "category": "dialog",
+   "masked": "\"Hyaaah... I c-can't...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_010",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_010"
+   ],
+   "key": "himari_DIY_010",
+   "category": "dialog",
+   "masked": "\"I-it's all coming back to me... H-how it felt back then...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_012",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_012"
+   ],
+   "key": "himari_DIY_012",
+   "category": "dialog",
+   "masked": "\"How thick it was... H-how veiny... How hard... H-how it...throbbed!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_013",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_013"
+   ],
+   "key": "himari_DIY_013",
+   "category": "dialog",
+   "masked": "\"I loved every inch... Hyaaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_014",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_014"
+   ],
+   "key": "himari_DIY_014",
+   "category": "dialog",
+   "masked": "\"I've never had such...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_015",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_015"
+   ],
+   "key": "himari_DIY_015",
+   "category": "dialog",
+   "masked": "\"Mmmmph... S-such an incredible cock!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_016",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_016"
+   ],
+   "key": "himari_DIY_016",
+   "category": "dialog",
+   "masked": "\"Hyaaah... It felt so good!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_017",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_017"
+   ],
+   "key": "himari_DIY_017",
+   "category": "dialog",
+   "masked": "\"Hynnngh... S-so good...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_018",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_018"
+   ],
+   "key": "himari_DIY_018",
+   "category": "dialog",
+   "masked": "\"Mmmph... Just imagining it...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_019",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_019"
+   ],
+   "key": "himari_DIY_019",
+   "category": "dialog",
+   "masked": "\"Makes my body feel s-s-so hot...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_020",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_020"
+   ],
+   "key": "himari_DIY_020",
+   "category": "dialog",
+   "masked": "\"My pussy is...getting so wet!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_022",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_022"
+   ],
+   "key": "himari_DIY_022",
+   "category": "dialog",
+   "masked": "Himari loses control of her voice, and her body starts rocking wildly back and forth."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_023",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_023"
+   ],
+   "key": "himari_DIY_023",
+   "category": "dialog",
+   "masked": "\"Hyaaah... *GASP*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_024",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_024"
+   ],
+   "key": "himari_DIY_024",
+   "category": "dialog",
+   "masked": "\"This is all...his fault... Mmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_025",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_025"
+   ],
+   "key": "himari_DIY_025",
+   "category": "dialog",
+   "masked": "\"He just had to... During work hours...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_026",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_026"
+   ],
+   "key": "himari_DIY_026",
+   "category": "dialog",
+   "masked": "\"He just had to...g-grope my...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_027",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_027",
+    "string_tables/Rin.json::rin_trueH_011"
+   ],
+   "key": "himari_DIY_027",
+   "category": "dialog",
+   "masked": "\"Nnnnngh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_028",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_028"
+   ],
+   "key": "himari_DIY_028",
+   "category": "dialog",
+   "masked": "\"I-in the cafeteria... With so many people watching...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_029",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_029"
+   ],
+   "key": "himari_DIY_029",
+   "category": "dialog",
+   "masked": "\"Hyaaah... Th-that feeling... We might've been caught at any moment...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_030",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_030"
+   ],
+   "key": "himari_DIY_030",
+   "category": "dialog",
+   "masked": "\"It was so thrilling... Mmm... I could never have imagined...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_031",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_031"
+   ],
+   "key": "himari_DIY_031",
+   "category": "dialog",
+   "masked": "\"If... Hyaaah... If my husband had seen us...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_032",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_032"
+   ],
+   "key": "himari_DIY_032",
+   "category": "dialog",
+   "masked": "\"Mmmph... Imagine the look on his face...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_033",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_033"
+   ],
+   "key": "himari_DIY_033",
+   "category": "dialog",
+   "masked": "\"O-oh no... Just picturing it...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_034",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_034"
+   ],
+   "key": "himari_DIY_034",
+   "category": "dialog",
+   "masked": "\"It feels so...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_035",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_035"
+   ],
+   "key": "himari_DIY_035",
+   "category": "dialog",
+   "masked": "\"I-it's t-too hot... Mmmngh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_036",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_036"
+   ],
+   "key": "himari_DIY_036",
+   "category": "dialog",
+   "masked": "\"If this keeps up... I'm g-gonna...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_037",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_037"
+   ],
+   "key": "himari_DIY_037",
+   "category": "dialog",
+   "masked": "\"...*MOAN*... Yeahhh... *whimper*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_038",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_038"
+   ],
+   "key": "himari_DIY_038",
+   "category": "dialog",
+   "masked": "\"I'm...cumming...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_039",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_039"
+   ],
+   "key": "himari_DIY_039",
+   "category": "dialog",
+   "masked": "\"I'm cumming... I'm cumming! I'M C-C-CUMMING!!!❤\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_040",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_040"
+   ],
+   "key": "himari_DIY_040",
+   "category": "dialog",
+   "masked": "Himari's body convulses violently, her graceful back arching as a spray of glistening juice gushes from her pussy."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_041",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_041"
+   ],
+   "key": "himari_DIY_041",
+   "category": "dialog",
+   "masked": "\"...*pant*... Hyaaaaah...*GASP*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_042",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_042"
+   ],
+   "key": "himari_DIY_042",
+   "category": "dialog",
+   "masked": "\"I can't believe it...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_043",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_043"
+   ],
+   "key": "himari_DIY_043",
+   "category": "dialog",
+   "masked": "\"I actually touched myself while thinking about a man other than my husband...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_044",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_044"
+   ],
+   "key": "himari_DIY_044",
+   "category": "dialog",
+   "masked": "\"I-I squirted so much... M-more than ever...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_045",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_045"
+   ],
+   "key": "himari_DIY_045",
+   "category": "dialog",
+   "masked": "Himari breathes hard, still reeling from cumming."
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_047",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_047"
+   ],
+   "key": "himari_DIY_047",
+   "category": "dialog",
+   "masked": "\"Even just imagining him made me feel...s-so good...\""
+  },
+  {
+   "id": "string_tables/Himari.json::himari_DIY_048",
+   "ids": [
+    "string_tables/Himari.json::himari_DIY_048"
+   ],
+   "key": "himari_DIY_048",
+   "category": "dialog",
+   "masked": "\"What if we...did it again?\""
+  }
+ ]
+}

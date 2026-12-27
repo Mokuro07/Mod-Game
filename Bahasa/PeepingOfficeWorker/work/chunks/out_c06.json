@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_22",
+   "text": "\"Paham. Aku akan cari uangnya....\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_33",
+   "text": "Aduh, aduh, aduh!"
+  },
+  {
+   "id": "string_tables/0_001.json::tingting_intro_001",
+   "text": "\"Oh, kamu orang baru? Ayo, makan! Jangan malu-malu!\""
+  },
+  {
+   "id": "string_tables/0_001.json::tingting_intro_002",
+   "text": "\"Terima kasih, Bu!\""
+  },
+  {
+   "id": "string_tables/0_001.json::tingting_intro_004",
+   "text": "\"\"Panggil aku __VAR_0__Ting Ting__VAR_1__. Kayak Ding Ding, atau Ping Ping, tapi pakai 'T'! Oh, atau, um... Ling Ling, atau Ch—\""
+  },
+  {
+   "id": "string_tables/0_001.json::tingting_intro_005",
+   "text": "\"OKE! Ting Ting. Siap.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tingting_intro_006",
+   "text": "(Kayaknya dia benci banget dipanggil 'Bu'. Mending hati-hati.)"
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_1",
+   "text": "Sudah kodrat manusia kepo."
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_2",
+   "text": "Tapi aku lebih suka menyebutnya \"rasa penasaran.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_3",
+   "text": "\"Aku orang yang sangat penasaran.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_4",
+   "text": "Dari gosip sampai ukuran bra, aku mau tahu semua."
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_5",
+   "text": "\"Dan aku tahu aku jago mengintip.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_6",
+   "text": "\"Belum pernah ketahuan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_7",
+   "text": "Sampai hari ini..."
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_1",
+   "text": "\"Masih di kantor? Udah lumayan malam.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_2",
+   "text": "\"Um, Iori... Ini hari pertamaku, dan aku nggak punya tempat tidur.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_3",
+   "text": "\"Ah... Benar. Hehe, aku lupa banget.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_4",
+   "text": "\"Yah, jangan tidur dulu! Karena aku seniormu, kamu tahu aku harus ajak kamu ke pesta penyambutan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_5",
+   "text": "\"Pesta penyambutan? Oke! Ada orang lain yang ikut?\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_6",
+   "text": "\"Um... Nggak! Cuma aku!\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_7",
+   "text": "\"Kenapa? Takut?\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_8",
+   "text": "\"Haha. Kayaknya nggak ada pilihan lain.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_10",
+   "text": "\"Bar ini ternyata lumayan bagus.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_11",
+   "text": "\"Hehe, ini tempat rahasia yang dikasih tahu istri manajer.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_12",
+   "text": "\"Istri manajer?\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_13",
+   "text": "\"Iya. Kamu udah pernah ketemu?\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_14",
+   "text": "\"Uh... K-kayaknya udah.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_15",
+   "text": "\"Pertama kali lihat dia setelah manajer dipromosikan. Dia duduk di area lounge di luar ruang manajer.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_16",
+   "text": "\"Dengar-dengar kalau udah jadi manajer, kamu dapat sekretaris.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_17",
+   "text": "\"Kamu mau punya sekretaris?\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_18",
+   "text": "\"Ya iyalah. Mendingan yang ganteng dan berbadan besar. Hehe.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_19",
+   "text": "\"Hah? Aku masih bisa daftar? Tiba-tiba... aku nggak niat kerja keras lagi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_20",
+   "text": "\"Hehehe. Wawancaraku nggak gampang! Kamu nggak dapat perlakuan khusus dariku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_21",
+   "text": "\"Oooo... Ketat juga.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_22",
+   "text": "\"Ha. Becanda. Dengan posisiku, susah banget naik jabatan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_23",
+   "text": "\"Biasanya, aku cuma menghabiskan __VAR_0__Senin dan Kamis sore__VAR_1__ buat nyiram tanaman dan ngurus taman kecil di luar kantor.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_24",
+   "text": "\"Aku bahkan nggak tahu kenapa mereka mau orang kayak aku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_25",
+   "text": "\"Yah, mereka milih kamu. Pasti ada sesuatu yang istimewa darimu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_26",
+   "text": "\"Hm... Kamu perhatian, imut, dan baik banget. Maksudku, kamu ngurusin orang baru.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_27",
+   "text": "\"Aww... Bikin aku tersipu!\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_28",
+   "text": "\"Oke, oke. Cukup manis-manisannya. Besok, saatnya mulai gas!\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_29",
+   "text": "\"Untuk jadi manajer—Ayo minum!\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_30",
+   "text": "\"Ayo!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_other_0",
+   "text": "\"Ugh… Aku datang buat nyiram tiap __VAR_0__Senin dan Kamis sore__VAR_1__. Kenapa harus kejadian kayak gini hari ini?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_tingting_daily_talk_001",
+   "text": "“Kamu lapar? Makan lagi, jangan malu-malu!”"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_tip_0",
+   "text": "Mungkin aku bisa sembunyi di situ. Kapan ya Perkumpulan Suster Suci mulai bergerak."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_001",
+   "text": "\"Ritualnya mau mulai. Apakah kedua Suster Suci yang saleh ini sudah siap?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_002",
+   "text": "Tubuh Iori dan Ann saling menekan. Mereka begitu dekat sampai bisa mendengar napas satu sama lain."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_003",
+   "text": "Di bawah tatapan umat yang tak terhitung, napas mereka makin panas dan berat."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_004",
+   "text": "\"Jadi ini 'sandwich suci' yang legendaris... Aku iri banget sama Pemimpin Tertinggi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_005",
+   "text": "\"Kalau aku bisa kejepit di antara dua pasang toket besar, aku bisa mati bahagia.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_006",
+   "text": "\"Ya... Aku siap...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_007",
+   "text": "\"A-aku juga siap.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_008",
+   "text": "\"Tolong curahkan berkatmu ke dalam tubuh kami, Pemimpin Tertinggi...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_009",
+   "text": "\"Bagus. Aku bisa merasakan pengabdianmu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_010",
+   "text": "\"Kalau begitu...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_011",
+   "text": "Aku mengalihkan pandangan ke Ann, yang wajahnya memerah."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_012",
+   "text": "\"Kita mulai dari kamu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_013",
+   "text": "\"T-tunggu! Ohhhhh—!!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_014",
+   "text": "Sebelum Ann selesai bicara, aku menghantamkan kontolku jauh ke dalamnya di depan semua orang."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_015",
+   "text": "\"Haaah... Masuk...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_016",
+   "text": "\"Whoaa... Nggak percaya aku bisa lihat ekspresi sakral seorang santa sungguhan...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_017",
+   "text": "\"Aku bersumpah setia pada Pemimpin Tertinggi selamanya! Aku berani masuk ke dasar neraka untuknya!\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_018",
+   "text": "Tatapan iri para pengikut menusuk kami, bikin aku makin terangsang."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_019",
+   "text": "\"Mmm... L-lembutin...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_020",
+   "text": "\"Jangan... langsung keras banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_021",
+   "text": "\"Jadi Suster Suci, tapi tubuhnya kotor banget.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_022",
+   "text": "\"Kamu dikirim iblis buat menggoda umat manusia?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_024",
+   "text": "\"Karena Iori nonton... Itu sebabnya...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_025",
+   "text": "\"Haaah... Ahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_026",
+   "text": "\"Tubuhku... panas banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_027",
+   "text": "\"Mmm... Haaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_028",
+   "text": "\"Memekmu makin basah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_029",
+   "text": "\"Aku bakal jadi cewek baik dan bikin kamu enak...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_030",
+   "text": "\"Bisakah kamu... *moan*... nggak nyentuh Iori?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_031",
+   "text": "Ann berbisik sangat pelan sampai cuma aku yang bisa dengar."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_033",
+   "text": "\"Aku nggak dengar kamu bilang apa.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_034",
+   "text": "\"Kamu... *gasp*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_035",
+   "text": "Ann mencoba bicara lagi, tapi aku tiba-tiba mempercepat tusukan, dan kenikmatan hebat itu langsung mengubahnya jadi rentetan erangan manis."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_036",
+   "text": "\"Mmm... Gynghhh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_037",
+   "text": "\"I-Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_038",
+   "text": "\"Jangan...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_039",
+   "text": "\"Kamu terus nyebut nama Iori, tapi kamu juga nikmatin ini, kan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_040",
+   "text": "\"Cairanmu hampir netes ke seluruh tubuh Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_041",
+   "text": "\"Diam...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_042",
+   "text": "\"Kamu kelihatan seksi banget waktu dipermalukan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_043",
+   "text": "\"Nggak ada yang bikin aku lebih bernafsu daripada lihat jalang akhirnya menyerah.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_044",
+   "text": "Pujian para pengikut jelas bikin dia terangsang."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_045",
+   "text": "\"Haaaa... Mmm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_046",
+   "text": "\"Ann kelihatan... sangat puas.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_047",
+   "text": "\"Tenang, nggak perlu buru-buru...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_048",
+   "text": "Aku menoleh ke Iori yang wajahnya memerah, dan perlahan menarik kontolku keluar dari memek Ann."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_049",
+   "text": "\"Y-yaaa...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_050",
+   "text": "\"Giliranmu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_051",
+   "text": "Aku menyibak kain putih yang menutupi pantat Iori dan menghantamkan kontolku ke dalamnya."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_054",
+   "text": "\"Milik Pemimpin Tertinggi...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_055",
+   "text": "\"...k-kontolnya masuk ke dalamku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_056",
+   "text": "\"Haaah... Haaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_057",
+   "text": "\"Aku nggak tahu kenapa...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_058",
+   "text": "\"Mmm... Kontol Pemimpin Tertinggi terasa...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_060",
+   "text": "\"Akrab... banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_061",
+   "text": "\"Tiap tusukan... *MOAN...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_062",
+   "text": "\"Masuknya dalam banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_063",
+   "text": "\"Haaah... Mmm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_064",
+   "text": "\"Memekku terus... bocor air suci...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_065",
+   "text": "\"Mmm... Ooooo...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_066",
+   "text": "\"Jangan... terus menatapku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_067",
+   "text": "\"Hnghhh... Malu banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_068",
+   "text": "\"Karena... ekspresimu lucu banget, Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_069",
+   "text": "\"Aku nggak bisa memalingkan pandangan...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_070",
+   "text": "Pipi Iori makin merah mendengar pujian tulus Ann."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_071",
+   "text": "Kedua cewek itu berpelukan penuh semangat, toket besar mereka saling menekan dan berubah bentuk, memantul dan bergesek tiap tusukan."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_072",
+   "text": "\"Ohhh... Memekmu barusan mengencang keras banget.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_074",
+   "text": "\"Salah Ann... ngomong kayak gitu...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_075",
+   "text": "\"Karena... kamu beneran imut, Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_076",
+   "text": "\"Aku bakal bilang sebanyak yang kamu mau...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_077",
+   "text": "\"Tadi kamu memohon-mohon aku nggak nyentuh Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_078",
+   "text": "\"Tapi sekarang kamu terangsang lihat dia ditiduri.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_079",
+   "text": "\"Iori terus bikin suara nakal kayak gitu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_080",
+   "text": "\"Gimana aku bisa nahan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_081",
+   "text": "\"Ann... *moannn*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_084",
+   "text": "Memek Ann terus meluap cairan, seolah pengakuan Iori bikin dia makin terangsang."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_085",
+   "text": "\"Kamu kelihatan... *moan*... bahagia banget juga, Ann...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_086",
+   "text": "\"Aku seneng banget... Ungh... A-aku juga enak...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_087",
+   "text": "Dinding memek Iori mengencang kuat di kontolku. Kenikmatan hebatnya hampir bikin aku lepas kendali."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_088",
+   "text": "\"Kontol Pemimpin Tertinggi... terasa makin besar...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_089",
+   "text": "\"Oh, yaa...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_090",
+   "text": "\"Sekarang ujian terakhir...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_091",
+   "text": "Aku mempercepat tempo, menghantamkan ujung kontolku jauh ke dalam madu Iori."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_092",
+   "text": "\"Mmm—!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_093",
+   "text": "\"Pemimpin Tertinggi... Haaah... Kasarnya...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_094",
+   "text": "\"Mmm... Hnghhh... *MOANNN*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_095",
+   "text": "\"Gaaaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_096",
+   "text": "\"Ahh... Enak... banget... Y-yaaa...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_097",
+   "text": "\"Ohhhh! Ohhhh... Y-yaaa...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_098",
+   "text": "\"Hah... Haaah... Mmm... Ahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_099",
+   "text": "\"...*MOAN*... Hnghhh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_100",
+   "text": "\"Nngh... *moannn*... Mmm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_101",
+   "text": "\"Eeeee!\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_102",
+   "text": "\"Gynghhh... Haaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_103",
+   "text": "\"Haaaaaaa... Oooo!\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_104",
+   "text": "\"Ahh... Mmm... Yeahhhh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_106",
+   "text": "\"Aku... mau muncrat...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_107",
+   "text": "\"Mmmmmm—❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_108",
+   "text": "Begitu mereka orgasme, semua umat lain di ruangan ikut muncrat."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_109",
+   "text": "\"Haaaa... *gasp*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_110",
+   "text": "\"K-kita barusan... Kita orgasme bareng Suster Suci, kan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_111",
+   "text": "\"O Suster Suci, terimalah intisari suciku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_112",
+   "text": "\"Air suci Ann dan punyaku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_113",
+   "text": "\"...bercampur... di dalam rahimku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_114",
+   "text": "\"Hehe... Berarti aku sudah dibaptis... kan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_115",
+   "text": "\"Ayah a-akhirnya bisa bangun... dan aku akhirnya bisa bersamanya...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_116",
+   "text": "\"Terima kasih... Ann...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_117",
+   "text": "Iori roboh ke arah Ann sambil tersenyum, sisa orgasmenya sepertinya bikin dia pingsan sebentar."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_118",
+   "text": "\"Haaah... Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_119",
+   "text": "\"Dengar aku... ayah Iori akan bangun, paham?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_120",
+   "text": "Aku mendekat ke telinga Ann dan berbisik sangat pelan sampai nggak ada yang lain bisa dengar."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_121",
+   "text": "\"O-oke...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_122",
+   "text": "Bingung, Ann mengangguk lemah, seolah terlalu lelah untuk menjawab."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_001",
+   "text": "Aku diam-diam menyelinap ke kamar Iori dan langsung menemukannya tidur nyenyak."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_002",
+   "text": "\"Zzz...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_003",
+   "text": "\"Kayaknya dia tidur pulas...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_004",
+   "text": "Saat kulihat lebih dekat tubuh Iori yang tertidur, aku sadar dia nggak pakai celana dalam."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_005",
+   "text": "\"Nggak nyangka Iori yang manis itu bisa kelihatan cabul banget waktu tidur.\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_007",
+   "text": "\"Dia beneran tidur pulas...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_008",
+   "text": "\"Aku mungkin bisa lolos ngelakuin yang lebih nakal\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_009",
+   "text": "Aku perlahan memasukkan kontolku ke memeknya yang lembut dan merah muda."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_011",
+   "text": "Dia nggak kelihatan bangun, malah erangan naluriah."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_012",
+   "text": "\"Aku mulai gerak ya, Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_015",
+   "text": "Masih tidur, dia nggak tahu sedang dihantam."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_016",
+   "text": "Tapi memeknya membungkusku sendiri, mencengkeram kontolku kuat."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_017",
+   "text": "\"Tubuhmu cabul banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_018",
+   "text": "\"Aku harus hukum kamu karena nakal banget\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_019",
+   "text": "Aku menusuk lebih keras, tiap tusukan menghantam pintu rahimnya."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_020",
+   "text": "\"Nnh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_021",
+   "text": "Napasnya makin cepat, dan pipinya mulai memerah."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_022",
+   "text": "\"Tubuhmu minta cintaku, Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_023",
+   "text": "Makin banyak cairan menetes dari memeknya, membasahi seprai."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_024",
+   "text": "\"Kamu udah gede, masih ngompol aja, Iori?\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_025",
+   "text": "\"Malu banget...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_027",
+   "text": "\"Aku nggak... ngompol...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_029",
+   "text": "\"Dia bangun?\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_030",
+   "text": "\"Guru... jangan dengar ketua kelas...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_031",
+   "text": "\"Aku belum...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_032",
+   "text": "\"...ngompol sejak umur sepuluh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_033",
+   "text": "\"Dia cuma ngomong waktu tidur...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_034",
+   "text": "\"Sial... Dia sempat bikin aku kaget\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_035",
+   "text": "Aku mempercepat lagi sebagai balasan."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_036",
+   "text": "\"Mmm... Ahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_037",
+   "text": "\"Haaah... Nngh... Mmm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_039",
+   "text": "\"Oooo... Haaah... Ahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_040",
+   "text": "\"Nghhh... Haaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_041",
+   "text": "\"Mmm... *MOAN*... Haaah... Ahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_042",
+   "text": "\"Nngh... *groan*... Mmm... Ahh... Hah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_043",
+   "text": "Tubuh Iori mulai bergetar, napasnya makin memburu."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_044",
+   "text": "\"Memeknya... makin ketat...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_045",
+   "text": "Mungkin karena hampir orgasme, memeknya menjepit kontolku lebih kuat dari sebelumnya."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_047",
+   "text": "\"Mmm... Haaah—\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_048",
+   "text": "Saat aku muncrat di dalamnya, tubuh Iori kejang hebat, seolah dia juga orgasme."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_049",
+   "text": "\"...*moannnn*...\""
+  }
+ ]
+}

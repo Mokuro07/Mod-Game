@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Keyword.json::Key_Protagonist_Name",
+   "text": "Nama: __VAR_0____VAR_1____VAR_2__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Ichika_Name1",
+   "text": "Nama: __VAR_0__Ichika Takahashi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Iori_Name1",
+   "text": "Nama: __VAR_0__Iori Sato__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_1",
+   "text": "__VAR_0__1__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_2",
+   "text": "__VAR_0__2__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_3",
+   "text": "__VAR_0__3__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_4",
+   "text": "__VAR_0__4__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_5",
+   "text": "__VAR_0__5__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_6",
+   "text": "__VAR_0__6__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_7",
+   "text": "__VAR_0__7__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_8",
+   "text": "__VAR_0__8__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_9",
+   "text": "__VAR_0__9__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_0",
+   "text": "__VAR_0__0__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Protagonist_JobTitle",
+   "text": "Jabatan: __VAR_0____VAR_1____VAR_2__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Time_Morning",
+   "text": "__VAR_0__Pagi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Time_Afternoon",
+   "text": "__VAR_0__Siang__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Time_Evening",
+   "text": "__VAR_0__Sore__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Time_Night",
+   "text": "__VAR_0__Tengah Malam__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::golden_n",
+   "text": "Nomor Rasio Emas："
+  },
+  {
+   "id": "string_tables/Keyword.json::magnetic_n",
+   "text": "Nomor di kulkas："
+  },
+  {
+   "id": "string_tables/Keyword.json::time",
+   "text": "Waktu："
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_RocketPromote",
+   "text": "Nama panggilan: __VAR_0__Landasan Peluncuran Promosi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IDCardNumber",
+   "text": "Nomor kartu identitas: __VAR_0__33493000012__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Keycard",
+   "text": "Lencana karyawan __VAR_0__punya chip magnetik bawaan__VAR_1__ yang bisa memberi level akses berbeda"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Protagonist_WanShiDigit",
+   "text": "Pemberi kerja: __VAR_0__Yorozumi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Rin_Name",
+   "text": "Nama: __VAR_0__Rin Nakano__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_KPI",
+   "text": "Naik jabatan lewat __VAR_0__Sistem Performa__VAR_1__ buat dapat akses lebih banyak"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Permission",
+   "text": "Memenuhi target performa dan naik jabatan menambah __VAR_0__akses__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriJobLv",
+   "text": "Jabatan: __VAR_0__Karyawan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Age23",
+   "text": "Umur: __VAR_0__23__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IDCardKey",
+   "text": "Kuncinya ada __VAR_0__di belakang tempat kartu identitas__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_260322",
+   "text": "Pergi bareng sahabatku buat rayain ulang tahunku pada __VAR_0__2026.03.22__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Ann_Name1_BFF",
+   "text": "Sahabat: __VAR_0__Ann Shimizu__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Ann_Name1",
+   "text": "Nama: __VAR_0__Ann Shimizu__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_JobTitle",
+   "text": "Jabatan: __VAR_0__Karyawan Tetap__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnCult",
+   "text": "Ann dan Iori terhubung ke __VAR_0__Perkumpulan Suster Suci__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnHate",
+   "text": "__VAR_0__Ann membencimu__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriFriend",
+   "text": "Iori __VAR_0__sahabat terbaiknya__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Taren_Name2",
+   "text": "Nama: __VAR_0__Taren Saikyuu__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_ClubBoss",
+   "text": "Ketua __VAR_0__Klub Gentleman__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_DrWang_Name1",
+   "text": "Nama: __VAR_0__Dr. Wang__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SeatCushion",
+   "text": "__VAR_0__Bantal Tak Terlihat__VAR_1__ memindai area panggulmu dan sudah bisa dibeli."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Underwear",
+   "text": "Kalau progresmu macet, coba kasih dia __VAR_0__item pakaian__VAR_1__. Dia mungkin bisa pakai itu buat ramalan."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Sanbai_Name1",
+   "text": "Nama: __VAR_0__Yajuu Senpai__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Sanbai_Name2",
+   "text": "Gelar: __VAR_0__Senpai__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_24YearsOld",
+   "text": "Umur: __VAR_0__24__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Undergrad",
+   "text": "__VAR_0__Seorang mahasiswa__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_MonkeyTheory",
+   "text": "Paham segalanya soal __VAR_0__Ekonomi Monyet__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Currency",
+   "text": "Pakai __VAR_0__koin__VAR_1__ buat beli skill."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_TarenCult",
+   "text": "Ke sini buat menyelidiki \"__VAR_0__perkumpulan rahasia.__VAR_1__\""
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_JobLV",
+   "text": "Makin tinggi __VAR_0__pangkat kerja__VAR_1__mu, makin banyak item yang bisa dibeli di Klub Gentleman."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Griefer_Name",
+   "text": "Nama: __VAR_0__Griefer Nolife__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IT",
+   "text": "Jabatan: __VAR_0__CTO__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Itsuki_Name1",
+   "text": "Nama: __VAR_0__Itsuki Kimura__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Manager",
+   "text": "Jabatan: __VAR_0__Manajer__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_TingTing_Name1",
+   "text": "Nama: __VAR_0__Ting Ting__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_TarenBlood",
+   "text": "Punya __VAR_0__Darah Saikyuu__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Engereer",
+   "text": "__VAR_0__Otaku teknologi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Buttons",
+   "text": "Bantu dia cari __VAR_0__empat tombol__VAR_1__ yang ditinggalkan CTO sebelumnya"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_TechHelp",
+   "text": "Tanya dia kalau butuh bantuan __VAR_0__teknis__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriWaterTime",
+   "text": "Siram tanaman __VAR_0__tiap Senin dan Kamis siang__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriClothes",
+   "text": "__VAR_0__Ada seragam cadangan di laci__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnBottle",
+   "text": "Ada cukup banyak __VAR_0__botol dan toples__VAR_1__ kecil di meja. Baunya khas banget"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CatCom",
+   "text": "__VAR_0__Catcom__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Hamon",
+   "text": "__VAR_0__Rumput Hamon__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Dotty",
+   "text": "__VAR_0__Bunga Berbintik__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Blueshroom",
+   "text": "__VAR_0__Jamur Biru__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_GodMeat",
+   "text": "__VAR_0__Daging Para Dewa__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_YardShroom",
+   "text": "__VAR_0__Jamur Halaman__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Diagnosis",
+   "text": "Sertifikat diagnosis mencantumkan skor __VAR_0__Skala Koma Glasgow__VAR_1__ ayahnya"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_JuiceCollect",
+   "text": "Kumpulkan __VAR_0__air suci__VAR_1__ bareng Ann"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_JuiceCollect_Ann",
+   "text": "Kumpulkan __VAR_0__air suci__VAR_1__ bareng Iori"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Sister",
+   "text": "Iori adalah __VAR_0__Suster Suci__VAR_1__ dari Perkumpulan Suster Suci"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Sister_Ann",
+   "text": "Ann adalah __VAR_0__Suster Suci__VAR_1__ dari Perkumpulan Suster Suci"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Magnet",
+   "text": "__VAR_0__Magnet di kulkas__VAR_1__ mengumumkan tanggal Perjamuan Berkah dan waktunya tidak bisa diubah"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_114514",
+   "text": "Info lokasi Perjamuan Berkah: __VAR_0__Tahan tombol panggil lift, lalu masuk 114514__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Matriach",
+   "text": "Taat pada __VAR_0__Pemimpin Tertinggi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Coma",
+   "text": "__VAR_0__Bius__VAR_1__ ayah Iori"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnMeetTing",
+   "text": "Pertemuan rahasia diadakan di kamar Ann pada __VAR_0__Sabtu siang__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Fulfill",
+   "text": "Jasanya belum __VAR_0__terpenuhi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriMeetDad",
+   "text": "__VAR_0__Tiap Rabu siang__VAR_1__, dia menjenguk ayahnya di rumah sakit. Ini tidak bisa diubah"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LobbyWait",
+   "text": "Temui Ann di __VAR_0__lobi__VAR_1__ sebelum menjenguk ayahnya"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnSameLock",
+   "text": "__VAR_0__Kunci kamar Ann sama dengan punya Iori__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_QingShiBear",
+   "text": "Mau tunggangan terbaru: __VAR_0__Beruang Kutub Kaisar__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_EroCostume",
+   "text": "__VAR_0__Busana Suci Seksi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CyborgUltra",
+   "text": "Tunggangannya __VAR_0__CyberWheel Ultra__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Rin_Job",
+   "text": "Jabatan: __VAR_0__atasan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LoveCat",
+   "text": "Rela lakukan apa saja buat __VAR_0__kesayangannya__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Account",
+   "text": "Username: __VAR_0__@Rin2899__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BlackCat",
+   "text": "Dulu punya __VAR_0__kucing hitam__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PetMissing",
+   "text": "Hewannya __VAR_0__hilang__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_OpenCurtain",
+   "text": "__VAR_0__Tirai__VAR_1__ di kamarnya sudah lama tidak dibuka"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_VirtualAssistant",
+   "text": "Asisten rumah pintar \"__VAR_0__Soli__VAR_1__\" bisa dipasangkan dengan tombol hewan"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Shame",
+   "text": "__VAR_0__Rasa Malu__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PetPsychic",
+   "text": "Percaya __VAR_0__psikik hewan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FlameAngel",
+   "text": "Nama hewan: __VAR_0__Angelmon__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PetCam",
+   "text": "Hewannya pernah pakai __VAR_0__kamera tubuh hewan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Himari_Name1",
+   "text": "Nama: __VAR_0__Himari Kimura__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Secretary",
+   "text": "Jabatan: __VAR_0__Sekretaris__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Wife",
+   "text": "__VAR_0__Istri__VAR_1__ manajer"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_EyeMask",
+   "text": "Manajer menyuruhnya pakai __VAR_0__penutup mata__VAR_1__ saat bercinta"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Cheated",
+   "text": "Mengira suaminya __VAR_0__selingkuh__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Perfume",
+   "text": "Mencium bau __VAR_0__parfum__VAR_1__ yang bukan miliknya di sofa"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PrivateInvestigator",
+   "text": "__VAR_0__Agensi detektif swasta__VAR_1__ tidak bisa menyelidiki Yorozumi"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Evidence",
+   "text": "Cari __VAR_0__bukti__VAR_1__ perselingkuhan manajer untuknya"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LunchTime",
+   "text": "Biasanya makan siang __VAR_0__Senin, Rabu, dan Jumat siang__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Rules",
+   "text": "Sangat peduli __VAR_0__aturan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_HimariCookTime",
+   "text": "Masak untuk manajer di kantin tiap __VAR_0__Senin, Rabu, dan Jumat pagi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_GoldenRatio",
+   "text": "Terobsesi dengan __VAR_0__Rasio Emas__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence",
+   "text": "Deret Fibonacci: __VAR_0__1,1,2,3,5,8,13,21...__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Age",
+   "text": "Umur: __VAR_0__29__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BirthDate",
+   "text": "Rayain ulang tahunnya bareng suaminya pada __VAR_0__7/29__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_MBTI",
+   "text": "MBTI: __VAR_0__ESTJ__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriFather",
+   "text": "__VAR_0__Ayah__VAR_1__ Iori sakit"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FemaleCoWorker",
+   "text": "__VAR_0__Karyawan wanita__VAR_1__ di perusahaan ini lucu-lucu banget"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Urinal",
+   "text": "Pakai __VAR_0__urinal__VAR_1__ tengah"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Behind",
+   "text": "Didukung istrinya __VAR_0__di balik__VAR_1__ layar"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SexualHarassment",
+   "text": "Dilaporkan karena __VAR_0__pelecehan seksual__VAR_1__ di tempat kerja"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CultLeader",
+   "text": "Gelar: __VAR_0__Pemimpin Tertinggi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Baptized",
+   "text": "Kumpulkan \"energi cinta\" buat menghadap pemimpin untuk ritual __VAR_0__baptis__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence1",
+   "text": "Deret Fibonacci: __VAR_0__1__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence2",
+   "text": "Deret Fibonacci: __VAR_0__2__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence3",
+   "text": "Deret Fibonacci: __VAR_0__3__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence5",
+   "text": "Deret Fibonacci: __VAR_0__5__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence8",
+   "text": "Deret Fibonacci: __VAR_0__8__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::plant",
+   "text": "Tanaman pot di kamar Iori: "
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Company_System",
+   "text": "__VAR_0__Sistem__VAR_1__ perusahaan yang membagi tugas ke karyawan"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_ChurchTimeFix",
+   "text": "__VAR_0__Waktu ritual tidak bisa diubah.__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Sales",
+   "text": "Perkumpulan Suster Suci __VAR_0__menjual air suci__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriPillow",
+   "text": "Barang paling berharga milik Ann adalah __VAR_0__Bantal Tubuh Iori__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Novel",
+   "text": "__VAR_0__Mengungkap Misteri Sekolah__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AllWet",
+   "text": "Kucingnya lari ke kamar mandi dan jadi __VAR_0__basah kuyup__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnToy",
+   "text": "Ann sudah jadi __VAR_0__mainan__VAR_1__mu."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnBreakUp",
+   "text": "Iori dan Ann __VAR_0__sudah bermusuhan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Maslow",
+   "text": "Iori sama pentingnya bagi Ann seperti kebutuhan fisiologis dasar dari __VAR_0__hierarki kebutuhan Maslow__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Miracle",
+   "text": "Iori mencari __VAR_0__keajaiban__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FinalCeremony",
+   "text": "__VAR_0__Ritual terakhir__VAR_1__ sudah dekat"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriToy",
+   "text": "Iori sudah jadi __VAR_0__mainan__VAR_1__mu"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Bankruptcy",
+   "text": "__VAR_0__Kehabisan uang__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Balcony",
+   "text": "Balkon kamar ada __VAR_0__di atas__VAR_1__ taman kecil"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_OtherSide",
+   "text": "Dia diberi tahu kalau kucing hitam itu sudah __VAR_0__mati__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LowerBack",
+   "text": "Nama kucing kesayangannya ada di __VAR_0__punggung bawah__VAR_1__-nya"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_GrieferButton",
+   "text": "Menemukan __VAR_0__tombol Griefer Nolife__VAR_1__ di antara tombol-tombol hewan"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SexToy",
+   "text": "Vibrator dengan pipa air kecil terpasang. Di bagian dasarnya tertulis, \"Dibuat oleh __VAR_0__Squirting Turtle__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FrostedGlass",
+   "text": "Kamar mandi dan kamar tidur dipisahkan __VAR_0__kaca buram__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Pantyhose",
+   "text": "Diam-diam melelang __VAR_0__kaus kaki bekas pakainya__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_OmegaRoar",
+   "text": "Nama kucing hitam: __VAR_0__Omega__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_WaterCleanse",
+   "text": "Rin harus lulus __VAR_0__Pemurnian Air__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IBelieveYou",
+   "text": "Dapatkan __VAR_0__kepercayaan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FridayAfternoon",
+   "text": "Rapat perusahaan __VAR_0__Jumat__VAR_1__ siang"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LavaHeart",
+   "text": "Hadiah juara kompetisi penjualan adalah __VAR_0__Hati Lava__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Abdominal",
+   "text": "Tombolnya ada di __VAR_0__perut__VAR_1__ tuna"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BlueEyesFish",
+   "text": "Siapkan sashimi __VAR_0__Ikan Seladon__VAR_1__ untuk kompetisi pemasaran"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Barefeet",
+   "text": "Siapkan sashimi __VAR_0__tanpa alas kaki__VAR_1__ untuk kompetisi penjualan"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BodySushi",
+   "text": "Sajikan __VAR_0__body sushi__VAR_1__ di final"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BodySushi_Rin",
+   "text": "Memilih __VAR_0__body sushi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Splits",
+   "text": "Bisa __VAR_0__split__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_WindInstruments",
+   "text": "Pemurnian Angin: __VAR_0__meniup__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_RinToy",
+   "text": "Sudah jadi __VAR_0__mainan__VAR_1__mu"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PetButtons",
+   "text": "Ada __VAR_0__tombol latihan hewan__VAR_1__ di kamar"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Yuki_Name1",
+   "text": "Nama: __VAR_0__Yuki Watanabe__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LittleSecret",
+   "text": "Tahu __VAR_0__rahasia kecil__VAR_1__ manajer"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CutCorners",
+   "text": "Filosofi hidup: __VAR_0__main jalan pintas__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_GameReward",
+   "text": "Main game buat dapat __VAR_0__hadiah game__VAR_1__ dari Yuki"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_DayTime",
+   "text": "Cari Yuki buat main game saat __VAR_0__siang hari__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Clothes",
+   "text": "Ada __VAR_0__baju__VAR_1__ tergantung di rak ruang manajer"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SGSecuritySystem",
+   "text": "Kontrol akses kamar ini pakai __VAR_0__SG Access Control System__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CrackedVersion",
+   "text": "Sistem kontrol akses kamar ini pakai __VAR_0__versi bajakan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_VersionNumber",
+   "text": "Versi kontrol akses kamar ini __VAR_0__Version.1.022__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Birthday",
+   "text": "Sandi HP-nya adalah __VAR_0__ulang tahun__VAR_1__ Himari"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SecretPassword",
+   "text": "Menemukan __VAR_0__kode rahasia__VAR_1__ Itsuki Kimura"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SecurityLoophole",
+   "text": "Sistem kontrol akses punya __VAR_0__celah keamanan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Mushroom",
+   "text": "Suka makan __VAR_0__jamur__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SQLInjection",
+   "text": "Sistem kontrol akses rentan __VAR_0__SQL injection__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_InjectionPW",
+   "text": "Masukkan __VAR_0__OR '1'='1__VAR_1__ sebagai akun dan sandi buat menembusnya."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CardNumber",
+   "text": "__VAR_0__Nomor Kartu__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SaintCoast",
+   "text": "Pernah mengunjungi __VAR_0__Saint Coast__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_MealTime",
+   "text": "Mau orang misterius itu menghubunginya saat __VAR_0__jam makan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Argue",
+   "text": "__VAR_0__Bertengkar__VAR_1__ dengan Himari"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Argue_Himari",
+   "text": "__VAR_0__Bertengkar__VAR_1__ dengan Itsuki"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Afternoon",
+   "text": "\"__VAR_0__Datang ke kamarku Minggu siang__VAR_1__\""
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiveElements",
+   "text": "Bilang ke manajer soal __VAR_0__Lima Elemen__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Resign",
+   "text": "Dia __VAR_0__mengundurkan diri__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_HimariToy",
+   "text": "Himari Kimura sudah jadi __VAR_0__mainan__VAR_1__mu"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FrostedGlass_Tape",
+   "text": "Kalau __VAR_0__selotip bening ditempel rapat di kaca buram__VAR_1__, kamu bisa ngintip lewat situ"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Age25",
+   "text": "Umur: __VAR_0__25__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BeautyGate",
+   "text": "Ilmuwan yang meneliti __VAR_0__Gerbang Kecantikan__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_EnergyLow",
+   "text": "Risetnya gagal karena __VAR_0__energi tidak cukup__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_334321",
+   "text": "Angka misterius: __VAR_0__334321__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Kato_Ting",
+   "text": "Nama asli: __VAR_0__Kato Ting__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_7Mysteries",
+   "text": "Tertarik meneliti __VAR_0__Tujuh Misteri__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PlateNumber",
+   "text": "Pelat nomor: __VAR_0__FDN-7345__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_TurnOffSurveillance",
+   "text": "Matikan __VAR_0__kamera pengawas__VAR_1__ lift"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_System",
+   "text": "Backend __VAR_0__sistem__VAR_1__ SecretGate lemah"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_HiddenSpace",
+   "text": "Ada __VAR_0__ruang tersembunyi__VAR_1__ di belakang lemari kamar"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_NobelPrize",
+   "text": "Dulu pemenang __VAR_0__Hadiah Nobel__VAR_1__ termuda"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Aging",
+   "text": "Kecelakaan riset bikin dia __VAR_0__terlihat lebih tua__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Experiment",
+   "text": "__VAR_0__Eksperimen__VAR_1__ yang gagal"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_MuscleRelaxant",
+   "text": "Pakai __VAR_0__obat pelumpuh otot__VAR_1__ buat menghentikan tawa orang-orang yang mengejeknya"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CameraDrone",
+   "text": "__VAR_0__Drone kamera__VAR_1__ yang bisa dikendalikan pakai HP"
+  }
+ ]
+}

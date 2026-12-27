@@ -1,0 +1,1816 @@
+{
+ "chunk": "c20",
+ "table": "Keyword",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/Keyword.json::Key_Protagonist_Name",
+   "ids": [
+    "string_tables/Keyword.json::Key_Protagonist_Name"
+   ],
+   "key": "Key_Protagonist_Name",
+   "category": "dialog",
+   "masked": "Name: __VAR_0____VAR_1____VAR_2__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Ichika_Name1",
+   "ids": [
+    "string_tables/Keyword.json::Key_Ichika_Name1"
+   ],
+   "key": "Key_Ichika_Name1",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Ichika Takahashi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Iori_Name1",
+   "ids": [
+    "string_tables/Keyword.json::Key_Iori_Name1"
+   ],
+   "key": "Key_Iori_Name1",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Iori Sato__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_1",
+   "ids": [
+    "string_tables/Keyword.json::Key_1"
+   ],
+   "key": "Key_1",
+   "category": "dialog",
+   "masked": "__VAR_0__1__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_2",
+   "ids": [
+    "string_tables/Keyword.json::Key_2"
+   ],
+   "key": "Key_2",
+   "category": "dialog",
+   "masked": "__VAR_0__2__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_3",
+   "ids": [
+    "string_tables/Keyword.json::Key_3"
+   ],
+   "key": "Key_3",
+   "category": "dialog",
+   "masked": "__VAR_0__3__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_4",
+   "ids": [
+    "string_tables/Keyword.json::Key_4"
+   ],
+   "key": "Key_4",
+   "category": "dialog",
+   "masked": "__VAR_0__4__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_5",
+   "ids": [
+    "string_tables/Keyword.json::Key_5"
+   ],
+   "key": "Key_5",
+   "category": "dialog",
+   "masked": "__VAR_0__5__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_6",
+   "ids": [
+    "string_tables/Keyword.json::Key_6"
+   ],
+   "key": "Key_6",
+   "category": "dialog",
+   "masked": "__VAR_0__6__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_7",
+   "ids": [
+    "string_tables/Keyword.json::Key_7"
+   ],
+   "key": "Key_7",
+   "category": "dialog",
+   "masked": "__VAR_0__7__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_8",
+   "ids": [
+    "string_tables/Keyword.json::Key_8"
+   ],
+   "key": "Key_8",
+   "category": "dialog",
+   "masked": "__VAR_0__8__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_9",
+   "ids": [
+    "string_tables/Keyword.json::Key_9"
+   ],
+   "key": "Key_9",
+   "category": "dialog",
+   "masked": "__VAR_0__9__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_0",
+   "ids": [
+    "string_tables/Keyword.json::Key_0"
+   ],
+   "key": "Key_0",
+   "category": "dialog",
+   "masked": "__VAR_0__0__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Protagonist_JobTitle",
+   "ids": [
+    "string_tables/Keyword.json::Key_Protagonist_JobTitle"
+   ],
+   "key": "Key_Protagonist_JobTitle",
+   "category": "dialog",
+   "masked": "Job Title: __VAR_0____VAR_1____VAR_2__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Time_Morning",
+   "ids": [
+    "string_tables/Keyword.json::Key_Time_Morning"
+   ],
+   "key": "Key_Time_Morning",
+   "category": "dialog",
+   "masked": "__VAR_0__Morning__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Time_Afternoon",
+   "ids": [
+    "string_tables/Keyword.json::Key_Time_Afternoon"
+   ],
+   "key": "Key_Time_Afternoon",
+   "category": "dialog",
+   "masked": "__VAR_0__Afternoon__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Time_Evening",
+   "ids": [
+    "string_tables/Keyword.json::Key_Time_Evening"
+   ],
+   "key": "Key_Time_Evening",
+   "category": "dialog",
+   "masked": "__VAR_0__Evening__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Time_Night",
+   "ids": [
+    "string_tables/Keyword.json::Key_Time_Night"
+   ],
+   "key": "Key_Time_Night",
+   "category": "dialog",
+   "masked": "__VAR_0__Late Night__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::golden_n",
+   "ids": [
+    "string_tables/Keyword.json::golden_n"
+   ],
+   "key": "golden_n",
+   "category": "dialog",
+   "masked": "Golden Ratio Number："
+  },
+  {
+   "id": "string_tables/Keyword.json::magnetic_n",
+   "ids": [
+    "string_tables/Keyword.json::magnetic_n"
+   ],
+   "key": "magnetic_n",
+   "category": "dialog",
+   "masked": "The number on the refrigerator："
+  },
+  {
+   "id": "string_tables/Keyword.json::time",
+   "ids": [
+    "string_tables/Keyword.json::time"
+   ],
+   "key": "time",
+   "category": "dialog",
+   "masked": "Time："
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_RocketPromote",
+   "ids": [
+    "string_tables/Keyword.json::Key_RocketPromote"
+   ],
+   "key": "Key_RocketPromote",
+   "category": "dialog",
+   "masked": "Nickname: __VAR_0__Promotion Launch Pad__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IDCardNumber",
+   "ids": [
+    "string_tables/Keyword.json::Key_IDCardNumber"
+   ],
+   "key": "Key_IDCardNumber",
+   "category": "dialog",
+   "masked": "ID card number: __VAR_0__33493000012__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Keycard",
+   "ids": [
+    "string_tables/Keyword.json::Key_Keycard"
+   ],
+   "key": "Key_Keycard",
+   "category": "dialog",
+   "masked": "The employee badge __VAR_0__has a built-in magnetic chip__VAR_1__ that can grant different levels of access"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Protagonist_WanShiDigit",
+   "ids": [
+    "string_tables/Keyword.json::Key_Protagonist_WanShiDigit"
+   ],
+   "key": "Key_Protagonist_WanShiDigit",
+   "category": "dialog",
+   "masked": "Employer: __VAR_0__Yorozumi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Rin_Name",
+   "ids": [
+    "string_tables/Keyword.json::Key_Rin_Name"
+   ],
+   "key": "Key_Rin_Name",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Rin Nakano__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_KPI",
+   "ids": [
+    "string_tables/Keyword.json::Key_KPI"
+   ],
+   "key": "Key_KPI",
+   "category": "dialog",
+   "masked": "Get promoted through the __VAR_0__Performance System__VAR_1__ to gain more access"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Permission",
+   "ids": [
+    "string_tables/Keyword.json::Key_Permission"
+   ],
+   "key": "Key_Permission",
+   "category": "dialog",
+   "masked": "Meeting performance targets and getting promoted increases __VAR_0__access__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriJobLv",
+   "ids": [
+    "string_tables/Keyword.json::Key_IoriJobLv"
+   ],
+   "key": "Key_IoriJobLv",
+   "category": "dialog",
+   "masked": "Job Title: __VAR_0__Employee__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Age23",
+   "ids": [
+    "string_tables/Keyword.json::Key_Age23",
+    "string_tables/Keyword.json::Key_AnnAge23"
+   ],
+   "key": "Key_Age23",
+   "category": "dialog",
+   "masked": "Age: __VAR_0__23__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IDCardKey",
+   "ids": [
+    "string_tables/Keyword.json::Key_IDCardKey"
+   ],
+   "key": "Key_IDCardKey",
+   "category": "dialog",
+   "masked": "The key is __VAR_0__behind the ID holder__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_260322",
+   "ids": [
+    "string_tables/Keyword.json::Key_260322"
+   ],
+   "key": "Key_260322",
+   "category": "dialog",
+   "masked": "Went out with my best friend to celebrate my birthday on __VAR_0__2026.03.22__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Ann_Name1_BFF",
+   "ids": [
+    "string_tables/Keyword.json::Key_Ann_Name1_BFF"
+   ],
+   "key": "Key_Ann_Name1_BFF",
+   "category": "dialog",
+   "masked": "Best Friend: __VAR_0__Ann Shimizu__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Ann_Name1",
+   "ids": [
+    "string_tables/Keyword.json::Key_Ann_Name1"
+   ],
+   "key": "Key_Ann_Name1",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Ann Shimizu__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_JobTitle",
+   "ids": [
+    "string_tables/Keyword.json::Key_JobTitle"
+   ],
+   "key": "Key_JobTitle",
+   "category": "dialog",
+   "masked": "Job Title: __VAR_0__Full-Time Employee__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnCult",
+   "ids": [
+    "string_tables/Keyword.json::Key_AnnCult",
+    "string_tables/Keyword.json::Key_IoriCult"
+   ],
+   "key": "Key_AnnCult",
+   "category": "dialog",
+   "masked": "Ann and Iori are connected to the __VAR_0__Society of Sacred Sisters__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnHate",
+   "ids": [
+    "string_tables/Keyword.json::Key_AnnHate"
+   ],
+   "key": "Key_AnnHate",
+   "category": "dialog",
+   "masked": "__VAR_0__Ann hates you__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriFriend",
+   "ids": [
+    "string_tables/Keyword.json::Key_IoriFriend"
+   ],
+   "key": "Key_IoriFriend",
+   "category": "dialog",
+   "masked": "Iori is her __VAR_0__best friend__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Taren_Name2",
+   "ids": [
+    "string_tables/Keyword.json::Key_Taren_Name2"
+   ],
+   "key": "Key_Taren_Name2",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Taren Saikyuu__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_ClubBoss",
+   "ids": [
+    "string_tables/Keyword.json::Key_ClubBoss"
+   ],
+   "key": "Key_ClubBoss",
+   "category": "dialog",
+   "masked": "President of the __VAR_0__Gentlemen's Club__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_DrWang_Name1",
+   "ids": [
+    "string_tables/Keyword.json::Key_DrWang_Name1"
+   ],
+   "key": "Key_DrWang_Name1",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Dr. Wang__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SeatCushion",
+   "ids": [
+    "string_tables/Keyword.json::Key_SeatCushion"
+   ],
+   "key": "Key_SeatCushion",
+   "category": "dialog",
+   "masked": "The __VAR_0__Invisible Cushion__VAR_1__ scans your pelvic area and is available for purchase."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Underwear",
+   "ids": [
+    "string_tables/Keyword.json::Key_Underwear"
+   ],
+   "key": "Key_Underwear",
+   "category": "dialog",
+   "masked": "If you're having trouble progressing, try giving him some __VAR_0__clothing items__VAR_1__. He might be able to use them for fortune-telling."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Sanbai_Name1",
+   "ids": [
+    "string_tables/Keyword.json::Key_Sanbai_Name1"
+   ],
+   "key": "Key_Sanbai_Name1",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Yajuu Senpai__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Sanbai_Name2",
+   "ids": [
+    "string_tables/Keyword.json::Key_Sanbai_Name2"
+   ],
+   "key": "Key_Sanbai_Name2",
+   "category": "dialog",
+   "masked": "Title: __VAR_0__Senpai__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_24YearsOld",
+   "ids": [
+    "string_tables/Keyword.json::Key_24YearsOld"
+   ],
+   "key": "Key_24YearsOld",
+   "category": "dialog",
+   "masked": "Age: __VAR_0__24__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Undergrad",
+   "ids": [
+    "string_tables/Keyword.json::Key_Undergrad"
+   ],
+   "key": "Key_Undergrad",
+   "category": "dialog",
+   "masked": "__VAR_0__A student__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_MonkeyTheory",
+   "ids": [
+    "string_tables/Keyword.json::Key_MonkeyTheory"
+   ],
+   "key": "Key_MonkeyTheory",
+   "category": "dialog",
+   "masked": "Knows all about __VAR_0__Monkey Economics__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Currency",
+   "ids": [
+    "string_tables/Keyword.json::Key_Currency"
+   ],
+   "key": "Key_Currency",
+   "category": "dialog",
+   "masked": "Use __VAR_0__coins__VAR_1__ to buy skills."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_TarenCult",
+   "ids": [
+    "string_tables/Keyword.json::Key_TarenCult"
+   ],
+   "key": "Key_TarenCult",
+   "category": "dialog",
+   "masked": "Here to investigate the \"__VAR_0__secret society.__VAR_1__\""
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_JobLV",
+   "ids": [
+    "string_tables/Keyword.json::Key_JobLV"
+   ],
+   "key": "Key_JobLV",
+   "category": "dialog",
+   "masked": "The higher your __VAR_0__job rank__VAR_1__, the more items you can buy at the Gentlemen's Club."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Griefer_Name",
+   "ids": [
+    "string_tables/Keyword.json::Key_Griefer_Name"
+   ],
+   "key": "Key_Griefer_Name",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Griefer Nolife__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IT",
+   "ids": [
+    "string_tables/Keyword.json::Key_IT"
+   ],
+   "key": "Key_IT",
+   "category": "dialog",
+   "masked": "Job Title: __VAR_0__CTO__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Itsuki_Name1",
+   "ids": [
+    "string_tables/Keyword.json::Key_Itsuki_Name1"
+   ],
+   "key": "Key_Itsuki_Name1",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Itsuki Kimura__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Manager",
+   "ids": [
+    "string_tables/Keyword.json::Key_Manager"
+   ],
+   "key": "Key_Manager",
+   "category": "dialog",
+   "masked": "Job Title: __VAR_0__Manager__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_TingTing_Name1",
+   "ids": [
+    "string_tables/Keyword.json::Key_TingTing_Name1"
+   ],
+   "key": "Key_TingTing_Name1",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Ting Ting__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_TarenBlood",
+   "ids": [
+    "string_tables/Keyword.json::Key_TarenBlood"
+   ],
+   "key": "Key_TarenBlood",
+   "category": "dialog",
+   "masked": "Possesses the __VAR_0__Blood of Saikyuu__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Engereer",
+   "ids": [
+    "string_tables/Keyword.json::Key_Engereer"
+   ],
+   "key": "Key_Engereer",
+   "category": "dialog",
+   "masked": "A __VAR_0__tech otaku__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Buttons",
+   "ids": [
+    "string_tables/Keyword.json::Key_Buttons"
+   ],
+   "key": "Key_Buttons",
+   "category": "dialog",
+   "masked": "Help him find the __VAR_0__four buttons__VAR_1__ left behind by the former CTO"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_TechHelp",
+   "ids": [
+    "string_tables/Keyword.json::Key_TechHelp"
+   ],
+   "key": "Key_TechHelp",
+   "category": "dialog",
+   "masked": "Ask him if you need __VAR_0__technical__VAR_1__ help"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriWaterTime",
+   "ids": [
+    "string_tables/Keyword.json::Key_IoriWaterTime"
+   ],
+   "key": "Key_IoriWaterTime",
+   "category": "dialog",
+   "masked": "Water plants __VAR_0__every Monday and Thursday afternoon__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriClothes",
+   "ids": [
+    "string_tables/Keyword.json::Key_IoriClothes"
+   ],
+   "key": "Key_IoriClothes",
+   "category": "dialog",
+   "masked": "__VAR_0__A spare uniform is in the drawer__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnBottle",
+   "ids": [
+    "string_tables/Keyword.json::Key_AnnBottle"
+   ],
+   "key": "Key_AnnBottle",
+   "category": "dialog",
+   "masked": "There are quite a few small __VAR_0__bottles and jars__VAR_1__ on the table. They have a very distinctive smell"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CatCom",
+   "ids": [
+    "string_tables/Keyword.json::Key_CatCom",
+    "string_tables/UI.json::check_Iori_plants_CatCom"
+   ],
+   "key": "Key_CatCom",
+   "category": "dialog/ui",
+   "masked": "__VAR_0__Catcom__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Hamon",
+   "ids": [
+    "string_tables/Keyword.json::Key_Hamon",
+    "string_tables/UI.json::check_Iori_plants_Hamon"
+   ],
+   "key": "Key_Hamon",
+   "category": "dialog",
+   "masked": "__VAR_0__Hamon Grass__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Dotty",
+   "ids": [
+    "string_tables/Keyword.json::Key_Dotty",
+    "string_tables/UI.json::check_Iori_plants_Dotty"
+   ],
+   "key": "Key_Dotty",
+   "category": "dialog",
+   "masked": "__VAR_0__Spotted Flower__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Blueshroom",
+   "ids": [
+    "string_tables/Keyword.json::Key_Blueshroom",
+    "string_tables/UI.json::check_Iori_plants_Blueshroom"
+   ],
+   "key": "Key_Blueshroom",
+   "category": "dialog",
+   "masked": "__VAR_0__Blue Mushroom__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_GodMeat",
+   "ids": [
+    "string_tables/Keyword.json::Key_GodMeat",
+    "string_tables/UI.json::check_Iori_plants_GodMeat"
+   ],
+   "key": "Key_GodMeat",
+   "category": "dialog",
+   "masked": "__VAR_0__Flesh of the Gods__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_YardShroom",
+   "ids": [
+    "string_tables/Keyword.json::Key_YardShroom",
+    "string_tables/UI.json::check_Iori_plants_YardShroom"
+   ],
+   "key": "Key_YardShroom",
+   "category": "dialog",
+   "masked": "__VAR_0__Backyard Mushroom__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Diagnosis",
+   "ids": [
+    "string_tables/Keyword.json::Key_Diagnosis"
+   ],
+   "key": "Key_Diagnosis",
+   "category": "dialog",
+   "masked": "The certificate of diagnosis lists the father's __VAR_0__Glasgow Coma Scale__VAR_1__ score"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_JuiceCollect",
+   "ids": [
+    "string_tables/Keyword.json::Key_JuiceCollect"
+   ],
+   "key": "Key_JuiceCollect",
+   "category": "dialog",
+   "masked": "Collect __VAR_0__holy water__VAR_1__ with Ann"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_JuiceCollect_Ann",
+   "ids": [
+    "string_tables/Keyword.json::Key_JuiceCollect_Ann"
+   ],
+   "key": "Key_JuiceCollect_Ann",
+   "category": "dialog",
+   "masked": "Collect __VAR_0__holy water__VAR_1__ with Iori"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Sister",
+   "ids": [
+    "string_tables/Keyword.json::Key_Sister"
+   ],
+   "key": "Key_Sister",
+   "category": "dialog",
+   "masked": "Iori is a __VAR_0__Sacred Sister__VAR_1__ of the Society of Sacred Sisters"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Sister_Ann",
+   "ids": [
+    "string_tables/Keyword.json::Key_Sister_Ann"
+   ],
+   "key": "Key_Sister_Ann",
+   "category": "dialog",
+   "masked": "Ann is a __VAR_0__Sacred Sister__VAR_1__ of the Society of Sacred Sisters"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Magnet",
+   "ids": [
+    "string_tables/Keyword.json::Key_Magnet"
+   ],
+   "key": "Key_Magnet",
+   "category": "dialog",
+   "masked": "The __VAR_0__magnet on the fridge__VAR_1__ announces the date of the Blessed Gathering and the time cannot be changed"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_114514",
+   "ids": [
+    "string_tables/Keyword.json::Key_114514"
+   ],
+   "key": "Key_114514",
+   "category": "dialog",
+   "masked": "Blessed Gathering location info: __VAR_0__Hold the elevator call button, then enter 114514__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Matriach",
+   "ids": [
+    "string_tables/Keyword.json::Key_Matriach"
+   ],
+   "key": "Key_Matriach",
+   "category": "dialog",
+   "masked": "Obey __VAR_0__the Supreme Leader__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Coma",
+   "ids": [
+    "string_tables/Keyword.json::Key_Coma"
+   ],
+   "key": "Key_Coma",
+   "category": "dialog",
+   "masked": "__VAR_0__Drugs__VAR_1__ Iori's father"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnMeetTing",
+   "ids": [
+    "string_tables/Keyword.json::Key_AnnMeetTing"
+   ],
+   "key": "Key_AnnMeetTing",
+   "category": "dialog",
+   "masked": "A secret gathering is held in Ann's room on __VAR_0__Saturday afternoon__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Fulfill",
+   "ids": [
+    "string_tables/Keyword.json::Key_Fulfill"
+   ],
+   "key": "Key_Fulfill",
+   "category": "dialog",
+   "masked": "The merits have not yet been __VAR_0__fulfilled__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriMeetDad",
+   "ids": [
+    "string_tables/Keyword.json::Key_IoriMeetDad"
+   ],
+   "key": "Key_IoriMeetDad",
+   "category": "dialog",
+   "masked": "__VAR_0__Every Wednesday afternoon__VAR_1__, she visits her father at the hospital. This cannot be changed"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LobbyWait",
+   "ids": [
+    "string_tables/Keyword.json::Key_LobbyWait"
+   ],
+   "key": "Key_LobbyWait",
+   "category": "dialog",
+   "masked": "Meet Ann in the __VAR_0__lobby__VAR_1__ before going to visit her father"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnSameLock",
+   "ids": [
+    "string_tables/Keyword.json::Key_AnnSameLock"
+   ],
+   "key": "Key_AnnSameLock",
+   "category": "dialog",
+   "masked": "Ann's __VAR_0__room key is the same as Iori's__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_QingShiBear",
+   "ids": [
+    "string_tables/Keyword.json::Key_QingShiBear"
+   ],
+   "key": "Key_QingShiBear",
+   "category": "dialog",
+   "masked": "Wants the newest mount: __VAR_0__Emperor Polar Bear__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_EroCostume",
+   "ids": [
+    "string_tables/Keyword.json::Key_EroCostume",
+    "string_tables/Keyword.json::Key_EroCostume_Ann"
+   ],
+   "key": "Key_EroCostume",
+   "category": "dialog",
+   "masked": "__VAR_0__Sexy Sacred Attire__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CyborgUltra",
+   "ids": [
+    "string_tables/Keyword.json::Key_CyborgUltra"
+   ],
+   "key": "Key_CyborgUltra",
+   "category": "dialog",
+   "masked": "The mount is a __VAR_0__CyberWheel Ultra__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Rin_Job",
+   "ids": [
+    "string_tables/Keyword.json::Key_Rin_Job"
+   ],
+   "key": "Key_Rin_Job",
+   "category": "dialog",
+   "masked": "Job Title: __VAR_0__Supervisor__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LoveCat",
+   "ids": [
+    "string_tables/Keyword.json::Key_LoveCat"
+   ],
+   "key": "Key_LoveCat",
+   "category": "dialog",
+   "masked": "Willing to do anything for her __VAR_0__darling__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Account",
+   "ids": [
+    "string_tables/Keyword.json::Key_Account"
+   ],
+   "key": "Key_Account",
+   "category": "dialog",
+   "masked": "Username: __VAR_0__@Rin2899__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BlackCat",
+   "ids": [
+    "string_tables/Keyword.json::Key_BlackCat"
+   ],
+   "key": "Key_BlackCat",
+   "category": "dialog",
+   "masked": "Once had a __VAR_0__black cat__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PetMissing",
+   "ids": [
+    "string_tables/Keyword.json::Key_PetMissing"
+   ],
+   "key": "Key_PetMissing",
+   "category": "dialog",
+   "masked": "The pet __VAR_0__went missing__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_OpenCurtain",
+   "ids": [
+    "string_tables/Keyword.json::Key_OpenCurtain"
+   ],
+   "key": "Key_OpenCurtain",
+   "category": "dialog",
+   "masked": "The __VAR_0__curtains__VAR_1__ in her room have not been opened for a long time"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_VirtualAssistant",
+   "ids": [
+    "string_tables/Keyword.json::Key_VirtualAssistant"
+   ],
+   "key": "Key_VirtualAssistant",
+   "category": "dialog",
+   "masked": "The smart home assistant \"__VAR_0__Soli__VAR_1__\" can be paired with the pet button"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Shame",
+   "ids": [
+    "string_tables/Keyword.json::Key_Shame"
+   ],
+   "key": "Key_Shame",
+   "category": "dialog",
+   "masked": "__VAR_0__Shame__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PetPsychic",
+   "ids": [
+    "string_tables/Keyword.json::Key_PetPsychic"
+   ],
+   "key": "Key_PetPsychic",
+   "category": "dialog",
+   "masked": "Believes in __VAR_0__pet psychics__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FlameAngel",
+   "ids": [
+    "string_tables/Keyword.json::Key_FlameAngel"
+   ],
+   "key": "Key_FlameAngel",
+   "category": "dialog",
+   "masked": "Pet's name: __VAR_0__Angelmon__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PetCam",
+   "ids": [
+    "string_tables/Keyword.json::Key_PetCam"
+   ],
+   "key": "Key_PetCam",
+   "category": "dialog",
+   "masked": "The pet once wore a __VAR_0__pet body camera__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Himari_Name1",
+   "ids": [
+    "string_tables/Keyword.json::Key_Himari_Name1"
+   ],
+   "key": "Key_Himari_Name1",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Himari Kimura__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Secretary",
+   "ids": [
+    "string_tables/Keyword.json::Key_Secretary"
+   ],
+   "key": "Key_Secretary",
+   "category": "dialog",
+   "masked": "Job Title: __VAR_0__Secretary__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Wife",
+   "ids": [
+    "string_tables/Keyword.json::Key_Wife"
+   ],
+   "key": "Key_Wife",
+   "category": "dialog",
+   "masked": "The manager's __VAR_0__wife__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_EyeMask",
+   "ids": [
+    "string_tables/Keyword.json::Key_EyeMask"
+   ],
+   "key": "Key_EyeMask",
+   "category": "dialog",
+   "masked": "The manager makes her wear a __VAR_0__blindfold__VAR_1__ during sex"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Cheated",
+   "ids": [
+    "string_tables/Keyword.json::Key_Cheated"
+   ],
+   "key": "Key_Cheated",
+   "category": "dialog",
+   "masked": "Thinks her husband is __VAR_0__cheating__VAR_1__ on her"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Perfume",
+   "ids": [
+    "string_tables/Keyword.json::Key_Perfume"
+   ],
+   "key": "Key_Perfume",
+   "category": "dialog",
+   "masked": "Notices the scent of a __VAR_0__perfume__VAR_1__ that isn't hers on the sofa"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PrivateInvestigator",
+   "ids": [
+    "string_tables/Keyword.json::Key_PrivateInvestigator"
+   ],
+   "key": "Key_PrivateInvestigator",
+   "category": "dialog",
+   "masked": "A __VAR_0__private investigator agency__VAR_1__ cannot investigate Yorozumi"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Evidence",
+   "ids": [
+    "string_tables/Keyword.json::Key_Evidence"
+   ],
+   "key": "Key_Evidence",
+   "category": "dialog",
+   "masked": "Find her __VAR_0__evidence__VAR_1__ of the manager's affair"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LunchTime",
+   "ids": [
+    "string_tables/Keyword.json::Key_LunchTime"
+   ],
+   "key": "Key_LunchTime",
+   "category": "dialog",
+   "masked": "Usually eats lunch on __VAR_0__Monday, Wednesday, and Friday afternoon__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Rules",
+   "ids": [
+    "string_tables/Keyword.json::Key_Rules"
+   ],
+   "key": "Key_Rules",
+   "category": "dialog",
+   "masked": "Cares deeply about __VAR_0__rules__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_HimariCookTime",
+   "ids": [
+    "string_tables/Keyword.json::Key_HimariCookTime"
+   ],
+   "key": "Key_HimariCookTime",
+   "category": "dialog",
+   "masked": "Cooks for the manager in the cafeteria every __VAR_0__Monday, Wednesday, and Friday morning__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_GoldenRatio",
+   "ids": [
+    "string_tables/Keyword.json::Key_GoldenRatio"
+   ],
+   "key": "Key_GoldenRatio",
+   "category": "dialog",
+   "masked": "Obsessed with the __VAR_0__Golden Ratio__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence",
+   "ids": [
+    "string_tables/Keyword.json::Key_FiboSequence"
+   ],
+   "key": "Key_FiboSequence",
+   "category": "dialog",
+   "masked": "Fibonacci sequence: __VAR_0__1,1,2,3,5,8,13,21...__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Age",
+   "ids": [
+    "string_tables/Keyword.json::Key_Age"
+   ],
+   "key": "Key_Age",
+   "category": "dialog",
+   "masked": "Age: __VAR_0__29__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BirthDate",
+   "ids": [
+    "string_tables/Keyword.json::Key_BirthDate"
+   ],
+   "key": "Key_BirthDate",
+   "category": "dialog",
+   "masked": "Celebrates her birthday with her husband on __VAR_0__7/29__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_MBTI",
+   "ids": [
+    "string_tables/Keyword.json::Key_MBTI"
+   ],
+   "key": "Key_MBTI",
+   "category": "dialog",
+   "masked": "MBTI: __VAR_0__ESTJ__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriFather",
+   "ids": [
+    "string_tables/Keyword.json::Key_IoriFather"
+   ],
+   "key": "Key_IoriFather",
+   "category": "dialog",
+   "masked": "Iori's __VAR_0__father__VAR_1__ is ill"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FemaleCoWorker",
+   "ids": [
+    "string_tables/Keyword.json::Key_FemaleCoWorker"
+   ],
+   "key": "Key_FemaleCoWorker",
+   "category": "dialog",
+   "masked": "The company's __VAR_0__female employees__VAR_1__ are very cute"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Urinal",
+   "ids": [
+    "string_tables/Keyword.json::Key_Urinal"
+   ],
+   "key": "Key_Urinal",
+   "category": "dialog",
+   "masked": "Uses the middle __VAR_0__urinal__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Behind",
+   "ids": [
+    "string_tables/Keyword.json::Key_Behind"
+   ],
+   "key": "Key_Behind",
+   "category": "dialog",
+   "masked": "Has his wife's support __VAR_0__behind__VAR_1__ the scenes"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SexualHarassment",
+   "ids": [
+    "string_tables/Keyword.json::Key_SexualHarassment"
+   ],
+   "key": "Key_SexualHarassment",
+   "category": "dialog",
+   "masked": "Was reported for workplace __VAR_0__sexual harassment__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CultLeader",
+   "ids": [
+    "string_tables/Keyword.json::Key_CultLeader"
+   ],
+   "key": "Key_CultLeader",
+   "category": "dialog",
+   "masked": "Title: __VAR_0__Supreme Leader__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Baptized",
+   "ids": [
+    "string_tables/Keyword.json::Key_Baptized"
+   ],
+   "key": "Key_Baptized",
+   "category": "dialog",
+   "masked": "Accumulate \"love energy\" to present yourself to the leader for a __VAR_0__baptismal__VAR_1__ rite"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence1",
+   "ids": [
+    "string_tables/Keyword.json::Key_FiboSequence1"
+   ],
+   "key": "Key_FiboSequence1",
+   "category": "dialog",
+   "masked": "Fibonacci sequence: __VAR_0__1__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence2",
+   "ids": [
+    "string_tables/Keyword.json::Key_FiboSequence2"
+   ],
+   "key": "Key_FiboSequence2",
+   "category": "dialog",
+   "masked": "Fibonacci sequence: __VAR_0__2__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence3",
+   "ids": [
+    "string_tables/Keyword.json::Key_FiboSequence3"
+   ],
+   "key": "Key_FiboSequence3",
+   "category": "dialog",
+   "masked": "Fibonacci sequence: __VAR_0__3__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence5",
+   "ids": [
+    "string_tables/Keyword.json::Key_FiboSequence5"
+   ],
+   "key": "Key_FiboSequence5",
+   "category": "dialog",
+   "masked": "Fibonacci sequence: __VAR_0__5__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiboSequence8",
+   "ids": [
+    "string_tables/Keyword.json::Key_FiboSequence8"
+   ],
+   "key": "Key_FiboSequence8",
+   "category": "dialog",
+   "masked": "Fibonacci sequence: __VAR_0__8__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::plant",
+   "ids": [
+    "string_tables/Keyword.json::plant"
+   ],
+   "key": "plant",
+   "category": "dialog",
+   "masked": "The potted plant in Iori's room: "
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Company_System",
+   "ids": [
+    "string_tables/Keyword.json::Key_Company_System"
+   ],
+   "key": "Key_Company_System",
+   "category": "dialog",
+   "masked": "The company’s __VAR_0__system__VAR_1__ assigns tasks to employees"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_ChurchTimeFix",
+   "ids": [
+    "string_tables/Keyword.json::Key_ChurchTimeFix"
+   ],
+   "key": "Key_ChurchTimeFix",
+   "category": "dialog",
+   "masked": "__VAR_0__The ritual time cannot be changed.__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Sales",
+   "ids": [
+    "string_tables/Keyword.json::Key_Sales"
+   ],
+   "key": "Key_Sales",
+   "category": "dialog",
+   "masked": "The Society of Sacred Sisters __VAR_0__sells holy water__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriPillow",
+   "ids": [
+    "string_tables/Keyword.json::Key_IoriPillow"
+   ],
+   "key": "Key_IoriPillow",
+   "category": "dialog",
+   "masked": "Ann's most treasured possession is the __VAR_0__Iori Body Pillow__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Novel",
+   "ids": [
+    "string_tables/Keyword.json::Key_Novel"
+   ],
+   "key": "Key_Novel",
+   "category": "dialog",
+   "masked": "__VAR_0__Unravel the School Mysteries__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AllWet",
+   "ids": [
+    "string_tables/Keyword.json::Key_AllWet"
+   ],
+   "key": "Key_AllWet",
+   "category": "dialog",
+   "masked": "The cat ran into the bathroom and got __VAR_0__soaking wet__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnToy",
+   "ids": [
+    "string_tables/Keyword.json::Key_AnnToy"
+   ],
+   "key": "Key_AnnToy",
+   "category": "dialog",
+   "masked": "Ann has become your __VAR_0__plaything__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AnnBreakUp",
+   "ids": [
+    "string_tables/Keyword.json::Key_AnnBreakUp"
+   ],
+   "key": "Key_AnnBreakUp",
+   "category": "dialog",
+   "masked": "Iori and Ann __VAR_0__have fallen out__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Maslow",
+   "ids": [
+    "string_tables/Keyword.json::Key_Maslow"
+   ],
+   "key": "Key_Maslow",
+   "category": "dialog",
+   "masked": "Iori is as essential to Ann as a basic physiological requirement from __VAR_0__Maslow's hierarchy of needs__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Miracle",
+   "ids": [
+    "string_tables/Keyword.json::Key_Miracle"
+   ],
+   "key": "Key_Miracle",
+   "category": "dialog",
+   "masked": "Iori seeks a __VAR_0__miracle__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FinalCeremony",
+   "ids": [
+    "string_tables/Keyword.json::Key_FinalCeremony"
+   ],
+   "key": "Key_FinalCeremony",
+   "category": "dialog",
+   "masked": "The __VAR_0__final ceremony__VAR_1__ is approaching"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IoriToy",
+   "ids": [
+    "string_tables/Keyword.json::Key_IoriToy"
+   ],
+   "key": "Key_IoriToy",
+   "category": "dialog",
+   "masked": "Iori has become your __VAR_0__plaything__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Bankruptcy",
+   "ids": [
+    "string_tables/Keyword.json::Key_Bankruptcy"
+   ],
+   "key": "Key_Bankruptcy",
+   "category": "dialog",
+   "masked": "__VAR_0__Short on cash__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Balcony",
+   "ids": [
+    "string_tables/Keyword.json::Key_Balcony"
+   ],
+   "key": "Key_Balcony",
+   "category": "dialog",
+   "masked": "The room's balcony is __VAR_0__above__VAR_1__ the little garden"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_OtherSide",
+   "ids": [
+    "string_tables/Keyword.json::Key_OtherSide"
+   ],
+   "key": "Key_OtherSide",
+   "category": "dialog",
+   "masked": "She was told the black cat had __VAR_0__died__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LowerBack",
+   "ids": [
+    "string_tables/Keyword.json::Key_LowerBack"
+   ],
+   "key": "Key_LowerBack",
+   "category": "dialog",
+   "masked": "Her beloved cat's name is on her __VAR_0__lower back__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_GrieferButton",
+   "ids": [
+    "string_tables/Keyword.json::Key_GrieferButton"
+   ],
+   "key": "Key_GrieferButton",
+   "category": "dialog",
+   "masked": "Found __VAR_0__Griefer Nolife's button__VAR_1__ among the pet's buttons"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SexToy",
+   "ids": [
+    "string_tables/Keyword.json::Key_SexToy"
+   ],
+   "key": "Key_SexToy",
+   "category": "dialog",
+   "masked": "A vibrator with a small water pipe attached. The base reads, \"Made by __VAR_0__Squirting Turtle__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FrostedGlass",
+   "ids": [
+    "string_tables/Keyword.json::Key_FrostedGlass"
+   ],
+   "key": "Key_FrostedGlass",
+   "category": "dialog",
+   "masked": "The bathroom and bedroom are separated by __VAR_0__frosted glass__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Pantyhose",
+   "ids": [
+    "string_tables/Keyword.json::Key_Pantyhose"
+   ],
+   "key": "Key_Pantyhose",
+   "category": "dialog",
+   "masked": "Secretly auctions off her __VAR_0__worn socks__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_OmegaRoar",
+   "ids": [
+    "string_tables/Keyword.json::Key_OmegaRoar"
+   ],
+   "key": "Key_OmegaRoar",
+   "category": "dialog",
+   "masked": "Black cat's name: __VAR_0__Omega__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_WaterCleanse",
+   "ids": [
+    "string_tables/Keyword.json::Key_WaterCleanse"
+   ],
+   "key": "Key_WaterCleanse",
+   "category": "dialog",
+   "masked": "Rin must pass the __VAR_0__Purification of Water__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_IBelieveYou",
+   "ids": [
+    "string_tables/Keyword.json::Key_IBelieveYou"
+   ],
+   "key": "Key_IBelieveYou",
+   "category": "dialog",
+   "masked": "Gain __VAR_0__trust__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FridayAfternoon",
+   "ids": [
+    "string_tables/Keyword.json::Key_FridayAfternoon"
+   ],
+   "key": "Key_FridayAfternoon",
+   "category": "dialog",
+   "masked": "Company meeting on __VAR_0__Friday__VAR_1__ afternoon"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LavaHeart",
+   "ids": [
+    "string_tables/Keyword.json::Key_LavaHeart"
+   ],
+   "key": "Key_LavaHeart",
+   "category": "dialog",
+   "masked": "The sales competition's champion prize is the __VAR_0__Lava Heart__VAR_1__."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Abdominal",
+   "ids": [
+    "string_tables/Keyword.json::Key_Abdominal"
+   ],
+   "key": "Key_Abdominal",
+   "category": "dialog",
+   "masked": "The button is in the tuna's __VAR_0__belly__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BlueEyesFish",
+   "ids": [
+    "string_tables/Keyword.json::Key_BlueEyesFish"
+   ],
+   "key": "Key_BlueEyesFish",
+   "category": "dialog",
+   "masked": "Prepare __VAR_0__Celadon Staring Fish__VAR_1__ sashimi for the marketing competition"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Barefeet",
+   "ids": [
+    "string_tables/Keyword.json::Key_Barefeet"
+   ],
+   "key": "Key_Barefeet",
+   "category": "dialog",
+   "masked": "Prepare __VAR_0__barefoot__VAR_1__ sashimi for the sales competition"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BodySushi",
+   "ids": [
+    "string_tables/Keyword.json::Key_BodySushi"
+   ],
+   "key": "Key_BodySushi",
+   "category": "dialog",
+   "masked": "Serve __VAR_0__body sushi__VAR_1__ in the finals"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BodySushi_Rin",
+   "ids": [
+    "string_tables/Keyword.json::Key_BodySushi_Rin"
+   ],
+   "key": "Key_BodySushi_Rin",
+   "category": "dialog",
+   "masked": "Chose __VAR_0__body sushi__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Splits",
+   "ids": [
+    "string_tables/Keyword.json::Key_Splits"
+   ],
+   "key": "Key_Splits",
+   "category": "dialog",
+   "masked": "Can do __VAR_0__the splits__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_WindInstruments",
+   "ids": [
+    "string_tables/Keyword.json::Key_WindInstruments"
+   ],
+   "key": "Key_WindInstruments",
+   "category": "dialog",
+   "masked": "Purification of Wind: __VAR_0__blowing__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_RinToy",
+   "ids": [
+    "string_tables/Keyword.json::Key_RinToy"
+   ],
+   "key": "Key_RinToy",
+   "category": "dialog",
+   "masked": "Has become your __VAR_0__plaything__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PetButtons",
+   "ids": [
+    "string_tables/Keyword.json::Key_PetButtons"
+   ],
+   "key": "Key_PetButtons",
+   "category": "dialog",
+   "masked": "There are __VAR_0__pet-training buttons__VAR_1__ in the room"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Yuki_Name1",
+   "ids": [
+    "string_tables/Keyword.json::Key_Yuki_Name1"
+   ],
+   "key": "Key_Yuki_Name1",
+   "category": "dialog",
+   "masked": "Name: __VAR_0__Yuki Watanabe__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_LittleSecret",
+   "ids": [
+    "string_tables/Keyword.json::Key_LittleSecret"
+   ],
+   "key": "Key_LittleSecret",
+   "category": "dialog",
+   "masked": "Knows the manager's __VAR_0__little secret__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CutCorners",
+   "ids": [
+    "string_tables/Keyword.json::Key_CutCorners"
+   ],
+   "key": "Key_CutCorners",
+   "category": "dialog",
+   "masked": "Life philosophy: __VAR_0__cutting corners__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_GameReward",
+   "ids": [
+    "string_tables/Keyword.json::Key_GameReward"
+   ],
+   "key": "Key_GameReward",
+   "category": "dialog",
+   "masked": "Play games to receive __VAR_0__game rewards__VAR_1__ from Yuki"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_DayTime",
+   "ids": [
+    "string_tables/Keyword.json::Key_DayTime"
+   ],
+   "key": "Key_DayTime",
+   "category": "dialog",
+   "masked": "Find Yuki to play games during the __VAR_0__daytime__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Clothes",
+   "ids": [
+    "string_tables/Keyword.json::Key_Clothes"
+   ],
+   "key": "Key_Clothes",
+   "category": "dialog",
+   "masked": "There are __VAR_0__clothes__VAR_1__ hanging on the rack in the manager's office"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SGSecuritySystem",
+   "ids": [
+    "string_tables/Keyword.json::Key_SGSecuritySystem"
+   ],
+   "key": "Key_SGSecuritySystem",
+   "category": "dialog",
+   "masked": "The room's access control uses the __VAR_0__SG Access Control System__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CrackedVersion",
+   "ids": [
+    "string_tables/Keyword.json::Key_CrackedVersion"
+   ],
+   "key": "Key_CrackedVersion",
+   "category": "dialog",
+   "masked": "The room's access control system uses a __VAR_0__cracked version__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_VersionNumber",
+   "ids": [
+    "string_tables/Keyword.json::Key_VersionNumber"
+   ],
+   "key": "Key_VersionNumber",
+   "category": "dialog",
+   "masked": "The room's access control version is __VAR_0__Version.1.022__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Birthday",
+   "ids": [
+    "string_tables/Keyword.json::Key_Birthday"
+   ],
+   "key": "Key_Birthday",
+   "category": "dialog",
+   "masked": "The phone's password is Himari's __VAR_0__birthday__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SecretPassword",
+   "ids": [
+    "string_tables/Keyword.json::Key_SecretPassword"
+   ],
+   "key": "Key_SecretPassword",
+   "category": "dialog",
+   "masked": "Discovered Itsuki Kimura's __VAR_0__secret code__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SecurityLoophole",
+   "ids": [
+    "string_tables/Keyword.json::Key_SecurityLoophole"
+   ],
+   "key": "Key_SecurityLoophole",
+   "category": "dialog",
+   "masked": "The access control system has a __VAR_0__security vulnerability__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Mushroom",
+   "ids": [
+    "string_tables/Keyword.json::Key_Mushroom"
+   ],
+   "key": "Key_Mushroom",
+   "category": "dialog",
+   "masked": "Likes eating __VAR_0__mushrooms__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SQLInjection",
+   "ids": [
+    "string_tables/Keyword.json::Key_SQLInjection"
+   ],
+   "key": "Key_SQLInjection",
+   "category": "dialog",
+   "masked": "The access control system is vulnerable to __VAR_0__SQL injection__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_InjectionPW",
+   "ids": [
+    "string_tables/Keyword.json::Key_InjectionPW"
+   ],
+   "key": "Key_InjectionPW",
+   "category": "dialog",
+   "masked": "Entering __VAR_0__OR '1'='1__VAR_1__ as the account and password bypasses it."
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CardNumber",
+   "ids": [
+    "string_tables/Keyword.json::Key_CardNumber"
+   ],
+   "key": "Key_CardNumber",
+   "category": "dialog",
+   "masked": "__VAR_0__Card Number__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SaintCoast",
+   "ids": [
+    "string_tables/Keyword.json::Key_SaintCoast"
+   ],
+   "key": "Key_SaintCoast",
+   "category": "dialog",
+   "masked": "Once visited __VAR_0__Saint Coast__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_MealTime",
+   "ids": [
+    "string_tables/Keyword.json::Key_MealTime"
+   ],
+   "key": "Key_MealTime",
+   "category": "dialog",
+   "masked": "Wants the mystery person to contact him at __VAR_0__mealtime__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Argue",
+   "ids": [
+    "string_tables/Keyword.json::Key_Argue"
+   ],
+   "key": "Key_Argue",
+   "category": "dialog",
+   "masked": "__VAR_0__Argued__VAR_1__ with Himari"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Argue_Himari",
+   "ids": [
+    "string_tables/Keyword.json::Key_Argue_Himari"
+   ],
+   "key": "Key_Argue_Himari",
+   "category": "dialog",
+   "masked": "__VAR_0__Argued__VAR_1__ with Itsuki"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Afternoon",
+   "ids": [
+    "string_tables/Keyword.json::Key_Afternoon"
+   ],
+   "key": "Key_Afternoon",
+   "category": "dialog",
+   "masked": "\"__VAR_0__Come to my room on a Sunday afternoon__VAR_1__\""
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FiveElements",
+   "ids": [
+    "string_tables/Keyword.json::Key_FiveElements"
+   ],
+   "key": "Key_FiveElements",
+   "category": "dialog",
+   "masked": "Tell the manager about the __VAR_0__Five Elements__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Resign",
+   "ids": [
+    "string_tables/Keyword.json::Key_Resign"
+   ],
+   "key": "Key_Resign",
+   "category": "dialog",
+   "masked": "He __VAR_0__resigned__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_HimariToy",
+   "ids": [
+    "string_tables/Keyword.json::Key_HimariToy"
+   ],
+   "key": "Key_HimariToy",
+   "category": "dialog",
+   "masked": "Himari Kimura has become your __VAR_0__plaything__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FrostedGlass_Tape",
+   "ids": [
+    "string_tables/Keyword.json::Key_FrostedGlass_Tape"
+   ],
+   "key": "Key_FrostedGlass_Tape",
+   "category": "dialog",
+   "masked": "Once __VAR_0__clear tape is tightly applied to frosted glass__VAR_1__, you can peep through it"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Age25",
+   "ids": [
+    "string_tables/Keyword.json::Key_Age25"
+   ],
+   "key": "Key_Age25",
+   "category": "dialog",
+   "masked": "Age: __VAR_0__25__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BeautyGate",
+   "ids": [
+    "string_tables/Keyword.json::Key_BeautyGate"
+   ],
+   "key": "Key_BeautyGate",
+   "category": "dialog",
+   "masked": "A scientist researching the __VAR_0__Beauty Gate__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_EnergyLow",
+   "ids": [
+    "string_tables/Keyword.json::Key_EnergyLow"
+   ],
+   "key": "Key_EnergyLow",
+   "category": "dialog",
+   "masked": "Her research failed due to __VAR_0__insufficient energy__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_334321",
+   "ids": [
+    "string_tables/Keyword.json::Key_334321"
+   ],
+   "key": "Key_334321",
+   "category": "dialog",
+   "masked": "Mysterious number: __VAR_0__334321__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Kato_Ting",
+   "ids": [
+    "string_tables/Keyword.json::Key_Kato_Ting"
+   ],
+   "key": "Key_Kato_Ting",
+   "category": "dialog",
+   "masked": "Real name: __VAR_0__Kato Ting__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_7Mysteries",
+   "ids": [
+    "string_tables/Keyword.json::Key_7Mysteries"
+   ],
+   "key": "Key_7Mysteries",
+   "category": "dialog",
+   "masked": "Interested in researching the __VAR_0__Seven Mysteries__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_PlateNumber",
+   "ids": [
+    "string_tables/Keyword.json::Key_PlateNumber"
+   ],
+   "key": "Key_PlateNumber",
+   "category": "dialog",
+   "masked": "License plate: __VAR_0__FDN-7345__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_TurnOffSurveillance",
+   "ids": [
+    "string_tables/Keyword.json::Key_TurnOffSurveillance"
+   ],
+   "key": "Key_TurnOffSurveillance",
+   "category": "dialog",
+   "masked": "Turns off the elevator __VAR_0__surveillance cameras__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_System",
+   "ids": [
+    "string_tables/Keyword.json::Key_System"
+   ],
+   "key": "Key_System",
+   "category": "dialog",
+   "masked": "The SecretGate backend __VAR_0__system__VAR_1__ is weak"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_HiddenSpace",
+   "ids": [
+    "string_tables/Keyword.json::Key_HiddenSpace"
+   ],
+   "key": "Key_HiddenSpace",
+   "category": "dialog",
+   "masked": "There is a __VAR_0__hidden space__VAR_1__ behind the wardrobe in the room"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_NobelPrize",
+   "ids": [
+    "string_tables/Keyword.json::Key_NobelPrize"
+   ],
+   "key": "Key_NobelPrize",
+   "category": "dialog",
+   "masked": "Once the youngest __VAR_0__Nobel Prize__VAR_1__ winner"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Aging",
+   "ids": [
+    "string_tables/Keyword.json::Key_Aging"
+   ],
+   "key": "Key_Aging",
+   "category": "dialog",
+   "masked": "A research accident made her __VAR_0__look older__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Experiment",
+   "ids": [
+    "string_tables/Keyword.json::Key_Experiment"
+   ],
+   "key": "Key_Experiment",
+   "category": "dialog",
+   "masked": "An __VAR_0__experiment__VAR_1__ went wrong"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_MuscleRelaxant",
+   "ids": [
+    "string_tables/Keyword.json::Key_MuscleRelaxant"
+   ],
+   "key": "Key_MuscleRelaxant",
+   "category": "dialog",
+   "masked": "Uses a __VAR_0__muscle relaxant__VAR_1__ to put a stop to the laughter of those who mocked her"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_CameraDrone",
+   "ids": [
+    "string_tables/Keyword.json::Key_CameraDrone"
+   ],
+   "key": "Key_CameraDrone",
+   "category": "dialog",
+   "masked": "A __VAR_0__camera drone__VAR_1__ that can be controlled with a phone"
+  }
+ ]
+}

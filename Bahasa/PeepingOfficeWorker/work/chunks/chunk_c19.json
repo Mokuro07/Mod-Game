@@ -1,0 +1,1330 @@
+{
+ "chunk": "c19",
+ "table": "Item",
+ "count": 146,
+ "items": [
+  {
+   "id": "string_tables/Item.json::item_has",
+   "ids": [
+    "string_tables/Item.json::item_has"
+   ],
+   "key": "item_has",
+   "category": "dialog",
+   "masked": "Owned: __VAR_0__"
+  },
+  {
+   "id": "string_tables/Item.json::item_condition",
+   "ids": [
+    "string_tables/Item.json::item_condition"
+   ],
+   "key": "item_condition",
+   "category": "dialog",
+   "masked": "Required Position: __VAR_0__"
+  },
+  {
+   "id": "string_tables/Item.json::item_story_condition",
+   "ids": [
+    "string_tables/Item.json::item_story_condition"
+   ],
+   "key": "item_story_condition",
+   "category": "dialog",
+   "masked": "Story requirements not met"
+  },
+  {
+   "id": "string_tables/Item.json::item_monitor",
+   "ids": [
+    "string_tables/Item.json::item_monitor"
+   ],
+   "key": "item_monitor",
+   "category": "dialog",
+   "masked": "Camera"
+  },
+  {
+   "id": "string_tables/Item.json::item_monitor_desc",
+   "ids": [
+    "string_tables/Item.json::item_monitor_desc"
+   ],
+   "key": "item_monitor_desc",
+   "category": "dialog",
+   "masked": "Can be used for surveillance."
+  },
+  {
+   "id": "string_tables/Item.json::item_monitor_advanced",
+   "ids": [
+    "string_tables/Item.json::item_monitor_advanced"
+   ],
+   "key": "item_monitor_advanced",
+   "category": "dialog",
+   "masked": "Advanced Camera"
+  },
+  {
+   "id": "string_tables/Item.json::item_monitor_advanced_desc",
+   "ids": [
+    "string_tables/Item.json::item_monitor_advanced_desc"
+   ],
+   "key": "item_monitor_advanced_desc",
+   "category": "dialog",
+   "masked": "Can be used to monitor locations where regular cameras can't be installed."
+  },
+  {
+   "id": "string_tables/Item.json::item_waterpump",
+   "ids": [
+    "string_tables/Item.json::item_waterpump"
+   ],
+   "key": "item_waterpump",
+   "category": "dialog",
+   "masked": "Water Pump"
+  },
+  {
+   "id": "string_tables/Item.json::item_waterpump_desc",
+   "ids": [
+    "string_tables/Item.json::item_waterpump_desc"
+   ],
+   "key": "item_waterpump_desc",
+   "category": "dialog",
+   "masked": "Adjusts water pressure."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriKey",
+   "ids": [
+    "string_tables/Item.json::item_IoriKey"
+   ],
+   "key": "item_IoriKey",
+   "category": "dialog",
+   "masked": "Iori's ID card."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriKey_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriKey_desc"
+   ],
+   "key": "item_IoriKey_desc",
+   "category": "dialog",
+   "masked": "Iori's room key is attached to the back."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriKey_duplicated",
+   "ids": [
+    "string_tables/Item.json::item_IoriKey_duplicated"
+   ],
+   "key": "item_IoriKey_duplicated",
+   "category": "dialog",
+   "masked": "Copy of Iori's Room Key"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriKey_duplicated_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriKey_duplicated_desc"
+   ],
+   "key": "item_IoriKey_duplicated_desc",
+   "category": "dialog",
+   "masked": "Can unlock Iori's room."
+  },
+  {
+   "id": "string_tables/Item.json::item_keyCuttingTool",
+   "ids": [
+    "string_tables/Item.json::item_keyCuttingTool"
+   ],
+   "key": "item_keyCuttingTool",
+   "category": "dialog",
+   "masked": "Key-Cutting Kit"
+  },
+  {
+   "id": "string_tables/Item.json::item_keyCuttingTool_desc",
+   "ids": [
+    "string_tables/Item.json::item_keyCuttingTool_desc"
+   ],
+   "key": "item_keyCuttingTool_desc",
+   "category": "dialog",
+   "masked": "Can be used to duplicate keys."
+  },
+  {
+   "id": "string_tables/Item.json::item_Button",
+   "ids": [
+    "string_tables/Item.json::item_Button"
+   ],
+   "key": "item_Button",
+   "category": "dialog",
+   "masked": "Mysterious Button"
+  },
+  {
+   "id": "string_tables/Item.json::item_invisiblecushion",
+   "ids": [
+    "string_tables/Item.json::item_invisiblecushion"
+   ],
+   "key": "item_invisiblecushion",
+   "category": "dialog",
+   "masked": "Invisible Cushion"
+  },
+  {
+   "id": "string_tables/Item.json::item_blueshroom",
+   "ids": [
+    "string_tables/Item.json::item_blueshroom",
+    "string_tables/Web.json::webpage_leafbook_blueshroom"
+   ],
+   "key": "item_blueshroom",
+   "category": "dialog",
+   "masked": "Blue Mushroom"
+  },
+  {
+   "id": "string_tables/Item.json::item_blueshroom_desc",
+   "ids": [
+    "string_tables/Item.json::item_blueshroom_desc"
+   ],
+   "key": "item_blueshroom_desc",
+   "category": "dialog",
+   "masked": "An edible mushroom. Remove the pustules before cooking, or it will make you extremely sleepy."
+  },
+  {
+   "id": "string_tables/Item.json::item_godmeat",
+   "ids": [
+    "string_tables/Item.json::item_godmeat",
+    "string_tables/Web.json::webpage_leafbook_godmeat"
+   ],
+   "key": "item_godmeat",
+   "category": "dialog",
+   "masked": "Flesh of the Gods"
+  },
+  {
+   "id": "string_tables/Item.json::item_godmeat_desc",
+   "ids": [
+    "string_tables/Item.json::item_godmeat_desc"
+   ],
+   "key": "item_godmeat_desc",
+   "category": "dialog",
+   "masked": "Possible effects include elevated blood pressure, increased heart rate, dilated pupils, a persistent erection, visual distortion, and more."
+  },
+  {
+   "id": "string_tables/Item.json::item_yardshroom",
+   "ids": [
+    "string_tables/Item.json::item_yardshroom",
+    "string_tables/Web.json::webpage_leafbook_yardshroom"
+   ],
+   "key": "item_yardshroom",
+   "category": "dialog",
+   "masked": "Backyard Mushroom"
+  },
+  {
+   "id": "string_tables/Item.json::item_yardshroom_desc",
+   "ids": [
+    "string_tables/Item.json::item_yardshroom_desc"
+   ],
+   "key": "item_yardshroom_desc",
+   "category": "dialog",
+   "masked": "Jokingly called the \"god of diarrhea.\" You'll be stuck in the bathroom within ten minutes."
+  },
+  {
+   "id": "string_tables/Item.json::item_cheatingproof",
+   "ids": [
+    "string_tables/Item.json::item_cheatingproof",
+    "string_tables/Tasks.json::Task_Main_Himari_11"
+   ],
+   "key": "item_cheatingproof",
+   "category": "dialog",
+   "masked": "Evidence of an Affair"
+  },
+  {
+   "id": "string_tables/Item.json::item_cheatingproof_desc",
+   "ids": [
+    "string_tables/Item.json::item_cheatingproof_desc"
+   ],
+   "key": "item_cheatingproof_desc",
+   "category": "dialog",
+   "masked": "Copies of messages documenting Itsuki Kimura's affair."
+  },
+  {
+   "id": "string_tables/Item.json::item_tape_lab",
+   "ids": [
+    "string_tables/Item.json::item_tape_lab"
+   ],
+   "key": "item_tape_lab",
+   "category": "dialog",
+   "masked": "Lab Tape"
+  },
+  {
+   "id": "string_tables/Item.json::item_tape_lab_desc",
+   "ids": [
+    "string_tables/Item.json::item_tape_lab_desc"
+   ],
+   "key": "item_tape_lab_desc",
+   "category": "dialog",
+   "masked": "Found beside the cardboard cat tower. Extremely strong adhesive."
+  },
+  {
+   "id": "string_tables/Item.json::item_butter_sandswitch",
+   "ids": [
+    "string_tables/Item.json::item_butter_sandswitch"
+   ],
+   "key": "item_butter_sandswitch",
+   "category": "dialog",
+   "masked": "Buttered Toast"
+  },
+  {
+   "id": "string_tables/Item.json::item_butter_sandswitch_desc",
+   "ids": [
+    "string_tables/Item.json::item_butter_sandswitch_desc"
+   ],
+   "key": "item_butter_sandswitch_desc",
+   "category": "dialog",
+   "masked": "Buttered toast found in the fridge. If it falls, it'll definitely land butter-side down."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear1",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear1"
+   ],
+   "key": "item_IoriUnderwear1",
+   "category": "dialog",
+   "masked": "Pink Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear2",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear2"
+   ],
+   "key": "item_IoriUnderwear2",
+   "category": "dialog",
+   "masked": "Animal-Tail Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear3",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear3"
+   ],
+   "key": "item_IoriUnderwear3",
+   "category": "dialog",
+   "masked": "Striped Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear4",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear4"
+   ],
+   "key": "item_IoriUnderwear4",
+   "category": "dialog",
+   "masked": "Cute Tie-String Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear5",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear5"
+   ],
+   "key": "item_IoriUnderwear5",
+   "category": "dialog",
+   "masked": "Heart Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear6",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear6"
+   ],
+   "key": "item_IoriUnderwear6",
+   "category": "dialog",
+   "masked": "Lace-Trim Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear7",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear7"
+   ],
+   "key": "item_IoriUnderwear7",
+   "category": "dialog",
+   "masked": "Bow Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear8",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear8"
+   ],
+   "key": "item_IoriUnderwear8",
+   "category": "dialog",
+   "masked": "Peach Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear9",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear9"
+   ],
+   "key": "item_IoriUnderwear9",
+   "category": "dialog",
+   "masked": "Polka-Dot Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear10",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear10"
+   ],
+   "key": "item_IoriUnderwear10",
+   "category": "dialog",
+   "masked": "Maid Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_Button_desc",
+   "ids": [
+    "string_tables/Item.json::item_Button_desc"
+   ],
+   "key": "item_Button_desc",
+   "category": "dialog",
+   "masked": "A button rumored to have been left behind by the former CTO. Griefer Nolife is collecting them."
+  },
+  {
+   "id": "string_tables/Item.json::item_invisiblecushion_desc",
+   "ids": [
+    "string_tables/Item.json::item_invisiblecushion_desc"
+   ],
+   "key": "item_invisiblecushion_desc",
+   "category": "dialog",
+   "masked": "Connect it to a printer to scan and print a photo of the user's butt when they sit down."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear1_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear1_desc"
+   ],
+   "key": "item_IoriUnderwear1_desc",
+   "category": "dialog",
+   "masked": "Iori's Pink Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear2_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear2_desc"
+   ],
+   "key": "item_IoriUnderwear2_desc",
+   "category": "dialog",
+   "masked": "Iori's Animal-Tail Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear3_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear3_desc"
+   ],
+   "key": "item_IoriUnderwear3_desc",
+   "category": "dialog",
+   "masked": "Iori's Striped Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear4_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear4_desc"
+   ],
+   "key": "item_IoriUnderwear4_desc",
+   "category": "dialog",
+   "masked": "Iori's Cute Tie-String Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear5_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear5_desc"
+   ],
+   "key": "item_IoriUnderwear5_desc",
+   "category": "dialog",
+   "masked": "Iori's Heart Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear6_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear6_desc"
+   ],
+   "key": "item_IoriUnderwear6_desc",
+   "category": "dialog",
+   "masked": "Iori's Lace-Trim Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear7_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear7_desc"
+   ],
+   "key": "item_IoriUnderwear7_desc",
+   "category": "dialog",
+   "masked": "Iori's Bow Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear8_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear8_desc"
+   ],
+   "key": "item_IoriUnderwear8_desc",
+   "category": "dialog",
+   "masked": "Iori's Peach Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear9_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear9_desc"
+   ],
+   "key": "item_IoriUnderwear9_desc",
+   "category": "dialog",
+   "masked": "Iori's Polka-Dot Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriUnderwear10_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriUnderwear10_desc"
+   ],
+   "key": "item_IoriUnderwear10_desc",
+   "category": "dialog",
+   "masked": "Iori's Maid Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_run",
+   "ids": [
+    "string_tables/Item.json::item_run"
+   ],
+   "key": "item_run",
+   "category": "dialog",
+   "masked": "Quickstep Shoes"
+  },
+  {
+   "id": "string_tables/Item.json::item_run_desc",
+   "ids": [
+    "string_tables/Item.json::item_run_desc"
+   ],
+   "key": "item_run_desc",
+   "category": "dialog",
+   "masked": "Increases the protagonist's movement speed."
+  },
+  {
+   "id": "string_tables/Item.json::item_UV_flashlight",
+   "ids": [
+    "string_tables/Item.json::item_UV_flashlight"
+   ],
+   "key": "item_UV_flashlight",
+   "category": "dialog",
+   "masked": "UV Flashlight"
+  },
+  {
+   "id": "string_tables/Item.json::item_UV_flashlight_desc",
+   "ids": [
+    "string_tables/Item.json::item_UV_flashlight_desc"
+   ],
+   "key": "item_UV_flashlight_desc",
+   "category": "dialog",
+   "masked": "Can reveal fingerprints."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriKey_photocopied",
+   "ids": [
+    "string_tables/Item.json::item_IoriKey_photocopied"
+   ],
+   "key": "item_IoriKey_photocopied",
+   "category": "dialog",
+   "masked": "Printed Copy of Iori's Room Key"
+  },
+  {
+   "id": "string_tables/Item.json::item_tape",
+   "ids": [
+    "string_tables/Item.json::item_tape"
+   ],
+   "key": "item_tape",
+   "category": "dialog",
+   "masked": "Tape"
+  },
+  {
+   "id": "string_tables/Item.json::item_laserpen",
+   "ids": [
+    "string_tables/Item.json::item_laserpen"
+   ],
+   "key": "item_laserpen",
+   "category": "dialog",
+   "masked": "Laser Pointer"
+  },
+  {
+   "id": "string_tables/Item.json::item_petcamhack",
+   "ids": [
+    "string_tables/Item.json::item_petcamhack"
+   ],
+   "key": "item_petcamhack",
+   "category": "dialog",
+   "masked": "Pet Camera Hacker USB"
+  },
+  {
+   "id": "string_tables/Item.json::item_cultistrobe",
+   "ids": [
+    "string_tables/Item.json::item_cultistrobe"
+   ],
+   "key": "item_cultistrobe",
+   "category": "dialog",
+   "masked": "Supreme Leader's Robe"
+  },
+  {
+   "id": "string_tables/Item.json::item_voicemod",
+   "ids": [
+    "string_tables/Item.json::item_voicemod"
+   ],
+   "key": "item_voicemod",
+   "category": "dialog",
+   "masked": "Voice Changer"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriCultistRobe",
+   "ids": [
+    "string_tables/Item.json::item_IoriCultistRobe",
+    "string_tables/Item.json::item_IoriCultistRobe_desc"
+   ],
+   "key": "item_IoriCultistRobe",
+   "category": "dialog",
+   "masked": "Iori's Sacred Robe"
+  },
+  {
+   "id": "string_tables/Item.json::item_AnnCultistRobe",
+   "ids": [
+    "string_tables/Item.json::item_AnnCultistRobe",
+    "string_tables/Item.json::item_AnnCultistRobe_desc"
+   ],
+   "key": "item_AnnCultistRobe",
+   "category": "dialog",
+   "masked": "Ann's Sacred Robe"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinButtPic",
+   "ids": [
+    "string_tables/Item.json::item_RinButtPic"
+   ],
+   "key": "item_RinButtPic",
+   "category": "dialog",
+   "masked": "Photo of Rin's Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinKey",
+   "ids": [
+    "string_tables/Item.json::item_RinKey"
+   ],
+   "key": "item_RinKey",
+   "category": "dialog",
+   "masked": "Spare Key Fob to Rin Nakano's Room"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinKey_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinKey_desc"
+   ],
+   "key": "item_RinKey_desc",
+   "category": "dialog",
+   "masked": "Can access Rin Nakano's room."
+  },
+  {
+   "id": "string_tables/Item.json::item_RinStockings",
+   "ids": [
+    "string_tables/Item.json::item_RinStockings"
+   ],
+   "key": "item_RinStockings",
+   "category": "dialog",
+   "masked": "Rin Nakano's Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinStockings_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinStockings_desc"
+   ],
+   "key": "item_RinStockings_desc",
+   "category": "dialog",
+   "masked": "Rin Nakano's stockings, still warm to the touch."
+  },
+  {
+   "id": "string_tables/Item.json::item_diplicated_cat",
+   "ids": [
+    "string_tables/Item.json::item_diplicated_cat"
+   ],
+   "key": "item_diplicated_cat",
+   "category": "dialog",
+   "masked": "Omega Clone"
+  },
+  {
+   "id": "string_tables/Item.json::item_diplicated_cat_desc",
+   "ids": [
+    "string_tables/Item.json::item_diplicated_cat_desc"
+   ],
+   "key": "item_diplicated_cat_desc",
+   "category": "dialog",
+   "masked": "A clone of Omega created using a cloning device"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear1",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear1"
+   ],
+   "key": "item_HimariUnderwear1",
+   "category": "dialog",
+   "masked": "Revealing Lace Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear2",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear2"
+   ],
+   "key": "item_HimariUnderwear2",
+   "category": "dialog",
+   "masked": "Crisscross Sexy Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear3",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear3"
+   ],
+   "key": "item_HimariUnderwear3",
+   "category": "dialog",
+   "masked": "Crisscross-Strap Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear4",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear4"
+   ],
+   "key": "item_HimariUnderwear4",
+   "category": "dialog",
+   "masked": "Strappy Lace Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear5",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear5"
+   ],
+   "key": "item_HimariUnderwear5",
+   "category": "dialog",
+   "masked": "Bust-Boosting String Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear6",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear6"
+   ],
+   "key": "item_HimariUnderwear6",
+   "category": "dialog",
+   "masked": "Leopard-Print Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear7",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear7"
+   ],
+   "key": "item_HimariUnderwear7",
+   "category": "dialog",
+   "masked": "French Corset Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear8",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear8"
+   ],
+   "key": "item_HimariUnderwear8",
+   "category": "dialog",
+   "masked": "Lace-Trim Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear9",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear9"
+   ],
+   "key": "item_HimariUnderwear9",
+   "category": "dialog",
+   "masked": "Erotic Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear10",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear10"
+   ],
+   "key": "item_HimariUnderwear10",
+   "category": "dialog",
+   "masked": "Lace Blindfold"
+  },
+  {
+   "id": "string_tables/Item.json::item_tape_desc",
+   "ids": [
+    "string_tables/Item.json::item_tape_desc"
+   ],
+   "key": "item_tape_desc",
+   "category": "dialog",
+   "masked": "Clear tape with a strong adhesive. It'll stick to anything."
+  },
+  {
+   "id": "string_tables/Item.json::item_laserpen_desc",
+   "ids": [
+    "string_tables/Item.json::item_laserpen_desc"
+   ],
+   "key": "item_laserpen_desc",
+   "category": "dialog",
+   "masked": "Can be used to tease cats."
+  },
+  {
+   "id": "string_tables/Item.json::item_petcamhack_desc",
+   "ids": [
+    "string_tables/Item.json::item_petcamhack_desc"
+   ],
+   "key": "item_petcamhack_desc",
+   "category": "dialog",
+   "masked": "Can be installed on a pet camera."
+  },
+  {
+   "id": "string_tables/Item.json::item_cultistrobe_desc",
+   "ids": [
+    "string_tables/Item.json::item_cultistrobe_desc"
+   ],
+   "key": "item_cultistrobe_desc",
+   "category": "dialog",
+   "masked": "An outfit you can wear."
+  },
+  {
+   "id": "string_tables/Item.json::item_voicemod_desc",
+   "ids": [
+    "string_tables/Item.json::item_voicemod_desc"
+   ],
+   "key": "item_voicemod_desc",
+   "category": "dialog",
+   "masked": "A device that can change your voice."
+  },
+  {
+   "id": "string_tables/Item.json::item_RinButtPic_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinButtPic_desc"
+   ],
+   "key": "item_RinButtPic_desc",
+   "category": "dialog",
+   "masked": "A photo of Rin's panties. Certain gentlemen would love to get their hands on it."
+  },
+  {
+   "id": "string_tables/Item.json::item_MirrorRemoteControl",
+   "ids": [
+    "string_tables/Item.json::item_MirrorRemoteControl",
+    "string_tables/Item.json::item_MirrorRemoteControl_desc"
+   ],
+   "key": "item_MirrorRemoteControl",
+   "category": "dialog",
+   "masked": "Two-Way Mirror Controller"
+  },
+  {
+   "id": "string_tables/Item.json::item_boost_remote",
+   "ids": [
+    "string_tables/Item.json::item_boost_remote"
+   ],
+   "key": "item_boost_remote",
+   "category": "dialog",
+   "masked": "Speed Boost Remote"
+  },
+  {
+   "id": "string_tables/Item.json::item_elevator_hacking_device",
+   "ids": [
+    "string_tables/Item.json::item_elevator_hacking_device"
+   ],
+   "key": "item_elevator_hacking_device",
+   "category": "dialog",
+   "masked": "Elevator Hacking Device"
+  },
+  {
+   "id": "string_tables/Item.json::item_player_clone",
+   "ids": [
+    "string_tables/Item.json::item_player_clone"
+   ],
+   "key": "item_player_clone",
+   "category": "dialog",
+   "masked": "Quantum Cloning Device"
+  },
+  {
+   "id": "string_tables/Item.json::item_noise_cancelling_shoes",
+   "ids": [
+    "string_tables/Item.json::item_noise_cancelling_shoes"
+   ],
+   "key": "item_noise_cancelling_shoes",
+   "category": "dialog",
+   "masked": "Active Noise-Canceling Shoes"
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_mouth",
+   "ids": [
+    "string_tables/Item.json::item_unlock_sex_mouth"
+   ],
+   "key": "item_unlock_sex_mouth",
+   "category": "dialog",
+   "masked": "Blowjob & Titjob Unlock Item"
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_foot",
+   "ids": [
+    "string_tables/Item.json::item_unlock_sex_foot"
+   ],
+   "key": "item_unlock_sex_foot",
+   "category": "dialog",
+   "masked": "Footjob Unlock Item"
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_double",
+   "ids": [
+    "string_tables/Item.json::item_unlock_sex_double"
+   ],
+   "key": "item_unlock_sex_double",
+   "category": "dialog",
+   "masked": "Threesome Unlock Item"
+  },
+  {
+   "id": "string_tables/Item.json::item_boost_remote_desc",
+   "ids": [
+    "string_tables/Item.json::item_boost_remote_desc"
+   ],
+   "key": "item_boost_remote_desc",
+   "category": "dialog",
+   "masked": "Can quickly move you to other public areas."
+  },
+  {
+   "id": "string_tables/Item.json::item_elevator_hacking_device_desc",
+   "ids": [
+    "string_tables/Item.json::item_elevator_hacking_device_desc"
+   ],
+   "key": "item_elevator_hacking_device_desc",
+   "category": "dialog",
+   "masked": "Can tamper with the elevator on the third floor."
+  },
+  {
+   "id": "string_tables/Item.json::item_player_clone_desc",
+   "ids": [
+    "string_tables/Item.json::item_player_clone_desc"
+   ],
+   "key": "item_player_clone_desc",
+   "category": "dialog",
+   "masked": "Creates a temporary quantum clone of a living creature."
+  },
+  {
+   "id": "string_tables/Item.json::item_noise_cancelling_shoes_desc",
+   "ids": [
+    "string_tables/Item.json::item_noise_cancelling_shoes_desc"
+   ],
+   "key": "item_noise_cancelling_shoes_desc",
+   "category": "dialog",
+   "masked": "Can launch silent nighttime attacks."
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_mouth_desc",
+   "ids": [
+    "string_tables/Item.json::item_unlock_sex_mouth_desc"
+   ],
+   "key": "item_unlock_sex_mouth_desc",
+   "category": "dialog",
+   "masked": "Unlocks blowjob and titjob dialogue options after purchase."
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_foot_desc",
+   "ids": [
+    "string_tables/Item.json::item_unlock_sex_foot_desc"
+   ],
+   "key": "item_unlock_sex_foot_desc",
+   "category": "dialog",
+   "masked": "Unlocks footjob dialogue options after purchase."
+  },
+  {
+   "id": "string_tables/Item.json::item_unlock_sex_double_desc",
+   "ids": [
+    "string_tables/Item.json::item_unlock_sex_double_desc"
+   ],
+   "key": "item_unlock_sex_double_desc",
+   "category": "dialog",
+   "masked": "Unlocks threesome dialogue options after purchase."
+  },
+  {
+   "id": "string_tables/Item.json::item_intel_SQLInjection",
+   "ids": [
+    "string_tables/Item.json::item_intel_SQLInjection"
+   ],
+   "key": "item_intel_SQLInjection",
+   "category": "dialog",
+   "masked": "Security Vulnerability Intel"
+  },
+  {
+   "id": "string_tables/Item.json::item_intel_SQLInjection_desc",
+   "ids": [
+    "string_tables/Item.json::item_intel_SQLInjection_desc"
+   ],
+   "key": "item_intel_SQLInjection_desc",
+   "category": "dialog",
+   "masked": "Griefer Nolife gave you this intel on some security risks."
+  },
+  {
+   "id": "string_tables/Item.json::item_ElevatorControl",
+   "ids": [
+    "string_tables/Item.json::item_ElevatorControl"
+   ],
+   "key": "item_ElevatorControl",
+   "category": "dialog",
+   "masked": "Elevator Controller"
+  },
+  {
+   "id": "string_tables/Item.json::item_ElevatorControl_desc",
+   "ids": [
+    "string_tables/Item.json::item_ElevatorControl_desc"
+   ],
+   "key": "item_ElevatorControl_desc",
+   "category": "dialog",
+   "masked": "Can remotely open and close elevator doors."
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks1",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks1"
+   ],
+   "key": "item_RinSocks1",
+   "category": "dialog",
+   "masked": "Red-Purple Thigh-High Socks"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks2",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks2"
+   ],
+   "key": "item_RinSocks2",
+   "category": "dialog",
+   "masked": "White Thigh-High Socks"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks3",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks3"
+   ],
+   "key": "item_RinSocks3",
+   "category": "dialog",
+   "masked": "Fishnet Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks4",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks4"
+   ],
+   "key": "item_RinSocks4",
+   "category": "dialog",
+   "masked": "Lace Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks5",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks5"
+   ],
+   "key": "item_RinSocks5",
+   "category": "dialog",
+   "masked": "Red Garter Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks6",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks6"
+   ],
+   "key": "item_RinSocks6",
+   "category": "dialog",
+   "masked": "Bow Socks"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks7",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks7"
+   ],
+   "key": "item_RinSocks7",
+   "category": "dialog",
+   "masked": "Polka-Dot Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks8",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks8"
+   ],
+   "key": "item_RinSocks8",
+   "category": "dialog",
+   "masked": "Suspender Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks9",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks9"
+   ],
+   "key": "item_RinSocks9",
+   "category": "dialog",
+   "masked": "Cat Thigh-High Socks"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks10",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks10"
+   ],
+   "key": "item_RinSocks10",
+   "category": "dialog",
+   "masked": "Glossy Leather Thigh-Highs"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks1_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks1_desc"
+   ],
+   "key": "item_RinSocks1_desc",
+   "category": "dialog",
+   "masked": "Rin's Red-Purple Thigh-High Socks"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks2_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks2_desc"
+   ],
+   "key": "item_RinSocks2_desc",
+   "category": "dialog",
+   "masked": "Rin's White Thigh-High Socks"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks3_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks3_desc"
+   ],
+   "key": "item_RinSocks3_desc",
+   "category": "dialog",
+   "masked": "Rin's Fishnet Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks4_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks4_desc"
+   ],
+   "key": "item_RinSocks4_desc",
+   "category": "dialog",
+   "masked": "Rin's Lace Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks5_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks5_desc"
+   ],
+   "key": "item_RinSocks5_desc",
+   "category": "dialog",
+   "masked": "Rin's Red Garter Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks6_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks6_desc"
+   ],
+   "key": "item_RinSocks6_desc",
+   "category": "dialog",
+   "masked": "Rin's Bow Socks"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks7_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks7_desc"
+   ],
+   "key": "item_RinSocks7_desc",
+   "category": "dialog",
+   "masked": "Rin's Polka-Dot Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks8_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks8_desc"
+   ],
+   "key": "item_RinSocks8_desc",
+   "category": "dialog",
+   "masked": "Rin's Suspender Stockings"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks9_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks9_desc"
+   ],
+   "key": "item_RinSocks9_desc",
+   "category": "dialog",
+   "masked": "Rin's Cat Thigh-High Socks"
+  },
+  {
+   "id": "string_tables/Item.json::item_RinSocks10_desc",
+   "ids": [
+    "string_tables/Item.json::item_RinSocks10_desc"
+   ],
+   "key": "item_RinSocks10_desc",
+   "category": "dialog",
+   "masked": "Rin's Glossy Leather Thigh-Highs"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear1_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear1_desc"
+   ],
+   "key": "item_HimariUnderwear1_desc",
+   "category": "dialog",
+   "masked": "Himari's Revealing Lace Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear2_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear2_desc"
+   ],
+   "key": "item_HimariUnderwear2_desc",
+   "category": "dialog",
+   "masked": "Himari's Crisscross Sexy Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear3_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear3_desc"
+   ],
+   "key": "item_HimariUnderwear3_desc",
+   "category": "dialog",
+   "masked": "Himari's Crisscross-Strap Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear4_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear4_desc"
+   ],
+   "key": "item_HimariUnderwear4_desc",
+   "category": "dialog",
+   "masked": "Himari's Lace String Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear5_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear5_desc"
+   ],
+   "key": "item_HimariUnderwear5_desc",
+   "category": "dialog",
+   "masked": "Himari's Bust-Boosting String Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear6_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear6_desc"
+   ],
+   "key": "item_HimariUnderwear6_desc",
+   "category": "dialog",
+   "masked": "Himari's Leopard-Print Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear7_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear7_desc"
+   ],
+   "key": "item_HimariUnderwear7_desc",
+   "category": "dialog",
+   "masked": "Himari's French Corset Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear8_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear8_desc"
+   ],
+   "key": "item_HimariUnderwear8_desc",
+   "category": "dialog",
+   "masked": "Himari's Lace-Trim Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear9_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear9_desc"
+   ],
+   "key": "item_HimariUnderwear9_desc",
+   "category": "dialog",
+   "masked": "Himari's Erotic Lingerie"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariUnderwear10_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariUnderwear10_desc"
+   ],
+   "key": "item_HimariUnderwear10_desc",
+   "category": "dialog",
+   "masked": "Himari's Lace Blindfold"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriClothes",
+   "ids": [
+    "string_tables/Item.json::item_IoriClothes",
+    "string_tables/Item.json::item_IoriClothing"
+   ],
+   "key": "item_IoriClothes",
+   "category": "dialog",
+   "masked": "Clothes from Iori's Drawer"
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriClothes_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriClothes_desc",
+    "string_tables/Item.json::item_IoriClothing_desc"
+   ],
+   "key": "item_IoriClothes_desc",
+   "category": "dialog",
+   "masked": "Clothes from Iori's drawer."
+  },
+  {
+   "id": "string_tables/Item.json::item_diplicated_cat_desc(old)",
+   "ids": [
+    "string_tables/Item.json::item_diplicated_cat_desc(old)"
+   ],
+   "key": "item_diplicated_cat_desc(old)",
+   "category": "dialog",
+   "masked": "A clone of Omega created using a cloning technique."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriButtPic",
+   "ids": [
+    "string_tables/Item.json::item_IoriButtPic"
+   ],
+   "key": "item_IoriButtPic",
+   "category": "dialog",
+   "masked": "Photo of Iori's Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_AnnButtPic",
+   "ids": [
+    "string_tables/Item.json::item_AnnButtPic"
+   ],
+   "key": "item_AnnButtPic",
+   "category": "dialog",
+   "masked": "Photo of Ann's Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariButtPic",
+   "ids": [
+    "string_tables/Item.json::item_HimariButtPic"
+   ],
+   "key": "item_HimariButtPic",
+   "category": "dialog",
+   "masked": "Photo of Himari's Panties"
+  },
+  {
+   "id": "string_tables/Item.json::item_ItsukiUnderWear",
+   "ids": [
+    "string_tables/Item.json::item_ItsukiUnderWear"
+   ],
+   "key": "item_ItsukiUnderWear",
+   "category": "dialog",
+   "masked": "Mystery Lingerie?"
+  },
+  {
+   "id": "string_tables/Item.json::item_ItsukiUnderWear_desc",
+   "ids": [
+    "string_tables/Item.json::item_ItsukiUnderWear_desc"
+   ],
+   "key": "item_ItsukiUnderWear_desc",
+   "category": "dialog",
+   "masked": "A set of lingerie with a faint fragrance."
+  },
+  {
+   "id": "string_tables/Item.json::item_IoriButtPic_desc",
+   "ids": [
+    "string_tables/Item.json::item_IoriButtPic_desc"
+   ],
+   "key": "item_IoriButtPic_desc",
+   "category": "dialog",
+   "masked": "A photo of Iori's panties. Certain gentlemen would love to get their hands on it."
+  },
+  {
+   "id": "string_tables/Item.json::item_AnnButtPic_desc",
+   "ids": [
+    "string_tables/Item.json::item_AnnButtPic_desc"
+   ],
+   "key": "item_AnnButtPic_desc",
+   "category": "dialog",
+   "masked": "A photo of Ann's panties. Certain gentlemen would love to get their hands on it."
+  },
+  {
+   "id": "string_tables/Item.json::item_HimariButtPic_desc",
+   "ids": [
+    "string_tables/Item.json::item_HimariButtPic_desc"
+   ],
+   "key": "item_HimariButtPic_desc",
+   "category": "dialog",
+   "masked": "A photo of Himari's panties. Certain gentlemen would love to get their hands on it."
+  }
+ ]
+}

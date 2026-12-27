@@ -1,0 +1,40 @@
+=== MOD BAHASA INDONESIA — PUBPET.SS ===
+
+CARA TERCEPAT
+  1. Tutup game.
+  2. Extract PUBPET_SS_ModBahasa_ID.zip ke C:\Games\Hen\PUBPET.SS\
+  3. Double-click PASANG_MOD.bat  (auto copy resources.assets ke folder game)
+  4. Jalanin game seperti biasa. Balik ke asli: double-click HAPUS_MOD.bat
+
+Isi paket
+  PUBPET\PUBPETS_Data\resources.assets     file mod (124 skrip cerita E_*, 3.400 baris teks Indonesia)
+  _BACKUP_ASLI\resources.assets            salinan ASLI sebelum dimod (buat restore)
+  PASANG_MOD.bat / HAPUS_MOD.bat            pemasang & pemulih otomatis
+  CARA_PASANG.txt                           panduan ini
+
+Lokasi file di folder game
+  C:\Games\Hen\PUBPET.SS\PUBPET\PUBPETS_Data\resources.assets
+
+CARA PASANG MANUAL (kalau nggak mau pakai .bat)
+  1. Tutup game.
+  2. Copy resources.assets dari folder ini ke:
+     C:\Games\Hen\PUBPET.SS\PUBPET\PUBPETS_Data\
+     pilih timpa / "Replace the files in the destination".
+  3. Jalanin game.
+
+CARA RESTORE (balik ke English asli)
+  1. Tutup game.
+  2. Copy _BACKUP_ASLI\resources.assets ke:
+     C:\Games\Hen\PUBPET.SS\PUBPET\PUBPETS_Data\  (timpa)
+     -- atau double-click HAPUS_MOD.bat.
+  3. Jalanin game. Teks balik ke English.
+  Backup asli di luar paket: C:\Ouput Shiro\Multi agent mod bahasa\backup\
+
+CATATAN PENTING
+  - Yang diterjemahin: 3.400 baris teks naratif dari 124 skrip cerita (dialog, monolog batin,
+    narasi, adegan CG). Baris perintah/token (BG, CG, nama pose, narrator, speaker) TIDAK disentuh.
+  - Menu, Settings, Save/Load, nama karakter & nama tempat tetap English (sengaja, sesuai batasan).
+  - Teks TMP di dalam scene level1..5 (line dealer blackjack, aturan main, nama item/minuman,
+    tulisan "route complete", label UI) SENGAJA BELUM diterjemahin. Jadi kalau masih ada teks
+    Inggris di menu / UI / layar scene, itu alasannya — bukan gagal pasang.
+  - File .exe tidak disentuh dan tidak dijalankan; folder game asli tidak diubah selama pengerjaan.

@@ -1,0 +1,309 @@
+real miss total 290 terms 22
+
+## moan -> erangan (102)
+  string_tables/0_001.json::0_Himari_OfficeH_3
+    SRC '"Haaahh...*moan*..."'
+    OUT '"Haaahh...*moan*..."'
+  string_tables/0_001.json::0_Himari_OfficeH_14
+    SRC '"Whose fault is that... *MOAN*... You never satisfy me..."'
+    OUT '"Salah siapa... *MOAN*... Kamu gak pernah memuaskanku..."'
+  string_tables/0_001.json::0_Himari_OfficeH_30
+    SRC '"I\'m...*moan*...about to cum..."'
+    OUT '"Aku...*moan*...hampir muncrat..."'
+  string_tables/0_001.json::ann_hospital_sex_9
+    SRC '"Don\'t...*moan*...push your luck..."'
+    OUT '"Jangan... *moan*... nekat..."'
+  string_tables/0_001.json::ann_hospital_sex_27
+    SRC '"Haaa...*moan*..."'
+    OUT '"Haaa... *moan*..."'
+  string_tables/0_001.json::ann_hospital_sex_36
+    SRC '"I—told—you—t-to stop! *MOAN*"'
+    OUT '"Aku—bilang—k-kamu—berhenti! *MOAN*"'
+  string_tables/0_001.json::ann_hospital_sex_51
+    SRC '"Who are you calling...a b-bitch...*moan*"'
+    OUT '"Siapa yang kamu sebut... j-jalang... *moan*"'
+  string_tables/0_001.json::ann_hospital_sex_56
+    SRC '"Gaah! *MOAN*"'
+    OUT '"Gaah! *MOAN*"'
+
+## cum -> mani (81)
+  string_tables/0_001.json::0_Himari_OfficeH_30
+    SRC '"I\'m...*moan*...about to cum..."'
+    OUT '"Aku...*moan*...hampir muncrat..."'
+  string_tables/0_001.json::0_Himari_OfficeH_37
+    SRC '"I\'m gonna...cum soon..."'
+    OUT '"Aku...mau muncrat..."'
+  string_tables/0_001.json::0_Himari_OfficeH_42
+    SRC '"I\'m gonna cum!"'
+    OUT '"Aku mau muncrat!"'
+  string_tables/0_001.json::ann_hospital_sex_67
+    SRC '"Don\'t tell me...you\'re about to cum?"'
+    OUT '"Jangan bilang... kamu mau muncrat?"'
+  string_tables/0_001.json::ann_hospital_sex_71
+    SRC '"So just hurry up and cum already...and end this bullshit..."'
+    OUT '"Jadi cepetan muncrat... dan akhiri omong kosong ini..."'
+  string_tables/0_001.json::ann_hospital_sex_76
+    SRC '"Who said you could...*MOAN*...cum inside me..."'
+    OUT '"Siapa bilang kamu boleh... *MOAN*... muncrat di dalamku..."'
+  string_tables/0_001.json::iori_hospital_sex_91
+    SRC '"Fuck... I think I\'m gonna cum..."'
+    OUT '"Sial... Kayaknya aku mau muncrat..."'
+  string_tables/0_001.json::iori_ann_holywater_sex_49
+    SRC '"Just seeing that expression is enough to make me almost cum..."'
+    OUT '"Cuma lihat ekspresi itu aja aku hampir muncrat..."'
+
+## Everyone -> semua orang (23)
+  string_tables/0_001.json::0_MeetRin_19
+    SRC '"She\'s super strict with the employees... Everyone\'s scared of her."'
+    OUT '"Dia galak banget sama karyawan... Semua takut sama dia."'
+  string_tables/Himari.json::Itsuki_Intro_016
+    SRC '"And I\'m the only one who knows everyone\'s roles in this department."'
+    OUT '"Dan hanya saya yang tahu peran setiap orang di departemen ini."'
+  string_tables/Himari.json::Itsuki_Intro_024
+    SRC '"So as long as everyone does their job, things will go smoothly." '
+    OUT '"Jadi selama semua menjalankan tugasnya, semuanya akan lancar."'
+  string_tables/Himari.json::two_way_mirror_049
+    SRC '"Hyaaaahhhh... It\'s better for everyone...like this...!"'
+    OUT '"Hyaaaahhhh... Ini lebih baik untuk semua...seperti ini...!"'
+  string_tables/Messenger.json::101002
+    SRC "The system added {ProtagonistName}. Everyone welcome {ProtagonistName}. Starting today, he's part of our team"
+    OUT 'Sistem menambahkan __VAR_0__. Semua sambut __VAR_1__. Mulai hari ini, dia bagian dari tim kita'
+  string_tables/Messenger.json::101003a
+    SRC "Hi, everyone. I'm {ProtagonistName}, the new hire. Nice to meet you!"
+    OUT 'Hai semua. Aku __VAR_0__, karyawan baru. Salam kenal!'
+  string_tables/Messenger.json::201006
+    SRC 'And everyone still wants to work here?'
+    OUT 'Dan orang-orang masih mau kerja di sini?'
+  string_tables/PromotionParty.json::promotion_016
+    SRC '"Let me say a few words. {ProtagonistName} earned a promotion in record time and has set an example for us all. Keep wor'
+    OUT '"Izinkan aku bicara sebentar. __VAR_0__ mendapat promosi dalam waktu singkat dan jadi teladan buat kita semua. Kerja ker'
+
+## to cum -> keluar (18)
+  string_tables/0_001.json::0_Himari_OfficeH_30
+    SRC '"I\'m...*moan*...about to cum..."'
+    OUT '"Aku...*moan*...hampir muncrat..."'
+  string_tables/0_001.json::ann_hospital_sex_67
+    SRC '"Don\'t tell me...you\'re about to cum?"'
+    OUT '"Jangan bilang... kamu mau muncrat?"'
+  string_tables/0_001.json::ann_footH_018
+    SRC '"If you want to cum, just do it..."'
+    OUT '"Kalau mau muncrat, ya muncrat saja..."'
+  string_tables/FinalEpisode.json::ting_labH_073
+    SRC '"I\'ve waited to cum like that for...s-so long... It was incredible..."'
+    OUT '"Aku udah lama banget nunggu muncrat kayak gitu... B-beneran... Luar biasa..."'
+  string_tables/Himari.json::sofa_revenge_004
+    SRC '"Just slipping it in, and...I already feel like I\'m going to cum...!"'
+    OUT '"Baru masuk, dan... aku sudah merasa mau muncrat...!"'
+  string_tables/Himari.json::two_way_mirror_101
+    SRC '"I can\'t... I\'m... I\'m going to cum...!!!"'
+    OUT '"Aku tidak kuat... Aku... Aku mau muncrat...!!!"'
+  string_tables/Himari.json::himari_two_sleepH_014
+    SRC '"I\'ve barely even moved, and...I already feel like I\'m going to cum!"'
+    OUT '"Belum seberapa kugerakkan, dan...aku sudah merasa mau muncrat!"'
+  string_tables/Himari.json::himari_two_sleepH_015
+    SRC 'I fight the urge to cum, and slowly start thrusting.'
+    OUT 'Aku melawan dorongan buat muncrat, lalu perlahan mulai mendorong.'
+
+## gonna cum -> mau keluar (14)
+  string_tables/0_001.json::0_Himari_OfficeH_42
+    SRC '"I\'m gonna cum!"'
+    OUT '"Aku mau muncrat!"'
+  string_tables/0_001.json::iori_hospital_sex_91
+    SRC '"Fuck... I think I\'m gonna cum..."'
+    OUT '"Sial... Kayaknya aku mau muncrat..."'
+  string_tables/0_001.json::iori_ann_holywater_sex_75
+    SRC '"I c-c-can\'t! I\'m really gonna cum!!!"'
+    OUT '"A-aku nggak bisa! Aku beneran mau muncrat!!!"'
+  string_tables/0_001.json::ann_pillow_sex_45
+    SRC '"I\'m really...g-gonna cum..."'
+    OUT '"Aku beneran... b-bakal muncrat..."'
+  string_tables/0_001.json::fake_ceremony_sex_106
+    SRC '"I\'m...gonna cum..."'
+    OUT '"Aku... mau muncrat..."'
+  string_tables/0_001.json::iori_sleepH_046
+    SRC '"I\'m...gonna cum..."'
+    OUT '"Aku... mau muncrat..."'
+  string_tables/0_001.json::iori_doubleH_108
+    SRC '"Are you gonna cum...?"'
+    OUT '"Kamu mau muncrat...?"'
+  string_tables/0_001.json::iori_doubleH_149
+    SRC '"If you\'re gonna cum, just hurry up and do it..."'
+    OUT '"Kalau mau muncrat, cepetan saja..."'
+
+## cum inside -> keluar di dalam (11)
+  string_tables/0_001.json::ann_hospital_sex_76
+    SRC '"Who said you could...*MOAN*...cum inside me..."'
+    OUT '"Siapa bilang kamu boleh... *MOAN*... muncrat di dalamku..."'
+  string_tables/0_001.json::iori_sleepH_048
+    SRC "As I cum inside her, Iori's body convulses violently, as if she's also reached orgasm."
+    OUT 'Saat aku muncrat di dalamnya, tubuh Iori kejang hebat, seolah dia juga orgasme.'
+  string_tables/0_001.json::iori_doubleH_024
+    SRC 'The instant I cum inside Iori, both women climax together.'
+    OUT 'Begitu aku muncrat di dalam Iori, kedua wanita itu orgasme bersamaan.'
+  string_tables/0_001.json::iori_doubleH_053
+    SRC 'The instant I cum inside Ann, both women climax together.'
+    OUT 'Begitu aku muncrat di dalam Ann, kedua wanita itu orgasme bersamaan.'
+  string_tables/FinalEpisode.json::ting_labH_068
+    SRC '"If you can\'t hold it...just...cum inside me!"'
+    OUT '"Kalau nggak tahan...keluarin...di dalam aku aja!"'
+  string_tables/Himari.json::himari_two_sleepH_043
+    SRC '"Honey... C-cum inside me..."'
+    OUT '"Sayang... M-muncrat di dalam aku..."'
+  string_tables/Himari.json::himari_sleepH_089
+    SRC '"Honey... C-cum inside me..."'
+    OUT '"Sayang... M-muncrat di dalam aku..."'
+  string_tables/Ichika.json::Ichika_level_5_78
+    SRC '"Can I...cum inside you...?"'
+    OUT '"Boleh...aku muncrat di dalem...?"'
+
+## pre-cum -> cairan pra-mani (9)
+  string_tables/Ichika.json::Ichika_handjob_72
+    SRC '"I-it\'s been d-dripping with pre-cum...this whole time! Gyah! Ooooh!"'
+    OUT '"I-ini dari tadi...n-netesin cairan...! Gyah! Ooooh!"'
+  string_tables/Ichika.json::Ichika_footjob_54
+    SRC '"My pantyhose are already stained with your pre-cum..."'
+    OUT '"Stokingku udah kotor kena cairanmu..."'
+  string_tables/Ichika.json::Ichika_footjob_57
+    SRC '"With my own pre-cum as lube, the touch of her pantyhose feels even more intense."'
+    OUT '"Dengan cairanku sendiri jadi pelumas, sentuhan stokingnya jadi makin intens."'
+  string_tables/Ichika.json::Ichika_sex_13
+    SRC '"Y-you\'re leaking...s-so much pre-cum... So salty! *gag*..."'
+    OUT '"K-kamu netesin...banyak banget cairan... Asin banget! *gag*..."'
+  string_tables/Ichika.json::Ichika_licking_19
+    SRC '"Your pre-cum is leaking all over the place!"'
+    OUT '"Cairanmu netes ke mana-mana!"'
+  string_tables/Ichika.json::Ichika_blowjob_41
+    SRC '"Your pre-cum is leaking all over the place!"'
+    OUT '"Cairanmu netes ke mana-mana!"'
+  string_tables/Ichika.json::Ichika_blowjob_62
+    SRC '"Y-you\'re leaking...s-so much pre-cum... So salty! *gag*..."'
+    OUT '"K-kamu netesin...banyak banget cairan... Asin banget! *gag*..."'
+  string_tables/Ichika.json::Ichika_blowjob_total_41
+    SRC '"Your pre-cum is leaking all over the place!"'
+    OUT '"Cairanmu netes ke mana-mana!"'
+
+## about to cum -> hampir keluar (7)
+  string_tables/0_001.json::0_Himari_OfficeH_30
+    SRC '"I\'m...*moan*...about to cum..."'
+    OUT '"Aku...*moan*...hampir muncrat..."'
+  string_tables/0_001.json::ann_hospital_sex_67
+    SRC '"Don\'t tell me...you\'re about to cum?"'
+    OUT '"Jangan bilang... kamu mau muncrat?"'
+  string_tables/Himari.json::himari_breastH_023
+    SRC "As I'm about to cum, Himari flicks the tip of her tongue against the bulging head of my cock."
+    OUT 'Pas aku hampir muncrat, Himari menyentil ujung lidahnya ke kepala kontolku yang membengkak.'
+  string_tables/Himari.json::himari_trueH_018
+    SRC '"Hyaaah... I\'m about to cum! ...*mooooooan*..."'
+    OUT '"Hyaaah... Aku hampir muncrat! ...*mooooooan*..."'
+  string_tables/Himari.json::blind_h_bed_064
+    SRC '"Honey... I-I\'m about to cum...!"'
+    OUT '"Sayang... A-aku hampir muncrat...!"'
+  string_tables/Ichika.json::Ichika_level_5_77
+    SRC '"I\'m about to cum..."'
+    OUT '"Aku mau muncrat..."'
+  string_tables/Ichika.json::Ichika_level_7_75
+    SRC '"You\'re...about to cum too, aren\'t you...?"'
+    OUT '"Kamu...mau muncrat juga, kan...?"'
+
+## want to cum -> pengen keluar (4)
+  string_tables/0_001.json::ann_footH_018
+    SRC '"If you want to cum, just do it..."'
+    OUT '"Kalau mau muncrat, ya muncrat saja..."'
+  string_tables/Ichika.json::Ichika_jizz_0
+    SRC '"I know you want to cum...!!!"'
+    OUT '"Aku tahu kamu pengen muncrat...!!!"'
+  string_tables/Ichika.json::Ichika_blowjob_90
+    SRC '"I know you want to cum...!!!"'
+    OUT '"Aku tahu kamu pengen muncrat...!!!"'
+  string_tables/Ichika.json::Ichika_blowjob_total_85
+    SRC '"I know you want to cum...!!!"'
+    OUT '"Aku tahu kamu pengen muncrat...!!!"'
+
+## System -> sistem (4)
+  string_tables/Himari.json::Grifer_security_issue_003
+    SRC '"All I can say is that their backend system is absolutely pathetic!"'
+    OUT '"Yang bisa kukatakan, backend mereka benar-benar memprihatinkan!"'
+  string_tables/Keyword.json::Key_SGSecuritySystem
+    SRC 'The room\'s access control uses the <style="iKey">SG Access Control System</style>'
+    OUT 'Kontrol akses kamar ini pakai __VAR_0__SG Access Control System__VAR_1__'
+  string_tables/Tasks.json::Task_Daily_13_Content
+    SRC 'In which month was the SG Access Control System released?'
+    OUT 'Bulan berapa SG Access Control System dirilis?'
+  string_tables/UI.json::Contract_Content_2-4
+    SRC 'To ensure corporate information security, all employees are subject to a mandatory residential system, except for medica'
+    OUT 'Demi keamanan informasi perusahaan, semua karyawan wajib tinggal di asrama, kecuali untuk keperluan medis atau tugas pen'
+
+## made me cum -> bikin aku keluar (2)
+  string_tables/0_001.json::ann_pillow_sex_49
+    SRC '"Iori...made me cum..."'
+    OUT '"Iori... bikin aku muncrat..."'
+  string_tables/Ichika.json::Ichika_level_7_87
+    SRC '"You made me cum...s-so hard..."'
+    OUT '"Kamu bikin aku muncrat...k-keras banget..."'
+
+## make me cum -> bikin aku keluar (2)
+  string_tables/0_001.json::ann_sleepH_032
+    SRC '"Iori\'s...about to make me cum..."'
+    OUT '"Iori...hampir bikin aku muncrat..."'
+  string_tables/Himari.json::blind_h_bed_073
+    SRC '"It\'s bad enough he didn\'t make me cum. He can\'t even cuddle me afterward?"'
+    OUT '"Sudah cukup parah dia nggak bikin aku muncrat. Setelah itu dia bahkan nggak mau memelukku?"'
+
+## let's cum -> keluar bareng (2)
+  string_tables/0_001.json::iori_doubleH_021
+    SRC '"I want to c-cum with Iori... Let\'s cum...*moan*...together..."'
+    OUT '"Aku pengin m-muncrat bareng Iori... Ayo muncrat...*moan*...barengan..."'
+  string_tables/0_001.json::iori_doubleH_050
+    SRC '"I want to c-cum with Iori... Let\'s cum...*moan*...together..."'
+    OUT '"Aku pengin m-muncrat bareng Iori... Ayo muncrat...*moan*...barengan..."'
+
+## urge to cum -> tahan pengen keluar (2)
+  string_tables/Himari.json::himari_two_sleepH_015
+    SRC 'I fight the urge to cum, and slowly start thrusting.'
+    OUT 'Aku melawan dorongan buat muncrat, lalu perlahan mulai mendorong.'
+  string_tables/Himari.json::himari_sleepH_062
+    SRC 'I fight the urge to cum, and slowly start thrusting.'
+    OUT 'Aku melawan dorongan buat muncrat, lalu perlahan mulai mendorong.'
+
+## Access Control System -> Sistem Kontrol Akses (2)
+  string_tables/Keyword.json::Key_SGSecuritySystem
+    SRC 'The room\'s access control uses the <style="iKey">SG Access Control System</style>'
+    OUT 'Kontrol akses kamar ini pakai __VAR_0__SG Access Control System__VAR_1__'
+  string_tables/Tasks.json::Task_Daily_13_Content
+    SRC 'In which month was the SG Access Control System released?'
+    OUT 'Bulan berapa SG Access Control System dirilis?'
+
+## cum with me -> keluar bareng aku (1)
+  string_tables/0_001.json::iori_ann_holywater_sex_74
+    SRC '"...and cum with me."'
+    OUT '"...dan muncrat bareng aku."'
+
+## cum together -> keluar bareng (1)
+  string_tables/0_001.json::iori_doubleH_079
+    SRC '"...cum together..."'
+    OUT '"...muncrat bareng..."'
+
+## lingerie -> lingerie (1)
+  string_tables/Item.json::item_ItsukiUnderWear_desc
+    SRC 'A set of lingerie with a faint fragrance.'
+    OUT 'Set lingeri dengan wangi samar.'
+
+## Manager's Wife -> istri manajer (1)
+  string_tables/Keyword.json::Key_Wife
+    SRC 'The manager\'s <style="iKey">wife</style>'
+    OUT '__VAR_0__Istri__VAR_1__ manajer'
+
+## baptismal rite -> ritual baptis (1)
+  string_tables/Keyword.json::Key_Baptized
+    SRC 'Accumulate "love energy" to present yourself to the leader for a <style="iKey">baptismal</style> rite'
+    OUT 'Kumpulkan "energi cinta" buat menghadap pemimpin untuk ritual __VAR_0__baptis__VAR_1__'
+
+## pet buttons -> tombol hewan (1)
+  string_tables/Web.json::PetButton_content
+    SRC 'Let your pet find their voice with Joja Pet Buttons! Our custom recording feature lets you save your own voice—record ph'
+    OUT 'Biarkan hewanmu menemukan suaranya dengan Joja Pet Buttons! Fitur rekam khusus memungkinkanmu menyimpan suaramu sendiri—'
+
+## Manager -> Manajer (1)
+  string_tables/Web.json::webpage_MBTI_ESTJ-info
+    SRC 'ESTJ (General Manager) personalities are outgoing, practical, rational, and decisive. They are classic defenders of orde'
+    OUT 'Kepribadian ESTJ (General Manager) itu terbuka, praktis, rasional, dan tegas. Mereka pembela ketertiban yang klasik, fok'

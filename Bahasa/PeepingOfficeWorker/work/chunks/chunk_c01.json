@@ -1,0 +1,1824 @@
+{
+ "chunk": "c01",
+ "table": "0_001",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_3",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_3"
+   ],
+   "key": "0_MeetIori_3",
+   "category": "dialog",
+   "masked": "\"Hello, I'm the new employee. My name's __VAR_0__. Looking forward to working with you!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_33",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_33"
+   ],
+   "key": "0_MeetRin_33",
+   "category": "dialog",
+   "masked": "\"My name's __VAR_0__. I'm the new employee.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_1",
+   "ids": [
+    "string_tables/0_001.json::0_intro_1"
+   ],
+   "key": "0_intro_1",
+   "category": "dialog",
+   "masked": "Yorozumi is a strange company, shrouded in mystery..."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_4",
+   "ids": [
+    "string_tables/0_001.json::0_intro_4"
+   ],
+   "key": "0_intro_4",
+   "category": "dialog",
+   "masked": "No one actually knows what they do."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_5",
+   "ids": [
+    "string_tables/0_001.json::0_intro_5"
+   ],
+   "key": "0_intro_5",
+   "category": "dialog",
+   "masked": "No one can figure out what services they provide, what these services cost, or even who owns the company."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_6",
+   "ids": [
+    "string_tables/0_001.json::0_intro_6"
+   ],
+   "key": "0_intro_6",
+   "category": "dialog",
+   "masked": "It seems that every last detail has been hidden from the public."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_7",
+   "ids": [
+    "string_tables/0_001.json::0_intro_7"
+   ],
+   "key": "0_intro_7",
+   "category": "dialog",
+   "masked": "Legend has it that the company has never actively recruited talent, either."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_8",
+   "ids": [
+    "string_tables/0_001.json::0_intro_8"
+   ],
+   "key": "0_intro_8",
+   "category": "dialog",
+   "masked": "Only those personally chosen by Yorozumi,"
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_11",
+   "ids": [
+    "string_tables/0_001.json::0_intro_11"
+   ],
+   "key": "0_intro_11",
+   "category": "dialog",
+   "masked": "the elite of the elite, receive an invitation...like me."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_15",
+   "ids": [
+    "string_tables/0_001.json::0_intro_15"
+   ],
+   "key": "0_intro_15",
+   "category": "dialog",
+   "masked": "\"So this is __VAR_0__Yorozumi's__VAR_1__ office building...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_16",
+   "ids": [
+    "string_tables/0_001.json::0_intro_16"
+   ],
+   "key": "0_intro_16",
+   "category": "dialog",
+   "masked": "\"Apparently they don't technically hire the best talent here, but everyone has something unique to offer.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_17",
+   "ids": [
+    "string_tables/0_001.json::0_intro_17"
+   ],
+   "key": "0_intro_17",
+   "category": "dialog",
+   "masked": "\"But I still don't get it... Besides my insanely high IQ and a handsome face, I don't really have much work experience.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_18",
+   "ids": [
+    "string_tables/0_001.json::0_intro_18"
+   ],
+   "key": "0_intro_18",
+   "category": "dialog",
+   "masked": "\"Thank god I bought this copy of \"Bozo's Guide to Being a Corporate Drone\"!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_19",
+   "ids": [
+    "string_tables/0_001.json::0_intro_19"
+   ],
+   "key": "0_intro_19",
+   "category": "dialog",
+   "masked": "Tutorial"
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_20",
+   "ids": [
+    "string_tables/0_001.json::0_intro_20"
+   ],
+   "key": "0_intro_20",
+   "category": "dialog",
+   "masked": "The \"Bozo's Guide to Being a Corporate Drone,\" which can be found inside your briefcase, contains all the tutorials and guidance you'll need. Check it if you forget how to play."
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_22",
+   "ids": [
+    "string_tables/0_001.json::0_intro_22"
+   ],
+   "key": "0_intro_22",
+   "category": "dialog",
+   "masked": "\"Let's see... Toothbrush, toiletries, spare clothes, sleeping bag... Yup, got everything.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_23",
+   "ids": [
+    "string_tables/0_001.json::0_intro_23"
+   ],
+   "key": "0_intro_23",
+   "category": "dialog",
+   "masked": "\"Alright! With my big brain intellect and hot fucking bod...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_24",
+   "ids": [
+    "string_tables/0_001.json::0_intro_24"
+   ],
+   "key": "0_intro_24",
+   "category": "dialog",
+   "masked": "\"...it won't be long before I climb the corporate ladder, become CEO, marry a rich chick with huge gazonkers, and become a high-value male! Just thinking about it gets me so pumped!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_intro_26",
+   "ids": [
+    "string_tables/0_001.json::0_intro_26"
+   ],
+   "key": "0_intro_26",
+   "category": "dialog",
+   "masked": "\"Better follow the instructions on the acceptance letter and report to the front desk.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_2",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_2"
+   ],
+   "key": "0_FrontDesk_2",
+   "category": "dialog",
+   "masked": "\"Hello! I'm here to report for my first day at work.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_4",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_4"
+   ],
+   "key": "0_FrontDesk_4",
+   "category": "dialog",
+   "masked": "\"Wow. Now that's what I call a personality...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_5",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_5"
+   ],
+   "key": "0_FrontDesk_5",
+   "category": "dialog",
+   "masked": "The nameplate on the counter reads \"Receptionist: __VAR_0__Ichika Takahashi__VAR_1__.\" That must be her name."
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_6",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_6"
+   ],
+   "key": "0_FrontDesk_6",
+   "category": "dialog",
+   "masked": "\"Miss Ichika?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_8",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_8"
+   ],
+   "key": "0_FrontDesk_8",
+   "category": "dialog",
+   "masked": "\"Fill this out.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_11",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_11"
+   ],
+   "key": "0_FrontDesk_11",
+   "category": "dialog",
+   "masked": "\"Ugh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_14",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_14"
+   ],
+   "key": "0_FrontDesk_14",
+   "category": "dialog",
+   "masked": "\"Welcome aboard! __VAR_0____VAR_1__, starting today, you're officially a __VAR_2__Trainee__VAR_3__ at Yorozumi!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_15",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_15"
+   ],
+   "key": "0_FrontDesk_15",
+   "category": "dialog",
+   "masked": "\"Here's your employee badge. The __VAR_0__magnetic chip__VAR_1__ inside the badge grants different permissions depending on your rank!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_24",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_24"
+   ],
+   "key": "0_FrontDesk_24",
+   "category": "dialog",
+   "masked": "\"Someone is here to pick you up! Have a great shift at work!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_32",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_32"
+   ],
+   "key": "0_FrontDesk_32",
+   "category": "dialog",
+   "masked": "Help! Somebody help!!!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_4",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_4"
+   ],
+   "key": "0_MeetIori_4",
+   "category": "dialog",
+   "masked": "\"Probably not the best time for introductions. Hurry up and pull me out!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_5",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_5"
+   ],
+   "key": "0_MeetIori_5",
+   "category": "dialog",
+   "masked": "\"I've never seen an elevator that eats people before... Gimme your hand.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_6",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_6"
+   ],
+   "key": "0_MeetIori_6",
+   "category": "dialog",
+   "masked": "\"One, two...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_7",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_7"
+   ],
+   "key": "0_MeetIori_7",
+   "category": "dialog",
+   "masked": "\"Ahh... Ow... That hurts...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_8",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_8"
+   ],
+   "key": "0_MeetIori_8",
+   "category": "dialog",
+   "masked": "\"Hang in there! It'll stop hurting in a second! One, two, three...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_18",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_18"
+   ],
+   "key": "0_MeetIori_18",
+   "category": "dialog",
+   "masked": "\"Ow, ow, ow!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_19",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_19"
+   ],
+   "key": "0_MeetIori_19",
+   "category": "dialog",
+   "masked": "\"Sorry about that! Guess it's my turn to introduce myself! I'm __VAR_0__Iori Sato__VAR_1__. The supervisor asked me to take you upstairs.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_20",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_20"
+   ],
+   "key": "0_MeetIori_20",
+   "category": "dialog",
+   "masked": "\"Nice to meet you. Wow... So lucky to have such a __VAR_0__cute coworker__VAR_1__ like you.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_21",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_21"
+   ],
+   "key": "0_MeetIori_21",
+   "category": "dialog",
+   "masked": "\"C-c-cute? I... I'm n-not cute...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_23",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_23"
+   ],
+   "key": "0_MeetIori_23",
+   "category": "dialog",
+   "masked": "\"But... Um...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_24",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_24",
+    "string_tables/0_001.json::tingting_intro_003",
+    "string_tables/0_001.json::fake_ceremony_sex_032",
+    "string_tables/0_001.json::iori_elevatorH_002",
+    "string_tables/0_001.json::iori_elevatorH_051",
+    "string_tables/Himari.json::himari_elevatorH_005",
+    "string_tables/Himari.json::himari_elevatorH_046",
+    "string_tables/Rin.json::water_cleanse_094"
+   ],
+   "key": "0_MeetIori_24",
+   "category": "dialog",
+   "masked": "\"Huh?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_26",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_26"
+   ],
+   "key": "0_MeetIori_26",
+   "category": "dialog",
+   "masked": "\"Maybe you should get off me before we keep talking? Everyone's staring...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_27",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_27"
+   ],
+   "key": "0_MeetIori_27",
+   "category": "dialog",
+   "masked": "\"AHHH!!!!! SORRY!! S-S-SORRY!!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_32",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_32"
+   ],
+   "key": "0_MeetIori_32",
+   "category": "dialog",
+   "masked": "L-let's go! The supervisor's waiting for us."
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetIori_33",
+   "ids": [
+    "string_tables/0_001.json::0_MeetIori_33"
+   ],
+   "key": "0_MeetIori_33",
+   "category": "dialog",
+   "masked": "Sure!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_13",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_13"
+   ],
+   "key": "0_MeetRin_13",
+   "category": "dialog",
+   "masked": "Argh! Why are this month's numbers still absolute shit?!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_17",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_17"
+   ],
+   "key": "0_MeetRin_17",
+   "category": "dialog",
+   "masked": "\"The supervisor's yelling again... Poor Taren...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_18",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_18"
+   ],
+   "key": "0_MeetRin_18",
+   "category": "dialog",
+   "masked": "\"Is it always like this around here? Is she literally stepping on that employee...?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_19",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_19"
+   ],
+   "key": "0_MeetRin_19",
+   "category": "dialog",
+   "masked": "\"She's super strict with the employees... Everyone's scared of her.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_26",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_26"
+   ],
+   "key": "0_MeetRin_26",
+   "category": "dialog",
+   "masked": "\"You! Useless! Piece of!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_27",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_27"
+   ],
+   "key": "0_MeetRin_27",
+   "category": "dialog",
+   "masked": "\"Meathead!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_28",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_28"
+   ],
+   "key": "0_MeetRin_28",
+   "category": "dialog",
+   "masked": "\"If you don't meet your target by the end of today, I swear I'll...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_29",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_29"
+   ],
+   "key": "0_MeetRin_29",
+   "category": "dialog",
+   "masked": "\"Um...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_30",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_30"
+   ],
+   "key": "0_MeetRin_30",
+   "category": "dialog",
+   "masked": "\"I mean...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_31",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_31"
+   ],
+   "key": "0_MeetRin_31",
+   "category": "dialog",
+   "masked": "\"Don't you think this is going a little too far?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_32",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_32"
+   ],
+   "key": "0_MeetRin_32",
+   "category": "dialog",
+   "masked": "\"What?! Who the fuck are you, and where did you come from?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_34",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_34"
+   ],
+   "key": "0_MeetRin_34",
+   "category": "dialog",
+   "masked": "\"You don't know what the fuck is going on! Here, you tell him. Am I being unreasonable?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_35",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_35",
+    "string_tables/0_001.json::0_MeetRin_36"
+   ],
+   "key": "0_MeetRin_35",
+   "category": "dialog",
+   "masked": "\"I...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_39",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_39"
+   ],
+   "key": "0_MeetRin_39",
+   "category": "dialog",
+   "masked": "\"I'd advise you not to mind your own business...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_46",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_46"
+   ],
+   "key": "0_MeetRin_46",
+   "category": "dialog",
+   "masked": "\"So...you're the new hire, huh.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_47",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_47"
+   ],
+   "key": "0_MeetRin_47",
+   "category": "dialog",
+   "masked": "\"Yes. It's a pleasure to meet you.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_48",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_48"
+   ],
+   "key": "0_MeetRin_48",
+   "category": "dialog",
+   "masked": "\"My name is __VAR_0__Rin Nakano__VAR_1__. Let me explain your job duties.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_49",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_49"
+   ],
+   "key": "0_MeetRin_49",
+   "category": "dialog",
+   "masked": "\"In this department, everyone has their own __VAR_0__KPI targets__VAR_1__ to meet, though the work differs from person to person.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_50",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_50"
+   ],
+   "key": "0_MeetRin_50",
+   "category": "dialog",
+   "masked": "\"I'm the team __VAR_0__supervisor__VAR_1__, responsible for monitoring your performance.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_51",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_51"
+   ],
+   "key": "0_MeetRin_51",
+   "category": "dialog",
+   "masked": "\"As employees, your work duties are highly classified. You are forbidden from disclosing them to anyone. Only supervisors like me have clearance to view employee performance records.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_52",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_52"
+   ],
+   "key": "0_MeetRin_52",
+   "category": "dialog",
+   "masked": "\"So, what would you say...I do here?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_53",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_53"
+   ],
+   "key": "0_MeetRin_53",
+   "category": "dialog",
+   "masked": "\"Return to your desk. The __VAR_0__system__VAR_1__ will assign your tasks automatically.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_54",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_54"
+   ],
+   "key": "0_MeetRin_54",
+   "category": "dialog",
+   "masked": "\"As long as you complete your work, you'll receive promotions, raises, and increasingly higher access permissions.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_MeetRin_55",
+   "ids": [
+    "string_tables/0_001.json::0_MeetRin_55"
+   ],
+   "key": "0_MeetRin_55",
+   "category": "dialog",
+   "masked": "\"And if you perform poorly... Trust me, you don't want to know what happens then.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_2",
+   "ids": [
+    "string_tables/0_001.json::0_TaskSystem_2"
+   ],
+   "key": "0_TaskSystem_2",
+   "category": "dialog",
+   "masked": "\"So this is my desk...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_3",
+   "ids": [
+    "string_tables/0_001.json::0_TaskSystem_3"
+   ],
+   "key": "0_TaskSystem_3",
+   "category": "dialog",
+   "masked": "\"My coworkers might be kinda weird, but at least I get to sit next to a hot chick. That's pretty nice.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_4",
+   "ids": [
+    "string_tables/0_001.json::0_TaskSystem_4"
+   ],
+   "key": "0_TaskSystem_4",
+   "category": "dialog",
+   "masked": "\"Let's see what my actual job is.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_7",
+   "ids": [
+    "string_tables/0_001.json::0_TaskSystem_7"
+   ],
+   "key": "0_TaskSystem_7",
+   "category": "dialog",
+   "masked": "\"So...all I have to do is answer questions to earn performance points? What a weird job...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_TaskSystem_block",
+   "ids": [
+    "string_tables/0_001.json::0_TaskSystem_block"
+   ],
+   "key": "0_TaskSystem_block",
+   "category": "dialog",
+   "masked": "\"You haven't completed the task yet.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_hearing_sound_2",
+   "ids": [
+    "string_tables/0_001.json::0_hearing_sound_2"
+   ],
+   "key": "0_hearing_sound_2",
+   "category": "dialog",
+   "masked": "\"Huh? What's that weird noise?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_1",
+   "ids": [
+    "string_tables/0_001.json::0_ask_iori_sound_1"
+   ],
+   "key": "0_ask_iori_sound_1",
+   "category": "dialog",
+   "masked": "\"Uh? Iori... Do you...hear something strange?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_2",
+   "ids": [
+    "string_tables/0_001.json::0_ask_iori_sound_2"
+   ],
+   "key": "0_ask_iori_sound_2",
+   "category": "dialog",
+   "masked": "\"I... I don't know. I don't hear anything.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_3",
+   "ids": [
+    "string_tables/0_001.json::0_ask_iori_sound_3"
+   ],
+   "key": "0_ask_iori_sound_3",
+   "category": "dialog",
+   "masked": "Maybe I should track down where that sound is coming from. Maybe it's got something to do with my performance metrics."
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_4",
+   "ids": [
+    "string_tables/0_001.json::0_ask_iori_sound_4"
+   ],
+   "key": "0_ask_iori_sound_4",
+   "category": "dialog",
+   "masked": "Mmh... Oooo... Yeaahh..."
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_5",
+   "ids": [
+    "string_tables/0_001.json::0_ask_iori_sound_5"
+   ],
+   "key": "0_ask_iori_sound_5",
+   "category": "dialog",
+   "masked": "\"So jealous...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_6",
+   "ids": [
+    "string_tables/0_001.json::0_ask_iori_sound_6"
+   ],
+   "key": "0_ask_iori_sound_6",
+   "category": "dialog",
+   "masked": "\"Do they not realize you can see through the gaps in the blinds? They've got some big ass balls...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_7",
+   "ids": [
+    "string_tables/0_001.json::0_ask_iori_sound_7"
+   ],
+   "key": "0_ask_iori_sound_7",
+   "category": "dialog",
+   "masked": "\"The sound's coming from over here...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ask_iori_sound_8",
+   "ids": [
+    "string_tables/0_001.json::0_ask_iori_sound_8"
+   ],
+   "key": "0_ask_iori_sound_8",
+   "category": "dialog",
+   "masked": "\"It'd be awkward to just barge in. I'll peek through the window first.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_0",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_0"
+   ],
+   "key": "0_Himari_OfficeH_0",
+   "category": "dialog",
+   "masked": "Unable to suppress my curiosity, I quietly creep closer to the manager's office window."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_1",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_1"
+   ],
+   "key": "0_Himari_OfficeH_1",
+   "category": "dialog",
+   "masked": "To get a better look inside, I use my fingers to pry open a small gap in the blinds."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_2",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_2"
+   ],
+   "key": "0_Himari_OfficeH_2",
+   "category": "dialog",
+   "masked": "\"All I can see is a sexy lady wearing a blindfold, lying on the manager's desk.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_3",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_3",
+    "string_tables/0_001.json::ann_sleepH_038",
+    "string_tables/0_001.json::iori_doubleH_106",
+    "string_tables/0_001.json::iori_footH_005",
+    "string_tables/Rin.json::life_connection_036"
+   ],
+   "key": "0_Himari_OfficeH_3",
+   "category": "dialog",
+   "masked": "\"Haaahh...*moan*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_4",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_4"
+   ],
+   "key": "0_Himari_OfficeH_4",
+   "category": "dialog",
+   "masked": "\"Are you sure...n-nobody's going to come in?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_5",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_5"
+   ],
+   "key": "0_Himari_OfficeH_5",
+   "category": "dialog",
+   "masked": "\"Relax!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_6",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_6"
+   ],
+   "key": "0_Himari_OfficeH_6",
+   "category": "dialog",
+   "masked": "\"I already locked the door.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_7",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_7"
+   ],
+   "key": "0_Himari_OfficeH_7",
+   "category": "dialog",
+   "masked": "\"__VAR_0__Honey__VAR_1__, just relax and enjoy yourself. Gahahaha!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_8",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_8"
+   ],
+   "key": "0_Himari_OfficeH_8",
+   "category": "dialog",
+   "masked": "So that's the manager and his wife?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_9",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_9"
+   ],
+   "key": "0_Himari_OfficeH_9",
+   "category": "dialog",
+   "masked": "I can't believe I'm seeing something this insane on my very first day at work..."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_10",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_10"
+   ],
+   "key": "0_Himari_OfficeH_10",
+   "category": "dialog",
+   "masked": "\"Mmm… wearing a __VAR_0__blindfold__VAR_1__ like this… I can’t see anything…\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_11",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_11"
+   ],
+   "key": "0_Himari_OfficeH_11",
+   "category": "dialog",
+   "masked": "\"What a strange...feeling... Ooooo~\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_12",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_12"
+   ],
+   "key": "0_Himari_OfficeH_12",
+   "category": "dialog",
+   "masked": "Even though the manager's wife looks nervous, her body never stops moving."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_13",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_13"
+   ],
+   "key": "0_Himari_OfficeH_13",
+   "category": "dialog",
+   "masked": "\"Mmm... Damn...your pussy feels even tighter than usual...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_14",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_14"
+   ],
+   "key": "0_Himari_OfficeH_14",
+   "category": "dialog",
+   "masked": "\"Whose fault is that... *MOAN*... You never satisfy me...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_15",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_15"
+   ],
+   "key": "0_Himari_OfficeH_15",
+   "category": "dialog",
+   "masked": "\"Th-that's because I'm so fucking busy at...awww...work...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_16",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_16"
+   ],
+   "key": "0_Himari_OfficeH_16",
+   "category": "dialog",
+   "masked": "\"Then today...yaaaaa...you'd better make it up to me...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_17",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_17"
+   ],
+   "key": "0_Himari_OfficeH_17",
+   "category": "dialog",
+   "masked": "The moment she finishes speaking, the manager's wife starts grinding her hips even faster."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_18",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_18"
+   ],
+   "key": "0_Himari_OfficeH_18",
+   "category": "dialog",
+   "masked": "\"Nnngh!!! Yaaaa... S-so good...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_19",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_19"
+   ],
+   "key": "0_Himari_OfficeH_19",
+   "category": "dialog",
+   "masked": "\"I n-need it harder... Hnggg... More...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_20",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_20"
+   ],
+   "key": "0_Himari_OfficeH_20",
+   "category": "dialog",
+   "masked": "\"The manager's wife looks so gentle. I can't believe she's this slutty when she's horny...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_21",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_21"
+   ],
+   "key": "0_Himari_OfficeH_21",
+   "category": "dialog",
+   "masked": "\"My husband's cock...*groan*...is sooo deep...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_22",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_22"
+   ],
+   "key": "0_Himari_OfficeH_22",
+   "category": "dialog",
+   "masked": "\"Haaaaa... Yeah, hit it hard and deep...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_23",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_23"
+   ],
+   "key": "0_Himari_OfficeH_23",
+   "category": "dialog",
+   "masked": "The manager's wife slightly raises her plump ass, trying to match the angle of his cock."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_24",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_24"
+   ],
+   "key": "0_Himari_OfficeH_24",
+   "category": "dialog",
+   "masked": "\"Right there... Yessss... So good...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_25",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_25"
+   ],
+   "key": "0_Himari_OfficeH_25",
+   "category": "dialog",
+   "masked": "\"Haaahh... No need to be so gentle...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_26",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_26"
+   ],
+   "key": "0_Himari_OfficeH_26",
+   "category": "dialog",
+   "masked": "\"I want my husband...*gasp*...to fuck me hard~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_27",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_27"
+   ],
+   "key": "0_Himari_OfficeH_27",
+   "category": "dialog",
+   "masked": "\"Ughh... Your pussy tightened again...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_28",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_28"
+   ],
+   "key": "0_Himari_OfficeH_28",
+   "category": "dialog",
+   "masked": "\"L-let's...take a little break...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_29",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_29"
+   ],
+   "key": "0_Himari_OfficeH_29",
+   "category": "dialog",
+   "masked": "\"N-no~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_30",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_30"
+   ],
+   "key": "0_Himari_OfficeH_30",
+   "category": "dialog",
+   "masked": "\"I'm...*moan*...about to cum...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_31",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_31"
+   ],
+   "key": "0_Himari_OfficeH_31",
+   "category": "dialog",
+   "masked": "\"You're not allowed...to stop now...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_32",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_32"
+   ],
+   "key": "0_Himari_OfficeH_32",
+   "category": "dialog",
+   "masked": "The manager's wife speeds up her hips once more. The lewd sound of slapping flesh echoes through the office."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_33",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_33"
+   ],
+   "key": "0_Himari_OfficeH_33",
+   "category": "dialog",
+   "masked": "\"Haaahh! My husband's cock... Yaaaa, pound me with that cockkkk~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_34",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_34"
+   ],
+   "key": "0_Himari_OfficeH_34",
+   "category": "dialog",
+   "masked": "\"It's been so long...ohhhhh...since my husband fucked me like this...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_35",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_35"
+   ],
+   "key": "0_Himari_OfficeH_35",
+   "category": "dialog",
+   "masked": "\"Faster... Faster... Gynghhh!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_36",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_36"
+   ],
+   "key": "0_Himari_OfficeH_36",
+   "category": "dialog",
+   "masked": "\"I can't... I-if we k-keep going this hard...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_37",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_37"
+   ],
+   "key": "0_Himari_OfficeH_37",
+   "category": "dialog",
+   "masked": "\"I'm gonna...cum soon...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_38",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_38"
+   ],
+   "key": "0_Himari_OfficeH_38",
+   "category": "dialog",
+   "masked": "\"Waaaaahhh! Not yet...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_39",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_39"
+   ],
+   "key": "0_Himari_OfficeH_39",
+   "category": "dialog",
+   "masked": "\"Hold it...a little longer... Gynghhh~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_40",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_40"
+   ],
+   "key": "0_Himari_OfficeH_40",
+   "category": "dialog",
+   "masked": "\"My husband's cock is soooo big! *moannn*... Yaaaaa!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_41",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_41"
+   ],
+   "key": "0_Himari_OfficeH_41",
+   "category": "dialog",
+   "masked": "The manager's thrusts grow harder and harder, and his wife's moans start getting out of control."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_42",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_42",
+    "string_tables/Ichika.json::Ichika_handjob_92"
+   ],
+   "key": "0_Himari_OfficeH_42",
+   "category": "dialog",
+   "masked": "\"I'm gonna cum!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_43",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_43"
+   ],
+   "key": "0_Himari_OfficeH_43",
+   "category": "dialog",
+   "masked": "\"Haaahhhh! Yaaaaaa~~~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_44",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_44",
+    "string_tables/Rin.json::water_cleanse_007",
+    "string_tables/Rin.json::water_cleanse_022",
+    "string_tables/Rin.json::life_connection_087"
+   ],
+   "key": "0_Himari_OfficeH_44",
+   "category": "dialog",
+   "masked": "\"Haaah...*GASP*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_45",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_45"
+   ],
+   "key": "0_Himari_OfficeH_45",
+   "category": "dialog",
+   "masked": "\"Ugh... I was so close...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_46",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_46"
+   ],
+   "key": "0_Himari_OfficeH_46",
+   "category": "dialog",
+   "masked": "As the manager pulls out his flaccid penis, thick white cum spills out of her pussy and splatters across the desk."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_47",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_47"
+   ],
+   "key": "0_Himari_OfficeH_47",
+   "category": "dialog",
+   "masked": "\"Haaahh... My pussy's completely filled with my husband's cum...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_48",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_48"
+   ],
+   "key": "0_Himari_OfficeH_48",
+   "category": "dialog",
+   "masked": "\"Sorry... Your pussy just feels way too good. I couldn't keep it in...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_49",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_49",
+    "string_tables/Ichika.json::Ichika_handjob_44"
+   ],
+   "key": "0_Himari_OfficeH_49",
+   "category": "dialog",
+   "masked": "\"I-it's okay...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_50",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_50"
+   ],
+   "key": "0_Himari_OfficeH_50",
+   "category": "dialog",
+   "masked": "\"Just make it up to me when we get home~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_51",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_51"
+   ],
+   "key": "0_Himari_OfficeH_51",
+   "category": "dialog",
+   "masked": "The manager's wife pants softly, clearly unsatisfied. Even through the blindfold, I can tell she's still craving more."
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_52",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_52"
+   ],
+   "key": "0_Himari_OfficeH_52",
+   "category": "dialog",
+   "masked": "\"The fuck? Is someone there?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_53",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_53"
+   ],
+   "key": "0_Himari_OfficeH_53",
+   "category": "dialog",
+   "masked": "\"SHIT!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Himari_OfficeH_54",
+   "ids": [
+    "string_tables/0_001.json::0_Himari_OfficeH_54"
+   ],
+   "key": "0_Himari_OfficeH_54",
+   "category": "dialog",
+   "masked": "As the manager is pulling up his pants, he seems to notice the gap in the blinds. Luckily, I bolt before he turns around to look."
+  },
+  {
+   "id": "string_tables/0_001.json::0_1_manager_sex_1",
+   "ids": [
+    "string_tables/0_001.json::0_1_manager_sex_1"
+   ],
+   "key": "0_1_manager_sex_1",
+   "category": "dialog",
+   "masked": "\"The manager looks so serious. I can't believe he's that wild behind closed doors.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_6",
+   "ids": [
+    "string_tables/0_001.json::0_Toilet_6"
+   ],
+   "key": "0_Toilet_6",
+   "category": "dialog",
+   "masked": "\"Wow... It's already late as hell.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_7",
+   "ids": [
+    "string_tables/0_001.json::0_Toilet_7"
+   ],
+   "key": "0_Toilet_7",
+   "category": "dialog",
+   "masked": "\"Since I'm still a trainee, I don't get access to the dorms. Good thing I brought a sleeping bag.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_8",
+   "ids": [
+    "string_tables/0_001.json::0_Toilet_8"
+   ],
+   "key": "0_Toilet_8",
+   "category": "dialog",
+   "masked": "\"Better hit the bathroom before bed.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_12",
+   "ids": [
+    "string_tables/0_001.json::0_Toilet_12"
+   ],
+   "key": "0_Toilet_12",
+   "category": "dialog",
+   "masked": "\"I'm seriously about to piss myself. Better get to the bathroom.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_14",
+   "ids": [
+    "string_tables/0_001.json::0_Toilet_14"
+   ],
+   "key": "0_Toilet_14",
+   "category": "dialog",
+   "masked": "\"Since nobody's around, might as well use the middle __VAR_0__urinal__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_16",
+   "ids": [
+    "string_tables/0_001.json::0_Toilet_16"
+   ],
+   "key": "0_Toilet_16",
+   "category": "dialog",
+   "masked": "\"Aw, fuck yeah! I love using the middle urinal! Damn, is there anything fucking better than the middle urinal?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_24",
+   "ids": [
+    "string_tables/0_001.json::0_Toilet_24"
+   ],
+   "key": "0_Toilet_24",
+   "category": "dialog",
+   "masked": "\"What the...? Was that an earthquake?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_Toilet_29",
+   "ids": [
+    "string_tables/0_001.json::0_Toilet_29"
+   ],
+   "key": "0_Toilet_29",
+   "category": "dialog",
+   "masked": "\"Better go make sure.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_0",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_0"
+   ],
+   "key": "0_first_club_0",
+   "category": "dialog",
+   "masked": "\"Gentlemen, please give a warm welcome to our newest member!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_1",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_1"
+   ],
+   "key": "0_first_club_1",
+   "category": "dialog",
+   "masked": "\"Wh-where am I?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_2",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_2"
+   ],
+   "key": "0_first_club_2",
+   "category": "dialog",
+   "masked": "\"Welcome. I am the President of the __VAR_0__Gentlemen's Club__VAR_1__, __VAR_2__Taren Saikyuu__VAR_3__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_3",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_3"
+   ],
+   "key": "0_first_club_3",
+   "category": "dialog",
+   "masked": "\"Taren? What the hell is going on?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_4",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_4"
+   ],
+   "key": "0_first_club_4",
+   "category": "dialog",
+   "masked": "\"Bwahahaha! I knew you'd find this place.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_5",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_5"
+   ],
+   "key": "0_first_club_5",
+   "category": "dialog",
+   "masked": "\"And why's that?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_6",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_6"
+   ],
+   "key": "0_first_club_6",
+   "category": "dialog",
+   "masked": "\"If you're in a bathroom with only three urinals, which one do you choose?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_7",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_7"
+   ],
+   "key": "0_first_club_7",
+   "category": "dialog",
+   "masked": "\"The first rule of the 'Men's Restroom Code' is that odd-numbered urinals take priority. It is an axiomatic truth that is innately known by all gentlemen.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_8",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_8"
+   ],
+   "key": "0_first_club_8",
+   "category": "dialog",
+   "masked": "\"The moment you choose the middle urinal, you accept the possibility of engaging in a literal dick-measuring contest that could result in disgrace...or death.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_9",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_9"
+   ],
+   "key": "0_first_club_9",
+   "category": "dialog",
+   "masked": "\"And yet you showed not even a trace of hesitation. With complete disdain for the rules of polite society, you courageously chose the shining center urinal, thereby opening the sacred gateway to the Gentlemen's Club.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_10",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_10"
+   ],
+   "key": "0_first_club_10",
+   "category": "dialog",
+   "masked": "\"I, uh, just picked it because it was glowing... Whatever. What the hell is this 'Gentlemen's Club,' anyway?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club_11",
+   "ids": [
+    "string_tables/0_001.json::0_first_club_11"
+   ],
+   "key": "0_first_club_11",
+   "category": "dialog",
+   "masked": "\"Please, mingle among the other gentlemen, and I shall soon answer any questions you may have.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_0",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_0"
+   ],
+   "key": "drwang_intro_0",
+   "category": "dialog",
+   "masked": "\"Please, sit down, kind sir.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_1",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_1"
+   ],
+   "key": "drwang_intro_1",
+   "category": "dialog",
+   "masked": "A laser beam scans my ass."
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_2",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_2"
+   ],
+   "key": "drwang_intro_2",
+   "category": "dialog",
+   "masked": "\"What the hell?! What was that light doing on my ass?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_3",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_3"
+   ],
+   "key": "drwang_intro_3",
+   "category": "dialog",
+   "masked": "\"I am __VAR_0__Dr. Wang__VAR_1__, a licensed practitioner of both Eastern and Western medicine...and a master of tantric techniques.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_4",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_4"
+   ],
+   "key": "drwang_intro_4",
+   "category": "dialog",
+   "masked": "\"From your gait, I can tell the second joint of your right pinky toe naturally bends outward by fifteen degrees, causing your dick to lean left.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_5",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_5"
+   ],
+   "key": "drwang_intro_5",
+   "category": "dialog",
+   "masked": "\"This __VAR_0__Invisible Cushion__VAR_1__ is my latest invention. It discreetly scans the structure of your pelvis.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_6",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_6"
+   ],
+   "key": "drwang_intro_6",
+   "category": "dialog",
+   "masked": "\"For the sake of your health, please allow me to provide you with a free medical examination. No need to be shy.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_7",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_7"
+   ],
+   "key": "drwang_intro_7",
+   "category": "dialog",
+   "masked": "\"Just as I suspected. Your anus is somewhat loose, but fortunately your hemorrhoids compensate for that weakness.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_8",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_8"
+   ],
+   "key": "drwang_intro_8",
+   "category": "dialog",
+   "masked": "\"If you bring me some __VAR_0__clothes__VAR_1__, I can perform an olfactory diagnosis and predict their owner's future.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_9",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_9"
+   ],
+   "key": "drwang_intro_9",
+   "category": "dialog",
+   "masked": "\"...No thanks.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_10",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_10"
+   ],
+   "key": "drwang_intro_10",
+   "category": "dialog",
+   "masked": "\"Please, there's no need to be hesitant. This is a secret technique passed down in my family for generations.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_11",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_11"
+   ],
+   "key": "drwang_intro_11",
+   "category": "dialog",
+   "masked": "\"Unfortunately, after I gave one of my female coworkers an examination, for free I might add, law enforcement placed a warrant out for my arrest. I haven't had many chances to practice since then.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drwang_intro_12",
+   "ids": [
+    "string_tables/0_001.json::drwang_intro_12"
+   ],
+   "key": "drwang_intro_12",
+   "category": "dialog",
+   "masked": "\"If you bring me some __VAR_0__clothing items__VAR_1__ so I can perform an 'olfactory diagnosis,' I can predict their owner's future.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_0",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_0"
+   ],
+   "key": "tadokoro_intro_0",
+   "category": "dialog",
+   "masked": "A man with piercing eyes is sitting on a sofa inside a makeshift photography studio. The moment he notices my arrival, a foul stench bombards my nose."
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_1",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_1"
+   ],
+   "key": "tadokoro_intro_1",
+   "category": "dialog",
+   "masked": "\"In 2005, a behavioral economist from Yale conducted an experiment known as __VAR_0__'Monkey Economics__VAR_1__.'\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_2",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_2"
+   ],
+   "key": "tadokoro_intro_2",
+   "category": "dialog",
+   "masked": "Dude just started talking out of nowhere..."
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_3",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_3"
+   ],
+   "key": "tadokoro_intro_3",
+   "category": "dialog",
+   "masked": "\"After six months of training, all seven monkeys learned the basic concept of currency by exchanging tokens for food.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_4",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_4"
+   ],
+   "key": "tadokoro_intro_4",
+   "category": "dialog",
+   "masked": "\"But they overlooked one critical variable among the seven monkeys...\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_5",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_5"
+   ],
+   "key": "tadokoro_intro_5",
+   "category": "dialog",
+   "masked": "\"There were only two female monkeys.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_6",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_6"
+   ],
+   "key": "tadokoro_intro_6",
+   "category": "dialog",
+   "masked": "\"By the ninth month, two male monkeys fought over mating rights with the females, crippling one and killing the other, forcing both out of the experiment."
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_7",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_7"
+   ],
+   "key": "tadokoro_intro_7",
+   "category": "dialog",
+   "masked": "By the tenth month, two other males spent too many tokens on sex with the females, leaving them without enough money to buy food. They almost died and were removed from the experiment."
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_8",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_8"
+   ],
+   "key": "tadokoro_intro_8",
+   "category": "dialog",
+   "masked": "By the twelfth month, the last male became so consumed by lust that he lacked the strength to even pick up tokens and participate in transactions."
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_9",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_9"
+   ],
+   "key": "tadokoro_intro_9",
+   "category": "dialog",
+   "masked": "Ultimately, the experiment ended early. The two females retained most of the tokens, which apparently remained unspent even after the experiment concluded. The results were so ridiculous that the research team only released records from the first eight months to the public. However, they reached one crucial conclusion from the experiment.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_10",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_10"
+   ],
+   "key": "tadokoro_intro_10",
+   "category": "dialog",
+   "masked": "\"Sexual desire can destroy an economic system.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_11",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_11"
+   ],
+   "key": "tadokoro_intro_11",
+   "category": "dialog",
+   "masked": "\"Magnificent.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_12",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_12"
+   ],
+   "key": "tadokoro_intro_12",
+   "category": "dialog",
+   "masked": "\"My name is __VAR_0__ Yajuu Senpai __VAR_1__. Everyone here calls me __VAR_2__Senpai__VAR_3__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_13",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_13"
+   ],
+   "key": "tadokoro_intro_13",
+   "category": "dialog",
+   "masked": "\"I'm __VAR_0__24 years old__VAR_1__, and a __VAR_2__college student__VAR_3__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_14",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_14"
+   ],
+   "key": "tadokoro_intro_14",
+   "category": "dialog",
+   "masked": "\"A college student? Then why are you here?\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_15",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_15"
+   ],
+   "key": "tadokoro_intro_15",
+   "category": "dialog",
+   "masked": "\"It's my character setting.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_16",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_16"
+   ],
+   "key": "tadokoro_intro_16",
+   "category": "dialog",
+   "masked": "\"Ever since I started working here, I've devoted myself to refining my sexual techniques so I don't repeat the monkeys' mistakes.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_17",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_17"
+   ],
+   "key": "tadokoro_intro_17",
+   "category": "dialog",
+   "masked": "\"If I can push my sexual prowess to its absolute limit, I can pass over the unscalable wall of capitalism.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_18",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_18"
+   ],
+   "key": "tadokoro_intro_18",
+   "category": "dialog",
+   "masked": "\"An ancient philosopher once said, 'Will fades easily, and I too shall fade.' No matter how determined one may be, the will is always at risk of disappearing, and with it, the self.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_19",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_19"
+   ],
+   "key": "tadokoro_intro_19",
+   "category": "dialog",
+   "masked": "\"As your senpai, I wish to pass on my will to my disciples. All I require is a little bit of __VAR_0__cash__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_0",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_0"
+   ],
+   "key": "0_first_club2_0",
+   "category": "dialog",
+   "masked": "\"So, can you answer my questions now?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_1",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_1"
+   ],
+   "key": "0_first_club2_1",
+   "category": "dialog",
+   "masked": "\"In the beginning...we were merely a group of gentlemen pursuing truth.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_2",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_2"
+   ],
+   "key": "0_first_club2_2",
+   "category": "dialog",
+   "masked": "\"However, after being hired here, we've endured endless systematic oppression and betrayal.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_3",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_3"
+   ],
+   "key": "0_first_club2_3",
+   "category": "dialog",
+   "masked": "\"...Every single one of us was reported for workplace __VAR_0__sexual harassment__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_4",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_4"
+   ],
+   "key": "0_first_club2_4",
+   "category": "dialog",
+   "masked": "(I kinda feel like you guys probably weren't completely innocent...)"
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_5",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_5"
+   ],
+   "key": "0_first_club2_5",
+   "category": "dialog",
+   "masked": "\"After an investigation that lasted for eons, we finally discovered that it was all orchestrated by the '__VAR_0__secret society__VAR_1__'!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_6",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_6"
+   ],
+   "key": "0_first_club2_6",
+   "category": "dialog",
+   "masked": "\"But the gender equality tribunal was already closing in. We didn't have enough time to gather evidence to prove our innocence.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_7",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_7"
+   ],
+   "key": "0_first_club2_7",
+   "category": "dialog",
+   "masked": "\"Fortunately, the system provided us with this secret base...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_8",
+   "ids": [
+    "string_tables/0_001.json::0_first_club2_8"
+   ],
+   "key": "0_first_club2_8",
+   "category": "dialog",
+   "masked": "\"And from this stronghold, we swear vengeance against the secret society that wrongfully persecuted us!\""
+  }
+ ]
+}

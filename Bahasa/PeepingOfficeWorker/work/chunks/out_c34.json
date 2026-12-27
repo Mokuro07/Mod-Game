@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/UI.json::TaskSystem_LevelUpClerk",
+   "text": "Selamat! Kamu naik jadi karyawan tetap!"
+  },
+  {
+   "id": "string_tables/UI.json::TaskSystem_LevelUpManager",
+   "text": "Selamat! Kamu dipromosikan jadi manajer!"
+  },
+  {
+   "id": "string_tables/UI.json::TaskSystem_LevelUpCEO",
+   "text": "Selamat! Kamu sekarang bosnya!"
+  },
+  {
+   "id": "string_tables/UI.json::__id_225687853360734208",
+   "text": "Tugas Utama"
+  },
+  {
+   "id": "string_tables/UI.json::__id_225687853381705728",
+   "text": "Misi Kecil (__VAR_0__ / 5)"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404226",
+   "text": "Konten Tutorial Sistem Investigasi. Halaman 1"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404227",
+   "text": "Konten Tutorial Sistem Investigasi. Halaman 2"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404228",
+   "text": "Konten Tutorial Sistem Investigasi. Halaman 3"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404229",
+   "text": "Konten Tutorial Sistem Monitor. Halaman 1"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404230",
+   "text": "Konten Tutorial Sistem Monitor. Halaman 2"
+  },
+  {
+   "id": "string_tables/UI.json::__id_223497255220404232",
+   "text": "Konten Tutorial Sistem Kalender Frigid. Halaman 1"
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_0",
+   "text": "Kontrak Kerja"
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_1",
+   "text": "Saya akan menjunjung semangat kontrak ini selama menjadi karyawan Yorozumi dan mematuhi Peraturan Karyawan Yorozumi berikut."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2",
+   "text": "Pelamar kerja wajib menyerahkan keahlian profesionalnya kepada Yorozumi."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-2",
+   "text": "Karyawan tidak boleh mempertanyakan tugas yang diberikan sistem. Jika tugas bertentangan dengan pemahaman, ingatan, atau akal sehat, instruksi sistem adalah otoritas tertinggi."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-3",
+   "text": "Karyawan tidak boleh menanyakan pekerjaan orang lain. Jika tak berwenang mengakses informasi, anggap itu tak berkaitan dengan tugasnya."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-4",
+   "text": "Demi keamanan informasi perusahaan, semua karyawan wajib tinggal di asrama, kecuali untuk keperluan medis atau tugas penting."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-5",
+   "text": "Karyawan tidak boleh membocorkan detail pekerjaan Yorozumi Enterprise, sistem internal, tata letak lantai, alur tugas, atau keberadaan personel kepada pihak luar."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-6",
+   "text": "Yorozumi Enterprise menyediakan kamar bagi karyawan yang memenuhi syarat pangkat. Karyawan lain wajib membawa sleeping bag sendiri. Jika tak punya alas tidur, hubungi Departemen Pengadaan untuk meminjam, membeli, atau mendaftar pembagian."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-7",
+   "text": "Yorozumi Enterprise beroperasi dengan sistem hukumnya sendiri. Apa pun yang dianggap berlaku oleh sistem dianggap patuh pada peraturan perusahaan dan bebas dari aturan luar."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-8",
+   "text": "Karyawan tidak boleh melukai fisik orang lain. Pelanggaran dihukum berat. Pengecualian hanya jika sistem mengonfirmasi suka sama suka, kebutuhan kerja, atau tugas khusus."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-9",
+   "text": "Karena SDM terbatas, beberapa ruang bebas dari jadwal pembersihan. Jika karyawan tak sengaja masuk area yang belum dibersihkan, segera keluar dan jangan berlama-lama, menjelajah, memanggil, atau menyentuh peralatan."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_2-10",
+   "text": "Ingat, Yorozumi yang menemukanmu, dan kami akan selalu mengawasimu."
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_3",
+   "text": "TTD:"
+  },
+  {
+   "id": "string_tables/UI.json::Contract_Content_4",
+   "text": "Isi Nama"
+  },
+  {
+   "id": "string_tables/UI.json::Toast_GetItem",
+   "text": "Dapat __VAR_0__ __VAR_1____VAR_2____VAR_3__"
+  },
+  {
+   "id": "string_tables/UI.json::Toast_LostItem",
+   "text": "Kehilangan __VAR_0__ __VAR_1____VAR_2____VAR_3__"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-investigation_1",
+   "text": "Saat berbicara dengan orang atau memeriksa benda, kamu bisa mendapat info berguna. Sistem otomatis menambahkannya sebagai keyword."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-investigation_2",
+   "text": "Keyword yang terkumpul bisa dilihat di Catatan Investigasi."
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Toast",
+   "text": "Entri galeri baru terbuka!"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Collection_Fallback",
+   "text": "Petunjuk: ???"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_Elevator",
+   "text": "Petunjuk Buka: Selesaikan prolog"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_Wet",
+   "text": "Petunjuk Buka: Basahi Iori di balkon"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ann_Bath",
+   "text": "Petunjuk Buka: Intip kamar mandi Ann"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ann_DIY",
+   "text": "Petunjuk Buka: Intip kamar tidur Ann"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_Double",
+   "text": "Petunjuk Buka: Intip kamar tidur Iori"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_First_Ritual",
+   "text": "Petunjuk Buka: Hadiri Perjamuan Berkah pertama kali"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_Hospital_Sex",
+   "text": "Petunjuk Buka: Temani Iori ke rumah sakit"
+  },
+  {
+   "id": "string_tables/UI.json::computer_occupied",
+   "text": "Sebaiknya tunggu sampai tidak ada orang untuk memakainya...!"
+  },
+  {
+   "id": "string_tables/UI.json::Computer_InvalidAccount",
+   "text": "Akun tidak valid. Coba lagi."
+  },
+  {
+   "id": "string_tables/UI.json::Computer_CorrectPassword",
+   "text": "Sandi benar"
+  },
+  {
+   "id": "string_tables/UI.json::Computer_NoResult",
+   "text": "Tidak ada hasil untuk __VAR_0__\"__VAR_1__\"__VAR_2__.__VAR_3____VAR_4__Coba cari keyword lain."
+  },
+  {
+   "id": "string_tables/UI.json::Bag_No_Underwear",
+   "text": "Belum ada lingerie..."
+  },
+  {
+   "id": "string_tables/UI.json::Bag_No_Item",
+   "text": "Belum ada barang..."
+  },
+  {
+   "id": "string_tables/UI.json::Monitor_NotSetup",
+   "text": "Belum Terpasang"
+  },
+  {
+   "id": "string_tables/UI.json::Monitor_Setup",
+   "text": "Pasang kamera?"
+  },
+  {
+   "id": "string_tables/UI.json::Monitor_Setup_Advanced",
+   "text": "Pasang kamera canggih?"
+  },
+  {
+   "id": "string_tables/UI.json::Monitor_NoCamera",
+   "text": "Kamu tidak punya kamera untuk dipasang..."
+  },
+  {
+   "id": "string_tables/UI.json::Monitor_NoCamera_Advanced",
+   "text": "Kamu tidak punya kamera canggih untuk dipasang..."
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_1",
+   "text": "Ini pasti magnet yang dipakai Perkumpulan Suster Suci untuk memberi misi!"
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_2",
+   "text": "Apa jadinya kalau aku memindahkannya?"
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_DontMove_1",
+   "text": "Sebaiknya jangan diutak-atik dulu. Ayo lihat ritual itu langsung."
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_DontMove_2",
+   "text": "Aku penasaran di mana ritualnya diadakan. Aku harus lebih mengawasi Ann dan Iori."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-manual",
+   "text": "Buku Panduan Budak Korporat"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-basic",
+   "text": "Kontrol Dasar"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-time",
+   "text": "Ubah Waktu"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-shop",
+   "text": "Toko Gentleman"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-buttons",
+   "text": "Tombol"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-skill",
+   "text": "Skill"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-underwear",
+   "text": "Diagnosis Penciuman"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-browser-content_2",
+   "text": "Klik keyword di layar untuk mengumpulkannya."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-investigation-content_1",
+   "text": "Keyword ditampilkan berwarna biru."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-performance-content_1",
+   "text": "Klik kolom pertanyaan untuk mencoba menyelesaikan tugas."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-time-content_1-1",
+   "text": "Ubah Slot Waktu"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-time-content_1-2",
+   "text": "Ubah Tanggal"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-investigation_3",
+   "text": "Saat adegan mengintip, keyword muncul di gelembung dialog. Kamu harus mengkliknya untuk mengumpulkan."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-time_1",
+   "text": "Klik \"Ubah Slot Waktu\" dan \"Ubah Tanggal\" untuk berpindah antara __VAR_0__Pagi__VAR_1__, __VAR_2__Siang__VAR_3__, __VAR_4__Malam__VAR_5__, dan __VAR_6__Dini Hari__VAR_7__."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-time_2",
+   "text": "Rekan kerja punya jadwal berbeda di tiap waktu. Coba atur waktu untuk mengumpulkan lebih banyak info."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-tutorial_1",
+   "text": "Setelah dapat kamera, kamu bisa memasangnya di lokasi tertentu."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-tutorial_2",
+   "text": "Pakai Sistem Pengawasan di komputermu untuk melihat feed kamera."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-tutorial_3",
+   "text": "Manfaatkan Sistem Pengawasan untuk mengintip semua orang dan membongkar rahasia mereka."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Browser_1",
+   "text": "Pakai browser untuk mencari keyword di Catatan Investigasimu."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Browser_2",
+   "text": "Halaman web menyimpan banyak info penting. Coba cari hal-hal berbeda."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Performance_1",
+   "text": "Selesaikan tugas proyek untuk mendapat Poin Performa dan menaikkan pangkat kerja protagonis."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Performance_2",
+   "text": "Semakin tinggi pangkat kerjamu, aksi dan event yang bisa dipicu ikut berubah."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Performance_3",
+   "text": "Ada juga tugas kecil. Menyelesaikannya memberi uang, dan tugasnya di-refresh tiap awal hari."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Messenger_1",
+   "text": "Pakai Sistem Pesan untuk berkomunikasi dengan rekan kerja. Klik keyword di riwayat chat untuk mengumpulkannya."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Messenger_2",
+   "text": "Saat dapat pesan atau quest baru, tanda seru muncul di komputer. Perhatikan notifikasinya."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-Messenger_3",
+   "text": "Oh, dan...kalau kamu menemukan cara memeriksa komputer orang lain, kamu mungkin menemukan rahasia tak terduga."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-shop_1",
+   "text": "Pakai Toko Gentleman untuk membeli berbagai barang yang membantu kemajuan cerita."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-shop_2",
+   "text": "Stok toko bertambah seiring naiknya pangkat kerja protagonis."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-underwear_1",
+   "text": "Beri pakaian ke Dr. Wang untuk diagnosis penciuman."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-underwear_2",
+   "text": "Diagnosis penciuman bisa membantu hubunganmu dengan karakter. Kalau bingung mau ke mana, coba saja."
+  },
+  {
+   "id": "string_tables/UI.json::elevator_no_auth",
+   "text": "Izin Tidak Cukup"
+  },
+  {
+   "id": "string_tables/UI.json::elevator_interact_not_now",
+   "text": "Kamu tidak bisa memakai lift sekarang."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Fail",
+   "text": "Sial! Salah potong! Coba lagi."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Success",
+   "text": "Kunci tersalin!"
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-NoKey",
+   "text": "Hmm... Aku tidak punya kunci yang mau digandakan."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-NoKeyPhoto",
+   "text": "Kamu sudah punya kunci kamar Iori. Kamu masih butuh alat pemotong kunci untuk menggandakannya..."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Start",
+   "text": "Jangan buang waktu. Ayo gandakan kuncinya."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Hint-RMB",
+   "text": "Tahan klik kanan untuk memeriksa hasilnya."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Hint-Tool",
+   "text": "Pilih alat untuk memotong."
+  },
+  {
+   "id": "string_tables/UI.json::keymaking-Hint-Box",
+   "text": "Klik kotak alat untuk coba lagi."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_WrongTime",
+   "text": "Ini bukan waktu yang tepat untuk ke sana..."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_NoKey",
+   "text": "Butuh kunci untuk membuka."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_NoAccess",
+   "text": "Izin Akses: Tidak Ada\n\nAjukan izin akses ke administrator."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_NoWork_1",
+   "text": "Izin Akses: Tidak Ada\nPangkat Dibutuhkan: Karyawan Tetap"
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_Occupied",
+   "text": "Sepertinya ada orang di dalam... Sebaiknya jangan masuk."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Denial_OfficePeek",
+   "text": "Suaranya dari dalam... Lihat lewat tirai untuk tahu apa yang terjadi."
+  },
+  {
+   "id": "string_tables/UI.json::waypoint-Ann_Info_block",
+   "text": "Mungkin aku harus coba memeriksa komputer Ann."
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_UseKeyTitle",
+   "text": "Buka"
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_UseKey",
+   "text": "Pakai kunci untuk masuk?"
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_ToiletCheck",
+   "text": "Kencing di urinoir?"
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Toilet",
+   "text": "Pilih Urinoir"
+  },
+  {
+   "id": "string_tables/UI.json::Waypoint_Taren",
+   "text": "Bicara ke Taren sebelum pergi."
+  },
+  {
+   "id": "string_tables/UI.json::pump_BeforeInstall",
+   "text": "Sepertinya pompa air bisa dipasang di sini."
+  },
+  {
+   "id": "string_tables/UI.json::pump_AfterInstall",
+   "text": "Ayo lihat apa yang bisa dilakukan pompa air."
+  },
+  {
+   "id": "string_tables/UI.json::pump_NoItem",
+   "text": "Aku butuh pompa air."
+  },
+  {
+   "id": "string_tables/UI.json::pump_AfterUninstall",
+   "text": "Pompa air dilepas."
+  },
+  {
+   "id": "string_tables/UI.json::pump_WindowTitle",
+   "text": "Pemasangan Pompa Air"
+  },
+  {
+   "id": "string_tables/UI.json::pump_Setup",
+   "text": "Pasang pompa air di sini?"
+  },
+  {
+   "id": "string_tables/UI.json::pump_Uninstall",
+   "text": "Lepas pompa air?"
+  },
+  {
+   "id": "string_tables/UI.json::rin_ShameValue_Update",
+   "text": "Rasa malu Rin Nakano turun jadi __VAR_0__%"
+  },
+  {
+   "id": "string_tables/UI.json::password_hint",
+   "text": "Petunjuk Sandi:"
+  },
+  {
+   "id": "string_tables/UI.json::password_hint_Ann",
+   "text": "Petunjuk sandi: tanggal lahir orang terpenting (8 digit)"
+  },
+  {
+   "id": "string_tables/UI.json::password_hint_Rin",
+   "text": "Petunjuk Sandi: Nama kesayanganku."
+  },
+  {
+   "id": "string_tables/UI.json::password_hint_digital_lock",
+   "text": "Petunjuk Sandi: Rasio Emas."
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Title",
+   "text": "Surat Keterangan Diagnosis Medis"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_code",
+   "text": "No. Dokumen Diagnosis: Medis 39204803290"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Name",
+   "text": "Nama"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Name_Dad",
+   "text": "Ippei Sato"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Age",
+   "text": "Thn"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Gender",
+   "text": "Gender"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Male",
+   "text": "Pria"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Desc",
+   "text": "Diagnosis"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Coma",
+   "text": "__VAR_0__Skala Koma Glasgow__VAR_1__"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Wink",
+   "text": "Respons Mata"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Wink_Content",
+   "text": "1 poin (Tidak ada respons terhadap rangsangan luar.)"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Speak",
+   "text": "Respons Verbal"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Speak_Content",
+   "text": "2 poin (Mengeluarkan suara tak jelas.)"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Motion",
+   "text": "Respons Motorik"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Motion_Content",
+   "text": "4 poin (Menarik diri dari rangsangan nyeri.)"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Score",
+   "text": "Skor Total"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Score_Content",
+   "text": "7 poin"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Coma_Content",
+   "text": "Skala Koma Glasgow berkisar 3 sampai 15 poin, dengan 15 sebagai normal. Semakin berat komanya, semakin rendah skornya. Koma ringan 13–14 poin, koma sedang 9–12 poin, dan koma berat 3–8 poin.__VAR_0____VAR_1__Berikut kondisi pasien pada tiap skor.__VAR_2____VAR_3__12 poin atau lebih: pasien perlu pengawasan ketat.__VAR_4____VAR_5__8 poin atau lebih: ada penyakit atau cedera otak, tapi prognosis dan peluang pemulihannya masih cukup baik.__VAR_6____VAR_7__7 poin atau kurang: pasien jatuh koma.__VAR_8____VAR_9__3–4 poin: prognosis pemulihan kognitif buruk dan risiko kematian tinggi.__VAR_10____VAR_11__3 poin: koma dalam, risiko kematian sangat tinggi dan prognosis sangat buruk.\""
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Instructions",
+   "text": "Instruksi Dokter"
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Instructions_Content",
+   "text": "Pasien dalam koma berat tapi masih menunjukkan respons motorik, yang jarang terjadi. Pasien bisa menjaga jalan napasnya sendiri dan harus selalu istirahat. Kunjungan keluarga diizinkan sekali seminggu. Berbicara pada pasien koma saat berkunjung, terutama soal pengalaman pribadi dan hal yang familiar, bisa merangsang aktivitas area memori dan bahasa di otak dan mungkin membantu kesadaran. Meski pasien belum bisa merespons, fungsi otak tetap bisa teraktivasi sehingga peluang pulih meningkat."
+  },
+  {
+   "id": "string_tables/UI.json::diagnosis_Claimer",
+   "text": "Dengan ini menyatakan pasien di atas telah didiagnosis oleh dokter di institusi ini."
+  },
+  {
+   "id": "string_tables/UI.json::npc_busy01",
+   "text": "Mereka sudah pasrah dengan pekerjaannya... Sebaiknya jangan diganggu."
+  },
+  {
+   "id": "string_tables/UI.json::npc_sleep01",
+   "text": "Yang tak punya kamar asrama cuma bisa tidur di sleeping bag..."
+  },
+  {
+   "id": "string_tables/UI.json::handsoap_check_01",
+   "text": "Label di bawah patung itu bertuliskan: \"Gosok Armstrong Cannon untuk mengeluarkan sabun cuci tangan.\""
+  },
+  {
+   "id": "string_tables/UI.json::handsoap_check_02",
+   "text": "Mau menggosoknya kencang-kencang?"
+  },
+  {
+   "id": "string_tables/UI.json::runaway_cluib",
+   "text": "Klub Gentleman hanya buka larut malam."
+  },
+  {
+   "id": "string_tables/UI.json::runaway_room",
+   "text": "Ada yang datang! Cepat keluar dari sini!"
+  },
+  {
+   "id": "string_tables/UI.json::check_Iori_bottle",
+   "text": "Cukup banyak __VAR_0__botol dan stoples__VAR_1__ kecil di meja. Baunya khas."
+  },
+  {
+   "id": "string_tables/UI.json::check_Iori_prescription",
+   "text": "__VAR_0__(Surat Diagnosis)__VAR_1__"
+  },
+  {
+   "id": "string_tables/UI.json::check_Ann_Trash",
+   "text": "Sampah menumpuk di mana-mana. Bagaimana orang bisa hidup di sini?"
+  },
+  {
+   "id": "string_tables/UI.json::check_Ann_Syringe",
+   "text": "Ada banyak suntikan sekali pakai yang belum dibuka dan sebuah catatan di dalamnya. Catatannya berbunyi:\n\n\"Ikuti petunjuk di bawah untuk menyiapkan ramuan dan menghindari kecelakaan yang tak perlu.\n\n25% Cairan Jamur Biru (tak berwarna dan tak berbau; membutakan penglihatan)\n\n40% Bubuk Catcom (menyebabkan hilangnya suara)\n\n35% air suci (memperpanjang durasi semua efek)\"\n"
+  },
+  {
+   "id": "string_tables/UI.json::elevator_go_to_3f",
+   "text": "Kantornya di lantai tiga."
+  },
+  {
+   "id": "string_tables/UI.json::drawer_block_01",
+   "text": "Laci tidak bisa dibuka tanpa kunci."
+  },
+  {
+   "id": "string_tables/UI.json::drawer_has_clothing_01",
+   "text": "Aku sudah dapat pakaiannya."
+  },
+  {
+   "id": "string_tables/UI.json::drawer_steal_check_01",
+   "text": "Curi pakaiannya?"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-keywords-tip",
+   "text": "Klik keyword biru untuk mengumpulkan slot waktunya"
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-skill_2",
+   "text": "Setelah mempelajari Skill Seks, berinteraksi dengan target di waktu yang tepat untuk memicu event spesial."
+  },
+  {
+   "id": "string_tables/UI.json::touch_game",
+   "text": "Raba"
+  },
+  {
+   "id": "string_tables/UI.json::touch_game_cancel",
+   "text": "Batal"
+  },
+  {
+   "id": "string_tables/UI.json::touch_game_horny_value",
+   "text": "Nafsu:"
+  },
+  {
+   "id": "string_tables/UI.json::touch_Success",
+   "text": "Target muncrat."
+  },
+  {
+   "id": "string_tables/UI.json::touch_Runaway",
+   "text": "Targetnya kabur..."
+  },
+  {
+   "id": "string_tables/UI.json::secretGate_login_title",
+   "text": "__VAR_0__Sistem Kontrol Akses SecretGate (Dibobol)__VAR_1__"
+  },
+  {
+   "id": "string_tables/UI.json::secretGate_version",
+   "text": "__VAR_0__Versi 1.022__VAR_1__"
+  },
+  {
+   "id": "string_tables/UI.json::SecretGate_Access",
+   "text": "ID Kartu: 33493000012\nIzin Akses: Diberikan\nSelamat Datang di Rumah!"
+  },
+  {
+   "id": "string_tables/UI.json::messenger_new_msg",
+   "text": "__VAR_0__ pesan"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_shower_inside",
+   "text": "pet_video_caption_shower_inside"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_shower_outside",
+   "text": "pet_video_caption_shower_outside"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_hug",
+   "text": "pet_video_caption_hug"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_cat_escape",
+   "text": "pet_video_caption_cat_escape"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_cat_landing",
+   "text": "pet_video_caption_cat_landing"
+  },
+  {
+   "id": "string_tables/UI.json::pet_video_caption_cat_dance_tip",
+   "text": "\"Jadi kucing bisa __VAR_0__menari__VAR_1__ juga...\""
+  },
+  {
+   "id": "string_tables/UI.json::Toast_GetGold",
+   "text": "Dapat __VAR_0____VAR_1__ Uang Tunai__VAR_2__"
+  },
+  {
+   "id": "string_tables/UI.json::Toast_LostGold",
+   "text": "Kehilangan __VAR_0____VAR_1__ Uang Tunai__VAR_2__"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_Final_Ritual",
+   "text": "Petunjuk Buka: Lakukan ritual terakhir"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_SleepH",
+   "text": "Petunjuk Buka: Serbu Iori di malam hari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_ElevatorH",
+   "text": "Petunjuk Buka: Pakai Perangkat Peretasan Lift pada Iori"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_ElevatorH2",
+   "text": "Petunjuk Buka: Aktifkan klon terjerat kuantum dan pakai Perangkat Peretasan Lift pada Iori"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Iori_TrueH",
+   "text": "Petunjuk Buka: Picu Adegan H Bebas"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ann_Final_Cry",
+   "text": "Petunjuk Buka: Kunjungi Ann di rumah sakit"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ann_SleepH",
+   "text": "Petunjuk Buka: Serbu Ann di malam hari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_Sit",
+   "text": "Petunjuk Buka: Bicara ke Rin di dekat mesin fotokopi"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_Shower",
+   "text": "Petunjuk Buka: Intip Rin di kamar mandi"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_Bathroom",
+   "text": "Petunjuk Buka: Selesaikan Pemurnian Air"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_Sushi",
+   "text": "Petunjuk Buka: Selesaikan Ujian Api"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_Blowjob",
+   "text": "Petunjuk Buka: Selesaikan Pesan Angin"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_RoomH",
+   "text": "Petunjuk Buka: Selesaikan Ritual Ikatan"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_SleepH",
+   "text": "Petunjuk Buka: Serbu Rin di malam hari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_ElevatorH",
+   "text": "Petunjuk Buka: Pakai Perangkat Peretasan Lift pada Rin"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Rin_ElevatorH2",
+   "text": "Petunjuk Buka: Aktifkan klon terjerat kuantum dan pakai Perangkat Peretasan Lift pada Rin"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_FirstMeet",
+   "text": "Petunjuk Buka: Temui Himari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_Lotion",
+   "text": "Petunjuk Buka: Intip Himari lewat cermin dua arah"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_RoomBedH",
+   "text": "Petunjuk Buka: Intip kamar tidur Himari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_DrinkSex",
+   "text": "Petunjuk Buka: Ngobrol dari hati ke hati dengan Himari di kantor"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_DIY",
+   "text": "Petunjuk Buka: Lihat perubahan Himari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_MirrorH",
+   "text": "Petunjuk Buka: Katakan kebenaran pada Himari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_SleepH",
+   "text": "Petunjuk Buka: Serbu Himari di kamar tidurnya malam hari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_Blowjob",
+   "text": "Petunjuk Buka: Serbu Himari di kamar mandi malam hari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_ElevatorH",
+   "text": "Petunjuk Buka: Pakai Perangkat Peretasan Lift pada Himari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Himari_ElevatorH2",
+   "text": "Petunjuk Buka: Aktifkan klon terjerat kuantum dan pakai Perangkat Peretasan Lift pada Himari"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_LiftSkirt",
+   "text": "Petunjuk Buka: Naikkan Afeksi Ichika ke 1"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_RubBreast",
+   "text": "Petunjuk Buka: Naikkan Afeksi Ichika ke 2"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_FootH",
+   "text": "Petunjuk Buka: Naikkan Afeksi Ichika ke 3"
+  }
+ ]
+}

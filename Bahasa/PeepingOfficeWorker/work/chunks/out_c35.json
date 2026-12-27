@@ -1,0 +1,152 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_BlowJob",
+   "text": "Petunjuk Buka: Naikkan Afeksi Ichika ke 4"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_BackH",
+   "text": "Petunjuk Buka: Naikkan Afeksi Ichika ke 5"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_RideH",
+   "text": "Petunjuk Buka: Naikkan Afeksi Ichika ke 6"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ichika_TrueH",
+   "text": "Petunjuk Buka: Naikkan Afeksi Ichika ke 7"
+  },
+  {
+   "id": "string_tables/UI.json::Gallery_Tip_Ting_BackH",
+   "text": "Petunjuk Buka: Selesaikan bab terakhir"
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_Party_01",
+   "text": "Adakan rapat darurat di kantor?"
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_Party_02",
+   "text": "Adakan rapat darurat di ruang rapat?"
+  },
+  {
+   "id": "string_tables/UI.json::Magnetic_Party_03",
+   "text": "Adakan rapat darurat di kantin?"
+  },
+  {
+   "id": "string_tables/UI.json::Protagonist_access_controll_talk_01",
+   "text": "Sekarang aku bisa keluar-masuk sesukaku."
+  },
+  {
+   "id": "string_tables/UI.json::Protagonist_access_controll_talk_02",
+   "text": "Ayo masuk dan lihat-lihat."
+  },
+  {
+   "id": "string_tables/UI.json::Protagonist_access_controll_talk_03",
+   "text": "Tak perlu menambah pengguna lagi."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-skill_1",
+   "text": "Kamu bisa mempelajari berbagai Skill Seks dari Yajuu Senpai."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-skill_3",
+   "text": "Semakin jauh progresmu, makin banyak skill terbuka."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-elevator_1",
+   "text": "Setelah punya Perangkat Peretasan Lift, pakai antarmuka lift untuk menangkap target pilihanmu."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-elevator_2",
+   "text": "Setelah menangkap target, kamu bisa memicu event spesial."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-passgame_1",
+   "text": "Kamu sudah menuntaskan cerita utama. Sekarang kamu masuk Mode CEO."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-passgame_2",
+   "text": "Di Mode CEO, kamu bisa mengumpulkan CG dan item yang terlewat. Cek Galeri untuk syarat bukanya."
+  },
+  {
+   "id": "string_tables/UI.json::tutorial-passgame_3",
+   "text": "Pakai magnet di kulkas untuk menggelar pesta seks dan menonton adegan pixel-art-nya."
+  },
+  {
+   "id": "string_tables/UI.json::ask_H",
+   "text": "Habiskan Waktu Bersama"
+  },
+  {
+   "id": "string_tables/UI.json::ask_double_H",
+   "text": "Habiskan Waktu Bersama (Bertiga)"
+  },
+  {
+   "id": "string_tables/UI.json::party_confirm_title",
+   "text": "Adakan Pesta"
+  },
+  {
+   "id": "string_tables/UI.json::party_confirm_message",
+   "text": "Ganti ke waktu pesta?"
+  },
+  {
+   "id": "string_tables/UI.json::Shop_no_condition",
+   "text": "Syarat Belum Terpenuhi"
+  },
+  {
+   "id": "string_tables/UI.json::secretGate_login_title_smill",
+   "text": "Sistem Kontrol Akses SecretGate"
+  },
+  {
+   "id": "string_tables/UI.json::Shop_has_condition",
+   "text": "Syarat Terpenuhi"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Iori_pixel_tip_sleep",
+   "text": "Petunjuk Buka: Masuk kamar Iori"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Iori_pixel_tip_party",
+   "text": "Petunjuk Buka: Adakan rapat darurat"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Ann_pixel_tip_idle",
+   "text": "Petunjuk Buka: Sadap obrolan di ruang istirahat"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Ann_pixel_tip_sleep",
+   "text": "Petunjuk Buka: Masuk kamar Ann"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Ann_pixel_tip_kneel",
+   "text": "Petunjuk Buka: Intip meja komputer Ann"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Himari_pixel_tip_sleep",
+   "text": "Petunjuk Buka: Masuk kamar Himari"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Himari_pixel_tip_cook_A",
+   "text": "Petunjuk Buka: Bicara ke Himari di kantin"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Ichika_pixel_tip_party",
+   "text": "Petunjuk Buka: Adakan rapat darurat setelah menuntaskan Tujuh Misteri"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Ichika_pixel_tip_party_idle",
+   "text": "Petunjuk Buka: Adakan rapat darurat setelah menuntaskan Tujuh Misteri"
+  },
+  {
+   "id": "string_tables/UI.json::gallery_Rin_pixel_tip_sleep",
+   "text": "Petunjuk Buka: Masuk kamar Rin"
+  },
+  {
+   "id": "string_tables/UI.json::DemoSaveRemoved_Title",
+   "text": "Error Data"
+  },
+  {
+   "id": "string_tables/UI.json::DemoSaveRemoved_Message",
+   "text": "Pemberitahuan: Data simpanan dari demo tidak bisa dipakai di versi penuh. Mohon maaf atas ketidaknyamanannya."
+  }
+ ]
+}

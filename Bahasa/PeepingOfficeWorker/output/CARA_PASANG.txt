@@ -1,0 +1,63 @@
+=== MOD BAHASA INDONESIA — PEEPING OFFICE WORKER ===
+
+CARA TERCEPAT
+  1. Tutup game.
+  2. Extract PeepingOfficeWorker_ModBahasa_ID.zip ke C:\Games\Hen\Peeping.Office.Worker\
+  3. Double-click PASANG_MOD.bat  (auto copy 2 file mod ke folder game)
+  4. Jalanin game -> Settings / Options -> Language -> pilih "English".
+  Balik ke asli: double-click HAPUS_MOD.bat (restore dari _BACKUP_ASLI).
+
+Isi paket
+  Peeping Office Worker\PeepingHG2_Data\StreamingAssets\aa\StandaloneWindows64\
+      localization-string-tables-english_assets_all.bundle   (teks Indonesia, 6.763 string)
+  Peeping Office Worker\PeepingHG2_Data\StreamingAssets\aa\
+      catalog.bin                                             (ukuran bundle disesuaikan)
+  _BACKUP_ASLI\   salinan 2 file ASLI sebelum dimod (buat restore)
+  CARA_PASANG.txt  panduan ini
+
+Lokasi folder game
+  C:\Games\Hen\Peeping.Office.Worker\Peeping Office Worker\
+
+CARA PASANG (pilih salah satu)
+
+  A. Ekstrak zip (paling gampang)
+     1. Tutup game kalau lagi jalan.
+     2. Extract PeepingOfficeWorker_ModBahasa_ID.zip ke folder:
+        C:\Games\Hen\Peeping.Office.Worker\
+        (klik kanan zip -> Extract All -> arahkan ke folder di atas; kalau
+        Windows minta izin/timpa, pilih "Replace the files in the destination")
+     3. Jalanin game seperti biasa.
+     4. Masuk menu Settings / Options -> Language -> pilih "English".
+        (Mod ini menimpa tabel locale English, jadi teks Indonesia muncul saat
+        bahasa game diset English. Menu tetap English, sesuai batasan proyek.)
+
+  B. Copy manual (kalau malas ekstrak semua)
+     1. Tutup game.
+     2. Copy file ini ke folder game (timpa / overwrite):
+        localization-string-tables-english_assets_all.bundle
+          -> C:\Games\Hen\Peeping.Office.Worker\Peeping Office Worker\PeepingHG2_Data\StreamingAssets\aa\StandaloneWindows64\
+        catalog.bin
+          -> C:\Games\Hen\Peeping.Office.Worker\Peeping Office Worker\PeepingHG2_Data\StreamingAssets\aa\
+     3. Jalanin game, pilih bahasa English di menu Settings.
+
+CARA RESTORE (balik ke bahasa Inggris asli)
+  1. Tutup game.
+  2. Copy 2 file dari folder _BACKUP_ASLI\ ke lokasi aslinya (sama seperti langkah B di atas,
+     timpa file yang ada):
+       _BACKUP_ASLI\localization-string-tables-english_assets_all.bundle
+         -> ...\PeepingHG2_Data\StreamingAssets\aa\StandaloneWindows64\
+       _BACKUP_ASLI\catalog.bin
+         -> ...\PeepingHG2_Data\StreamingAssets\aa\
+  3. Jalanin game lagi. Teks balik ke English.
+  Backup asli juga tersimpan di luar paket ini:
+    C:\Ouput Shiro\Multi agent mod bahasa\backup\
+
+CATATAN
+  - Yang diterjemahin: dialog, jurnal/buku catatan, deskripsi item, keyword,
+    tutorial, pesan Messenger, post Web/X, quest tip. Total 6.763 string.
+  - Yang TIDAK diterjemahin (memang sengaja): menu, tombol, settings, save/load,
+    nama karakter, nama tempat/ruangan, kode/placeholder/tag.
+  - ~350 key yang cuma ada di tabel locale zh-TW (mis. tabel Story_Tutorial)
+    memang kosong di locale English dari sananya, jadi tetap kosong di mod ini.
+  - Tidak ada file .exe yang disentuh/dijalankan, folder game asli tidak diubah
+    selama pengerjaan. Semua file mod ada di paket ini.

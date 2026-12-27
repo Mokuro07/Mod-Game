@@ -1,0 +1,2946 @@
+string_tables/0_001.json::0_intro_19 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Tutorial'
+  FIN 'Tutorial'
+string_tables/0_001.json::0_FrontDesk_11 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ugh..."'
+  FIN '"Ugh..."'
+string_tables/0_001.json::0_MeetIori_20 | ["glosarium: 'Cute Coworker' -> 'Cute Coworker'"]
+  SRC '"Nice to meet you. Wow... So lucky to have such a <link=Key_FemaleCoWorker>cute coworker</link> like you."'
+  FIN '"Senang kenal kamu. Wah... Beruntung banget dapat <link=Key_FemaleCoWorker>rekan kerja cantik</link> kayak kamu."'
+string_tables/0_001.json::0_MeetRin_19 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"She\'s super strict with the employees... Everyone\'s scared of her."'
+  FIN '"Dia galak banget sama karyawan... Semua takut sama dia."'
+string_tables/0_001.json::0_ask_iori_sound_4 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Mmh... Oooo... Yeaahh...'
+  FIN 'Mmh... Oooo... Yeaahh...'
+string_tables/0_001.json::0_Himari_OfficeH_3 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaahh...*moan*..."'
+  FIN '"Haaahh...*moan*..."'
+string_tables/0_001.json::0_Himari_OfficeH_14 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Whose fault is that... *MOAN*... You never satisfy me..."'
+  FIN '"Salah siapa... *MOAN*... Kamu gak pernah memuaskanku..."'
+string_tables/0_001.json::0_Himari_OfficeH_30 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'moan' -> 'erangan'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"I\'m...*moan*...about to cum..."'
+  FIN '"Aku...*moan*...hampir muncrat..."'
+string_tables/0_001.json::0_Himari_OfficeH_37 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"I\'m gonna...cum soon..."'
+  FIN '"Aku...mau muncrat..."'
+string_tables/0_001.json::0_Himari_OfficeH_42 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m gonna cum!"'
+  FIN '"Aku mau muncrat!"'
+string_tables/0_001.json::0_Himari_OfficeH_43 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaahhhh! Yaaaaaa~~~❤"'
+  FIN '"Haaahhhh! Yaaaaaa~~~❤"'
+string_tables/0_001.json::0_Himari_OfficeH_44 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah...*GASP*..."'
+  FIN '"Haaah...*GASP*..."'
+string_tables/0_001.json::tarenSaikyuu_intro_9 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*shudder*..."'
+  FIN '"...*shudder*..."'
+string_tables/0_001.json::0_iori_balcony_pump_off_talk_7 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ah... Ah... ACHOO!"'
+  FIN '"Ah... Ah... ACHOO!"'
+string_tables/0_001.json::0_iori_clothesreturn_0 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ah... Ah... ACHOO!"'
+  FIN '"Ah... Ah... ACHOO!"'
+string_tables/0_001.json::1_Iori_HolywaterGathering_1 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Mmh... Nghh...'
+  FIN 'Mmh... Nghh...'
+string_tables/0_001.json::1_Iori_Ann_Fight_13 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Iori!'
+  FIN 'Iori!'
+string_tables/0_001.json::1_Ann_Suicide_1 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Iori...'
+  FIN 'Iori...'
+string_tables/0_001.json::1_fake_ceremony_11 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*A-hem*..."'
+  FIN '"...*A-hem*..."'
+string_tables/0_001.json::1_fake_ceremony_44 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Iori!"'
+  FIN '"Iori!"'
+string_tables/0_001.json::ann_hospital_sex_9 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Don\'t...*moan*...push your luck..."'
+  FIN '"Jangan... *moan*... nekat..."'
+string_tables/0_001.json::ann_hospital_sex_21 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"G-gah!"'
+  FIN '"G-gah!"'
+string_tables/0_001.json::ann_hospital_sex_27 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaa...*moan*..."'
+  FIN '"Haaa... *moan*..."'
+string_tables/0_001.json::ann_hospital_sex_36 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"I—told—you—t-to stop! *MOAN*"'
+  FIN '"Aku—bilang—k-kamu—berhenti! *MOAN*"'
+string_tables/0_001.json::ann_hospital_sex_51 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Who are you calling...a b-bitch...*moan*"'
+  FIN '"Siapa yang kamu sebut... j-jalang... *moan*"'
+string_tables/0_001.json::ann_hospital_sex_56 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gaah! *MOAN*"'
+  FIN '"Gaah! *MOAN*"'
+string_tables/0_001.json::ann_hospital_sex_59 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gynghhh..."'
+  FIN '"Gynghhh..."'
+string_tables/0_001.json::ann_hospital_sex_60 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ohhhh! Ohhhh... AH!!!"'
+  FIN '"Ohhhh! Ohhhh... AH!!!"'
+string_tables/0_001.json::ann_hospital_sex_61 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hnggg..."'
+  FIN '"Hnggg..."'
+string_tables/0_001.json::ann_hospital_sex_62 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaaaaa... Oooo..."'
+  FIN '"Haaaaaaa... Oooo..."'
+string_tables/0_001.json::ann_hospital_sex_63 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*"'
+  FIN '"*MOAN*"'
+string_tables/0_001.json::ann_hospital_sex_64 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gughh..."'
+  FIN '"Gughh..."'
+string_tables/0_001.json::ann_hospital_sex_67 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"Don\'t tell me...you\'re about to cum?"'
+  FIN '"Jangan bilang... kamu mau muncrat?"'
+string_tables/0_001.json::ann_hospital_sex_69 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Just from this? You could...*moan*...never satisfy me..."'
+  FIN '"Cuma gini? Kamu... *moan*... nggak akan pernah bisa memuaskanku..."'
+string_tables/0_001.json::ann_hospital_sex_71 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"So just hurry up and cum already...and end this bullshit..."'
+  FIN '"Jadi cepetan muncrat... dan akhiri omong kosong ini..."'
+string_tables/0_001.json::ann_hospital_sex_72 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*gasp*...*moan*..."'
+  FIN '"*gasp*... *moan*..."'
+string_tables/0_001.json::ann_hospital_sex_76 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'moan' -> 'erangan'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Who said you could...*MOAN*...cum inside me..."'
+  FIN '"Siapa bilang kamu boleh... *MOAN*... muncrat di dalamku..."'
+string_tables/0_001.json::ann_hospital_sex_80 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gaaaaaaaaah—!!! ❤"'
+  FIN '"Gaaaaaaaaah—!!! ❤"'
+string_tables/0_001.json::ann_hospital_sex_83 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"F-fuckkk! *MOANNN*... Haaaa..."'
+  FIN '"F-fuckkk! *MOANNN*... Haaaa..."'
+string_tables/0_001.json::iori_hospital_sex_1 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmh... Gynghh..."'
+  FIN '"Mmh... Gynghh..."'
+string_tables/0_001.json::iori_hospital_sex_3 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mwah*... Mmm..."'
+  FIN '"*mwah*... Mmm..."'
+string_tables/0_001.json::iori_hospital_sex_11 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Iori..."'
+  FIN '"Iori..."'
+string_tables/0_001.json::iori_hospital_sex_18 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/0_001.json::iori_hospital_sex_26 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/0_001.json::iori_hospital_sex_38 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"We only ever...*moan*..."'
+  FIN '"Kami cuma pernah... *moan*..."'
+string_tables/0_001.json::iori_hospital_sex_48 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahh... Nggnh..."'
+  FIN '"Ahh... Nggnh..."'
+string_tables/0_001.json::iori_hospital_sex_52 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Ahhh...*moan*..."'
+  FIN '"Ahhh... *moan*..."'
+string_tables/0_001.json::iori_hospital_sex_54 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Thinking about Dad listening to us do something like this...*MOAN*..."'
+  FIN '"Mikir kalau Ayah dengar kita ngelakuin kayak gini... *MOAN*..."'
+string_tables/0_001.json::iori_hospital_sex_68 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahh... Mmm..."'
+  FIN '"Ahh... Mmm..."'
+string_tables/0_001.json::iori_hospital_sex_70 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmh... Yeahhh..."'
+  FIN '"Mmh... Yeahhh..."'
+string_tables/0_001.json::iori_hospital_sex_72 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"I c-can\'t...*moan*..."'
+  FIN '"A-aku nggak bisa... *moan*..."'
+string_tables/0_001.json::iori_hospital_sex_77 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan*... I th-think it just sped up..."'
+  FIN '"*moan*... Kayaknya barusan makin cepat..."'
+string_tables/0_001.json::iori_hospital_sex_82 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ohhh... Ohhh! Ohhh, fuckk!!!"'
+  FIN '"Ohhh... Ohhh! Ohhh, fuckk!!!"'
+string_tables/0_001.json::iori_hospital_sex_84 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan*"'
+  FIN '"*moan*"'
+string_tables/0_001.json::iori_hospital_sex_86 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahh..."'
+  FIN '"Ahh..."'
+string_tables/0_001.json::iori_hospital_sex_87 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Gynghhh..."'
+  FIN '"Ngh... Gynghhh..."'
+string_tables/0_001.json::iori_hospital_sex_88 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ughh..."'
+  FIN '"Ughh..."'
+string_tables/0_001.json::iori_hospital_sex_89 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhh!"'
+  FIN '"Ahhhh!"'
+string_tables/0_001.json::iori_hospital_sex_91 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"Fuck... I think I\'m gonna cum..."'
+  FIN '"Sial... Kayaknya aku mau muncrat..."'
+string_tables/0_001.json::iori_hospital_sex_95 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan*... Haaaaa!"'
+  FIN '"*moan*... Haaaaa!"'
+string_tables/0_001.json::iori_hospital_sex_96 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhhh!! F-fuckkk!!!! ❤"'
+  FIN '"Ahhhhh!! F-fuckkk!!!! ❤"'
+string_tables/0_001.json::iori_hospital_sex_102 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaa..."'
+  FIN '"Haaa..."'
+string_tables/0_001.json::iori_ann_holywater_sex_16 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhh..."'
+  FIN '"Ahhhh..."'
+string_tables/0_001.json::iori_ann_holywater_sex_22 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moannn*"'
+  FIN '"*moannn*"'
+string_tables/0_001.json::iori_ann_holywater_sex_37 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaaaa...*moan*..."'
+  FIN '"Haaaaa... *moan*..."'
+string_tables/0_001.json::iori_ann_holywater_sex_39 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"And...*moan*...you look way cuter than me..."'
+  FIN '"Dan... *moan*... kamu jauh lebih imut dari aku..."'
+string_tables/0_001.json::iori_ann_holywater_sex_49 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"Just seeing that expression is enough to make me almost cum..."'
+  FIN '"Cuma lihat ekspresi itu aja aku hampir muncrat..."'
+string_tables/0_001.json::iori_ann_holywater_sex_52 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahh... Iori..."'
+  FIN '"Ahh... Iori..."'
+string_tables/0_001.json::iori_ann_holywater_sex_65 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gaaaaah! *MOANNN*"'
+  FIN '"Gaaaaah! *MOANNN*"'
+string_tables/0_001.json::iori_ann_holywater_sex_67 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Iori\'s actually...*MOAN*...trembling all over from pleasure..."'
+  FIN '"Iori beneran... *MOAN*... gemetar sekujur tubuh karena nikmat..."'
+string_tables/0_001.json::iori_ann_holywater_sex_74 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum with me' -> 'keluar bareng aku'"]
+  SRC '"...and cum with me."'
+  FIN '"...dan muncrat bareng aku."'
+string_tables/0_001.json::iori_ann_holywater_sex_75 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I c-c-can\'t! I\'m really gonna cum!!!"'
+  FIN '"A-aku nggak bisa! Aku beneran mau muncrat!!!"'
+string_tables/0_001.json::iori_ann_holywater_sex_78 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Ohhhhh!!! Yaaaa!!! ❤"'
+  FIN '"*MOAN*... Ohhhhh!!! Yaaaa!!! ❤"'
+string_tables/0_001.json::ann_pillow_sex_0 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/0_001.json::ann_pillow_sex_3 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Iori, Iori, Iori, Iori..."'
+  FIN '"Iori, Iori, Iori, Iori..."'
+string_tables/0_001.json::ann_pillow_sex_4 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhh..."'
+  FIN '"Ahhh..."'
+string_tables/0_001.json::ann_pillow_sex_13 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"...two people enjoy together...*moan*"'
+  FIN '"...yang dinikmati dua orang bareng... *moan*"'
+string_tables/0_001.json::ann_pillow_sex_20 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmm..."'
+  FIN '"Mmmm..."'
+string_tables/0_001.json::ann_pillow_sex_26 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Guhhhh...*MOAN*"'
+  FIN '"Guhhhh... *MOAN*"'
+string_tables/0_001.json::ann_pillow_sex_34 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*gasp*...*moan*..."'
+  FIN '"*gasp*... *moan*..."'
+string_tables/0_001.json::ann_pillow_sex_36 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moannnn*... Yeahhhh..."'
+  FIN '"*moannnn*... Yeahhhh..."'
+string_tables/0_001.json::ann_pillow_sex_39 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Every time we have sex...*moan*...I say such sappy stuff..."'
+  FIN '"Tiap kali kita seks... *moan*... aku ngomong hal cengeng kayak gitu..."'
+string_tables/0_001.json::ann_pillow_sex_41 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"I feel like... Yessss... I could cum at any second..."'
+  FIN '"Rasanya... Yaa... Aku bisa muncrat kapan saja..."'
+string_tables/0_001.json::ann_pillow_sex_44 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"I\'m gonna...*gasp*...cum with you, Iori..."'
+  FIN '"Aku bakal... *gasp*... muncrat bareng kamu, Iori..."'
+string_tables/0_001.json::ann_pillow_sex_45 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m really...g-gonna cum..."'
+  FIN '"Aku beneran... b-bakal muncrat..."'
+string_tables/0_001.json::ann_pillow_sex_49 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'made me cum' -> 'bikin aku keluar'"]
+  SRC '"Iori...made me cum..."'
+  FIN '"Iori... bikin aku muncrat..."'
+string_tables/0_001.json::fake_ceremony_sex_025 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah... Ahh..."'
+  FIN '"Haaah... Ahh..."'
+string_tables/0_001.json::fake_ceremony_sex_027 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Haaah..."'
+  FIN '"Mmm... Haaah..."'
+string_tables/0_001.json::fake_ceremony_sex_030 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Could you...*moan*...just not touch Iori?"'
+  FIN '"Bisakah kamu... *moan*... nggak nyentuh Iori?"'
+string_tables/0_001.json::fake_ceremony_sex_036 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Gynghhh..."'
+  FIN '"Mmm... Gynghhh..."'
+string_tables/0_001.json::fake_ceremony_sex_037 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"I-Iori..."'
+  FIN '"I-Iori..."'
+string_tables/0_001.json::fake_ceremony_sex_045 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaa... Mmm..."'
+  FIN '"Haaaa... Mmm..."'
+string_tables/0_001.json::fake_ceremony_sex_052 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhh..."'
+  FIN '"Ahhhh..."'
+string_tables/0_001.json::fake_ceremony_sex_053 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/0_001.json::fake_ceremony_sex_056 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah... Haaah..."'
+  FIN '"Haaah... Haaah..."'
+string_tables/0_001.json::fake_ceremony_sex_061 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Every thrust...*MOAN..."'
+  FIN '"Tiap tusukan... *MOAN..."'
+string_tables/0_001.json::fake_ceremony_sex_063 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah... Mmm..."'
+  FIN '"Haaah... Mmm..."'
+string_tables/0_001.json::fake_ceremony_sex_065 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Ooooo..."'
+  FIN '"Mmm... Ooooo..."'
+string_tables/0_001.json::fake_ceremony_sex_073 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hnggg..."'
+  FIN '"Hnggg..."'
+string_tables/0_001.json::fake_ceremony_sex_082 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Iori..."'
+  FIN '"Iori..."'
+string_tables/0_001.json::fake_ceremony_sex_083 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Ooooo..."'
+  FIN '"Mmm... Ooooo..."'
+string_tables/0_001.json::fake_ceremony_sex_085 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"You look...*moan*...really happy too, Ann..."'
+  FIN '"Kamu kelihatan... *moan*... bahagia banget juga, Ann..."'
+string_tables/0_001.json::fake_ceremony_sex_092 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm—!!"'
+  FIN '"Mmm—!!"'
+string_tables/0_001.json::fake_ceremony_sex_095 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gaaaah..."'
+  FIN '"Gaaaah..."'
+string_tables/0_001.json::fake_ceremony_sex_098 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hah... Haaah... Mmm... Ahh..."'
+  FIN '"Hah... Haaah... Mmm... Ahh..."'
+string_tables/0_001.json::fake_ceremony_sex_099 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"...*MOAN*... Hnghhh..."'
+  FIN '"...*MOAN*... Hnghhh..."'
+string_tables/0_001.json::fake_ceremony_sex_101 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Eeeee!"'
+  FIN '"Eeeee!"'
+string_tables/0_001.json::fake_ceremony_sex_102 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gynghhh... Haaah..."'
+  FIN '"Gynghhh... Haaah..."'
+string_tables/0_001.json::fake_ceremony_sex_103 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaaaaa... Oooo!"'
+  FIN '"Haaaaaaa... Oooo!"'
+string_tables/0_001.json::fake_ceremony_sex_104 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahh... Mmm... Yeahhhh..."'
+  FIN '"Ahh... Mmm... Yeahhhh..."'
+string_tables/0_001.json::fake_ceremony_sex_106 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m...gonna cum..."'
+  FIN '"Aku... mau muncrat..."'
+string_tables/0_001.json::fake_ceremony_sex_107 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmm—❤"'
+  FIN '"Mmmmmm—❤"'
+string_tables/0_001.json::fake_ceremony_sex_118 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah... Iori..."'
+  FIN '"Haaah... Iori..."'
+string_tables/0_001.json::iori_sleepH_002 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Zzz..."'
+  FIN '"Zzz..."'
+string_tables/0_001.json::iori_sleepH_010 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/0_001.json::iori_sleepH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/0_001.json::iori_sleepH_014 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahh..."'
+  FIN '"Ahh..."'
+string_tables/0_001.json::iori_sleepH_020 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnh..."'
+  FIN '"Nnh..."'
+string_tables/0_001.json::iori_sleepH_026 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hnggg..."'
+  FIN '"Hnggg..."'
+string_tables/0_001.json::iori_sleepH_028 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/0_001.json::iori_sleepH_036 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Ahh..."'
+  FIN '"Mmm... Ahh..."'
+string_tables/0_001.json::iori_sleepH_037 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah... Nngh... Mmm..."'
+  FIN '"Haaah... Nngh... Mmm..."'
+string_tables/0_001.json::iori_sleepH_038 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Haaah..."'
+  FIN '"Mmm... Haaah..."'
+string_tables/0_001.json::iori_sleepH_039 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Oooo... Haaah... Ahh..."'
+  FIN '"Oooo... Haaah... Ahh..."'
+string_tables/0_001.json::iori_sleepH_040 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nghhh... Haaah..."'
+  FIN '"Nghhh... Haaah..."'
+string_tables/0_001.json::iori_sleepH_041 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Mmm... *MOAN*... Haaah... Ahh..."'
+  FIN '"Mmm... *MOAN*... Haaah... Ahh..."'
+string_tables/0_001.json::iori_sleepH_046 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m...gonna cum..."'
+  FIN '"Aku... mau muncrat..."'
+string_tables/0_001.json::iori_sleepH_047 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Haaah—"'
+  FIN '"Mmm... Haaah—"'
+string_tables/0_001.json::iori_sleepH_048 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC "As I cum inside her, Iori's body convulses violently, as if she's also reached orgasm."
+  FIN 'Saat aku muncrat di dalamnya, tubuh Iori kejang hebat, seolah dia juga orgasme.'
+string_tables/0_001.json::iori_sleepH_049 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*moannnn*..."'
+  FIN '"...*moannnn*..."'
+string_tables/0_001.json::ann_sleepH_002 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...zzZZzZZzz..."'
+  FIN '"...zzZZzZZzz..."'
+string_tables/0_001.json::ann_sleepH_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/0_001.json::ann_sleepH_012 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah... Iori..."'
+  FIN '"Haaah... Iori..."'
+string_tables/0_001.json::ann_sleepH_021 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnh..."'
+  FIN '"Nnh..."'
+string_tables/0_001.json::ann_sleepH_023 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Iori..."'
+  FIN '"Iori..."'
+string_tables/0_001.json::ann_sleepH_028 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hnggg..."'
+  FIN '"Hnggg..."'
+string_tables/0_001.json::ann_sleepH_030 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahh..."'
+  FIN '"Ahh..."'
+string_tables/0_001.json::ann_sleepH_032 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'make me cum' -> 'bikin aku keluar'"]
+  SRC '"Iori\'s...about to make me cum..."'
+  FIN '"Iori...hampir bikin aku muncrat..."'
+string_tables/0_001.json::ann_sleepH_037 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hah...*gasp*... Mmm..."'
+  FIN '"Hah...*gasp*... Mmm..."'
+string_tables/0_001.json::ann_sleepH_038 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaahh...*moan*..."'
+  FIN '"Haaahh...*moan*..."'
+string_tables/0_001.json::ann_sleepH_039 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nngh... Haaah..."'
+  FIN '"Nngh... Haaah..."'
+string_tables/0_001.json::ann_sleepH_040 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhhh... Nngh..."'
+  FIN '"Ahhhhh... Nngh..."'
+string_tables/0_001.json::ann_sleepH_041 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Gynghhh..."'
+  FIN '"Mmm... Gynghhh..."'
+string_tables/0_001.json::ann_sleepH_042 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Yaaaaa..."'
+  FIN '"Yaaaaa..."'
+string_tables/0_001.json::ann_sleepH_046 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmm—!!!"'
+  FIN '"Mmmmmm—!!!"'
+string_tables/0_001.json::ann_sleepH_048 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*moannnn*..."'
+  FIN '"...*moannnn*..."'
+string_tables/0_001.json::iori_elevatorH_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Eeeee—!!!"'
+  FIN '"Eeeee—!!!"'
+string_tables/0_001.json::iori_elevatorH_016 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*moannnn*..."'
+  FIN '"...*moannnn*..."'
+string_tables/0_001.json::iori_elevatorH_018 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Yaaaaa..."'
+  FIN '"Yaaaaa..."'
+string_tables/0_001.json::iori_elevatorH_021 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/0_001.json::iori_elevatorH_024 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnh... Aaah..."'
+  FIN '"Nnnh... Aaah..."'
+string_tables/0_001.json::iori_elevatorH_025 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah...*gasp*... Haaa... Nnnh..."'
+  FIN '"Haaah...*gasp*... Haaa... Nnnh..."'
+string_tables/0_001.json::iori_elevatorH_026 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nngh... Haaaa..."'
+  FIN '"Nngh... Haaaa..."'
+string_tables/0_001.json::iori_elevatorH_027 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Haaah...*moannn*... Haaaah..."'
+  FIN '"Ngh... Haaah...*moannn*... Haaaah..."'
+string_tables/0_001.json::iori_elevatorH_029 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Haaah..."'
+  FIN '"Ngh... Haaah..."'
+string_tables/0_001.json::iori_elevatorH_032 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph!"'
+  FIN '"Mmmph!"'
+string_tables/0_001.json::iori_elevatorH_033 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnh..."'
+  FIN '"Mmmnh..."'
+string_tables/0_001.json::iori_elevatorH_035 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*Lickkk*... *slurp*... Nnnh... *sluuurp*..."'
+  FIN '"*Lickkk*... *slurp*... Nnnh... *sluuurp*..."'
+string_tables/0_001.json::iori_elevatorH_036 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*Smooch*... *Lick*... Nnnh... Haaah..."'
+  FIN '"*Smooch*... *Lick*... Nnnh... Haaah..."'
+string_tables/0_001.json::iori_elevatorH_037 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*Suckkk*... Nnnh... *Slurppp*—!"'
+  FIN '"*Suckkk*... Nnnh... *Slurppp*—!"'
+string_tables/0_001.json::iori_elevatorH_038 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*Suck*... *Slurp*..."'
+  FIN '"*Suck*... *Slurp*..."'
+string_tables/0_001.json::iori_elevatorH_039 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Nnhaaah... *SLURP*..."'
+  FIN '"Mmm... Nnhaaah... *SLURP*..."'
+string_tables/0_001.json::iori_elevatorH_040 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*Lickkk*... Gynghhh...*moannn*..."'
+  FIN '"*Lickkk*... Gynghhh...*moannn*..."'
+string_tables/0_001.json::iori_elevatorH_043 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnh... *SLURPPP*..."'
+  FIN '"Mmmnh... *SLURPPP*..."'
+string_tables/0_001.json::iori_elevatorH_044 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnngaaaah—❤"'
+  FIN '"Nnnnngaaaah—❤"'
+string_tables/0_001.json::iori_elevatorH_046 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/0_001.json::iori_elevatorH_056 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Eeeee—!!!"'
+  FIN '"Eeeee—!!!"'
+string_tables/0_001.json::iori_elevatorH_065 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*moannnn*..."'
+  FIN '"...*moannnn*..."'
+string_tables/0_001.json::iori_elevatorH_067 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Yaaaaa..."'
+  FIN '"Yaaaaa..."'
+string_tables/0_001.json::iori_elevatorH_070 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaa..."'
+  FIN '"Haaa..."'
+string_tables/0_001.json::iori_elevatorH_073 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnh... Aaah..."'
+  FIN '"Nnnh... Aaah..."'
+string_tables/0_001.json::iori_elevatorH_074 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah...*gasp*... Haaa... Nnnh..."'
+  FIN '"Haaah...*gasp*... Haaa... Nnnh..."'
+string_tables/0_001.json::iori_elevatorH_075 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nngh... Haaaa..."'
+  FIN '"Nngh... Haaaa..."'
+string_tables/0_001.json::iori_elevatorH_076 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Haaah...*moannn*... Haaaah..."'
+  FIN '"Ngh... Haaah...*moannn*... Haaaah..."'
+string_tables/0_001.json::iori_elevatorH_077 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Haaah... Nnnh... Ngh..."'
+  FIN '"Ngh... Haaah... Nnnh... Ngh..."'
+string_tables/0_001.json::iori_elevatorH_078 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaah...*gasp*... Hynghhh... Haaah..."'
+  FIN '"Haaaah...*gasp*... Hynghhh... Haaah..."'
+string_tables/0_001.json::iori_elevatorH_079 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnh... Haaah... Nngh... Nnnh..."'
+  FIN '"Nnnh... Haaah... Nngh... Nnnh..."'
+string_tables/0_001.json::iori_elevatorH_082 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Aaah... Mmmnh...*MOAN*... Haaaah..."'
+  FIN '"Aaah... Mmmnh...*MOAN*... Haaaah..."'
+string_tables/0_001.json::iori_elevatorH_083 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnngaaaah—❤"'
+  FIN '"Nnnnngaaaah—❤"'
+string_tables/0_001.json::iori_elevatorH_085 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaa..."'
+  FIN '"Haaa..."'
+string_tables/0_001.json::iori_doubleH_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaa..."'
+  FIN '"Haaa..."'
+string_tables/0_001.json::iori_doubleH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnh... Haaaah..."'
+  FIN '"Nnnh... Haaaah..."'
+string_tables/0_001.json::iori_doubleH_014 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnh...*moannn*... Haaaah..."'
+  FIN '"Nnnh...*moannn*... Haaaah..."'
+string_tables/0_001.json::iori_doubleH_017 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnh... Nnhah... Haaaah..."'
+  FIN '"Mmmnh... Nnhah... Haaaah..."'
+string_tables/0_001.json::iori_doubleH_018 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah... Gynghh..."'
+  FIN '"Haaah... Gynghh..."'
+string_tables/0_001.json::iori_doubleH_021 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'moan' -> 'erangan'", "glosarium: 'let's cum' -> 'keluar bareng'"]
+  SRC '"I want to c-cum with Iori... Let\'s cum...*moan*...together..."'
+  FIN '"Aku pengin m-muncrat bareng Iori... Ayo muncrat...*moan*...barengan..."'
+string_tables/0_001.json::iori_doubleH_023 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnngaaaah—❤"'
+  FIN '"Nnnnngaaaah—❤"'
+string_tables/0_001.json::iori_doubleH_024 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC 'The instant I cum inside Iori, both women climax together.'
+  FIN 'Begitu aku muncrat di dalam Iori, kedua wanita itu orgasme bersamaan.'
+string_tables/0_001.json::iori_doubleH_030 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaah... Nnnh... Haaah..."'
+  FIN '"Haaaah... Nnnh... Haaah..."'
+string_tables/0_001.json::iori_doubleH_035 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnh... Yaaaaa..."'
+  FIN '"Mmmnh... Yaaaaa..."'
+string_tables/0_001.json::iori_doubleH_036 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Nnnh...*MOAN*... So intense... Haaaah..."'
+  FIN '"Nnnh...*MOAN*... Kuat banget... Haaaah..."'
+string_tables/0_001.json::iori_doubleH_037 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hah... Ngh..."'
+  FIN '"Hah... Ngh..."'
+string_tables/0_001.json::iori_doubleH_038 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnh... Yessss..."'
+  FIN '"Nnnh... Yessss..."'
+string_tables/0_001.json::iori_doubleH_042 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gaaaah..."'
+  FIN '"Gaaaah..."'
+string_tables/0_001.json::iori_doubleH_044 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnh... Mmm..."'
+  FIN '"Nnnh... Mmm..."'
+string_tables/0_001.json::iori_doubleH_045 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaaaaa... Oooo!"'
+  FIN '"Haaaaaaa... Oooo!"'
+string_tables/0_001.json::iori_doubleH_046 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"...*MOAN*... Hnghhh..."'
+  FIN '"...*MOAN*... Hnghhh..."'
+string_tables/0_001.json::iori_doubleH_047 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaa..."'
+  FIN '"Haaa..."'
+string_tables/0_001.json::iori_doubleH_050 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'moan' -> 'erangan'", "glosarium: 'let's cum' -> 'keluar bareng'"]
+  SRC '"I want to c-cum with Iori... Let\'s cum...*moan*...together..."'
+  FIN '"Aku pengin m-muncrat bareng Iori... Ayo muncrat...*moan*...barengan..."'
+string_tables/0_001.json::iori_doubleH_052 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnngaaaah—❤"'
+  FIN '"Nnnnngaaaah—❤"'
+string_tables/0_001.json::iori_doubleH_053 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC 'The instant I cum inside Ann, both women climax together.'
+  FIN 'Begitu aku muncrat di dalam Ann, kedua wanita itu orgasme bersamaan.'
+string_tables/0_001.json::iori_doubleH_054 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*moannnn*..."'
+  FIN '"...*moannnn*..."'
+string_tables/0_001.json::iori_doubleH_066 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaah... Nnnh... Haaah..."'
+  FIN '"Haaaah... Nnnh... Haaah..."'
+string_tables/0_001.json::iori_doubleH_069 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnh... Yaaaaa..."'
+  FIN '"Mmmnh... Yaaaaa..."'
+string_tables/0_001.json::iori_doubleH_070 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Nnnh...*MOAN*... So intense... Haaaah..."'
+  FIN '"Nnnh...*MOAN*... Kuat banget... Haaaah..."'
+string_tables/0_001.json::iori_doubleH_071 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hah... Ngh..."'
+  FIN '"Hah... Ngh..."'
+string_tables/0_001.json::iori_doubleH_074 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnh... Nnhah... Haaaah..."'
+  FIN '"Mmmnh... Nnhah... Haaaah..."'
+string_tables/0_001.json::iori_doubleH_076 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah... Gynghh..."'
+  FIN '"Haaah... Gynghh..."'
+string_tables/0_001.json::iori_doubleH_078 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Iori... Let\'s...*moan*..."'
+  FIN '"Iori... Ayo...*moan*..."'
+string_tables/0_001.json::iori_doubleH_079 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum together' -> 'keluar bareng'"]
+  SRC '"...cum together..."'
+  FIN '"...muncrat bareng..."'
+string_tables/0_001.json::iori_doubleH_081 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnngaaaah—❤"'
+  FIN '"Nnnnngaaaah—❤"'
+string_tables/0_001.json::iori_doubleH_084 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Iori..."'
+  FIN '"Iori..."'
+string_tables/0_001.json::iori_doubleH_093 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nngh... Haaah..."'
+  FIN '"Nngh... Haaah..."'
+string_tables/0_001.json::iori_doubleH_097 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaah... Nnnh..."'
+  FIN '"Haaaah... Nnnh..."'
+string_tables/0_001.json::iori_doubleH_100 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Ngh..."'
+  FIN '"Mmm... Ngh..."'
+string_tables/0_001.json::iori_doubleH_102 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gahhh... Haaa..."'
+  FIN '"Gahhh... Haaa..."'
+string_tables/0_001.json::iori_doubleH_103 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhhh... Nngh..."'
+  FIN '"Ahhhhh... Nngh..."'
+string_tables/0_001.json::iori_doubleH_104 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Hynghhh..."'
+  FIN '"Mmmph... Hynghhh..."'
+string_tables/0_001.json::iori_doubleH_105 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hah...*gasp*... Mmm..."'
+  FIN '"Hah...*gasp*... Mmm..."'
+string_tables/0_001.json::iori_doubleH_106 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaahh...*moan*..."'
+  FIN '"Haaahh...*moan*..."'
+string_tables/0_001.json::iori_doubleH_107 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Y-yeahhh... Haaah..."'
+  FIN '"Y-yeahhh... Haaah..."'
+string_tables/0_001.json::iori_doubleH_108 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"Are you gonna cum...?"'
+  FIN '"Kamu mau muncrat...?"'
+string_tables/0_001.json::iori_doubleH_110 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmph—!!!"'
+  FIN '"Mmmmmph—!!!"'
+string_tables/0_001.json::iori_doubleH_115 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*Lickkk*... Gynghhh...*moannn*..."'
+  FIN '"...*Lickkk*... Gynghhh...*moannn*..."'
+string_tables/0_001.json::iori_doubleH_119 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*moannnn*..."'
+  FIN '"...*moannnn*..."'
+string_tables/0_001.json::iori_doubleH_130 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*gurgle*... Gugh..."'
+  FIN '"...*gurgle*... Gugh..."'
+string_tables/0_001.json::iori_doubleH_132 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaa... Mmmmph..."'
+  FIN '"Haaa... Mmmmph..."'
+string_tables/0_001.json::iori_doubleH_133 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nngh... Haaah..."'
+  FIN '"Nngh... Haaah..."'
+string_tables/0_001.json::iori_doubleH_137 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaa... Yaaaaa..."'
+  FIN '"Haaaa... Yaaaaa..."'
+string_tables/0_001.json::iori_doubleH_140 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Ngh..."'
+  FIN '"Mmm... Ngh..."'
+string_tables/0_001.json::iori_doubleH_142 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Y-yeahhhh.."'
+  FIN '"Mmm... Y-yeahhhh.."'
+string_tables/0_001.json::iori_doubleH_143 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhhh... Nngh..."'
+  FIN '"Ahhhhh... Nngh..."'
+string_tables/0_001.json::iori_doubleH_144 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Hynghhh..."'
+  FIN '"Mmmph... Hynghhh..."'
+string_tables/0_001.json::iori_doubleH_145 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaa... Mmmmph..."'
+  FIN '"Haaa... Mmmmph..."'
+string_tables/0_001.json::iori_doubleH_146 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nngh... Haaah..."'
+  FIN '"Nngh... Haaah..."'
+string_tables/0_001.json::iori_doubleH_147 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaa...*moannn*... Ahhhh..."'
+  FIN '"Haaaa...*moannn*... Ahhhh..."'
+string_tables/0_001.json::iori_doubleH_149 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"If you\'re gonna cum, just hurry up and do it..."'
+  FIN '"Kalau mau muncrat, cepetan saja..."'
+string_tables/0_001.json::iori_doubleH_150 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmph—!!!"'
+  FIN '"Mmmmmph—!!!"'
+string_tables/0_001.json::iori_doubleH_156 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*Lickkk*... Gynghhh...*moannn*..."'
+  FIN '"...*Lickkk*... Gynghhh...*moannn*..."'
+string_tables/0_001.json::iori_doubleH_160 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*moannnn*..."'
+  FIN '"...*moannnn*..."'
+string_tables/0_001.json::iori_breastH_004 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/0_001.json::iori_breastH_006 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph..."'
+  FIN '"Mmmph..."'
+string_tables/0_001.json::iori_breastH_012 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"Nngh... Yaaa... Are you gonna cum? Mmm..."'
+  FIN '"Nngh... Yaaa... Mau muncrat? Mmm..."'
+string_tables/0_001.json::iori_breastH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Yaaaaa—!!!"'
+  FIN '"Yaaaaa—!!!"'
+string_tables/0_001.json::iori_breastH_017 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Yaaaaa—!!!"'
+  FIN '"Yaaaaa—!!!"'
+string_tables/0_001.json::iori_breastH_021 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph—!!!!"'
+  FIN '"Mmmph—!!!!"'
+string_tables/0_001.json::iori_footH_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gaaaah..."'
+  FIN '"Gaaaah..."'
+string_tables/0_001.json::iori_footH_005 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaahh...*moan*..."'
+  FIN '"Haaahh...*moan*..."'
+string_tables/0_001.json::iori_footH_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Yaaa..."'
+  FIN '"Ngh... Yaaa..."'
+string_tables/0_001.json::iori_footH_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Yessss..."'
+  FIN '"Mmm... Yessss..."'
+string_tables/0_001.json::iori_footH_011 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Unghhh... Ngh... Haaah..."'
+  FIN '"Unghhh... Ngh... Haaah..."'
+string_tables/0_001.json::iori_footH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ooooo... Mmmmph..."'
+  FIN '"Ooooo... Mmmmph..."'
+string_tables/0_001.json::iori_footH_016 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Yaaaaaa—!!!"'
+  FIN '"Yaaaaaa—!!!"'
+string_tables/0_001.json::iori_trueH_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Nnnh..."'
+  FIN '"Ngh... Nnnh..."'
+string_tables/0_001.json::iori_trueH_004 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Unghhh... Nnhah..."'
+  FIN '"Unghhh... Nnhah..."'
+string_tables/0_001.json::iori_trueH_006 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Harder...*moan*..."'
+  FIN '"Lebih keras...*moan*..."'
+string_tables/0_001.json::iori_trueH_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah... Mmm..."'
+  FIN '"Haaah... Mmm..."'
+string_tables/0_001.json::iori_trueH_008 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhhh... Nngh..."'
+  FIN '"Ahhhhh... Nngh..."'
+string_tables/0_001.json::iori_trueH_010 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Y-yeahhh...*moannn*..."'
+  FIN '"Y-yeahhh...*moannn*..."'
+string_tables/0_001.json::iori_trueH_012 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaa... Ooooo..."'
+  FIN '"Haaaa... Ooooo..."'
+string_tables/0_001.json::iori_trueH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Y-yaaaa...*gasp*..."'
+  FIN '"Y-yaaaa...*gasp*..."'
+string_tables/0_001.json::iori_trueH_014 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gynghh... Ahhhh..."'
+  FIN '"Gynghh... Ahhhh..."'
+string_tables/0_001.json::iori_trueH_016 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/0_001.json::iori_trueH_019 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnnngaaaaaah—❤"'
+  FIN '"Nnnnnngaaaaaah—❤"'
+string_tables/0_001.json::ann_footH_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/0_001.json::ann_footH_005 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nngh... Oooo..."'
+  FIN '"Nngh... Oooo..."'
+string_tables/0_001.json::ann_footH_012 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Ooooo... It\'s getting even harder. You pervert...*moan*..."'
+  FIN '"Ooooo... Makin keras saja. Dasar cabul...*moan*..."'
+string_tables/0_001.json::ann_footH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Unghhh..."'
+  FIN '"Unghhh..."'
+string_tables/0_001.json::ann_footH_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gahhh... Haaa..."'
+  FIN '"Gahhh... Haaa..."'
+string_tables/0_001.json::ann_footH_017 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Yesss..."'
+  FIN '"Mmm... Yesss..."'
+string_tables/0_001.json::ann_footH_018 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'want to cum' -> 'pengen keluar'"]
+  SRC '"If you want to cum, just do it..."'
+  FIN '"Kalau mau muncrat, ya muncrat saja..."'
+string_tables/0_001.json::ann_footH_019 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Oooooo—!!!!"'
+  FIN '"Oooooo—!!!!"'
+string_tables/0_001.json::ann_footH_021 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hmph..."'
+  FIN '"Hmph..."'
+string_tables/0_001.json::ann_breastH_002 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Y-yeahhh...*moannn*..."'
+  FIN '"Y-yeahhh...*moannn*..."'
+string_tables/0_001.json::ann_breastH_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ohhhh... Ahhhh..."'
+  FIN '"Ohhhh... Ahhhh..."'
+string_tables/0_001.json::ann_breastH_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Yaaaaa..."'
+  FIN '"Yaaaaa..."'
+string_tables/0_001.json::ann_breastH_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Yaaa... Ngh..."'
+  FIN '"Yaaa... Ngh..."'
+string_tables/0_001.json::ann_breastH_011 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gahhh... Ohhhh..."'
+  FIN '"Gahhh... Ohhhh..."'
+string_tables/0_001.json::ann_breastH_012 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhh..."'
+  FIN '"Ahhh..."'
+string_tables/0_001.json::ann_breastH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hah...*gasp*... Mmm..."'
+  FIN '"Hah...*gasp*... Mmm..."'
+string_tables/0_001.json::ann_breastH_014 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Unghhh..."'
+  FIN '"Unghhh..."'
+string_tables/0_001.json::ann_breastH_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaa... Ooooo..."'
+  FIN '"Haaaa... Ooooo..."'
+string_tables/0_001.json::ann_breastH_017 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnh...*moannn*... Haaaah..."'
+  FIN '"Nnnh...*moannn*... Haaaah..."'
+string_tables/0_001.json::ann_breastH_019 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"Then...just cum already..."'
+  FIN '"Kalau begitu...cepat muncrat saja..."'
+string_tables/0_001.json::ann_breastH_020 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Oooooo—!!!!"'
+  FIN '"Oooooo—!!!!"'
+string_tables/0_001.json::ann_breastH_024 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Oooooo—!!!!"'
+  FIN '"Oooooo—!!!!"'
+string_tables/0_001.json::ann_breastH_028 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Oooooo—!!!!"'
+  FIN '"Oooooo—!!!!"'
+string_tables/0_001.json::ann_trueH_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaah...*gasp*..."'
+  FIN '"Aaah...*gasp*..."'
+string_tables/0_001.json::ann_trueH_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Mmmph!"'
+  FIN '"Ngh... Mmmph!"'
+string_tables/0_001.json::ann_trueH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ooooo! Ohhhh..."'
+  FIN '"Ooooo! Ohhhh..."'
+string_tables/0_001.json::ann_trueH_014 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Every thrust...*moan*...is so hard..."'
+  FIN '"Tiap dorongan...*moan*...keras banget..."'
+string_tables/0_001.json::ann_trueH_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhh...*gasp*..."'
+  FIN '"Ahhh...*gasp*..."'
+string_tables/0_001.json::ann_trueH_019 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"...*gasp*... Who said you could cum that much?"'
+  FIN '"...*gasp*... Siapa yang bilang kamu boleh muncrat sebanyak itu?"'
+string_tables/FinalEpisode.json::final_001 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '*squelch*...*squish*...'
+  FIN '*squelch*...*squish*...'
+string_tables/FinalEpisode.json::final_005 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ah... Iori..."'
+  FIN '"Ah... Iori..."'
+string_tables/FinalEpisode.json::final_006 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*squelch*...*squish*..."'
+  FIN '"*squelch*...*squish*..."'
+string_tables/FinalEpisode.json::final_021 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ting Ting?"'
+  FIN '"Ting Ting?"'
+string_tables/FinalEpisode.json::final_123 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaahahahahaaa!"'
+  FIN '"Aaahahahahaaa!"'
+string_tables/FinalEpisode.json::ting_labH_008 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/FinalEpisode.json::ting_labH_024 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hmph..."'
+  FIN '"Hmph..."'
+string_tables/FinalEpisode.json::ting_labH_027 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/FinalEpisode.json::ting_labH_033 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooooan*..."'
+  FIN '"*mooooooan*..."'
+string_tables/FinalEpisode.json::ting_labH_039 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"I want to collect this data...m-myself...*MOAN*..."'
+  FIN '"Aku mau mengumpulkan data ini...s-sendiri...*MOAN*..."'
+string_tables/FinalEpisode.json::ting_labH_042 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaah...*squeal*...Hyaaah...!"'
+  FIN '"Gyaaah...*squeal*...Hyaaah...!"'
+string_tables/FinalEpisode.json::ting_labH_046 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh..."'
+  FIN '"Nnngh..."'
+string_tables/FinalEpisode.json::ting_labH_056 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/FinalEpisode.json::ting_labH_058 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh..."'
+  FIN '"Nnngh..."'
+string_tables/FinalEpisode.json::ting_labH_059 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Gynnngh..."'
+  FIN '"Hyaaah... Gynnngh..."'
+string_tables/FinalEpisode.json::ting_labH_060 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Hyah... Gyaaah... Hynnngh..."'
+  FIN '"Mmm... Hyah... Gyaaah... Hynnngh..."'
+string_tables/FinalEpisode.json::ting_labH_061 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnngh... Hyaaah... Hyaaah..."'
+  FIN '"Nnnngh... Hyaaah... Hyaaah..."'
+string_tables/FinalEpisode.json::ting_labH_062 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Nyaaangh... Dyuuumph..."'
+  FIN '"Hyaaah... Nyaaangh... Dyuuumph..."'
+string_tables/FinalEpisode.json::ting_labH_064 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Aaaah... Gyaaaah...!"'
+  FIN '"Hyaaah... Aaaah... Gyaaaah...!"'
+string_tables/FinalEpisode.json::ting_labH_067 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Nah!"'
+  FIN '"Hyaaah... Nah!"'
+string_tables/FinalEpisode.json::ting_labH_068 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"If you can\'t hold it...just...cum inside me!"'
+  FIN '"Kalau nggak tahan...keluarin...di dalam aku aja!"'
+string_tables/FinalEpisode.json::ting_labH_070 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Aaaah—!!!❤"'
+  FIN '"Nnngh... Aaaah—!!!❤"'
+string_tables/FinalEpisode.json::ting_labH_072 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*pant*...*pant*..."'
+  FIN '"...*pant*...*pant*..."'
+string_tables/FinalEpisode.json::ting_labH_073 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'"]
+  SRC '"I\'ve waited to cum like that for...s-so long... It was incredible..."'
+  FIN '"Aku udah lama banget nunggu muncrat kayak gitu... B-beneran... Luar biasa..."'
+string_tables/FinalEpisode.json::ting_trueH_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh..."'
+  FIN '"Ngh..."'
+string_tables/FinalEpisode.json::ting_trueH_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ah... Nnngh..."'
+  FIN '"Ah... Nnngh..."'
+string_tables/FinalEpisode.json::ting_trueH_017 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Hyaaah..."'
+  FIN '"Ngh... Hyaaah..."'
+string_tables/FinalEpisode.json::ting_trueH_020 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"NNNNNNNGYAAAAAAAAH!"'
+  FIN '"NNNNNNNGYAAAAAAAAH!"'
+string_tables/FinalEpisode.json::ting_trueH_021 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*pant*...*pant*..."'
+  FIN '"...*pant*...*pant*..."'
+string_tables/Himari.json::Itsuki_Intro_016 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"And I\'m the only one who knows everyone\'s roles in this department."'
+  FIN '"Dan hanya saya yang tahu peran setiap orang di departemen ini."'
+string_tables/Himari.json::Itsuki_Intro_024 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"So as long as everyone does their job, things will go smoothly." '
+  FIN '"Jadi selama semua menjalankan tugasnya, semuanya akan lancar."'
+string_tables/Himari.json::Itsuki_shower_004 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Heh..."'
+  FIN '"Heh..."'
+string_tables/Himari.json::sofa_revenge_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnghhh..."'
+  FIN '"Nnnnghhh..."'
+string_tables/Himari.json::sofa_revenge_004 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'"]
+  SRC '"Just slipping it in, and...I already feel like I\'m going to cum...!"'
+  FIN '"Baru masuk, dan... aku sudah merasa mau muncrat...!"'
+string_tables/Himari.json::sofa_revenge_005 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmmh..."'
+  FIN '"Hyaaah... Mmmmh..."'
+string_tables/Himari.json::sofa_revenge_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmmph... Nyynngh!"'
+  FIN '"Hyaaah... Mmmmph... Nyynngh!"'
+string_tables/Himari.json::sofa_revenge_019 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaaaah..."'
+  FIN '"Gyaaaaah..."'
+string_tables/Himari.json::sofa_revenge_021 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ugh... Unngh...!"'
+  FIN '"Ugh... Unngh...!"'
+string_tables/Himari.json::sofa_revenge_028 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Uuuungh... Hyaaah...!"'
+  FIN '"Uuuungh... Hyaaah...!"'
+string_tables/Himari.json::sofa_revenge_032 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmph..."'
+  FIN '"Mmmmph..."'
+string_tables/Himari.json::sofa_revenge_036 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmmh..."'
+  FIN '"Hyaaah... Mmmmh..."'
+string_tables/Himari.json::sofa_revenge_039 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaahh..."'
+  FIN '"Haaahh..."'
+string_tables/Himari.json::sofa_revenge_042 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Hyaaah!"'
+  FIN '"Mmmph... Hyaaah!"'
+string_tables/Himari.json::sofa_revenge_046 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Hyaaah! I love it! I love it...so much! *MOAN*..."'
+  FIN '"Hyaaah! Aku suka! Aku suka...sekali! *MOAN*..."'
+string_tables/Himari.json::sofa_revenge_060 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnyyyaaagghhh...!!! *whimper*"'
+  FIN '"Nnnyyyaaagghhh...!!! *whimper*"'
+string_tables/Himari.json::sofa_revenge_063 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moannnn*..."'
+  FIN '"*moannnn*..."'
+string_tables/Himari.json::sofa_revenge_069 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmmh..."'
+  FIN '"Hyaaah... Mmmmh..."'
+string_tables/Himari.json::sofa_revenge_070 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!"'
+  FIN '"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!"'
+string_tables/Himari.json::sofa_revenge_071 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gasp*...Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!"'
+  FIN '"*gasp*...Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!"'
+string_tables/Himari.json::sofa_revenge_072 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haa...! Haa...! HAAAA!!! Mmmmmph... *moooan*"'
+  FIN '"Haa...! Haa...! HAAAA!!! Mmmmmph... *moooan*"'
+string_tables/Himari.json::sofa_revenge_073 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gymmmmph...! Nuuugh... Mmmmph! Hyaaah... Hyaaah...*whimper*"'
+  FIN '"Gymmmmph...! Nuuugh... Mmmmph! Hyaaah... Hyaaah...*whimper*"'
+string_tables/Himari.json::sofa_revenge_074 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN!!!*"'
+  FIN '"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN!!!*"'
+string_tables/Himari.json::sofa_revenge_081 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaaah! Mmmmph! Gyah!!! Mmmmph... Ah!!!"'
+  FIN '"Hyaaaah! Mmmmph! Gyah!!! Mmmmph... Ah!!!"'
+string_tables/Himari.json::sofa_revenge_083 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmmaaaaaannnghhhhhh....!!!"'
+  FIN '"Mmmmmmaaaaaannnghhhhhh....!!!"'
+string_tables/Himari.json::sofa_revenge_086 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaaa... Ooooo..."'
+  FIN '"Haaaaa... Ooooo..."'
+string_tables/Himari.json::two_way_mirror_002 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moannnn*..."'
+  FIN '"*moannnn*..."'
+string_tables/Himari.json::two_way_mirror_006 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*GASP*... Haaah..."'
+  FIN '"*GASP*... Haaah..."'
+string_tables/Himari.json::two_way_mirror_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaaaah..."'
+  FIN '"Gyaaaaah..."'
+string_tables/Himari.json::two_way_mirror_024 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moannnn*..."'
+  FIN '"*moannnn*..."'
+string_tables/Himari.json::two_way_mirror_025 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaahh..."'
+  FIN '"Haaahh..."'
+string_tables/Himari.json::two_way_mirror_032 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nyuuungh! Mmmmmph...! Hyaaahhh...!"'
+  FIN '"Nyuuungh! Mmmmmph...! Hyaaahhh...!"'
+string_tables/Himari.json::two_way_mirror_049 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Hyaaaahhhh... It\'s better for everyone...like this...!"'
+  FIN '"Hyaaaahhhh... Ini lebih baik untuk semua...seperti ini...!"'
+string_tables/Himari.json::two_way_mirror_059 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaahh..."'
+  FIN '"Haaahh..."'
+string_tables/Himari.json::two_way_mirror_066 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*GASP*... Haaah...."'
+  FIN '"*GASP*... Haaah...."'
+string_tables/Himari.json::two_way_mirror_072 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmm..."'
+  FIN '"Mmmm..."'
+string_tables/Himari.json::two_way_mirror_079 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nuuuungh... Nyaaaah! Ah! Aah! Aaaaaah!!!"'
+  FIN '"Nuuuungh... Nyaaaah! Ah! Aah! Aaaaaah!!!"'
+string_tables/Himari.json::two_way_mirror_080 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuuh... Hyuuungh! Mmmmmph... GYOOOH!"'
+  FIN '"Gyuuuh... Hyuuungh! Mmmmmph... GYOOOH!"'
+string_tables/Himari.json::two_way_mirror_081 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ooooh! Hyyynnngh...! OOOOH! *MOOOOAN!*"'
+  FIN '"Ooooh! Hyyynnngh...! OOOOH! *MOOOOAN!*"'
+string_tables/Himari.json::two_way_mirror_082 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaa... Aw, yeahhhh..."'
+  FIN '"Haaaa... Aw, yeahhhh..."'
+string_tables/Himari.json::two_way_mirror_083 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*whimper*... Gyuuuh... Hyaaah... Hmmmmnygh..."'
+  FIN '"*whimper*... Gyuuuh... Hyaaah... Hmmmmnygh..."'
+string_tables/Himari.json::two_way_mirror_092 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaahh..."'
+  FIN '"Haaahh..."'
+string_tables/Himari.json::two_way_mirror_094 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaahhh... Haa... Mmmmph..."'
+  FIN '"Hyaaahhh... Haa... Mmmmph..."'
+string_tables/Himari.json::two_way_mirror_097 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nyuh! Gyuh! Gyuh! Gyuuuh! Nyaaaah! AH!"'
+  FIN '"Nyuh! Gyuh! Gyuh! Gyuuuh! Nyaaaah! AH!"'
+string_tables/Himari.json::two_way_mirror_098 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyyynnngh... Gyah! Ooh! Oooooh! OH!"'
+  FIN '"Hyyynnngh... Gyah! Ooh! Oooooh! OH!"'
+string_tables/Himari.json::two_way_mirror_101 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'"]
+  SRC '"I can\'t... I\'m... I\'m going to cum...!!!"'
+  FIN '"Aku tidak kuat... Aku... Aku mau muncrat...!!!"'
+string_tables/Himari.json::two_way_mirror_105 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Uh..."'
+  FIN '"Uh..."'
+string_tables/Himari.json::two_way_mirror_107 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaaa... Ooooo..."'
+  FIN '"Haaaaa... Ooooo..."'
+string_tables/Himari.json::two_way_mirror_108 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"The feeling of...being filled up and stretched open...until I cum..."'
+  FIN '"Perasaan...dipenuhi dan diregangkan...sampai aku muncrat..."'
+string_tables/Himari.json::Grifer_security_issue_003 | ["glosarium: 'System' -> 'sistem'"]
+  SRC '"All I can say is that their backend system is absolutely pathetic!"'
+  FIN '"Yang bisa kukatakan, backend mereka benar-benar memprihatinkan!"'
+string_tables/Himari.json::Itsuki_Sleep_001 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Zzz... Zzz..."'
+  FIN '"Zzz... Zzz..."'
+string_tables/Himari.json::Himaru_toy_taak_016 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Himari.json::himari_two_sleepH_002 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...zzZZzzZZzz..."'
+  FIN '"...zzZZzzZZzz..."'
+string_tables/Himari.json::himari_two_sleepH_010 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_two_sleepH_014 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'"]
+  SRC '"I\'ve barely even moved, and...I already feel like I\'m going to cum!"'
+  FIN '"Belum seberapa kugerakkan, dan...aku sudah merasa mau muncrat!"'
+string_tables/Himari.json::himari_two_sleepH_015 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'urge to cum' -> 'tahan pengen keluar'"]
+  SRC 'I fight the urge to cum, and slowly start thrusting.'
+  FIN 'Aku melawan dorongan buat muncrat, lalu perlahan mulai mendorong.'
+string_tables/Himari.json::himari_two_sleepH_016 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmm..."'
+  FIN '"Mmmmm..."'
+string_tables/Himari.json::himari_two_sleepH_018 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_two_sleepH_023 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhh!"'
+  FIN '"Ahhhh!"'
+string_tables/Himari.json::himari_two_sleepH_035 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*whimper*... Nnngh... Aaah..."'
+  FIN '"*whimper*... Nnngh... Aaah..."'
+string_tables/Himari.json::himari_two_sleepH_036 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmm..."'
+  FIN '"Mmmmm..."'
+string_tables/Himari.json::himari_two_sleepH_038 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_two_sleepH_039 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph..."'
+  FIN '"Mmmph..."'
+string_tables/Himari.json::himari_two_sleepH_040 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Himari.json::himari_two_sleepH_043 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Honey... C-cum inside me..."'
+  FIN '"Sayang... M-muncrat di dalam aku..."'
+string_tables/Himari.json::himari_two_sleepH_044 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_two_sleepH_046 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph...!❤"'
+  FIN '"Mmmph...!❤"'
+string_tables/Himari.json::himari_two_sleepH_048 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_sleepH_051 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...zzZZzzZZzz..."'
+  FIN '"...zzZZzzZZzz..."'
+string_tables/Himari.json::himari_sleepH_057 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_sleepH_061 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'"]
+  SRC '"I\'ve barely even moved, and...I already feel like I\'m going to cum!"'
+  FIN '"Belum seberapa kugerakkan, dan...aku sudah merasa mau muncrat!"'
+string_tables/Himari.json::himari_sleepH_062 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'urge to cum' -> 'tahan pengen keluar'"]
+  SRC 'I fight the urge to cum, and slowly start thrusting.'
+  FIN 'Aku melawan dorongan buat muncrat, lalu perlahan mulai mendorong.'
+string_tables/Himari.json::himari_sleepH_063 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmm..."'
+  FIN '"Mmmmm..."'
+string_tables/Himari.json::himari_sleepH_065 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_sleepH_070 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhh!"'
+  FIN '"Ahhhh!"'
+string_tables/Himari.json::himari_sleepH_081 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*whimper*... Nnngh... Aaah..."'
+  FIN '"*whimper*... Nnngh... Aaah..."'
+string_tables/Himari.json::himari_sleepH_082 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmm..."'
+  FIN '"Mmmmm..."'
+string_tables/Himari.json::himari_sleepH_084 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_sleepH_085 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph..."'
+  FIN '"Mmmph..."'
+string_tables/Himari.json::himari_sleepH_086 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Himari.json::himari_sleepH_089 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Honey... C-cum inside me..."'
+  FIN '"Sayang... M-muncrat di dalam aku..."'
+string_tables/Himari.json::himari_sleepH_090 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_sleepH_092 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph...!❤"'
+  FIN '"Mmmph...!❤"'
+string_tables/Himari.json::himari_sleepH_094 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_elevatorH_001 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Himari.json::himari_elevatorH_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Himari.json::himari_elevatorH_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_elevatorH_017 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gyaaah! ...*moan*..."'
+  FIN '"Gyaaah! ...*moan*..."'
+string_tables/Himari.json::himari_elevatorH_019 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_elevatorH_023 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmmh..."'
+  FIN '"Hyaaah... Mmmmh..."'
+string_tables/Himari.json::himari_elevatorH_024 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!"'
+  FIN '"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!"'
+string_tables/Himari.json::himari_elevatorH_025 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gasp*... Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!"'
+  FIN '"*gasp*... Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!"'
+string_tables/Himari.json::himari_elevatorH_028 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph!"'
+  FIN '"Mmmph!"'
+string_tables/Himari.json::himari_elevatorH_029 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*lick*... Gluuuck! *gag*... Gyuuummmmmmph! ...*sluuuurp*..."'
+  FIN '"...*lick*... Gluuuck! *gag*... Gyuuummmmmmph! ...*sluuuurp*..."'
+string_tables/Himari.json::himari_elevatorH_030 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*lick*... Gluck! ...*gag*... Yaaaa! *slurp*... Schloooooorp!!!"'
+  FIN '"...*lick*... Gluck! ...*gag*... Yaaaa! *slurp*... Schloooooorp!!!"'
+string_tables/Himari.json::himari_elevatorH_031 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*lick*... Gymmmmph... *lick*... *gag*... Hngggg... *slurp*..."'
+  FIN '"...*lick*... Gymmmmph... *lick*... *gag*... Hngggg... *slurp*..."'
+string_tables/Himari.json::himari_elevatorH_032 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmh... Ahh... Mmph... *sluuuuuurp*..."'
+  FIN '"Mmmh... Ahh... Mmph... *sluuuuuurp*..."'
+string_tables/Himari.json::himari_elevatorH_033 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*gag*... Hyaaah... *sluuurp*... Gymmmmmmph... Hyah... *sluuurp*..."'
+  FIN '"...*gag*... Hyaaah... *sluuurp*... Gymmmmmmph... Hyah... *sluuurp*..."'
+string_tables/Himari.json::himari_elevatorH_036 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaaaaaaaaaagh!!!❤"'
+  FIN '"Aaaaaaaaaaagh!!!❤"'
+string_tables/Himari.json::himari_elevatorH_037 | ["glosarium: 'cum' -> 'mani'"]
+  SRC 'My clone and I cum at the same time, filling both her pretty pink mouth and pussy. Our huge, thick loads drip down both her chin and her thighs.'
+  FIN 'Aku dan klonku muncrat bersamaan, memenuhi mulut Himari yang merah muda dan memeknya. Semburan tebal kami menetes di dagu dan pahanya.'
+string_tables/Himari.json::himari_elevatorH_038 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_elevatorH_042 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Himari.json::himari_elevatorH_050 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Himari.json::himari_elevatorH_056 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_elevatorH_058 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gyaaah! ...*moan*..."'
+  FIN '"Gyaaah! ...*moan*..."'
+string_tables/Himari.json::himari_elevatorH_060 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_elevatorH_065 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmmh..."'
+  FIN '"Hyaaah... Mmmmh..."'
+string_tables/Himari.json::himari_elevatorH_066 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!"'
+  FIN '"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!"'
+string_tables/Himari.json::himari_elevatorH_067 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gasp*... Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!"'
+  FIN '"*gasp*... Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!"'
+string_tables/Himari.json::himari_elevatorH_068 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*pant*... Hyaa... Mmmph... *moooan*..."'
+  FIN '"...*pant*... Hyaa... Mmmph... *moooan*..."'
+string_tables/Himari.json::himari_elevatorH_069 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nyuuugh... Mmmmph! Hyaaah... Hyaaah... *whimper*..."'
+  FIN '"Nyuuugh... Mmmmph! Hyaaah... Hyaaah... *whimper*..."'
+string_tables/Himari.json::himari_elevatorH_070 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN*..."'
+  FIN '"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN*..."'
+string_tables/Himari.json::himari_elevatorH_075 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaaaaaaaaaagh!!!❤"'
+  FIN '"Aaaaaaaaaaagh!!!❤"'
+string_tables/Himari.json::himari_elevatorH_077 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_footH_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Ahh..."'
+  FIN '"Mmm... Ahh..."'
+string_tables/Himari.json::himari_footH_005 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaaah... Nnngh..."'
+  FIN '"Gyaaaah... Nnngh..."'
+string_tables/Himari.json::himari_footH_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnh... Ngh..."'
+  FIN '"Mmmnh... Ngh..."'
+string_tables/Himari.json::himari_footH_011 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ooooh... Nnnyah... *moooan*..."'
+  FIN '"Ooooh... Nnnyah... *moooan*..."'
+string_tables/Himari.json::himari_footH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuuh... *MOOOAN*..."'
+  FIN '"Gyuuuh... *MOOOAN*..."'
+string_tables/Himari.json::himari_footH_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmh..."'
+  FIN '"Hyaaah... Mmmh..."'
+string_tables/Himari.json::himari_footH_017 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_footH_018 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahh... Nnngh..."'
+  FIN '"Ahh... Nnngh..."'
+string_tables/Himari.json::himari_footH_019 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"You can cum...whenever you want... *whimper*..."'
+  FIN '"Kamu boleh muncrat...kapan pun kamu mau... *whimper*..."'
+string_tables/Himari.json::himari_footH_020 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmph..."'
+  FIN '"Mmmmph..."'
+string_tables/Himari.json::himari_breastH_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/Himari.json::himari_breastH_004 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Hyaaah..."'
+  FIN '"Nnngh... Hyaaah..."'
+string_tables/Himari.json::himari_breastH_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Ahh..."'
+  FIN '"Mmm... Ahh..."'
+string_tables/Himari.json::himari_breastH_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaaah... Nnngh..."'
+  FIN '"Gyaaaah... Nnngh..."'
+string_tables/Himari.json::himari_breastH_011 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnh... Ngh..."'
+  FIN '"Mmmnh... Ngh..."'
+string_tables/Himari.json::himari_breastH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ooooh... Nnnyah... *moooan*..."'
+  FIN '"Ooooh... Nnnyah... *moooan*..."'
+string_tables/Himari.json::himari_breastH_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuuh... *MOOOAN*..."'
+  FIN '"Gyuuuh... *MOOOAN*..."'
+string_tables/Himari.json::himari_breastH_020 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmph..."'
+  FIN '"Mmmmph..."'
+string_tables/Himari.json::himari_breastH_023 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC "As I'm about to cum, Himari flicks the tip of her tongue against the bulging head of my cock."
+  FIN 'Pas aku hampir muncrat, Himari menyentil ujung lidahnya ke kepala kontolku yang membengkak.'
+string_tables/Himari.json::himari_breastH_024 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmph..."'
+  FIN '"Mmmmph..."'
+string_tables/Himari.json::himari_breastH_027 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmph..."'
+  FIN '"Mmmmph..."'
+string_tables/Himari.json::himari_trueH_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmngh... Nnngh... Aaah..."'
+  FIN '"Mmmngh... Nnngh... Aaah..."'
+string_tables/Himari.json::himari_trueH_004 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ooooh... Nnnyah... *moooan*..."'
+  FIN '"Ooooh... Nnnyah... *moooan*..."'
+string_tables/Himari.json::himari_trueH_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmph... Hyaaaah... Aaah..."'
+  FIN '"Mmmmph... Hyaaaah... Aaah..."'
+string_tables/Himari.json::himari_trueH_008 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahh... Nnngh..."'
+  FIN '"Ahh... Nnngh..."'
+string_tables/Himari.json::himari_trueH_010 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmh..."'
+  FIN '"Hyaaah... Mmmh..."'
+string_tables/Himari.json::himari_trueH_012 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Gyaaah... Mmmph..."'
+  FIN '"Mmmph... Gyaaah... Mmmph..."'
+string_tables/Himari.json::himari_trueH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Nnngh... Gyaah..."'
+  FIN '"Hyaaah... Nnngh... Gyaah..."'
+string_tables/Himari.json::himari_trueH_014 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Aaah..."'
+  FIN '"Mmmph... Aaah..."'
+string_tables/Himari.json::himari_trueH_015 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Ngh... Haaah... S-s-so hot... It feels soooooooo good... *MOAN*..."'
+  FIN '"Ngh... Haaah... P-p-panas... Enaknya baaaaaaaaanget... *MOAN*..."'
+string_tables/Himari.json::himari_trueH_016 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Himari.json::himari_trueH_018 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"Hyaaah... I\'m about to cum! ...*mooooooan*..."'
+  FIN '"Hyaaah... Aku hampir muncrat! ...*mooooooan*..."'
+string_tables/Himari.json::himari_blowjob_005 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuuh... *gag*..."'
+  FIN '"Gyuuuh... *gag*..."'
+string_tables/Himari.json::himari_blowjob_006 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Hyaaah..."'
+  FIN '"Nnngh... Hyaaah..."'
+string_tables/Himari.json::himari_blowjob_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/Himari.json::himari_blowjob_008 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Ahh..."'
+  FIN '"Mmm... Ahh..."'
+string_tables/Himari.json::himari_blowjob_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hymmmmmph... *gulp*... Gyaaah..."'
+  FIN '"Hymmmmmph... *gulp*... Gyaaah..."'
+string_tables/Himari.json::himari_blowjob_010 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaaah... Nnngh..."'
+  FIN '"Gyaaaah... Nnngh..."'
+string_tables/Himari.json::himari_blowjob_011 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*slurp*... Gynngh... Mmmph..."'
+  FIN '"...*slurp*... Gynngh... Mmmph..."'
+string_tables/Himari.json::himari_blowjob_012 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnh... Ngh..."'
+  FIN '"Mmmnh... Ngh..."'
+string_tables/Himari.json::himari_blowjob_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Himari.json::himari_blowjob_017 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ooooh... Nnnyah... *moooan*..."'
+  FIN '"Ooooh... Nnnyah... *moooan*..."'
+string_tables/Himari.json::himari_blowjob_018 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... *slurp*..."'
+  FIN '"Mmmph... *slurp*..."'
+string_tables/Himari.json::himari_blowjob_019 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaah... Mmmph... Pyaaah... *gulp*..."'
+  FIN '"Gyaaah... Mmmph... Pyaaah... *gulp*..."'
+string_tables/Himari.json::himari_blowjob_020 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuuh... *MOOOAN*..."'
+  FIN '"Gyuuuh... *MOOOAN*..."'
+string_tables/Himari.json::himari_blowjob_021 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*sluuuuuurp*... Nyaaah... Mmmph... *gulp*..."'
+  FIN '"*sluuuuuurp*... Nyaaah... Mmmph... *gulp*..."'
+string_tables/Himari.json::himari_blowjob_022 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hynnnngh...!"'
+  FIN '"Hynnnngh...!"'
+string_tables/Himari.json::himari_blowjob_026 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"...*slurp*... Mmmm... Yaaaa... *moan*..."'
+  FIN '"...*slurp*... Mmmm... Yaaaa... *moan*..."'
+string_tables/Himari.json::himari_blowjob_027 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*gag*... Nnyaaah... *slurp*..."'
+  FIN '"...*gag*... Nnyaaah... *slurp*..."'
+string_tables/Himari.json::himari_blowjob_028 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*lick*... Gymmmmph... *lick*... *gag*... Hngggg... *slurp*..."'
+  FIN '"...*lick*... Gymmmmph... *lick*... *gag*... Hngggg... *slurp*..."'
+string_tables/Himari.json::himari_blowjob_029 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Mmmmmph! Gyuuuh... *sluuurp*..."'
+  FIN '"Mmmph... Mmmmmph! Gyuuuh... *sluuurp*..."'
+string_tables/Himari.json::himari_blowjob_032 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hynnnnnghhh!!!"'
+  FIN '"Hynnnnnghhh!!!"'
+string_tables/Himari.json::himari_blowjob_034 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaaaah! ...*gasp*..."'
+  FIN '"Aaaaah! ...*gasp*..."'
+string_tables/Himari.json::blind_h_bed_001 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::blind_h_bed_009 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Hyaaah..."'
+  FIN '"*MOAN*... Hyaaah..."'
+string_tables/Himari.json::blind_h_bed_014 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaah... Mmmph..."'
+  FIN '"Gyaah... Mmmph..."'
+string_tables/Himari.json::blind_h_bed_032 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhh!"'
+  FIN '"Ahhhh!"'
+string_tables/Himari.json::blind_h_bed_037 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaaah..."'
+  FIN '"Hyaaaah..."'
+string_tables/Himari.json::blind_h_bed_042 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Uuuungh... Hyaaah!"'
+  FIN '"Uuuungh... Hyaaah!"'
+string_tables/Himari.json::blind_h_bed_052 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnghhh..."'
+  FIN '"Nnnnghhh..."'
+string_tables/Himari.json::blind_h_bed_053 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::blind_h_bed_059 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Hyaaah... Gyaaah... Aah... *whimper*..."'
+  FIN '"Mmm... Hyaaah... Gyaaah... Aah... *whimper*..."'
+string_tables/Himari.json::blind_h_bed_060 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nngh... Hyaaah... Mmmph... Nyaaaaaangh... Hah! *gasp*..."'
+  FIN '"Nngh... Hyaaah... Mmmph... Nyaaaaaangh... Hah! *gasp*..."'
+string_tables/Himari.json::blind_h_bed_061 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooooan*... Hyaaah... Nngh... Mmmph..."'
+  FIN '"*mooooooan*... Hyaaah... Nngh... Mmmph..."'
+string_tables/Himari.json::blind_h_bed_062 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaaa... Hyaaaaaaww... Y-y-yeeeeah... *whiiiiiiiiine*..."'
+  FIN '"Hyaaaa... Hyaaaaaaww... Y-y-yeeeeah... *whiiiiiiiiine*..."'
+string_tables/Himari.json::blind_h_bed_063 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Hyaaah... Aaaaah! ...*gasp*..."'
+  FIN '"Mmmph... Hyaaah... Aaaaah! ...*gasp*..."'
+string_tables/Himari.json::blind_h_bed_064 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"Honey... I-I\'m about to cum...!"'
+  FIN '"Sayang... A-aku hampir muncrat...!"'
+string_tables/Himari.json::blind_h_bed_067 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh! ...*grunt*..."'
+  FIN '"Nnngh! ...*grunt*..."'
+string_tables/Himari.json::blind_h_bed_073 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'make me cum' -> 'bikin aku keluar'"]
+  SRC '"It\'s bad enough he didn\'t make me cum. He can\'t even cuddle me afterward?"'
+  FIN '"Sudah cukup parah dia nggak bikin aku muncrat. Setelah itu dia bahkan nggak mau memelukku?"'
+string_tables/Himari.json::himari_DIY_001 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah..."'
+  FIN '"Haaah..."'
+string_tables/Himari.json::himari_DIY_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaaaah..."'
+  FIN '"Gyaaaaah..."'
+string_tables/Himari.json::himari_DIY_008 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnghhh..."'
+  FIN '"Nnnnghhh..."'
+string_tables/Himari.json::himari_DIY_011 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmm..."'
+  FIN '"Mmmmm..."'
+string_tables/Himari.json::himari_DIY_021 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhh!"'
+  FIN '"Ahhhh!"'
+string_tables/Himari.json::himari_DIY_023 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... *GASP*..."'
+  FIN '"Hyaaah... *GASP*..."'
+string_tables/Himari.json::himari_DIY_027 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnngh..."'
+  FIN '"Nnnnngh..."'
+string_tables/Himari.json::himari_DIY_037 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"...*MOAN*... Yeahhh... *whimper*..."'
+  FIN '"...*MOAN*... Yeahhh... *whimper*..."'
+string_tables/Himari.json::himari_DIY_041 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*pant*... Hyaaaaah...*GASP*..."'
+  FIN '"...*pant*... Hyaaaaah...*GASP*..."'
+string_tables/Ichika.json::Ichika_vibrator_5 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaaaah..."'
+  FIN '"Gyaaaaah..."'
+string_tables/Ichika.json::Ichika_vibrator_11 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Uhhnnnn..."'
+  FIN '"Uhhnnnn..."'
+string_tables/Ichika.json::Ichika_vibrator_16 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Uhhnnnn..."'
+  FIN '"Uhhnnnn..."'
+string_tables/Ichika.json::Ichika_vibrator_18 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Nyaaangh!"'
+  FIN '"Hyaaah... Nyaaangh!"'
+string_tables/Ichika.json::Ichika_vibrator_20 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaah... Hyaaah!"'
+  FIN '"Gyaaah... Hyaaah!"'
+string_tables/Ichika.json::Ichika_vibrator_24 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moooan*... Gyaaaah...! Hynnnghh! Nyaahhh...!"'
+  FIN '"*moooan*... Gyaaaah...! Hynnnghh! Nyaahhh...!"'
+string_tables/Ichika.json::Ichika_vibrator_29 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehe... *whimper*... Mmmph... Hyaaahhh..."'
+  FIN '"Hehe... *whimper*... Mmmph... Hyaaahhh..."'
+string_tables/Ichika.json::Ichika_vibrator_40 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Uhhnnnngh...! Mmmph... Aaaah!"'
+  FIN '"Uhhnnnngh...! Mmmph... Aaaah!"'
+string_tables/Ichika.json::Ichika_vibrator_42 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuuh... Nyaaaagh!"'
+  FIN '"Gyuuuh... Nyaaaagh!"'
+string_tables/Ichika.json::Ichika_vibrator_44 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"I couldn\'t help but cum..."'
+  FIN '"Aku nggak bisa nahan buat muncrat..."'
+string_tables/Ichika.json::Ichika_vibrator_50 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyah!"'
+  FIN '"Gyah!"'
+string_tables/Ichika.json::Ichika_vibrator_51 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/Ichika.json::Ichika_vibrator_55 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehehe..."'
+  FIN '"Hehehe..."'
+string_tables/Ichika.json::Ichika_handjob_18 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Whoa...*gasp*..."'
+  FIN '"Whoa...*gasp*..."'
+string_tables/Ichika.json::Ichika_handjob_28 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Nyaaangh!"'
+  FIN '"Hyaaah... Nyaaangh!"'
+string_tables/Ichika.json::Ichika_handjob_30 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hmmm... Nyaaah!"'
+  FIN '"Hmmm... Nyaaah!"'
+string_tables/Ichika.json::Ichika_handjob_31 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Gyugh..."'
+  FIN '"Hyaaah... Gyugh..."'
+string_tables/Ichika.json::Ichika_handjob_37 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaah... Mmmm! Ah! Gyah!!!"'
+  FIN '"Hyaah... Mmmm! Ah! Gyah!!!"'
+string_tables/Ichika.json::Ichika_handjob_42 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehe... *whimper*... Mmmph... Hyaaahhh..."'
+  FIN '"Hehe... *whimper*... Mmmph... Hyaaahhh..."'
+string_tables/Ichika.json::Ichika_handjob_46 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Uuugh... Mmmmph..."'
+  FIN '"Uuugh... Mmmmph..."'
+string_tables/Ichika.json::Ichika_handjob_54 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaah..."'
+  FIN '"Gyaaah..."'
+string_tables/Ichika.json::Ichika_handjob_55 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Oh?"'
+  FIN '"Oh?"'
+string_tables/Ichika.json::Ichika_handjob_59 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehe... *whimper*... Mmmph... Hyaaahhh..."'
+  FIN '"Hehe... *whimper*... Mmmph... Hyaaahhh..."'
+string_tables/Ichika.json::Ichika_handjob_63 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmyaaaagh...! Gyuuuugh...!"'
+  FIN '"Mmmyaaaagh...! Gyuuuugh...!"'
+string_tables/Ichika.json::Ichika_handjob_69 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/Ichika.json::Ichika_handjob_72 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"I-it\'s been d-dripping with pre-cum...this whole time! Gyah! Ooooh!"'
+  FIN '"I-ini dari tadi...n-netesin cairan...! Gyah! Ooooh!"'
+string_tables/Ichika.json::Ichika_handjob_78 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hmmm... Aaaah...!"'
+  FIN '"Hmmm... Aaaah...!"'
+string_tables/Ichika.json::Ichika_handjob_87 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehehe..."'
+  FIN '"Hehehe..."'
+string_tables/Ichika.json::Ichika_handjob_91 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmh... Hyaah..."'
+  FIN '"Mmmh... Hyaah..."'
+string_tables/Ichika.json::Ichika_handjob_92 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m gonna cum!"'
+  FIN '"Aku mau muncrat!"'
+string_tables/Ichika.json::Ichika_handjob_94 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*whimper*... Hyaaah... Hyaaah..."'
+  FIN '"*whimper*... Hyaaah... Hyaaah..."'
+string_tables/Ichika.json::Ichika_footjob_11 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Eh..."'
+  FIN '"Eh..."'
+string_tables/Ichika.json::Ichika_footjob_17 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*sob*..."'
+  FIN '"...*sob*..."'
+string_tables/Ichika.json::Ichika_footjob_24 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hey...!"'
+  FIN '"Hey...!"'
+string_tables/Ichika.json::Ichika_footjob_27 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehehehe...!"'
+  FIN '"Hehehehe...!"'
+string_tables/Ichika.json::Ichika_footjob_42 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*sob*..."'
+  FIN '"...*sob*..."'
+string_tables/Ichika.json::Ichika_footjob_51 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/Ichika.json::Ichika_footjob_54 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"My pantyhose are already stained with your pre-cum..."'
+  FIN '"Stokingku udah kotor kena cairanmu..."'
+string_tables/Ichika.json::Ichika_footjob_57 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"With my own pre-cum as lube, the touch of her pantyhose feels even more intense."'
+  FIN '"Dengan cairanku sendiri jadi pelumas, sentuhan stokingnya jadi makin intens."'
+string_tables/Ichika.json::Ichika_footjob_62 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuuh...!"'
+  FIN '"Gyuuuh...!"'
+string_tables/Ichika.json::Ichika_footjob_63 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Oh?"'
+  FIN '"Oh?"'
+string_tables/Ichika.json::Ichika_footjob_72 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehehe..."'
+  FIN '"Hehehe..."'
+string_tables/Ichika.json::Ichika_footjob_91 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/Ichika.json::Ichika_footjob_94 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*grunt*...Gyuuuh..."'
+  FIN '"*grunt*...Gyuuuh..."'
+string_tables/Ichika.json::Ichika_blowjob_6 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/Ichika.json::Ichika_sex_0 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gymmph..."'
+  FIN '"Gymmph..."'
+string_tables/Ichika.json::Ichika_sex_2 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuummph... Mmmph... Hmmm... Gyuck! *gag*..."'
+  FIN '"Gyuummph... Mmmph... Hmmm... Gyuck! *gag*..."'
+string_tables/Ichika.json::Ichika_sex_6 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyuuummph... Gluck! Mmmph... Oooh!"'
+  FIN '"Hyuuummph... Gluck! Mmmph... Oooh!"'
+string_tables/Ichika.json::Ichika_sex_8 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuh... Hyymmph... Gluck! Gyuuuh!"'
+  FIN '"Gyuuh... Hyymmph... Gluck! Gyuuuh!"'
+string_tables/Ichika.json::Ichika_sex_12 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..." '
+  FIN '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..." '
+string_tables/Ichika.json::Ichika_sex_13 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Y-you\'re leaking...s-so much pre-cum... So salty! *gag*..."'
+  FIN '"K-kamu netesin...banyak banget cairan... Asin banget! *gag*..."'
+string_tables/Ichika.json::Ichika_sex_14 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*slurp*... Gyuuumph... Hyuuumph... Gluck!"'
+  FIN '"...*slurp*... Gyuuumph... Hyuuumph... Gluck!"'
+string_tables/Ichika.json::Ichika_sex_19 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuh... Mmmph... Gyuuuh! Gluck!"'
+  FIN '"Gyuuh... Mmmph... Gyuuuh! Gluck!"'
+string_tables/Ichika.json::Ichika_sex_22 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..." '
+  FIN '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..." '
+string_tables/Ichika.json::Ichika_sex_23 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuummph... Mmmph... Hmmm... Gyuck! *gag*..."'
+  FIN '"Gyuummph... Mmmph... Hmmm... Gyuck! *gag*..."'
+string_tables/Ichika.json::Ichika_sex_24 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/Ichika.json::Ichika_sex_27 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*sluuuurp*... Mmmph... Gyuuh... Chlooorp... Gluck!"'
+  FIN '"*sluuuurp*... Mmmph... Gyuuh... Chlooorp... Gluck!"'
+string_tables/Ichika.json::Ichika_sex_28 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Gluck! Gyah! *gag*..."'
+  FIN '"Hyaaah... Gluck! Gyah! *gag*..."'
+string_tables/Ichika.json::Ichika_sex_29 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyuuummph... Gluck! Mmmph... Oooh!"'
+  FIN '"Hyuuummph... Gluck! Mmmph... Oooh!"'
+string_tables/Ichika.json::Ichika_sex_30 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Chlooorp... Gluck! Gyah! Hmmmm!!! *whimper*..."'
+  FIN '"Chlooorp... Gluck! Gyah! Hmmmm!!! *whimper*..."'
+string_tables/Ichika.json::Ichika_licking_1 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaahhh..."'
+  FIN '"Hyaaahhh..."'
+string_tables/Ichika.json::Ichika_licking_4 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuumph... Gyuuuh! *SLURPPP*..."'
+  FIN '"Gyuuumph... Gyuuuh! *SLURPPP*..."'
+string_tables/Ichika.json::Ichika_licking_5 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehehe..."'
+  FIN '"Hehehe..."'
+string_tables/Ichika.json::Ichika_licking_8 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gag*... Gyuuuh... Gyuumph... Mmmmph!"'
+  FIN '"*gag*... Gyuuuh... Gyuumph... Mmmmph!"'
+string_tables/Ichika.json::Ichika_licking_11 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gag*... Gyuumph... Chlooorp! *sluuuurp!*..."'
+  FIN '"*gag*... Gyuumph... Chlooorp! *sluuuurp!*..."'
+string_tables/Ichika.json::Ichika_licking_13 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaah... Gyaah! Mmmm...!"'
+  FIN '"Hyaah... Gyaah! Mmmm...!"'
+string_tables/Ichika.json::Ichika_licking_15 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"...*sob*..."'
+  FIN '"...*sob*..."'
+string_tables/Ichika.json::Ichika_licking_19 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Your pre-cum is leaking all over the place!"'
+  FIN '"Cairanmu netes ke mana-mana!"'
+string_tables/Ichika.json::Ichika_licking_22 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuummph... Mmmph... Hmmm... Gyuck! *gag*..."'
+  FIN '"Gyuummph... Mmmph... Hmmm... Gyuck! *gag*..."'
+string_tables/Ichika.json::Ichika_licking_27 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*sluuuurp*... CHLOOOORP! Gyuuuuh! Gyah! Hyuuummmmph!!!" '
+  FIN '"*sluuuurp*... CHLOOOORP! Gyuuuuh! Gyah! Hyuuummmmph!!!" '
+string_tables/Ichika.json::Ichika_licking_28 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyuuummph... Gluck! Mmmph... Oooh!"'
+  FIN '"Hyuuummph... Gluck! Mmmph... Oooh!"'
+string_tables/Ichika.json::Ichika_licking_29 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*whimper*... Gyaaah! Gyuuuh... Gluck! *gasp*..."'
+  FIN '"*whimper*... Gyaaah! Gyuuuh... Gluck! *gasp*..."'
+string_tables/Ichika.json::Ichika_licking_30 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuummph... Mmmph... Hmmm... Gyuck! *gag*..."'
+  FIN '"Gyuummph... Mmmph... Hmmm... Gyuck! *gag*..."'
+string_tables/Ichika.json::Ichika_licking_31 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Phew! Nyaaangh! Gyuuuuh...!"'
+  FIN '"Phew! Nyaaangh! Gyuuuuh...!"'
+string_tables/Ichika.json::Ichika_jizz_0 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'want to cum' -> 'pengen keluar'"]
+  SRC '"I know you want to cum...!!!"'
+  FIN '"Aku tahu kamu pengen muncrat...!!!"'
+string_tables/Ichika.json::Ichika_jizz_2 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"*grunt*... I\'m...gonna...CUM!!!" '
+  FIN '"*grunt*... A-aku...mau...MUNCRAT!!!" '
+string_tables/Ichika.json::Ichika_jizz_3 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmph!"'
+  FIN '"Mmmmph!"'
+string_tables/Ichika.json::Ichika_jizz_4 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*whimper*... Hyaaah... Hyaaah..."'
+  FIN '"*whimper*... Hyaaah... Hyaaah..."'
+string_tables/Ichika.json::Ichika_level_5_9 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*..."'
+  FIN '"*mooooan*..."'
+string_tables/Ichika.json::Ichika_level_5_14 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Hyaaah...."'
+  FIN '"*MOAN*... Hyaaah...."'
+string_tables/Ichika.json::Ichika_level_5_16 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehe..."'
+  FIN '"Hehe..."'
+string_tables/Ichika.json::Ichika_level_5_21 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnyaaah..."'
+  FIN '"Nnyaaah..."'
+string_tables/Ichika.json::Ichika_level_5_25 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnngh... Gyaaah..."'
+  FIN '"Nnnnngh... Gyaaah..."'
+string_tables/Ichika.json::Ichika_level_5_30 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaah... Nnngh..."'
+  FIN '"Haaaah... Nnngh..."'
+string_tables/Ichika.json::Ichika_level_5_37 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnnyaaagh...!!! *whimper*..."'
+  FIN '"Nnnnnyaaagh...!!! *whimper*..."'
+string_tables/Ichika.json::Ichika_level_5_44 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Ichika.json::Ichika_level_5_59 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmph..."'
+  FIN '"Mmmmmph..."'
+string_tables/Ichika.json::Ichika_level_5_62 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Haaaaah..."'
+  FIN '"Mmmph... Haaaaah..."'
+string_tables/Ichika.json::Ichika_level_5_64 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnngh... Aaaah..."'
+  FIN '"Nnnnngh... Aaaah..."'
+string_tables/Ichika.json::Ichika_level_5_66 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haa...! Haa...! HAAAA!!! Mmmmmph... *moooan*..."'
+  FIN '"Haa...! Haa...! HAAAA!!! Mmmmmph... *moooan*..."'
+string_tables/Ichika.json::Ichika_level_5_67 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gymmmmph...! Nuuugh... Mmmmph! Hyaaah... Hyaaah... *whimper*..."'
+  FIN '"Gymmmmph...! Nuuugh... Mmmmph! Hyaaah... Hyaaah... *whimper*..."'
+string_tables/Ichika.json::Ichika_level_5_68 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN!!!*..."'
+  FIN '"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN!!!*..."'
+string_tables/Ichika.json::Ichika_level_5_69 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmmh..."'
+  FIN '"Hyaaah... Mmmmh..."'
+string_tables/Ichika.json::Ichika_level_5_70 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!"'
+  FIN '"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!"'
+string_tables/Ichika.json::Ichika_level_5_71 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gasp*... Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!"'
+  FIN '"*gasp*... Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!"'
+string_tables/Ichika.json::Ichika_level_5_74 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Haaah..."'
+  FIN '"Mmm... Haaah..."'
+string_tables/Ichika.json::Ichika_level_5_77 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"I\'m about to cum..."'
+  FIN '"Aku mau muncrat..."'
+string_tables/Ichika.json::Ichika_level_5_78 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Can I...cum inside you...?"'
+  FIN '"Boleh...aku muncrat di dalem...?"'
+string_tables/Ichika.json::Ichika_level_5_79 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Ichika.json::Ichika_level_5_81 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*..."'
+  FIN '"*mooooan*..."'
+string_tables/Ichika.json::Ichika_level_5_83 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Haaah... Mmmnngh..."'
+  FIN '"Mmmph... Haaah... Mmmnngh..."'
+string_tables/Ichika.json::Ichika_level_5_84 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m really gonna cum... Haaaah..."'
+  FIN '"Aku beneran mau muncrat... Haaaah..."'
+string_tables/Ichika.json::Ichika_level_5_85 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaaaaannnghhhhhh....!!! ❤"'
+  FIN '"Aaaaaannnghhhhhh....!!! ❤"'
+string_tables/Ichika.json::Ichika_level_5_87 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaaaaaaah... Haaaaaaaaah..."'
+  FIN '"Haaaaaaaaah... Haaaaaaaaah..."'
+string_tables/Ichika.json::Ichika_level_5_96 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehe..."'
+  FIN '"Hehe..."'
+string_tables/Ichika.json::Ichika_level_6_10 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*... Y-yeeeeah..."'
+  FIN '"*mooooan*... Y-yeeeeah..."'
+string_tables/Ichika.json::Ichika_level_6_12 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnngh... Haaaaah..."'
+  FIN '"Mmmnngh... Haaaaah..."'
+string_tables/Ichika.json::Ichika_level_6_14 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnyaaah..."'
+  FIN '"Nnnnyaaah..."'
+string_tables/Ichika.json::Ichika_level_6_27 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*..."'
+  FIN '"*mooooan*..."'
+string_tables/Ichika.json::Ichika_level_6_28 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Ichika.json::Ichika_level_6_32 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnngh... Haaah..."'
+  FIN '"Mmmnngh... Haaah..."'
+string_tables/Ichika.json::Ichika_level_6_34 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmh... Haaaah..."'
+  FIN '"Mmmh... Haaaah..."'
+string_tables/Ichika.json::Ichika_level_6_41 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_level_6_43 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *moan* *slurp*..."'
+  FIN '"*lick* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_level_6_44 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*..."'
+  FIN '"*mooooan*..."'
+string_tables/Ichika.json::Ichika_level_6_47 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnghhh..."'
+  FIN '"Nnnnghhh..."'
+string_tables/Ichika.json::Ichika_level_6_50 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmwah... Haaah... *slurp*... Mmmnngh... Mwah... Mmm..."'
+  FIN '"Mmmwah... Haaah... *slurp*... Mmmnngh... Mwah... Mmm..."'
+string_tables/Ichika.json::Ichika_level_6_51 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaaaah..."'
+  FIN '"Gyaaaaah..."'
+string_tables/Ichika.json::Ichika_level_6_54 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnyyyaaagghhh...!!! *whimper*..."'
+  FIN '"Nnnyyyaaagghhh...!!! *whimper*..."'
+string_tables/Ichika.json::Ichika_level_6_56 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmh... Mmmnngh..."'
+  FIN '"Mmmh... Mmmnngh..."'
+string_tables/Ichika.json::Ichika_level_6_60 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*..."'
+  FIN '"*mooooan*..."'
+string_tables/Ichika.json::Ichika_level_6_63 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaaah... Mmmph..."'
+  FIN '"Aaaah... Mmmph..."'
+string_tables/Ichika.json::Ichika_level_6_66 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmmh..."'
+  FIN '"Hyaaah... Mmmmh..."'
+string_tables/Ichika.json::Ichika_level_6_67 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!"'
+  FIN '"Nnngh... Gyuuugh... Hyaaah... Mmmmph...!!!"'
+string_tables/Ichika.json::Ichika_level_6_68 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gasp*... Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!"'
+  FIN '"*gasp*... Gyuuuuh... Nnnmmmph...! Hyaaaah...!!!"'
+string_tables/Ichika.json::Ichika_level_6_69 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haa...! Haa...! HAAAA!!! Mmmmmph... *moooan*..."'
+  FIN '"Haa...! Haa...! HAAAA!!! Mmmmmph... *moooan*..."'
+string_tables/Ichika.json::Ichika_level_6_70 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gymmmmph...! Nuuugh... Mmmmph! Hyaaah... *whimper*..."'
+  FIN '"Gymmmmph...! Nuuugh... Mmmmph! Hyaaah... *whimper*..."'
+string_tables/Ichika.json::Ichika_level_6_71 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN!!!*..."'
+  FIN '"Hyaah... Hyaaaah... AAAAHHH!!! *MOOOOOOAN!!!*..."'
+string_tables/Ichika.json::Ichika_level_6_72 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnghooooh..."'
+  FIN '"Nnghooooh..."'
+string_tables/Ichika.json::Ichika_level_6_73 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaaaah..."'
+  FIN '"Gyaaaaah..."'
+string_tables/Ichika.json::Ichika_level_6_80 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Mmm... Cum inside me...!"'
+  FIN '"Mmm... Muncrat di dalem...!"'
+string_tables/Ichika.json::Ichika_level_6_81 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmh... Aaaaah..."'
+  FIN '"Mmmh... Aaaaah..."'
+string_tables/Ichika.json::Ichika_level_6_82 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"Let\'s...c-cum...together!"'
+  FIN '"Ayo...m-muncrat...bareng!"'
+string_tables/Ichika.json::Ichika_level_6_85 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaaaaannnghhhhhh....!!! ❤❤❤"'
+  FIN '"Aaaaaannnghhhhhh....!!! ❤❤❤"'
+string_tables/Ichika.json::Ichika_level_6_87 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhhhh... *gasp*..."'
+  FIN '"Ahhhhhh... *gasp*..."'
+string_tables/Ichika.json::Ichika_level_7_9 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*..."'
+  FIN '"*mooooan*..."'
+string_tables/Ichika.json::Ichika_level_7_16 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gyuuuuuuh... *MOAN*..."'
+  FIN '"Gyuuuuuuh... *MOAN*..."'
+string_tables/Ichika.json::Ichika_level_7_22 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnyaaah..."'
+  FIN '"Nnnnyaaah..."'
+string_tables/Ichika.json::Ichika_level_7_25 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Mmmmph... Nyynngh!"'
+  FIN '"Hyaaah... Mmmmph... Nyynngh!"'
+string_tables/Ichika.json::Ichika_level_7_26 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehehe..."'
+  FIN '"Hehehe..."'
+string_tables/Ichika.json::Ichika_level_7_29 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Ichika.json::Ichika_level_7_35 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*lick* *lick* *suck* *sluuuuuurp*..."'
+  FIN '"*lick* *lick* *suck* *sluuuuuurp*..."'
+string_tables/Ichika.json::Ichika_level_7_36 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehe..."'
+  FIN '"Hehe..."'
+string_tables/Ichika.json::Ichika_level_7_38 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *sluuuurp*..."'
+  FIN '"*lick* *spit* *moan* *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_level_7_41 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaaah..."'
+  FIN '"Aaaah..."'
+string_tables/Ichika.json::Ichika_level_7_42 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*kiss* *suck* *slurp* *moooooan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moooooan* *lick*..."'
+string_tables/Ichika.json::Ichika_level_7_43 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnghhh..."'
+  FIN '"Nnnnghhh..."'
+string_tables/Ichika.json::Ichika_level_7_47 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Ichika.json::Ichika_level_7_50 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*..."'
+  FIN '"*mooooan*..."'
+string_tables/Ichika.json::Ichika_level_7_54 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Haaah..."'
+  FIN '"*MOAN*... Haaah..."'
+string_tables/Ichika.json::Ichika_level_7_56 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmnngh... Mmmph..."'
+  FIN '"Mmmnngh... Mmmph..."'
+string_tables/Ichika.json::Ichika_level_7_58 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*..."'
+  FIN '"*mooooan*..."'
+string_tables/Ichika.json::Ichika_level_7_67 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaaaaah... Y-yesss... HAAAAA!"'
+  FIN '"Hyaaaaaah... Y-yesss... HAAAAA!"'
+string_tables/Ichika.json::Ichika_level_7_68 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaah... Mmmnh... Haaah... Haaaah..."'
+  FIN '"Aaah... Mmmnh... Haaah... Haaaah..."'
+string_tables/Ichika.json::Ichika_level_7_69 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaah... Nghhh.... Y-yesssss... Oooooooooooph..."'
+  FIN '"Haaaah... Nghhh.... Y-yesssss... Oooooooooooph..."'
+string_tables/Ichika.json::Ichika_level_7_70 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaa... Ngghhhh... Yeeeeah..."'
+  FIN '"Hyaaa... Ngghhhh... Yeeeeah..."'
+string_tables/Ichika.json::Ichika_level_7_71 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaaah... Aww... Y-yeeeah..."'
+  FIN '"Hyaaaah... Aww... Y-yeeeah..."'
+string_tables/Ichika.json::Ichika_level_7_74 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m really gonna cum..."'
+  FIN '"Aku beneran mau muncrat..."'
+string_tables/Ichika.json::Ichika_level_7_75 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"You\'re...about to cum too, aren\'t you...?"'
+  FIN '"Kamu...mau muncrat juga, kan...?"'
+string_tables/Ichika.json::Ichika_level_7_83 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaaaaannnghhhhhh....!!! ❤❤❤"'
+  FIN '"Aaaaaannnghhhhhh....!!! ❤❤❤"'
+string_tables/Ichika.json::Ichika_level_7_85 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhhhhh... *gasp*..."'
+  FIN '"Ahhhhhh... *gasp*..."'
+string_tables/Ichika.json::Ichika_level_7_86 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Idiot... Saying my name while...you cum inside me..."'
+  FIN '"Bego... Nyebut nama aku...pas muncrat di dalem aku..."'
+string_tables/Ichika.json::Ichika_level_7_87 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'made me cum' -> 'bikin aku keluar'"]
+  SRC '"You made me cum...s-so hard..."'
+  FIN '"Kamu bikin aku muncrat...k-keras banget..."'
+string_tables/Ichika.json::Ichika_blowjob_23 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*... Yeeeeah..."'
+  FIN '"*mooooan*... Yeeeeah..."'
+string_tables/Ichika.json::Ichika_blowjob_26 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuumph... Gyuuuh! *SLUUUURP*..."'
+  FIN '"Gyuuumph... Gyuuuh! *SLUUUURP*..."'
+string_tables/Ichika.json::Ichika_blowjob_27 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehe..."'
+  FIN '"Hehe..."'
+string_tables/Ichika.json::Ichika_blowjob_30 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*lick* *lick* *suck* Nnnnyaaah... *sluuuurp*..."'
+  FIN '"*lick* *lick* *suck* Nnnnyaaah... *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_33 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*lick* *lick* *suck* *slurp*..."'
+  FIN '"*lick* *lick* *suck* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_35 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnghhh... Nnnghhh... Chlooorp! *suck* *sluuuurp*..."'
+  FIN '"Nnnghhh... Nnnghhh... Chlooorp! *suck* *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_37 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Ichika.json::Ichika_blowjob_41 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Your pre-cum is leaking all over the place!"'
+  FIN '"Cairanmu netes ke mana-mana!"'
+string_tables/Ichika.json::Ichika_blowjob_44 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_49 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haagh..."'
+  FIN '"Haagh..."'
+string_tables/Ichika.json::Ichika_blowjob_51 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_55 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp*..."'
+  FIN '"*lick* *spit* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_57 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*choke* *moan*... Nyaaangh... Gyuuumph! *LIIIIICK* *GULP*..."'
+  FIN '"*choke* *moan*... Nyaaangh... Gyuuumph! *LIIIIICK* *GULP*..."'
+string_tables/Ichika.json::Ichika_blowjob_61 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..."'
+  FIN '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_62 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Y-you\'re leaking...s-so much pre-cum... So salty! *gag*..."'
+  FIN '"K-kamu netesin...banyak banget cairan... Asin banget! *gag*..."'
+string_tables/Ichika.json::Ichika_blowjob_63 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan* *slurp* *LICK* *KISS* *SUUUUUCK*..."'
+  FIN '"*moan* *slurp* *LICK* *KISS* *SUUUUUCK*..."'
+string_tables/Ichika.json::Ichika_blowjob_68 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gurgle* *lick* *suck* *SLURP* *GUUUULP* *SLUUUUUURP*..."'
+  FIN '"*gurgle* *lick* *suck* *SLURP* *GUUUULP* *SLUUUUUURP*..."'
+string_tables/Ichika.json::Ichika_blowjob_71 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..."'
+  FIN '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_72 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_73 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*..."'
+  FIN '"*mooooan*..."'
+string_tables/Ichika.json::Ichika_blowjob_76 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN* *MOOOOOAN* *SMACK* *LICK* *SLUUUUURP*..."'
+  FIN '"*MOAN* *MOOOOOAN* *SMACK* *LICK* *SLUUUUURP*..."'
+string_tables/Ichika.json::Ichika_blowjob_78 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp*..."'
+  FIN '"*lick* *spit* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_80 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*KISS* *GURGLE* *SUCK* *SLUUUUURP* *LICK* *GUUUULP*..."'
+  FIN '"*KISS* *GURGLE* *SUCK* *SLUUUUURP* *LICK* *GUUUULP*..."'
+string_tables/Ichika.json::Ichika_blowjob_81 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*SUCKKKK* *SLUUUURP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+  FIN '"*SUCKKKK* *SLUUUURP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+string_tables/Ichika.json::Ichika_blowjob_82 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... *gag*... Nnnnnghh... *lick*... Nnnngh... *sluuuurp*..."'
+  FIN '"Hyaaah... *gag*... Nnnnnghh... *lick*... Nnnngh... *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_84 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp*..."'
+  FIN '"*lick* *spit* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_86 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_87 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Phew! Nyaaangh! Gyuuuuh...!"'
+  FIN '"Phew! Nyaaangh! Gyuuuuh...!"'
+string_tables/Ichika.json::Ichika_blowjob_88 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehe..."'
+  FIN '"Hehe..."'
+string_tables/Ichika.json::Ichika_blowjob_90 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'want to cum' -> 'pengen keluar'"]
+  SRC '"I know you want to cum...!!!"'
+  FIN '"Aku tahu kamu pengen muncrat...!!!"'
+string_tables/Ichika.json::Ichika_blowjob_92 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"*grunt*... I\'m...gonna...CUM!!!"'
+  FIN '"*grunt*... A-aku...mau...MUNCRAT!!!"'
+string_tables/Ichika.json::Ichika_blowjob_93 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmmph!"'
+  FIN '"Mmmmmmph!"'
+string_tables/Ichika.json::Ichika_blowjob_94 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaaaaah...! *gasp*..."'
+  FIN '"Gyaaaaah...! *gasp*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_6 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah..."'
+  FIN '"Hyaaah..."'
+string_tables/Ichika.json::Ichika_blowjob_total_23 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*... Yeeeeah..."'
+  FIN '"*mooooan*... Yeeeeah..."'
+string_tables/Ichika.json::Ichika_blowjob_total_26 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuumph... Gyuuuh! *SLUUUURP*..."'
+  FIN '"Gyuuumph... Gyuuuh! *SLUUUURP*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_27 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hehe..."'
+  FIN '"Hehe..."'
+string_tables/Ichika.json::Ichika_blowjob_total_30 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*lick* *lick* *suck* Nnnnyaaah... *sluuuurp*..."'
+  FIN '"*lick* *lick* *suck* Nnnnyaaah... *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_33 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*lick* *lick* *suck* *slurp*..."'
+  FIN '"*lick* *lick* *suck* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_35 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnghhh... Nnnghhh... Chlooorp! *suck* *sluuuurp*..."'
+  FIN '"Nnnghhh... Nnnghhh... Chlooorp! *suck* *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_37 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Ichika.json::Ichika_blowjob_total_41 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Your pre-cum is leaking all over the place!"'
+  FIN '"Cairanmu netes ke mana-mana!"'
+string_tables/Ichika.json::Ichika_blowjob_total_44 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_49 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haagh..."'
+  FIN '"Haagh..."'
+string_tables/Ichika.json::Ichika_blowjob_total_51 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_55 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp*..."'
+  FIN '"*lick* *spit* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_57 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*choke* *moan*... Nyaaangh... Gyuuumph! *LIIIIICK* *GULP*..."'
+  FIN '"*choke* *moan*... Nyaaangh... Gyuuumph! *LIIIIICK* *GULP*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_61 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..."'
+  FIN '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_62 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Y-you\'re leaking...s-so much pre-cum... So salty! *gag*..."'
+  FIN '"K-kamu netesin...banyak banget cairan... Asin banget! *gag*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_63 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan* *slurp* *LICK* *KISS* *SUUUUUCK*..."'
+  FIN '"*moan* *slurp* *LICK* *KISS* *SUUUUUCK*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_68 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gurgle* *lick* *suck* *SLURP* *GUUUULP* *SLUUUUUURP*..."'
+  FIN '"*gurgle* *lick* *suck* *SLURP* *GUUUULP* *SLUUUUUURP*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_71 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..."'
+  FIN '"Gyuuumph... Mmmmph... Gluck! *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_72 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_73 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooan*..."'
+  FIN '"*mooooan*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_76 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN* *MOOOOOAN* *SMACK* *LICK* *SLUUUUURP*..."'
+  FIN '"*MOAN* *MOOOOOAN* *SMACK* *LICK* *SLUUUUURP*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_78 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp*..."'
+  FIN '"*lick* *spit* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_80 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*KISS* *GURGLE* *SUCK* *SLUUUUURP* *LICK* *GUUUULP*..."'
+  FIN '"*KISS* *GURGLE* *SUCK* *SLUUUUURP* *LICK* *GUUUULP*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_81 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*SUCKKKK* *SLUUUURP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+  FIN '"*SUCKKKK* *SLUUUURP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_83 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_84 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Phew! Nyaaangh! Gyuuuuh...!"'
+  FIN '"Phew! Nyaaangh! Gyuuuuh...!"'
+string_tables/Ichika.json::Ichika_blowjob_total_85 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'want to cum' -> 'pengen keluar'"]
+  SRC '"I know you want to cum...!!!"'
+  FIN '"Aku tahu kamu pengen muncrat...!!!"'
+string_tables/Ichika.json::Ichika_blowjob_total_87 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"*grunt*... I\'m...gonna...CUM!!!" '
+  FIN '"*grunt*... A-aku...mau...MUNCRAT!!!" '
+string_tables/Ichika.json::Ichika_blowjob_total_88 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmph!"'
+  FIN '"Mmmmph!"'
+string_tables/Ichika.json::Ichika_blowjob_total_89 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*whimper*... Hyaaah... Hyaaah..."'
+  FIN '"*whimper*... Hyaaah... Hyaaah..."'
+string_tables/Item.json::item_ItsukiUnderWear_desc | ["glosarium: 'lingerie' -> 'lingerie'"]
+  SRC 'A set of lingerie with a faint fragrance.'
+  FIN 'Set lingeri dengan wangi samar.'
+string_tables/Keyword.json::Key_1 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">1</style>'
+  FIN '<style="iKey">1</style>'
+string_tables/Keyword.json::Key_2 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">2</style>'
+  FIN '<style="iKey">2</style>'
+string_tables/Keyword.json::Key_3 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">3</style>'
+  FIN '<style="iKey">3</style>'
+string_tables/Keyword.json::Key_4 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">4</style>'
+  FIN '<style="iKey">4</style>'
+string_tables/Keyword.json::Key_5 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">5</style>'
+  FIN '<style="iKey">5</style>'
+string_tables/Keyword.json::Key_6 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">6</style>'
+  FIN '<style="iKey">6</style>'
+string_tables/Keyword.json::Key_7 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">7</style>'
+  FIN '<style="iKey">7</style>'
+string_tables/Keyword.json::Key_8 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">8</style>'
+  FIN '<style="iKey">8</style>'
+string_tables/Keyword.json::Key_9 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">9</style>'
+  FIN '<style="iKey">9</style>'
+string_tables/Keyword.json::Key_0 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">0</style>'
+  FIN '<style="iKey">0</style>'
+string_tables/Keyword.json::Key_CatCom | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<style="iKey">Catcom</style>'
+  FIN '<style="iKey">Catcom</style>'
+string_tables/Keyword.json::Key_Account | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Username: <style="iKey">@Rin2899</style>'
+  FIN 'Username: <style="iKey">@Rin2899</style>'
+string_tables/Keyword.json::Key_MBTI | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'MBTI: <style="iKey">ESTJ</style>'
+  FIN 'MBTI: <style="iKey">ESTJ</style>'
+string_tables/Keyword.json::Key_SGSecuritySystem | ["glosarium: 'System' -> 'sistem'", "glosarium: 'Access Control System' -> 'Sistem Kontrol Akses'"]
+  SRC 'The room\'s access control uses the <style="iKey">SG Access Control System</style>'
+  FIN 'Kontrol akses kamar ini pakai <style="iKey">SG Access Control System</style>'
+string_tables/Messenger.json::101002 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC "The system added {ProtagonistName}. Everyone welcome {ProtagonistName}. Starting today, he's part of our team"
+  FIN 'Sistem menambahkan {ProtagonistName}. Semua sambut {ProtagonistName}. Mulai hari ini, dia bagian dari tim kita'
+string_tables/Messenger.json::101003a | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC "Hi, everyone. I'm {ProtagonistName}, the new hire. Nice to meet you!"
+  FIN 'Hai semua. Aku {ProtagonistName}, karyawan baru. Salam kenal!'
+string_tables/Messenger.json::Iori_Sato | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Iori Sato'
+  FIN 'Iori Sato'
+string_tables/Messenger.json::201006 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC 'And everyone still wants to work here?'
+  FIN 'Dan orang-orang masih mau kerja di sini?'
+string_tables/Messenger.json::202058 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Oh?'
+  FIN 'Oh?'
+string_tables/Messenger.json::204034 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Oh?'
+  FIN 'Oh?'
+string_tables/Messenger.json::205001 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Um...'
+  FIN 'Um...'
+string_tables/Messenger.json::205020 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Ohhhhhhhh!'
+  FIN 'Ohhhhhhhh!'
+string_tables/PromotionParty.json::promotion_016 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Let me say a few words. {ProtagonistName} earned a promotion in record time and has set an example for us all. Keep working hard, everyone! If you keep at it, '
+  FIN '"Izinkan aku bicara sebentar. {ProtagonistName} mendapat promosi dalam waktu singkat dan jadi teladan buat kita semua. Kerja keras terus, semuanya! Kalau kalian'
+string_tables/PromotionParty.json::promotion_009 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Thank you, everyone. I couldn\'t have done it without all your support."'
+  FIN '"Terima kasih, semuanya. Aku tidak akan bisa tanpa dukungan kalian semua."'
+string_tables/Rin.json::rin_tatoo_OmegaRoar | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<link=Key_OmegaRoar>Omega</link>'
+  FIN '<link=Key_OmegaRoar>Omega</link>'
+string_tables/Rin.json::rin_friday_meeting_002 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Wow! Sashimi!"'
+  FIN '"Wow! Sashimi!"'
+string_tables/Rin.json::rin_friday_meeting_004 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Everyone! Listen to me while you dig in."'
+  FIN '"Semuanya! Dengar aku sambil makan."'
+string_tables/Rin.json::rin_sale_competition_prologue_001 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Welcome everyone, to this year\'s sales competition. I\'m your head judge, Ting Ting."'
+  FIN '"Selamat datang semua, di kompetisi penjualan tahun ini. Aku ketua jurimu, Ting Ting."'
+string_tables/Rin.json::rin_sale_competition_prologue_011 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"I\'m sure everyone is very eager to start."'
+  FIN '"Aku yakin semua sudah tidak sabar untuk mulai."'
+string_tables/Rin.json::rin_sale_competitionfinal_034 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Oooooooh!!!"'
+  FIN '"Oooooooh!!!"'
+string_tables/Rin.json::rin_sale_competitionfinal_037 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"HUH!"'
+  FIN '"HUH!"'
+string_tables/Rin.json::rin_sale_competitionfinal_045 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'BANG!'
+  FIN 'BANG!'
+string_tables/Rin.json::rin_sale_competitionfinal_072 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Everyone, please wait a moment. This soup still needs some \'seasoning.\'"'
+  FIN '"Semua, tunggu sebentar. Sup ini masih perlu \'bumbu\'."'
+string_tables/Rin.json::rin_sale_competitionfinal_077 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"This soup is called \'Yin-Yang Delta\'. Everyone, please enjoy!"'
+  FIN '"Sup ini namanya \'Yin-Yang Delta\'. Silakan nikmati, semuanya!"'
+string_tables/Rin.json::rin_sale_competitionfinal_078 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ooooooooooh!!"'
+  FIN '"Ooooooooooh!!"'
+string_tables/Rin.json::rin_sale_competitionfinal_081 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC 'I obviously join everyone in tasting it.'
+  FIN 'Aku tentu ikut mencicipinya bersama yang lain.'
+string_tables/Rin.json::rin_sale_competitionfinal_085 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Whoaaaaaaa!!!"'
+  FIN '"Whoaaaaaaa!!!"'
+string_tables/Rin.json::rin_sale_competitionfinal_087 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC 'After everyone finishes drinking, the water level in the "delta" drops. This makes everyone even more excited.'
+  FIN 'Setelah semua selesai minum, permukaan air di "delta" turun. Ini bikin semua makin heboh.'
+string_tables/Rin.json::rin_sale_competitionfinal_099 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Thank you everyone for your support!"'
+  FIN '"Terima kasih atas dukungan kalian semua!"'
+string_tables/Rin.json::water_cleanse_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah...*GASP*..."'
+  FIN '"Haaah...*GASP*..."'
+string_tables/Rin.json::water_cleanse_010 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmm..."'
+  FIN '"Mmmmm..."'
+string_tables/Rin.json::water_cleanse_017 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*Moan*... It\'s so fucking deep..."'
+  FIN '"*Moan*... Dalem banget bangsat..."'
+string_tables/Rin.json::water_cleanse_019 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*GASP*... Haaah..."'
+  FIN '"*GASP*... Haaah..."'
+string_tables/Rin.json::water_cleanse_022 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah...*GASP*..."'
+  FIN '"Haaah...*GASP*..."'
+string_tables/Rin.json::water_cleanse_026 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Yeahhh...."'
+  FIN '"*MOAN*... Yeahhh...."'
+string_tables/Rin.json::water_cleanse_042 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*GASP*... Haaah...."'
+  FIN '"*GASP*... Haaah...."'
+string_tables/Rin.json::water_cleanse_046 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"NOO... *GASP*..."'
+  FIN '"NOO... *GASP*..."'
+string_tables/Rin.json::water_cleanse_060 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... That feels so fucking goooood!!!"'
+  FIN '"*MOAN*... Enak banget bangsat!!!"'
+string_tables/Rin.json::water_cleanse_064 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moannnn*..."'
+  FIN '"*moannnn*..."'
+string_tables/Rin.json::water_cleanse_068 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*sob*... Haa... AH!!!"'
+  FIN '"*sob*... Haa... AH!!!"'
+string_tables/Rin.json::water_cleanse_071 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Haaah...."'
+  FIN '"*MOAN*... Haaah...."'
+string_tables/Rin.json::water_cleanse_073 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"NOO... HAAAAAA..."'
+  FIN '"NOO... HAAAAAA..."'
+string_tables/Rin.json::water_cleanse_077 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"I\'m gonna...c-cum..."'
+  FIN '"Aku mau... m-muncrat..."'
+string_tables/Rin.json::water_cleanse_080 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Haahh... Gynghhh... Ahhhh... YESSS!!!"'
+  FIN '"Ngh... Haahh... Gynghhh... Ahhhh... YESSS!!!"'
+string_tables/Rin.json::water_cleanse_085 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hnnngh~❤ Ahhhh~❤ Haaah~❤"'
+  FIN '"Hnnngh~❤ Ahhhh~❤ Haaah~❤"'
+string_tables/Rin.json::water_cleanse_087 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaaa... Ooooo..."'
+  FIN '"Haaaaa... Ooooo..."'
+string_tables/Rin.json::meeting_room_bj_004 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haagh..."'
+  FIN '"Haagh..."'
+string_tables/Rin.json::meeting_room_bj_007 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Rin.json::meeting_room_bj_011 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp* *giggle*..."'
+  FIN '"*lick* *spit* *moan* *slurp* *giggle*..."'
+string_tables/Rin.json::meeting_room_bj_015 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Mmmm... *slurp* *moan* *lick* *SLURRPP*..."'
+  FIN '"Mmmm... *slurp* *moan* *lick* *SLURRPP*..."'
+string_tables/Rin.json::meeting_room_bj_020 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*choke* *moan* *LICKKK* *GULP*..."'
+  FIN '"*choke* *moan* *LICKKK* *GULP*..."'
+string_tables/Rin.json::meeting_room_bj_029 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Waaaah..."'
+  FIN '"Waaaah..."'
+string_tables/Rin.json::meeting_room_bj_034 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan* *slurp* *LICK* *KISS* *SUCCKK*..."'
+  FIN '"*moan* *slurp* *LICK* *KISS* *SUCCKK*..."'
+string_tables/Rin.json::meeting_room_bj_043 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmm..."'
+  FIN '"Mmmm..."'
+string_tables/Rin.json::meeting_room_bj_049 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gurgle* *lick* *suck* *SLURP* *GULPPP* *SLURRPPPPP*..."'
+  FIN '"*gurgle* *lick* *suck* *SLURP* *GULPPP* *SLURRPPPPP*..."'
+string_tables/Rin.json::meeting_room_bj_057 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '(Oooh...)'
+  FIN '(Oooh...)'
+string_tables/Rin.json::meeting_room_bj_067 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*KISS* *SLURP* *GULP* *SMACK* *MOAN* *SLURPP*..."'
+  FIN '"*KISS* *SLURP* *GULP* *SMACK* *MOAN* *SLURPP*..."'
+string_tables/Rin.json::meeting_room_bj_070 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN* *SUCK* *KISS* *SLURP* *GAG* *SPIT*..."'
+  FIN '"*MOAN* *SUCK* *KISS* *SLURP* *GAG* *SPIT*..."'
+string_tables/Rin.json::meeting_room_bj_071 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*KISS* *GURGLE* *SUCK* *SLURRRP* *LICK* *GULPPPP*..."'
+  FIN '"*KISS* *GURGLE* *SUCK* *SLURRRP* *LICK* *GULPPPP*..."'
+string_tables/Rin.json::meeting_room_bj_072 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*SUCKKKK* *SLURRRP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+  FIN '"*SUCKKKK* *SLURRRP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+string_tables/Rin.json::meeting_room_bj_073 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN* *MOANNNN* *SMACK* *LICK* *SLURPPP*...."'
+  FIN '"*MOAN* *MOANNNN* *SMACK* *LICK* *SLURPPP*...."'
+string_tables/Rin.json::meeting_room_bj_074 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*SUCKKK* *SLAPP* *SLURPP* *GAG* *LICK*,"'
+  FIN '"*SUCKKK* *SLAPP* *SLURPP* *GAG* *LICK*,"'
+string_tables/Rin.json::meeting_room_bj_075 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp* *giggle*..."'
+  FIN '"*lick* *spit* *moan* *slurp* *giggle*..."'
+string_tables/Rin.json::meeting_room_bj_081 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmm...❤"'
+  FIN '"Mmmmm...❤"'
+string_tables/Rin.json::meeting_room_bj_086 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Uh..."'
+  FIN '"Uh..."'
+string_tables/Rin.json::meeting_room_bj_087 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*COUGH* *COUGH* *COUGH*"'
+  FIN '"*COUGH* *COUGH* *COUGH*"'
+string_tables/Rin.json::meeting_room_bj_089 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Everyone! Look at Miss Nakano!"'
+  FIN '"Semua! Lihat Bu Nakano!"'
+string_tables/Rin.json::meeting_room_bj_092 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Everyone, please, let\'s show Miss Nakano just how much we support her!"'
+  FIN '"Semua, ayo kita tunjukkan betapa besar dukungan kita buat Bu Nakano!"'
+string_tables/Rin.json::meeting_room_bj_094 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Please, everyone, remember Miss Nakano\'s actions today and look to her as an example."'
+  FIN '"Semua, ingatlah tindakan Bu Nakano hari ini dan jadikan dia contoh."'
+string_tables/Rin.json::life_connection_016 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaa... Ngghhhh... Yeahhh..."'
+  FIN '"Haaa... Ngghhhh... Yeahhh..."'
+string_tables/Rin.json::life_connection_018 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan*... Aaaaaah..."'
+  FIN '"*moan*... Aaaaaah..."'
+string_tables/Rin.json::life_connection_021 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Haaah...."'
+  FIN '"*MOAN*... Haaah...."'
+string_tables/Rin.json::life_connection_025 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmm...❤"'
+  FIN '"Mmmmm...❤"'
+string_tables/Rin.json::life_connection_028 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"You can\'t take advantage of Mommy while she\'s having sex...*moan*..."'
+  FIN '"Kamu nggak boleh manfaatkan Mommy waktu dia lagi berhubungan...*moan*..."'
+string_tables/Rin.json::life_connection_036 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaahh...*moan*..."'
+  FIN '"Haaahh...*moan*..."'
+string_tables/Rin.json::life_connection_046 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Yeahhh... Hnnnghhh..."'
+  FIN '"Yeahhh... Hnnnghhh..."'
+string_tables/Rin.json::life_connection_048 | ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan*... Right now, Mommy..."'
+  FIN '"*moan*... Sekarang, Mommy..."'
+string_tables/Rin.json::life_connection_052 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaah... Nghhh...."'
+  FIN '"Haaaah... Nghhh...."'
+string_tables/Rin.json::life_connection_057 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaahh..."'
+  FIN '"Haaahh..."'
+string_tables/Rin.json::life_connection_064 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaaa.... Ooooo... Nghhhhhh..."'
+  FIN '"Haaaaa.... Ooooo... Nghhhhhh..."'
+string_tables/Rin.json::life_connection_066 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaa... Ngghhhh... Yeahhh...."'
+  FIN '"Haaa... Ngghhhh... Yeahhh...."'
+string_tables/Rin.json::life_connection_067 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaaa... Aw, yeahhhh..."'
+  FIN '"Haaaa... Aw, yeahhhh..."'
+string_tables/Rin.json::life_connection_073 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"AHHHHHH!!!! ❤"'
+  FIN '"AHHHHHH!!!! ❤"'
+string_tables/Rin.json::life_connection_075 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Oooooooo... Haaahh... Aaahhh... Waaaaah!"'
+  FIN '"Oooooooo... Haaahh... Aaahhh... Waaaaah!"'
+string_tables/Rin.json::life_connection_078 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaahh... Oooooooo... Aaahhh... Nghhhhh..."'
+  FIN '"Haaahh... Oooooooo... Aaahhh... Nghhhhh..."'
+string_tables/Rin.json::life_connection_080 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hah... Aah... Noooo!"'
+  FIN '"Hah... Aah... Noooo!"'
+string_tables/Rin.json::life_connection_082 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'moan' -> 'erangan'"]
+  SRC '"I could cum at any...*moan*...second..."'
+  FIN '"Aku bisa muncrat kapan... *moan*... saja..."'
+string_tables/Rin.json::life_connection_083 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I-I\'m...gonna cum too..."'
+  FIN '"A-aku... mau muncrat juga..."'
+string_tables/Rin.json::life_connection_085 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"HAAAAAAAAAAAA—❤"'
+  FIN '"HAAAAAAAAAAAA—❤"'
+string_tables/Rin.json::life_connection_087 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Haaah...*GASP*..."'
+  FIN '"Haaah...*GASP*..."'
+string_tables/Rin.json::rin_water_unwife_cleanse_hint_000 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC 'Seems like everyone has their own desires. If only I knew how to control this toy...'
+  FIN 'Kayaknya tiap orang punya hasratnya sendiri. Coba saja aku tahu cara mengendalikan mainan ini...'
+string_tables/Rin.json::rin_elevatorH_006 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Rin.json::rin_elevatorH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moooooan*..."'
+  FIN '"*moooooan*..."'
+string_tables/Rin.json::rin_elevatorH_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaah... Nngh... Nnnh..."'
+  FIN '"Aaah... Nngh... Nnnh..."'
+string_tables/Rin.json::rin_elevatorH_018 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*whimper*..."'
+  FIN '"*whimper*..."'
+string_tables/Rin.json::rin_elevatorH_022 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gasp*... Nnnngh!"'
+  FIN '"*gasp*... Nnnngh!"'
+string_tables/Rin.json::rin_elevatorH_025 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh... Nnyaaah... Hyaaah... Aaaah...!"'
+  FIN '"Ngh... Nnyaaah... Hyaaah... Aaaah...!"'
+string_tables/Rin.json::rin_elevatorH_026 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hgyaaah... Nngh... Nyaaaah... Haaaah...!"'
+  FIN '"Hgyaaah... Nngh... Nyaaaah... Haaaah...!"'
+string_tables/Rin.json::rin_elevatorH_027 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nyynnh... Gyaaaah... Nnngh... Nyaaah...!!!"'
+  FIN '"Nyynnh... Gyaaaah... Nnngh... Nyaaah...!!!"'
+string_tables/Rin.json::rin_elevatorH_031 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph!"'
+  FIN '"Mmmph!"'
+string_tables/Rin.json::rin_elevatorH_032 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gynnngh... Mmmph! Nnngh! Gluck! Mmmph...!"'
+  FIN '"Gynnngh... Mmmph! Nnngh! Gluck! Mmmph...!"'
+string_tables/Rin.json::rin_elevatorH_033 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*sluuurp*!"'
+  FIN '"*sluuurp*!"'
+string_tables/Rin.json::rin_elevatorH_034 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*slurp*... Mmph... Gluck! *sluuuurp*... Nynnnngh... Gluck! *gag*..."'
+  FIN '"*slurp*... Mmph... Gluck! *sluuuurp*... Nynnnngh... Gluck! *gag*..."'
+string_tables/Rin.json::rin_elevatorH_035 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moooan*... *sluuurp*... Hehee... Nggnngh... Gyah!"'
+  FIN '"*moooan*... *sluuurp*... Hehee... Nggnngh... Gyah!"'
+string_tables/Rin.json::rin_elevatorH_036 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Shlooorp... Gyuuungh... Mmmph... Gyah! *mooooan*..."'
+  FIN '"Shlooorp... Gyuuungh... Mmmph... Gyah! *mooooan*..."'
+string_tables/Rin.json::rin_elevatorH_037 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... *gag*... Gluck... Hyaaah! *sluuurp*..."'
+  FIN '"Hyaaah... *gag*... Gluck... Hyaaah! *sluuurp*..."'
+string_tables/Rin.json::rin_elevatorH_039 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"A stranger is...m-making me...cum...!"'
+  FIN '"Orang asing... b-bikin aku... muncrat...!"'
+string_tables/Rin.json::rin_elevatorH_042 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooooan*...!"'
+  FIN '"*mooooooan*...!"'
+string_tables/Rin.json::rin_elevatorH_051 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm..."'
+  FIN '"Mmm..."'
+string_tables/Rin.json::rin_elevatorH_058 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moooooan*..."'
+  FIN '"*moooooan*..."'
+string_tables/Rin.json::rin_elevatorH_060 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Aaah... Nngh... Nnnh..."'
+  FIN '"Aaah... Nngh... Nnnh..."'
+string_tables/Rin.json::rin_elevatorH_063 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moooooan*..."'
+  FIN '"*moooooan*..."'
+string_tables/Rin.json::rin_elevatorH_067 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ngh! *gasp*..."'
+  FIN '"Ngh! *gasp*..."'
+string_tables/Rin.json::rin_elevatorH_070 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Nyaaah... Hyaaah... Aaaah...! *mooooan*..."'
+  FIN '"Nnngh... Nyaaah... Hyaaah... Aaaah...! *mooooan*..."'
+string_tables/Rin.json::rin_elevatorH_071 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gasp*... Hyaaah... Nnnngh... Aaah... Hyaaaah...!"'
+  FIN '"*gasp*... Hyaaah... Nnnngh... Aaah... Hyaaaah...!"'
+string_tables/Rin.json::rin_elevatorH_072 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nynnngh... Gyaaaah... Nnngh... Nyaaah...!!!"'
+  FIN '"Nynnngh... Gyaaaah... Nnngh... Nyaaah...!!!"'
+string_tables/Rin.json::rin_elevatorH_073 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nyaaah... Nnnngh... Gyuuuh... Hyaaah..."'
+  FIN '"Nyaaah... Nnnngh... Gyuuuh... Hyaaah..."'
+string_tables/Rin.json::rin_elevatorH_074 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nyuuuh... Hyaaaah... Nnngh... Gyaaah... *whimper*..."'
+  FIN '"Nyuuuh... Hyaaaah... Nnngh... Gyaaah... *whimper*..."'
+string_tables/Rin.json::rin_elevatorH_075 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnuuugh... Hyaaah... Gyaah... Gyuuuh...! *mooooooan*..."'
+  FIN '"Nnuuugh... Hyaaah... Gyaah... Gyuuuh...! *mooooooan*..."'
+string_tables/Rin.json::rin_elevatorH_078 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"A stranger is...making me...cum...!"'
+  FIN '"Orang asing... bikin aku... muncrat...!"'
+string_tables/Rin.json::rin_elevatorH_081 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*gasp*... *sigh*..."'
+  FIN '"*gasp*... *sigh*..."'
+string_tables/Rin.json::rin_footH_002 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Hyaaah..."'
+  FIN '"Nnngh... Hyaaah..."'
+string_tables/Rin.json::rin_footH_003 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gyhhh... *moan*..."'
+  FIN '"Gyhhh... *moan*..."'
+string_tables/Rin.json::rin_footH_005 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaaah... *moannn*..."'
+  FIN '"Hyaaaah... *moannn*..."'
+string_tables/Rin.json::rin_footH_006 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Hyaaaah... Aaah..."'
+  FIN '"Nnngh... Hyaaaah... Aaah..."'
+string_tables/Rin.json::rin_footH_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nngh... Nnngh... *whimper*..."'
+  FIN '"Nngh... Nnngh... *whimper*..."'
+string_tables/Rin.json::rin_footH_010 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Oooh... Nnngh..."'
+  FIN '"Oooh... Nnngh..."'
+string_tables/Rin.json::rin_footH_011 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Hyaaah... Hynnnngh..."'
+  FIN '"Nnngh... Hyaaah... Hynnnngh..."'
+string_tables/Rin.json::rin_footH_012 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Gyaah...! Nnnngh...!"'
+  FIN '"Gyaah...! Nnnngh...!"'
+string_tables/Rin.json::rin_footH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Gyaah..."'
+  FIN '"Mmmph... Gyaah..."'
+string_tables/Rin.json::rin_footH_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnngh... Hyaaah..."'
+  FIN '"Nnngh... Hyaaah..."'
+string_tables/Rin.json::rin_footH_017 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmnnngh...!"'
+  FIN '"Mmmmmnnngh...!"'
+string_tables/Rin.json::rin_breastH_006 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaaah... Nnngh... *whimper*..."'
+  FIN '"Hyaaaah... Nnngh... *whimper*..."'
+string_tables/Rin.json::rin_breastH_008 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Nnnnngh..."'
+  FIN '"Mmmph... Nnnnngh..."'
+string_tables/Rin.json::rin_breastH_010 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Kynnngh... Gyah...!"'
+  FIN '"Kynnngh... Gyah...!"'
+string_tables/Rin.json::rin_breastH_012 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Ahhh...! Nnnngh... *whimper*..."'
+  FIN '"Ahhh...! Nnnngh... *whimper*..."'
+string_tables/Rin.json::rin_breastH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gyuuuuh... *MOAN*..."'
+  FIN '"Gyuuuuh... *MOAN*..."'
+string_tables/Rin.json::rin_breastH_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*mooooooan*..."'
+  FIN '"*mooooooan*..."'
+string_tables/Rin.json::rin_breastH_017 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnngh... Hyaaah..."'
+  FIN '"Nnnngh... Hyaaah..."'
+string_tables/Rin.json::rin_breastH_019 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnh... Hynnnnngh!!!"'
+  FIN '"Nnnnh... Hynnnnngh!!!"'
+string_tables/Rin.json::rin_breastH_021 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"D-do you want to...c-cum?"'
+  FIN '"K-kamu mau... m-muncrat?"'
+string_tables/Rin.json::rin_breastH_022 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmph!"'
+  FIN '"Mmmmmph!"'
+string_tables/Rin.json::rin_breastH_023 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"*moooooan*..."'
+  FIN '"*moooooan*..."'
+string_tables/Rin.json::rin_breastH_026 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmph..."'
+  FIN '"Mmmmmph..."'
+string_tables/Rin.json::rin_breastH_029 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmph!"'
+  FIN '"Mmmmmph!"'
+string_tables/Rin.json::rin_trueH_003 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnghaaah... Hyaaah!"'
+  FIN '"Nnnghaaah... Hyaaah!"'
+string_tables/Rin.json::rin_trueH_005 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmph..."'
+  FIN '"Mmmmph..."'
+string_tables/Rin.json::rin_trueH_007 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmm... Gyaah..."'
+  FIN '"Mmm... Gyaah..."'
+string_tables/Rin.json::rin_trueH_009 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaah... Nnnngh...! *whimper*..."'
+  FIN '"Hyaaah... Nnnngh...! *whimper*..."'
+string_tables/Rin.json::rin_trueH_010 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaaah... Nnngh... Gyaaah..."'
+  FIN '"Hyaaaah... Nnngh... Gyaaah..."'
+string_tables/Rin.json::rin_trueH_011 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnngh..."'
+  FIN '"Nnnnngh..."'
+string_tables/Rin.json::rin_trueH_013 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaaah... Nnngh!"'
+  FIN '"Hyaaaah... Nnngh!"'
+string_tables/Rin.json::rin_trueH_015 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Uuuunh... Nyuuungh..."'
+  FIN '"Uuuunh... Nyuuungh..."'
+string_tables/Rin.json::rin_trueH_016 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmph... Hyaaaah... Aaah..."'
+  FIN '"Mmmph... Hyaaaah... Aaah..."'
+string_tables/Rin.json::rin_trueH_019 | ["glosarium: 'cum' -> 'mani'"]
+  SRC '"Gyaah...! Hyaaaah... I\'m going to...c-cum!"'
+  FIN '"Gyaah...! Hyaaaah... Aku mau... m-muncrat!"'
+string_tables/Rin.json::rin_trueH_020 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Mmmmmmaaaaaannnghhhhhh....!!!"'
+  FIN '"Mmmmmmaaaaaannnghhhhhh....!!!"'
+string_tables/Rin.json::rin_sleepH_002 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Purrrr..."'
+  FIN '"Purrrr..."'
+string_tables/Rin.json::rin_sleepH_010 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Meow..."'
+  FIN '"Meow..."'
+string_tables/Rin.json::rin_sleepH_012 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Meowww..."'
+  FIN '"Meowww..."'
+string_tables/Rin.json::rin_sleepH_020 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Meow..."'
+  FIN '"Meow..."'
+string_tables/Rin.json::rin_sleepH_025 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Meow... Meooow...!"'
+  FIN '"Meow... Meooow...!"'
+string_tables/Rin.json::rin_sleepH_026 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Meooooow..."'
+  FIN '"Meooooow..."'
+string_tables/Rin.json::rin_sleepH_027 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Purrrr... Meow...!"'
+  FIN '"Purrrr... Meow...!"'
+string_tables/Rin.json::rin_sleepH_028 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Meeeeeoow... Nyaaah...!"'
+  FIN '"Meeeeeoow... Nyaaah...!"'
+string_tables/Rin.json::rin_sleepH_029 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Meow... Nyaaah... *whimper*..."'
+  FIN '"Meow... Nyaaah... *whimper*..."'
+string_tables/Rin.json::rin_sleepH_030 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Kyaaah... Meooow...!"'
+  FIN '"Kyaaah... Meooow...!"'
+string_tables/Rin.json::rin_sleepH_032 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Hyaaaa-meow...!"'
+  FIN '"Hyaaaa-meow...!"'
+string_tables/Rin.json::rin_sleepH_034 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m gonna cum! MEOOOOOW...!!!"'
+  FIN '"Aku mau muncrat! MEOOOOOW...!!!"'
+string_tables/Rin.json::rin_sleepH_039 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Nnnnnnngh... Meow...!"'
+  FIN '"Nnnnnnngh... Meow...!"'
+string_tables/Rin.json::rin_sleepH_040 | ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"C-cum inside me...!"'
+  FIN '"M-muncrat di dalam aku...!"'
+string_tables/Rin.json::rin_sleepH_043 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Meeeeeeooooooooow!!! ❤❤❤"'
+  FIN '"Meeeeeeooooooooow!!! ❤❤❤"'
+string_tables/Rin.json::rin_sleepH_045 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Meoooooowaaah...!"'
+  FIN '"Meoooooowaaah...!"'
+string_tables/Rin.json::rin_roomcheck_cat_01 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"Meow~"'
+  FIN '"Meow~"'
+string_tables/Rin.json::rin_sale_competition_talk_004 | ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Let\'s go check out what everyone\'s come up with."'
+  FIN '"Ayo lihat apa yang sudah orang-orang buat."'
+string_tables/Tasks.json::Task_Daily_13_Content | ["glosarium: 'System' -> 'sistem'", "glosarium: 'Access Control System' -> 'Sistem Kontrol Akses'"]
+  SRC 'In which month was the SG Access Control System released?'
+  FIN 'Bulan berapa SG Access Control System dirilis?'
+string_tables/UI.json::Contract_Content_2-4 | ["glosarium: 'System' -> 'sistem'"]
+  SRC 'To ensure corporate information security, all employees are subject to a mandatory residential system, except for medical needs or essential job duties.'
+  FIN 'Demi keamanan informasi perusahaan, semua karyawan wajib tinggal di asrama, kecuali untuk keperluan medis atau tugas penting.'
+string_tables/UI.json::diagnosis_Name_Dad | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Ippei Sato'
+  FIN 'Ippei Sato'
+string_tables/UI.json::diagnosis_Gender | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Gender'
+  FIN 'Gender'
+string_tables/UI.json::diagnosis_Desc | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Diagnosis'
+  FIN 'Diagnosis'
+string_tables/UI.json::check_Iori_plants_CatCom | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<link=Key_CatCom>Catcom</link>'
+  FIN '<link=Key_CatCom>Catcom</link>'
+string_tables/UI.json::pet_video_caption_shower_inside | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'pet_video_caption_shower_inside'
+  FIN 'pet_video_caption_shower_inside'
+string_tables/UI.json::pet_video_caption_shower_outside | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'pet_video_caption_shower_outside'
+  FIN 'pet_video_caption_shower_outside'
+string_tables/UI.json::pet_video_caption_hug | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'pet_video_caption_hug'
+  FIN 'pet_video_caption_hug'
+string_tables/UI.json::pet_video_caption_cat_escape | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'pet_video_caption_cat_escape'
+  FIN 'pet_video_caption_cat_escape'
+string_tables/UI.json::pet_video_caption_cat_landing | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'pet_video_caption_cat_landing'
+  FIN 'pet_video_caption_cat_landing'
+string_tables/Web.json::webpage_leafbook_catcom | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Catcom'
+  FIN 'Catcom'
+string_tables/Web.json::saintCoast_news | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'JizzingNewz'
+  FIN 'JizzingNewz'
+string_tables/Web.json::saintCoast_hot | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'HOT'
+  FIN 'HOT'
+string_tables/Web.json::saintCoast_saintcoast | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'SAINT COAST'
+  FIN 'SAINT COAST'
+string_tables/Web.json::saintCoast_hashtags | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '＃saintcoast＃bikini＃wardrobemalfunction'
+  FIN '＃saintcoast＃bikini＃wardrobemalfunction'
+string_tables/Web.json::goldenRatio_kiwi | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Kiwi Wiki'
+  FIN 'Kiwi Wiki'
+string_tables/Web.json::PetButton_content | ["glosarium: 'pet buttons' -> 'tombol hewan'"]
+  SRC 'Let your pet find their voice with Joja Pet Buttons! Our custom recording feature lets you save your own voice—record phrases like "Dinner time!", "Walkie?", or'
+  FIN 'Biarkan hewanmu menemukan suaranya dengan Joja Pet Buttons! Fitur rekam khusus memungkinkanmu menyimpan suaramu sendiri—rekam frasa seperti "Waktunya makan!", "'
+string_tables/Web.json::webpage_SQLInjection_cipherFlow_web | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'CipherFlow Web'
+  FIN 'CipherFlow Web'
+string_tables/Web.json::webpage_SQLInjection_cyberSec_expo | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'CyberSec Expo'
+  FIN 'CyberSec Expo'
+string_tables/Web.json::webpage_SQLInjection_mainContent | ["glosarium: 'SG Access Control System' -> 'SG Access Control System'"]
+  SRC 'Recently, the well-known hacker website "Hacker\'s Gate" claimed to have launched a stealth attack against the widely used SG access control system, attempting t'
+  FIN 'Baru-baru ini, situs peretas terkenal "Hacker\'s Gate" mengklaim telah melancarkan serangan senyap ke sistem kontrol akses SG yang banyak dipakai, berupaya melew'
+string_tables/Web.json::webpage_PetCamera_pet_heart | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Pet Heart - RXB-2857'
+  FIN 'Pet Heart - RXB-2857'
+string_tables/Web.json::webpage_SmartButler_Soli | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Soli'
+  FIN 'Soli'
+string_tables/Web.json::webpage_WaterTurtleMassageStick_title | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Love Ching-Chu'
+  FIN 'Love Ching-Chu'
+string_tables/Web.json::webpage_WaterTurtleMassageStick_aquaShell_assager | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'AquaShell Massager'
+  FIN 'AquaShell Massager'
+string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_entertainmentInc | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '© 2026 PolarBear Entertainment, Inc.'
+  FIN '© 2026 PolarBear Entertainment, Inc.'
+string_tables/Web.json::webpage_MBTI_subtitle | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'MBTI'
+  FIN 'MBTI'
+string_tables/Web.json::webpage_MBTI_MBTI-english | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '(Meeting Break Toilet Inbox)'
+  FIN '(Meeting Break Toilet Inbox)'
+string_tables/Web.json::webpage_MBTI_ESTJ | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'ESTJ'
+  FIN 'ESTJ'
+string_tables/Web.json::webpage_MBTI_ESTJ-info | ["glosarium: 'Manager' -> 'Manajer'"]
+  SRC 'ESTJ (General Manager) personalities are outgoing, practical, rational, and decisive. They are classic defenders of order, focused on efficiency, detail, and pl'
+  FIN 'Kepribadian ESTJ (General Manager) itu terbuka, praktis, rasional, dan tegas. Mereka pembela ketertiban yang klasik, fokus pada efisiensi, detail, dan perencana'
+string_tables/Web.json::webpage_MBTI_entertainmentInc | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '© 2026 MBTI Entertainment, Inc.'
+  FIN '© 2026 MBTI Entertainment, Inc.'
+string_tables/Web.json::webpage-ultrapatent_toilet  | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Toilet'
+  FIN 'Toilet'
+string_tables/Web.json::webpage-BlueStaringFish-megaopsidae | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Megaopsidae'
+  FIN 'Megaopsidae'
+string_tables/Web.json::webpage-BlueStaringFish-kingdom | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Kingdom:'
+  FIN 'Kingdom:'
+string_tables/Web.json::webpage-BlueStaringFish-animalia | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Animalia'
+  FIN 'Animalia'
+string_tables/Web.json::webpage-BlueStaringFish-chordata | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Chordata'
+  FIN 'Chordata'
+string_tables/Web.json::webpage-BlueStaringFish-actinopterygii | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Actinopterygii'
+  FIN 'Actinopterygii'
+string_tables/Web.json::webpage-BlueStaringFish-percomorpha | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Percomorpha'
+  FIN 'Percomorpha'
+string_tables/Web.json::webpage-BlueStaringFish-megaopsidaeEn | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Megaopsidae'
+  FIN 'Megaopsidae'
+string_tables/Web.json::webpage_Body-Sush_title | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Nyotaimori (Body Sushi)'
+  FIN 'Nyotaimori (Body Sushi)'
+string_tables/Web.json::webpage-Nozoki-OfficiaWebsite-enterprise | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Yorozumi Enterprise'
+  FIN 'Yorozumi Enterprise'
+string_tables/Web.json::webpage-CampusGhostStories-authorName | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Hanako'
+  FIN 'Hanako'
+string_tables/Web.json::webpage-CampusGhostStories-hot | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Hot'
+  FIN 'Hot'
+string_tables/Web.json::webpage-threeMonkeysInvestigation-driverName | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<link=Key_Kato_Ting>Kato Ting</link>'
+  FIN '<link=Key_Kato_Ting>Kato Ting</link>'
+string_tables/Web.json::webpage-threeMonkeysInvestigation-vehicleNumber | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '<color=#de0000>Shinagawa 403 90-77</color>'
+  FIN '<color=#de0000>Shinagawa 403 90-77</color>'
+string_tables/Web.json::webpage-threeMonkeysInvestigation-nissan | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Nissan'
+  FIN 'Nissan'
+string_tables/Web.json::GoddessWhoControlsTime_hashtags | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '#Kato Ting #WhiteningGate #GoddessWhoControlsTime'
+  FIN '#Kato Ting #WhiteningGate #GoddessWhoControlsTime'
+string_tables/Web.json::webpage-OnlyFun-OnlyfunUser | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Rin2899'
+  FIN 'Rin2899'
+string_tables/Web.json::webpage-OnlyFun-Media | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC 'Media'
+  FIN 'Media'
+string_tables/Web.json::webpage-OnlyFun-Dates01 | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '23 Sep'
+  FIN '23 Sep'
+string_tables/Web.json::webpage_SQLInjection_PW | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC "<link=Key_InjectionPW>' OR '1'='1</link>"
+  FIN "<link=Key_InjectionPW>' OR '1'='1</link>"
+string_tables/Web.json::WanJian_Specialist_Day5_content | ["glosarium: 'Lunch Lady' -> 'Lunch Lady'"]
+  SRC 'The System assigned me a role.\nI\'m now the cafeteria lunch lady.\nThere was no room for negotiation.\nNo explanation given.\nThere was a single note attached:\n"You'
+  FIN 'Sistem memberiku peran.\nSekarang aku jadi juru masak kantin.\nTak ada ruang negosiasi.\nTak ada penjelasan.\nAda satu catatan tertempel:\n"Kamu bebas memakai dapurn'
+string_tables/Web.json::WanJian_Specialist_Day82_content | ["glosarium: 'Lunch Lady' -> 'Lunch Lady'"]
+  SRC "Every day, I repeat the same routine. I cook, and I serve meals. I'm constantly overhearing workplace gossip. People seem less guarded with their words around t"
+  FIN 'Tiap hari aku mengulangi rutinitas yang sama. Aku memasak, dan aku menyajikan makanan. Aku terus-menerus menguping gosip kantor. Orang-orang tampak lebih longga'
+string_tables/Web.json::BrownSugar | ['masih sama dengan teks sumber (belum diterjemahkan)']
+  SRC '"<color=#e8a253>Brown Sugar</color>"'
+  FIN '"<color=#e8a253>Brown Sugar</color>"'
+string_tables/Web.json::mysteries_aunt_description | ["glosarium: 'Lunch Lady' -> 'Lunch Lady'", "glosarium: 'Everyone' -> 'semua orang'"]
+  SRC "A lunch lady in the Yorozumi cafeteria always greets people with a warm smile, but she can't stand anyone bringing up her age. They say someone once jokingly ca"
+  FIN 'Seorang pelayan kantin di kantin Yorozumi selalu menyapa orang dengan senyum hangat, tapi dia nggak tahan kalau ada yang menyinggung umurnya. Kata orang, pernah'
+string_tables/Web.json::mysteries_aunt_sentence_9 | ["glosarium: 'Lunch Lady' -> 'Lunch Lady'"]
+  SRC "The lunch lady's name is [[0]]."
+  FIN 'Nama pelayan kantin itu [[0]].'

@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_004",
+   "text": "\"Awalnya kupikir __VAR_0__ cuma mau menipuku, tapi sepertinya dia memang tahu apa yang dia bicarakan.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_015",
+   "text": "\"Berikutnya, anggota baru kami __VAR_0__.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_107",
+   "text": "\"__VAR_0__, bisa bantu aku dengan ikan ini?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_default_001",
+   "text": "\"Kenapa masih nongkrong di sini? Target penjualanmu sudah tercapai?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_001",
+   "text": "\"Um... Bu Nakano... Kenapa Anda duduk di mesin fotokopi?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_002",
+   "text": "\"Jelas bukan? Selain buat fotokopi, mau dipakai apa lagi mesin fotokopi?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_003",
+   "text": "\"Kepalaku agak pusing. Aku tidak tahu dari mana pertanyaan itu muncul.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_004",
+   "text": "\"Jangan tanya hal yang jawabannya bukan urusanmu, oke? Yang dilakukan tiap orang di sini itu rahasia besar.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_005",
+   "text": "\"Pengorbanan yang lumayan besar demi penjualan.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_006",
+   "text": "\"Aku kerja keras dan cari nafkah halal. __VAR_0__Aku rela lakukan apa saja demi kehidupan yang layak buat bayiku__VAR_1__. Rasa malu tidak bisa membeli makan.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_007",
+   "text": "\"Balik kerja kalau tidak ada kerjaan. Kamu mengecewakan semua orang.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_008",
+   "text": "\"Boleh aku ambil satu lembar saja?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_printer_009",
+   "text": "\"Pergi, keparat.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_ladder_001",
+   "text": "\"Kalau tidak salah, balkon Rin tepat di atasku. Tapi sepertinya tangga ini tidak cukup panjang untuk mencapainya dari sini.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_ladder_002",
+   "text": "\"Mungkin aku bisa mengaitkan tangganya entah bagaimana...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_001",
+   "text": "\"Taren, kamu ngapain di sini?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_002",
+   "text": "\"Suasana kantor yang pengap bikin susah bernapas. Sesekali aku keluar ke balkon untuk menghirup udara segar dan mengenang ayahku yang sudah wafat.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_003",
+   "text": "\"Waktu kecil, dia sering main game bersamaku.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_004",
+   "text": "\"Game apa saja?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_005",
+   "text": "\"Agak rumit dijelaskan, tapi ada satu game bernama 'Dress' yang katanya bisa bikin tubuhku tetap bugar.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_006",
+   "text": "\"Mau coba?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_check_title",
+   "text": "Undangan Game Taren"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_check",
+   "text": "Mau main \"Dress\" dengan Taren?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_008",
+   "text": "\"Begitu... Kalau suatu saat mau mencoba, bilang saja.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_game_with_taren_009",
+   "text": "\"Apa-apaan?! Apa alat ini mau mengirimku bertemu ayahnya di alam baka?!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_check_curtain_off_001",
+   "text": "Tirai tertutup, jadi aku tidak bisa melihat apa yang terjadi di dalam."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_check_curtain_off_002",
+   "text": "Aku harus cari cara meyakinkan Rin supaya membuka tirai..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_check_curtain_on",
+   "text": "Ada sederet tombol, tapi aku tidak tahu fungsinya! Mungkin aku bisa buat kucingnya menekan salah satu..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_laserpointer_pre",
+   "text": "Sederet tombolnya ada di lantai. Kebetulan aku membawa penunjuk laser, jadi aku coba memancing kucingnya menekan tombol-tombol itu!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_check_curtain_open_with_key",
+   "text": "Chip magnetik cadangannya sudah aktif. Aku bisa langsung lewat pintu utama! Tidak perlu memancing kucingnya lagi."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_lily",
+   "text": "Hei! Soli!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_open",
+   "text": "Buka!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_water",
+   "text": "Air!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_food",
+   "text": "Makanan!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_annoying",
+   "text": "Diam!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_beep",
+   "text": "Bip!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_wait",
+   "text": "Membuka! Mohon ulangi perintah untuk konfirmasi"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_pet_button_success",
+   "text": "Buka! Pintu tidak terkunci!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_laserpointer_success",
+   "text": "Kamar Rin sudah tidak terkunci. Sekarang saatnya menyelinap lewat pintu depan kamar Rin di lantai empat!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_balcony_laserpointer_relock",
+   "text": "Sepertinya pintu Rin terkunci lagi."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_keytag",
+   "text": "Aku menemukan chip magnetik... Mungkin ini cadangan untuk kamar ini."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_assistant",
+   "text": "__VAR_0__Asisten virtual__VAR_1__ \" Soli \" bisa tersambung ke perangkat Bluetooth apa pun."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petbutton",
+   "text": "Aku ingat ada __VAR_0__tombol__VAR_1__ yang bentuknya aneh sekali tanpa petunjuk..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petbutton_empty",
+   "text": "Tidak ada tombol lain yang mirip dengan yang dikumpulkan Griefer."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_button",
+   "text": "Ambil tombol aneh itu?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_buttonGet",
+   "text": "Mendapat kata kunci __VAR_0__tombol Griefer__VAR_1__."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_vibrator_001",
+   "text": "Mainan seks dengan selang kecil terpasang. Bagian bawahnya berlabel __VAR_0__\"Blastoise Squirting Turtle__VAR_1__\"."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_vibrator_002",
+   "text": "\"Ini pasti mainan Rin. Mari lihat...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_vibrator_003",
+   "text": "Sambungkan Squirting Turtle ke asisten virtual?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_vibrator_004",
+   "text": "\"Squirting Turtle berhasil tersambung ke asisten virtual.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_glass",
+   "text": "__VAR_0__Kaca buram__VAR_1__ memisahkan kamar mandi dari kamar tidur. Cukup panas juga..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_glass_with_Tape",
+   "text": "Ada selotip kertas menempel di kaca buram itu."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petCamera_NoUSB",
+   "text": "Ini kamera hewan. Kalau bisa kuretas, aku mungkin bisa lihat rekaman yang sangat menarik."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petCamera_USB_01",
+   "text": "Aku beli USB Peretas di Klub Gentleman... Akan kupakai untuk meretas kamera hewan."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petCamera_USB_02",
+   "text": "Pasang \"USB Peretas\"?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petCamera_USB_03",
+   "text": "Kalau berhasil, aku harusnya bisa lihat rekaman kameranya dari komputerkku."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_petCamera_Hacked",
+   "text": "Kamera hewannya sudah kuretas, dan sekarang aku harusnya bisa lihat rekamannya di komputerku."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_roomcheck_balcony",
+   "text": "Kalau aku keluar lewat balkon, jendela yang tidak terkunci itu akan membongkarku."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_blocked_001",
+   "text": "\"__VAR_0__Kaca buram__VAR_1__ menghalangi pandanganku. Tidak kelihatan apa-apa...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_blocked_002",
+   "text": "\"Kalau saja aku bisa meyakinkan Rin untuk mengurus kaca buram itu...\""
+  },
+  {
+   "id": "string_tables/Rin.json::0_griefer_givebotton_2",
+   "text": "\"Bro, aku tahu kau bisa. Sekarang tinggal satu lagi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_001",
+   "text": "\"Akhir-akhir ini aku menyadari sesuatu, Rin.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_002",
+   "text": "\"Oh ya? Ayo, bilang apa.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_003",
+   "text": "\"Ini bukan soal kucing hitam. Ini soal sesuatu yang dikatakan Angelmon-mu padaku.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_004",
+   "text": "\"Ada apa dengan Angelmon?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_005",
+   "text": "\"Dia bilang khawatir soal ujian airmu, jadi dia mau masuk dan menemanimu. Dia harap kamu tidak marah dengan usul itu.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_006",
+   "text": "\"Oh ya?! *SOBBB*... Bayiku! Kamu benar-benar malaikat!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_007",
+   "text": "\"Tiap kali dia menangis tersedu-sedu menunggumu di luar pintu, aku pun ikut sedih...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_008",
+   "text": "\"Dia tidak bisa menungguku di kamar tidur?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_009",
+   "text": "\"Katanya dia tidak bisa melihatmu di kamar tidur karena dindingnya buram.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_010",
+   "text": "\"Oh... Ada kaca buram pemisah kamar mandiku. Katanya penghuni sebelumnya yang memasangnya, dan aku belum melepasnya.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_011",
+   "text": "\"Kalau begitu gampang.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_012",
+   "text": "\"Kamu cuma perlu menempel selotip kertas di kacanya, nanti jadi transparan lagi. Lalu Angelmon bisa melihatmu dari kamar tidurmu.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_013",
+   "text": "\"Hah? Serius? Kamu memang penuh pengetahuan tak berguna.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_014",
+   "text": "\"Sudahlah. Kebetulan aku bawa selotip. Balik ke kamarmu dan coba.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_015",
+   "text": "\"Oke... Kamu jauh lebih mengesankan dari yang kuduga.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_016",
+   "text": "\"Aku cuma menyampaikan informasi. Bukan apa-apa.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_017",
+   "text": "\"Tapi kalau kamu kasih sedikit semangat, aku rasa jadi lebih termotivasi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_018",
+   "text": "\"Maksud kamu apa?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_019",
+   "text": "\"Misalnya... Kaus kakimu?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_020",
+   "text": "\"...Aku tidak menyangka kamu suka hal begituan.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_021",
+   "text": "(Rin tampak malu dan melihat sekeliling untuk memastikan tidak ada yang melihat.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_022",
+   "text": "\"...Jangan bilang siapa-siapa, oke?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_023",
+   "text": "\"Nanti kutaruh di sudut ruang rapat.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_024",
+   "text": "\"Mantap! Makasih, Bu Nakano!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_025",
+   "text": "\"Kecilkan suaramu! Mau semua orang di perusahaan dengar?!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_026",
+   "text": "\"Ah, maaf, maaf. Oooo... Bu Nakano, yang barusan Anda lepas itu cocok sekali.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_frosted_glass_talk_027",
+   "text": "\"...Oke, baiklah.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleep_talk_001",
+   "text": "*sob*... Terima kasih banyak atas bantuanmu..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sleep_talk_002",
+   "text": "Hari ini __VAR_0__stoking bau__VAR_1__... dimenangkan Chicken Bro lagi…"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_tatoo_OmegaRoar",
+   "text": "__VAR_0__Omega__VAR_1__"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_001",
+   "text": "Setelah selotip ditempel, kaca buramnya jadi bening, dan kucing di atas ranjang menatap pemiliknya."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_002",
+   "text": "Tapi dia tidak tahu aku juga mengawasinya dari balik bayangan."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_003",
+   "text": "\"Akhir-akhir ini aku banyak keluar uang. Snow White mahal banget...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_005",
+   "text": "\"Katanya dia seorang...\"dukun urban.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_006",
+   "text": "\"Aku sudah cek peringkatnya, dan dia bahkan lebih tinggi dari Snow White. Tidak mungkin palsu, kan?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_shower_talk_007",
+   "text": "\"Bodo amat. Gratis juga. Dan kalau asli dan dia bawahanku, aku dapat jackpot.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_hint_001",
+   "text": "Baiklah, Squirting Turtle sudah kusinkronkan dengan sistem rumah pintar..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_hint_002",
+   "text": "Tapi kalau tidak salah ingat, tombol hewan di kamar Rin juga tersambung ke sistem itu..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_hint_003",
+   "text": "Ayo ke balkon Rin dan coba!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_hint_004",
+   "text": "Rin yang tak pernah puas..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_001",
+   "text": "(Deskripsi coli.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_002",
+   "text": "(Pakai laser untuk membuat kucing menginjak tombol dan kendalikan asisten virtual untuk mempercepat tusukannya.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_003",
+   "text": "(Atasan protagonis terkejut.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_004",
+   "text": "(Dia hampir pergi saat mainannya makin cepat dan membuatnya terjatuh.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_005",
+   "text": "(Air menyembur ke dalam perutnya dan membuatnya membesar.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_006",
+   "text": "(Dia muncrat ke mana-mana saat orgasme. Dan saat dildonya terlepas, air di perutnya ikut mengalir keluar.)"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_007",
+   "text": "Itukah ujian Pemurnian Air?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_water_cleanse_008",
+   "text": "Berarti dia sudah tahu aku akan ada di sini?"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_001",
+   "text": "\"Hari ini Ting Ting mau mengumumkan sesuatu! Dan Ting Ting bawa makanan lezat untuk dibagi!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_002",
+   "text": "\"Wow! Sashimi!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_003",
+   "text": "\"Aku mau sisihkan sebagian buat bayiku.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_004",
+   "text": "\"Semuanya! Dengar aku sambil makan.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_005",
+   "text": "\"Seperti biasa, saatnya __VAR_0__kompetisi penjualan__VAR_1__ tahunan kita.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_006",
+   "text": "\"Tema tahun ini adalah \"sashimi.\" Penilaian akan diadakan di restoran Jumat sore. 50% nilaimu dari total penjualan, dan 50% lagi dari kreativitasmu.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_007",
+   "text": "\"Selain penjualan tinggi, juaranya juga akan mendapat tuna pegar yang ditangkap dari Laut Lava!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_008",
+   "text": "\"Hm? Reaksinya...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_009",
+   "text": "\"Iori, ayo kerja sama lagi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_010",
+   "text": "\"*sigh*... Aku paling payah soal jualan. Aku cuma bakal jadi bebanmu.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_011",
+   "text": "\"Apa?! Kita harus ngapain tepatnya?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_012",
+   "text": "\"Menurut tradisi, anggota terbaru tim yang jadi juri. __VAR_0__, itu kamu! Kamu akan menilai sekaligus berkenalan dengan semua rekan barumu.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_friday_meeting_017",
+   "text": "\"Kalian boleh kembali dan bersiap. __VAR_0__, kalau sudah siap, temui aku di restoran. Aku tidak sabar lihat kemampuan kalian!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_check_msg_before_sale_001",
+   "text": "\"Sepertinya aku dapat pesan.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_check_msg_before_sale_002",
+   "text": "\"Mari lihat isi pesannya sebelum kompetisi penjualan dimulai.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_check_msg_before_sale_003",
+   "text": "\"Griefer bilang aku harus mengumpulkan tombol. Katanya ada di sekitar sini...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_check_msg_before_sale_004",
+   "text": "\"Mari cek ulang pesannya sebelum kompetisi penjualan dimulai.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_elevator_block",
+   "text": "Tidak bisa pergi saat kompetisi penjualan berlangsung."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_001",
+   "text": "\"Selamat datang semua, di kompetisi penjualan tahun ini. Aku ketua jurimu, Ting Ting.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_002",
+   "text": "\"Tema hari ini adalah 'sashimi'!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_003",
+   "text": "\"Hari ini kita tidak di sini untuk membahas performa, laporan, atau jam pulang kerja semalam.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_004",
+   "text": "\"Hari ini kita di sini untuk membahas satu hal:\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_005",
+   "text": "\"Siapa di ruangan ini yang bisa menjual sepotong ikan dan mengubahnya jadi legenda?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_006",
+   "text": "\"Siapa yang bisa bikin pelanggan berkata, setelah sekali mencicipi, 'Aku rela kerja mati-matian demi rasa ini!'\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_007",
+   "text": "\"Kita bukan cuma bersaing soal siapa yang paling banyak menjual. Kita bersaing untuk melihat siapa yang bisa membuat pelanggan tersenyum saat membayar, berfoto, lalu pulang dan bilang ke keluarganya, 'Aku sudah makan salmon ini, dan aku bangga!'\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_008",
+   "text": "\"Jadi kali ini, sangat penting untuk memikirkan cara mendapat poin kreativitas dari para juri.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_009",
+   "text": "\"Setelah dua jam, dua kontestan dengan skor tertinggi akan maju ke final, tempat kita menentukan siapa yang akan berkuasa sebagai juara kompetisi penjualan tahun ini!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_011",
+   "text": "\"Aku yakin semua sudah tidak sabar untuk mulai.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_012",
+   "text": "\"Baiklah, mari kita perkenalkan para jurinya.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_013",
+   "text": "\"Pertama, juara tahun lalu, Mr. Lightbulb.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_016",
+   "text": "\"Kami berharap kontes ini membuatnya cepat berbaur dengan perusahaan dan menjadi bagian dari keluarga besar kami.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_prologue_017",
+   "text": "\"Tanpa panjang lebar, kuumumkan kompetisi penjualan tahunan ke-14 resmi dimulai!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_001",
+   "text": "Taren tampak berbeda dari biasanya."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_002",
+   "text": "Kedua tangannya terangkat sambil menatap tajam makanan di depannya."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_003",
+   "text": "\"Silakan mulai presentasimu.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_004",
+   "text": "\"Ikan ini, bernama __VAR_0__Blue Eyes__VAR_1__, hidup di aliran sungai kering di pegunungan bernama 'Sungai Kelupaan.'\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_005",
+   "text": "\"Cara tradisional 'long stream' untuk mematangkan, menumbuk, dan memotong ikan diwariskan turun-temurun. Ini memastikan fillet, lemak, dan suhu ikan tetap pada Rasio Emas 4:1:2.5.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_006",
+   "text": "\"Silakan nikmati.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_007",
+   "text": "Aku mencicipi. Rasanya benar-benar luar biasa."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_008",
+   "text": "Lezat! Ini... luar biasa! Aku belum pernah mencicipi apa pun seperti ini!"
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_009",
+   "text": "Setelah kegembiraan awal, muncul rasa gelisah. Sesuatu yang selezat ini pasti laris, padahal yang menilai kreativitas kontestan cuma kami bertiga."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_010",
+   "text": "Tidak bisa, Taren. Maaf, tapi aku tidak bisa membiarkanmu lolos. Aku harus main kotor."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_011",
+   "text": "\"Taren, sashimi ini mungkin yang paling lezat yang pernah kucicipi, tapi...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_012",
+   "text": "\"Aku menemukan sehelai rambut di bawah piring ikan ini!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_013",
+   "text": "\"Apa?! Tidak mungkin!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_014",
+   "text": "\"Hm... Dan rambutnya keriting!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_016",
+   "text": "\"Tidak perlu begitu. Aku yakin Taren tidak sengaja. Jangan terlalu keras, Ting Ting...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_017",
+   "text": "\"Nah, standar keamanan pangan itu sangat penting, dan kuharap semua kontestan mempertimbangkannya dengan serius.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_018",
+   "text": "\"Meskipun ini tidak memengaruhi babak berikutnya, tetap akan berdampak pada skor keseluruhanmu.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Taren_seen",
+   "text": "\"Itu tidak mungkin...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_001",
+   "text": "\"Pelanggan tersayang, pesanan Anda '__VAR_0__Barefoot__VAR_1__ Sashimi' sudah siap.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_002",
+   "text": "\"Berikutnya, silakan.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_003",
+   "text": "\"Margin keuntungan sashimi biasa paling tinggi 30%, tapi setelah diinjak cewek seksi, bisa naik minimal jadi 230%. Jenius!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_004",
+   "text": "\"Aku menemukan rahasia jadi kaya!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_005",
+   "text": "\"Kaki bau jadi daging bau—'Stinky Sashimi'. Kalau dipikir-pikir, itu bisa jadi slogan yang bagus banget.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_007",
+   "text": "\"Sepertinya Mr. Lightbulb setuju sepenuhnya. Ayo terus jualan!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Rin_seen",
+   "text": "\"Berikutnya.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_001",
+   "text": "\"Oh tidak! Juri datang!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_002",
+   "text": "\"Bisa jelaskan apa yang terjadi di sini?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_003",
+   "text": "\"Um... Aku membuat rintangan tanaman! Setelah membayar biaya pendaftaran, siapa pun yang menyelesaikan rintangan itu akan mendapat hadiah dan sashimi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_004",
+   "text": "\"Ide awalku adalah membuat kampanye pemasaran yang unik dan menarik.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_005",
+   "text": "\"Tapi gerakan para pekerja malam, digabung serangan tanaman, menciptakan keseimbangan aneh. Dan sekarang seluruh kompetisi jadi macet!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_006",
+   "text": "\"Iori, kamu tetap ceroboh seperti biasa.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_008",
+   "text": "\"Taktik pemasaranmu lumayan bagus, tapi seharusnya ada batas waktunya. Sayang sekali.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Iori_seen",
+   "text": "\"Ahhhhhhh! Kompetisinya macet total!!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_001",
+   "text": "\"Apa ini?\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_002",
+   "text": "\"Sashimi mata ikan.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_003",
+   "text": "\"Mata ikan kaya asam lemak Omega-3 dan kadar kolagennya tinggi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_004",
+   "text": "\"Setelah dimatangkan pada suhu rendah, pupilnya jadi selembut jeli, dan selaput luarnya agak kenyal. Saat digigit, rasa manis laut dan gurih berlemaknya meledak di mulut.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_005",
+   "text": "\"Bagi yang benar-benar menghargai makanan enak, mata ikan adalah mahkota sashimi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_006",
+   "text": "Saat itu, Ann tiba-tiba berbalik ke arahku dan berkata..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_007",
+   "text": "\"Aku memakai pisau bintang tujuh buatan perajin terkenal untuk mengambil matanya. Berkat keahlianku memotong, tiap ikan masih hidup dan sehat walau matanya sudah dicungkil.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_008",
+   "text": "\"Ya, itu pasti butuh pemahaman anatomi ikan yang sangat tinggi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_009",
+   "text": "\"Selain ikan, aku juga sangat mengenal sapi, domba, ayam, babi, dan bahkan...manusia.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_010",
+   "text": "Matanya tak lepas dariku saat menjelaskan semua itu ke Ting Ting. Aku tidak bisa menahan keringat dingin."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_011",
+   "text": "Ini intimidasi terang-terangan..."
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_013",
+   "text": "\"Rasa ini... Agak berlebihan...\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_014",
+   "text": "\"Saat kau menatap jurang, jurang itu menatap balik padamu.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competition_Ann_seen",
+   "text": "\"Selain ikan, aku juga sangat mengenal sapi, domba, ayam, babi, dan bahkan...manusia.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_001",
+   "text": "\"Waktu habis! Ayo mulai hitung!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_002",
+   "text": "\"Pertama-tama, terima kasih semuanya sudah ikut kontes ini!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_003",
+   "text": "\"Namun, hanya dua peserta yang bisa maju ke final.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_004",
+   "text": "\"Hebatnya, menurut papan skor, kedua peserta ini skornya sama!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_005",
+   "text": "\"Sekarang akan kuumumkan dua kontestan yang lolos ke final.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_006",
+   "text": "\"Pertama, __VAR_0__Taren__VAR_1__, yang memakai keahlian luar biasa untuk sous-vide ikannya dan mengirisnya jadi sashimi sempurna! Rasanya tak tertandingi, dan hidangannya menghasilkan penjualan tertinggi.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_007",
+   "text": "\"Kontestan berikutnya mendefinisikan ulang 'sashimi' dari segi rasa, bentuk, dan fetish seksual, dan mendapat pujian bulat dari para juri! Selamat, Rin Nakano!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_008",
+   "text": "\"Dua hidangan mereka yang sama-sama lezat membawa mereka ke final.\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_009",
+   "text": "\"Berikutnya, cara yang sama seperti babak penyisihan tidak bisa dipakai, karena babak ini menguji kreativitas dan keahlian finalis di tempat!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_010",
+   "text": "\"Di babak ini, semua orang jadi juri! Pilih sashimi yang paling ingin kau beli, dan orang dengan suara terbanyak akan dinobatkan sebagai juara kompetisi penjualan ini!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_011",
+   "text": "\"Hitungan suara akhir akan ditampilkan secara real time di panel belakangku! Kalian punya 30 menit!\""
+  },
+  {
+   "id": "string_tables/Rin.json::rin_sale_competitionfinal_012",
+   "text": "\"Dengan ini kunyatakan final dibuka!\""
+  }
+ ]
+}

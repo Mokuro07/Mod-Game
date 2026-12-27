@@ -1,0 +1,799 @@
+{
+ "chunk": "c39",
+ "table": "X",
+ "count": 88,
+ "items": [
+  {
+   "id": "string_tables/X.json::X_Iori_Post_0",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_0"
+   ],
+   "key": "X_Iori_Post_0",
+   "category": "dialog",
+   "masked": "Lost my room key several times since I started working here... I should just __VAR_0__keep the key behind my ID holder__VAR_1__"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_1",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_1"
+   ],
+   "key": "X_Iori_Post_1",
+   "category": "dialog",
+   "masked": "I was tending to my little garden today when it suddenly started pouring. At least I didn't have to water the plants, but I got completely soaked. Good thing I keep a spare __VAR_0__uniform in the drawer__VAR_1__"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_6",
+   "ids": [
+    "string_tables/X.json::X_Ann_Post_6"
+   ],
+   "key": "X_Ann_Post_6",
+   "category": "dialog",
+   "masked": "We went to school together, graduated together, and even joined the same company. And now we still get to travel and go hiking together!\n\nGetting older is actually pretty exhausting"
+  },
+  {
+   "id": "string_tables/X.json::X_Hint_NotCollected",
+   "ids": [
+    "string_tables/X.json::X_Hint_NotCollected"
+   ],
+   "key": "X_Hint_NotCollected",
+   "category": "dialog",
+   "masked": "Feels like I've missed something... I'll look again."
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_2",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_2"
+   ],
+   "key": "X_Iori_Post_2",
+   "category": "dialog",
+   "masked": "Promoted to Full-Time  __VAR_0__Employee__VAR_1__. Finally, no more sleeping in a sleeping bag!"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_3",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_3"
+   ],
+   "key": "X_Iori_Post_3",
+   "category": "dialog",
+   "masked": "Today is my birthday, and I'm soaking in a hot spring with my bestie, __VAR_0__Ann__VAR_1__!"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_4",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_4"
+   ],
+   "key": "X_Iori_Post_4",
+   "category": "dialog",
+   "masked": "Dad seems to have lost some weight. I'll keep praying for him, and I'll do whatever it takes to make a miracle happen!"
+  },
+  {
+   "id": "string_tables/X.json::__id_18066363158355970",
+   "ids": [
+    "string_tables/X.json::__id_18066363158355970"
+   ],
+   "key": "__id_18066363158355970",
+   "category": "dialog",
+   "masked": "\"My new pajamas are so cute!\""
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_6",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_6"
+   ],
+   "key": "X_Iori_Post_6",
+   "category": "dialog",
+   "masked": "Some people... you only see their true colors in the very end"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_7",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_7"
+   ],
+   "key": "X_Iori_Post_7",
+   "category": "dialog",
+   "masked": "My dad finally woke up! Thank goodness, what a huge relief!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_0",
+   "ids": [
+    "string_tables/X.json::X_Ann_Post_0"
+   ],
+   "key": "X_Ann_Post_0",
+   "category": "dialog",
+   "masked": "Iori is so cute!"
+  },
+  {
+   "id": "string_tables/X.json::__id_18066363158355974",
+   "ids": [
+    "string_tables/X.json::__id_18066363158355974"
+   ],
+   "key": "__id_18066363158355974",
+   "category": "dialog",
+   "masked": "\"I got the matching pajamas with Iori!\""
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_2",
+   "ids": [
+    "string_tables/X.json::X_Ann_Post_2"
+   ],
+   "key": "X_Ann_Post_2",
+   "category": "dialog",
+   "masked": "Don't ignore me... please...😢"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_3",
+   "ids": [
+    "string_tables/X.json::X_Ann_Post_3"
+   ],
+   "key": "X_Ann_Post_3",
+   "category": "dialog",
+   "masked": "I was saved... but when I woke up, you were already gone"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_4",
+   "ids": [
+    "string_tables/X.json::X_Ann_Post_4"
+   ],
+   "key": "X_Ann_Post_4",
+   "category": "dialog",
+   "masked": "Even if it's like this, I'd give up anything just to stay with you"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_0",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_0"
+   ],
+   "key": "X_Rin_Post_0",
+   "category": "dialog",
+   "masked": "__VAR_0__Angelmon__VAR_1__ learned how to use the __VAR_2__pet button__VAR_3__! So smart! By connecting it to the smart home assistant \"__VAR_4__Soli__VAR_5__\" via Bluetooth, it can dispense its own food!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_1",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_1"
+   ],
+   "key": "X_Rin_Post_1",
+   "category": "dialog",
+   "masked": "__VAR_0__Pet psychics__VAR_1__ are absolutely incredible!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_2",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_2"
+   ],
+   "key": "X_Rin_Post_2",
+   "category": "dialog",
+   "masked": "__VAR_0__Missing Cat__VAR_1__: __VAR_2__Black cat__VAR_3__, 3 years old, with odd-colored eyes. Went missing from the balcony last Wednesday afternoon. The __VAR_4__pet body camera__VAR_5__ is broken too."
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_3",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_3"
+   ],
+   "key": "X_Rin_Post_3",
+   "category": "dialog",
+   "masked": "My baby is so clingy! Every time I take a shower, they follow me in and get themselves completely __VAR_0__soaked__VAR_1__"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_4",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_4"
+   ],
+   "key": "X_Rin_Post_4",
+   "category": "dialog",
+   "masked": "I won first place in the sales competition! I'm so incredibly happy!"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_0",
+   "ids": [
+    "string_tables/X.json::X_Griefer_Post_0"
+   ],
+   "key": "X_Griefer_Post_0",
+   "category": "dialog",
+   "masked": "Do these patent examiners even know what they're doing? This is cutting-edge technology that's at least thirty years ahead of its time! So what if it got your clothes a little dirty?"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_1",
+   "ids": [
+    "string_tables/X.json::X_Griefer_Post_1"
+   ],
+   "key": "X_Griefer_Post_1",
+   "category": "dialog",
+   "masked": "My new mount is complete! I'm calling it the __VAR_0__CyberWheel Ultra__VAR_1__"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_2",
+   "ids": [
+    "string_tables/X.json::X_Griefer_Post_2"
+   ],
+   "key": "X_Griefer_Post_2",
+   "category": "dialog",
+   "masked": "Nothing beats the office late at night"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_3",
+   "ids": [
+    "string_tables/X.json::X_Griefer_Post_3"
+   ],
+   "key": "X_Griefer_Post_3",
+   "category": "dialog",
+   "masked": "That fucking bitch! I can't believe she lied to me!"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_4",
+   "ids": [
+    "string_tables/X.json::X_Griefer_Post_4"
+   ],
+   "key": "X_Griefer_Post_4",
+   "category": "dialog",
+   "masked": "The grand prize for this year's sales contest is amazing!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_0",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_0"
+   ],
+   "key": "X_Himari_Post_0",
+   "category": "dialog",
+   "masked": "An emerald ring symbolizes eternal love"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_1",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_1"
+   ],
+   "key": "X_Himari_Post_1",
+   "category": "dialog",
+   "masked": "My husband looks so handsome when he's in meetings!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_2",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_2"
+   ],
+   "key": "X_Himari_Post_2",
+   "category": "dialog",
+   "masked": "Made my husband another \"__VAR_0__Golden Ratio__VAR_1__\" loving-wife bento today~ Having an obsessive husband sure is a handful"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_0",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_0"
+   ],
+   "key": "X_Itsuki_Post_0",
+   "category": "dialog",
+   "masked": "Our company made a killing this year!"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_1",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_1"
+   ],
+   "key": "X_Itsuki_Post_1",
+   "category": "dialog",
+   "masked": "__VAR_0__Behind__VAR_1__ every great man is a loving woman supporting him"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_2",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_2"
+   ],
+   "key": "X_Itsuki_Post_2",
+   "category": "dialog",
+   "masked": "I'm traveling to a small Caribbean island for work today"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_3",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_3"
+   ],
+   "key": "X_Itsuki_Post_3",
+   "category": "dialog",
+   "masked": "MBTI test said I'm an __VAR_0__ESTJ__VAR_1__. Honestly, it's pretty spot on"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_0_1",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_0_1"
+   ],
+   "key": "X_Iori_Post_0_1",
+   "category": "dialog",
+   "masked": "Silly you"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_3_1",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_3_1"
+   ],
+   "key": "X_Iori_Post_3_1",
+   "category": "dialog",
+   "masked": "I had sooo much fun!"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_3_2",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_3_2"
+   ],
+   "key": "X_Iori_Post_3_2",
+   "category": "dialog",
+   "masked": "I wanna be that monkey"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_3_2_1",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_3_2_1"
+   ],
+   "key": "X_Iori_Post_3_2_1",
+   "category": "dialog",
+   "masked": "Creep! Get lost..."
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_4_1",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_4_1"
+   ],
+   "key": "X_Iori_Post_4_1",
+   "category": "dialog",
+   "masked": "He'll get better. Hugs"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_4_2",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_4_2"
+   ],
+   "key": "X_Iori_Post_4_2",
+   "category": "dialog",
+   "masked": "Praying for your dad"
+  },
+  {
+   "id": "string_tables/X.json::X_Iori_Post_4_3",
+   "ids": [
+    "string_tables/X.json::X_Iori_Post_4_3"
+   ],
+   "key": "X_Iori_Post_4_3",
+   "category": "dialog",
+   "masked": "Hoping with all my heart that he pulls through this"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_6_1",
+   "ids": [
+    "string_tables/X.json::X_Ann_Post_6_1"
+   ],
+   "key": "X_Ann_Post_6_1",
+   "category": "dialog",
+   "masked": "You're only __VAR_0__23__VAR_1__! We're the same age!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ann_Post_6_2",
+   "ids": [
+    "string_tables/X.json::X_Ann_Post_6_2"
+   ],
+   "key": "X_Ann_Post_6_2",
+   "category": "dialog",
+   "masked": "I've got Ting-Ting's waist now"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_0_1",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_0_1"
+   ],
+   "key": "X_Rin_Post_0_1",
+   "category": "dialog",
+   "masked": "So smart!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_0_2",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_0_2"
+   ],
+   "key": "X_Rin_Post_0_2",
+   "category": "dialog",
+   "masked": "Aww! So cute!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_2_1",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_2_1"
+   ],
+   "key": "X_Rin_Post_2_1",
+   "category": "dialog",
+   "masked": "I'll ask someone to look into it!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_2_2",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_2_2"
+   ],
+   "key": "X_Rin_Post_2_2",
+   "category": "dialog",
+   "masked": "If you need help, let the company know"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_2_3",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_2_3"
+   ],
+   "key": "X_Rin_Post_2_3",
+   "category": "dialog",
+   "masked": "Have you checked the surveillance footage?"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_5",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_5"
+   ],
+   "key": "X_Rin_Post_5",
+   "category": "dialog",
+   "masked": "Took my two kids to the aquarium today. It was absolutely breathtaking! The vast blue world inside the tank felt like a dream"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_5_1",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_5_1"
+   ],
+   "key": "X_Rin_Post_5_1",
+   "category": "dialog",
+   "masked": "I'm making my husband take me!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_5_1_1",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_5_1_1"
+   ],
+   "key": "X_Rin_Post_5_1_1",
+   "category": "dialog",
+   "masked": "No problem!"
+  },
+  {
+   "id": "string_tables/X.json::X_Rin_Post_5_1_2",
+   "ids": [
+    "string_tables/X.json::X_Rin_Post_5_1_2"
+   ],
+   "key": "X_Rin_Post_5_1_2",
+   "category": "dialog",
+   "masked": "You two, this is my page... Could you stop flirting?"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_0_1",
+   "ids": [
+    "string_tables/X.json::X_Griefer_Post_0_1"
+   ],
+   "key": "X_Griefer_Post_0_1",
+   "category": "dialog",
+   "masked": "They definitely took a bribe!"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_0_2",
+   "ids": [
+    "string_tables/X.json::X_Griefer_Post_0_2"
+   ],
+   "key": "X_Griefer_Post_0_2",
+   "category": "dialog",
+   "masked": "They have no idea what the guild leader is capable of!"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_0_3",
+   "ids": [
+    "string_tables/X.json::X_Griefer_Post_0_3"
+   ],
+   "key": "X_Griefer_Post_0_3",
+   "category": "dialog",
+   "masked": "Guild leader, are you raiding a dungeon today?"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_1_1",
+   "ids": [
+    "string_tables/X.json::X_Griefer_Post_1_1"
+   ],
+   "key": "X_Griefer_Post_1_1",
+   "category": "dialog",
+   "masked": "This deserves an award!"
+  },
+  {
+   "id": "string_tables/X.json::X_Griefer_Post_1_2",
+   "ids": [
+    "string_tables/X.json::X_Griefer_Post_1_2"
+   ],
+   "key": "X_Griefer_Post_1_2",
+   "category": "dialog",
+   "masked": "Could you put your pants on first?"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_0_1",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_0_1"
+   ],
+   "key": "X_Himari_Post_0_1",
+   "category": "dialog",
+   "masked": "I love you, honey"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_0_2",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_0_2"
+   ],
+   "key": "X_Himari_Post_0_2",
+   "category": "dialog",
+   "masked": "Boss, does getting blinded by PDA count as a workplace injury?"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_2_1",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_2_1"
+   ],
+   "key": "X_Himari_Post_2_1",
+   "category": "dialog",
+   "masked": "A balanced diet is important!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_2_1_2",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_2_1_2"
+   ],
+   "key": "X_Himari_Post_2_1_2",
+   "category": "dialog",
+   "masked": "Then stop your hands from shaking when you serve the food!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_3",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_3"
+   ],
+   "key": "X_Himari_Post_3",
+   "category": "dialog",
+   "masked": "My birthday gives you an excuse to romance me. Feeling so loved"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_3_1",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_3_1"
+   ],
+   "key": "X_Himari_Post_3_1",
+   "category": "dialog",
+   "masked": "I want a lover like Himari's!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_3_2",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_3_2"
+   ],
+   "key": "X_Himari_Post_3_2",
+   "category": "dialog",
+   "masked": "It's all based on money"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_3_2_1",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_3_2_1"
+   ],
+   "key": "X_Himari_Post_3_2_1",
+   "category": "dialog",
+   "masked": "What the fuck is your problem?"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_0_1",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_0_1"
+   ],
+   "key": "X_Itsuki_Post_0_1",
+   "category": "dialog",
+   "masked": "It's all thanks to the manager's guidance"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_0_2",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_0_2"
+   ],
+   "key": "X_Itsuki_Post_0_2",
+   "category": "dialog",
+   "masked": "Give us a raise!"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_1_1",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_1_1"
+   ],
+   "key": "X_Itsuki_Post_1_1",
+   "category": "dialog",
+   "masked": "What a beautiful couple!"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_1_1_1",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_1_1_1"
+   ],
+   "key": "X_Itsuki_Post_1_1_1",
+   "category": "dialog",
+   "masked": "Iori, I'm happy to be behind you, too!"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_2_1",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_2_1"
+   ],
+   "key": "X_Itsuki_Post_2_1",
+   "category": "dialog",
+   "masked": "Where's your wife?"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_2_1_1",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_2_1_1"
+   ],
+   "key": "X_Itsuki_Post_2_1_1",
+   "category": "dialog",
+   "masked": "I'll definitely take you next time!"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_2_2",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_2_2"
+   ],
+   "key": "X_Itsuki_Post_2_2",
+   "category": "dialog",
+   "masked": "Someone's in trouble"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_0",
+   "ids": [
+    "string_tables/X.json::X_Taren_Post_0"
+   ],
+   "key": "X_Taren_Post_0",
+   "category": "dialog",
+   "masked": "Swimming against a 20 km/h current on my day off feels incredible!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_0",
+   "ids": [
+    "string_tables/X.json::X_Ichika_Post_0"
+   ],
+   "key": "X_Ichika_Post_0",
+   "category": "dialog",
+   "masked": "Thank you all for your enthusiastic support! \"__VAR_0__Unravel the School Mysteries__VAR_1__\" is completely sold out, and we're waiting for the publisher to start the fourth printing!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_0_1",
+   "ids": [
+    "string_tables/X.json::X_Ichika_Post_0_1"
+   ],
+   "key": "X_Ichika_Post_0_1",
+   "category": "dialog",
+   "masked": "You're the best!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_0_2",
+   "ids": [
+    "string_tables/X.json::X_Ichika_Post_0_2"
+   ],
+   "key": "X_Ichika_Post_0_2",
+   "category": "dialog",
+   "masked": "Bought it! Nearly pissed myself!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_1",
+   "ids": [
+    "string_tables/X.json::X_Ichika_Post_1"
+   ],
+   "key": "X_Ichika_Post_1",
+   "category": "dialog",
+   "masked": "The new hire started today. This day-in, day-out routine is starting to bore me"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_2",
+   "ids": [
+    "string_tables/X.json::X_Ichika_Post_2"
+   ],
+   "key": "X_Ichika_Post_2",
+   "category": "dialog",
+   "masked": "Looks like this new hire is more capable than expected"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_3",
+   "ids": [
+    "string_tables/X.json::X_Ichika_Post_3"
+   ],
+   "key": "X_Ichika_Post_3",
+   "category": "dialog",
+   "masked": "\"Unravel Yorozumi' Seven Mysteries\" is officially on sale!\n\nBuy it together with the previous title, \"Unravel the School Mysteries,\" and get 25% off the bundle!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_3_1",
+   "ids": [
+    "string_tables/X.json::X_Ichika_Post_3_1"
+   ],
+   "key": "X_Ichika_Post_3_1",
+   "category": "dialog",
+   "masked": "Selling like hotcakes!"
+  },
+  {
+   "id": "string_tables/X.json::X_Ichika_Post_3_2",
+   "ids": [
+    "string_tables/X.json::X_Ichika_Post_3_2"
+   ],
+   "key": "X_Ichika_Post_3_2",
+   "category": "dialog",
+   "masked": "Hanako-sensei is amazing!"
+  },
+  {
+   "id": "string_tables/X.json::X_Himari_Post_4",
+   "ids": [
+    "string_tables/X.json::X_Himari_Post_4"
+   ],
+   "key": "X_Himari_Post_4",
+   "category": "dialog",
+   "masked": "All men are the same..."
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_4",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_4"
+   ],
+   "key": "X_Itsuki_Post_4",
+   "category": "dialog",
+   "masked": "Something this small can't ruin what we have"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_4_1",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_4_1"
+   ],
+   "key": "X_Itsuki_Post_4_1",
+   "category": "dialog",
+   "masked": "Bro, when are you coming next?"
+  },
+  {
+   "id": "string_tables/X.json::X_Itsuki_Post_4_1_1",
+   "ids": [
+    "string_tables/X.json::X_Itsuki_Post_4_1_1"
+   ],
+   "key": "X_Itsuki_Post_4_1_1",
+   "category": "dialog",
+   "masked": "I have no idea what you're talking about"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_1",
+   "ids": [
+    "string_tables/X.json::X_Taren_Post_1"
+   ],
+   "key": "X_Taren_Post_1",
+   "category": "dialog",
+   "masked": "This victory is mine!"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_2",
+   "ids": [
+    "string_tables/X.json::X_Taren_Post_2"
+   ],
+   "key": "X_Taren_Post_2",
+   "category": "dialog",
+   "masked": "Looks like not everyone can handle my Yin-Yang Delta"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_2_1",
+   "ids": [
+    "string_tables/X.json::X_Taren_Post_2_1"
+   ],
+   "key": "X_Taren_Post_2_1",
+   "category": "dialog",
+   "masked": "Bro, when can I order a meal?"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_2_1_1",
+   "ids": [
+    "string_tables/X.json::X_Taren_Post_2_1_1"
+   ],
+   "key": "X_Taren_Post_2_1_1",
+   "category": "dialog",
+   "masked": "Hey, the sales competition ended a week ago, and I'm still in the hospital"
+  },
+  {
+   "id": "string_tables/X.json::X_Taren_Post_2_1_2",
+   "ids": [
+    "string_tables/X.json::X_Taren_Post_2_1_2"
+   ],
+   "key": "X_Taren_Post_2_1_2",
+   "category": "dialog",
+   "masked": "Cooking Level: India"
+  }
+ ]
+}

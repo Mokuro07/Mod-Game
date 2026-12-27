@@ -1,0 +1,113 @@
+[Himari|dialog] string_tables/Himari.json::himari_blowjob_033
+  EN: "I thrust hard, and a white fountain erupts deep in Himari's throat."
+  ID: 'Aku menyodok keras, dan pancuran putih meletus jauh di tenggorokan Himari.'
+
+[0_001|dialog] string_tables/0_001.json::ann_sleepH_011
+  EN: '"You\'re much more likable when you\'re asleep..."'
+  ID: '"Kamu jauh lebih menyenangkan waktu tidur..."'
+
+[Ichika|dialog] string_tables/Ichika.json::Ichika_level_5_17
+  EN: '"You only just put it in..."'
+  ID: '"Baru juga masuk..."'
+
+[Rin|dialog] string_tables/Rin.json::life_connection_048
+  EN: '"*moan*... Right now, Mommy..."'
+  ID: '"*moan*... Sekarang, Mommy..."'
+
+[0_001|dialog] string_tables/0_001.json::1_Iori_Ann_Fight_0
+  EN: '"What exactly are you trying to say?"'
+  ID: '"Sebenarnya kamu mau bilang apa?"'
+
+[0_001|dialog] string_tables/0_001.json::1_fake_ceremony_39
+  EN: '"That\'s bullshit! You..."'
+  ID: '"Itu omong kosong! Kamu..."'
+
+[X|dialog] string_tables/X.json::X_Griefer_Post_0_3
+  EN: 'Guild leader, are you raiding a dungeon today?'
+  ID: 'Ketua guild, hari ini raid dungeon?'
+
+[Messenger|dialog] string_tables/Messenger.json::204020
+  EN: "Wait. Like I said earlier, I'm seriously broke. If this is some setup to sell your services..."
+  ID: 'Tunggu. Kayak yang kubilang tadi, aku bokek. Kalau ini cuma akal-akalan buat jual jasa...'
+
+[0_001|dialog] string_tables/0_001.json::iori_hospital_sex_20
+  EN: 'Iori bites down on her lower lip, still trying to adjust to the feeling of being penetrated.'
+  ID: 'Iori menggigit bibir bawahnya, masih mencoba menyesuaikan diri dengan sensasi ditembus.'
+
+[Ichika|dialog] string_tables/Ichika.json::Ichika_handjob_74
+  EN: '"Mmmh... Such sticky, thick juice...*whimper*..."'
+  ID: '"Mmmh... Cairannya kental dan lengket banget...*whimper*..."'
+
+[Rin|dialog] string_tables/Rin.json::rin_game_with_taren_003
+  EN: '"When I was little, he played a lot of games with me."'
+  ID: '"Waktu kecil, dia sering main game bersamaku."'
+
+[0_001|dialog] string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_9
+  EN: 'Come talk to me when something actually happens'
+  ID: 'Ngobrol sama aku kalau ada yang benar-benar terjadi'
+
+[Messenger|dialog] string_tables/Messenger.json::303005
+  EN: 'I have it'
+  ID: 'Aku punya'
+
+[FinalEpisode|dialog] string_tables/FinalEpisode.json::final_085
+  EN: '"I...understand."'
+  ID: '"Aku...mengerti."'
+
+[0_001|dialog] string_tables/0_001.json::1_Iori_HolywaterGathering_5
+  EN: "(Ann said to trust the Supreme Leader. As __VAR_0__Sacred Sisters__VAR_1__, this is our duty. And...it's for Dad...)"
+  ID: '(Ann bilang percaya sama Pemimpin Tertinggi. Sebagai __VAR_0__Suster Suci__VAR_1__, ini kewajiban kami. Dan...ini demi Ayah...)'
+
+[0_001|dialog] string_tables/0_001.json::ann_hospital_sex_52
+  EN: 'Even though she denies it, my cock can clearly feel her excited walls tightening around me.'
+  ID: 'Meski dia membantah, kontolku jelas merasakan dindingnya yang terangsang mengencang.'
+
+[Ichika|dialog] string_tables/Ichika.json::Ichika_blowjob_76
+  EN: '"*MOAN* *MOOOOOAN* *SMACK* *LICK* *SLUUUUURP*..."'
+  ID: '"*MOAN* *MOOOOOAN* *SMACK* *LICK* *SLUUUUURP*..."'
+
+[Ichika|dialog] string_tables/Ichika.json::Ichika_level_7_27
+  EN: '"What if I lick you here...?"'
+  ID: '"Gimana kalau aku jilat di sini...?"'
+
+[0_001|dialog] string_tables/0_001.json::1_fake_ceremony_18
+  EN: 'The anticipation in her eyes is impossible to hide.'
+  ID: 'Rasa menanti di matanya gak bisa disembunyikan.'
+
+[Himari|dialog] string_tables/Himari.json::Itsuki_Intro_005
+  EN: '"I assume you have already heard about the...unique nature of our department."'
+  ID: '"Saya yakin Anda sudah dengar tentang... keunikan departemen kami."'
+
+[0_001|dialog] string_tables/0_001.json::ann_hospital_sex_91
+  EN: 'I put my pants back on and start cleaning up the mess.'
+  ID: 'Aku pakai celana lagi dan mulai membersihkan kekacauannya.'
+
+[Messenger|dialog] string_tables/Messenger.json::205011
+  EN: "The speed at which you're getting promoted is seriously insane"
+  ID: 'Cepat banget kamu naik jabatan, gila'
+
+[Ichika|dialog] string_tables/Ichika.json::Ichika_level_7_79
+  EN: '"Shoot every last drop...inside me... Mmmnngh..."'
+  ID: '"Semprot semua tetes terakhir...di dalem aku... Mmmnngh..."'
+
+[0_001|dialog] string_tables/0_001.json::1_Ann_Suicide_5
+  EN: '(Placeholder: Add sound effect and visual of a blade cutting flesh.)'
+  ID: '(Placeholder: Tambahkan efek suara dan visual bilah yang mengiris daging.)'
+
+[QuestTip|dialog] string_tables/QuestTip.json::iori_tip_015
+  EN: 'Use the magnet on the fridge to determine the date of the Blessed Gathering Hide in the church cabinet beforehand, or crawl into the ventilation shaft during the Blessed Gathering to peep on it'
+  ID: 'Gunakan magnet di kulkas untuk menentukan tanggal Perjamuan Berkah. Bersembunyi dulu di lemari gereja, atau merangkak ke saluran ventilasi saat Perjamuan Berkah untuk mengintipnya'
+
+=== UI samples ===
+  'Basic Controls' -> 'Kontrol Dasar' (13/14)
+  'You need a key to open it.' -> 'Butuh kunci untuk membuka.' (26/26)
+  "Unlock Hint: Enter Himari's room" -> 'Petunjuk Buka: Masuk kamar Himari' (33/32)
+  "Unlock Hint: Enter Himari's room" -> 'Petunjuk Buka: Masuk kamar Himari' (33/32)
+  'SecretGate Access Control System' -> 'Sistem Kontrol Akses SecretGate' (31/32)
+  'Password correct' -> 'Sandi benar' (11/16)
+  'Requirements Not Met' -> 'Syarat Belum Terpenuhi' (22/20)
+  'Unlock Hint: Meet Himari' -> 'Petunjuk Buka: Temui Himari' (27/24)
+  'Motor Response' -> 'Respons Motorik' (15/14)
+  'Unlock Hint: ???' -> 'Petunjuk: ???' (13/16)
+  "Unlock Hint: Enter Rin's room" -> 'Petunjuk Buka: Masuk kamar Rin' (30/29)
+  'New gallery entry unlocked!' -> 'Entri galeri baru terbuka!' (26/27)

@@ -1,0 +1,275 @@
+[
+ {
+  "chunk": "c01",
+  "table": "0_001",
+  "count": 200,
+  "ids": 217,
+  "chars": 13925
+ },
+ {
+  "chunk": "c02",
+  "table": "0_001",
+  "count": 200,
+  "ids": 206,
+  "chars": 12895
+ },
+ {
+  "chunk": "c03",
+  "table": "0_001",
+  "count": 200,
+  "ids": 202,
+  "chars": 12219
+ },
+ {
+  "chunk": "c04",
+  "table": "0_001",
+  "count": 200,
+  "ids": 233,
+  "chars": 10314
+ },
+ {
+  "chunk": "c05",
+  "table": "0_001",
+  "count": 200,
+  "ids": 250,
+  "chars": 9156
+ },
+ {
+  "chunk": "c06",
+  "table": "0_001",
+  "count": 200,
+  "ids": 224,
+  "chars": 8995
+ },
+ {
+  "chunk": "c07",
+  "table": "0_001",
+  "count": 200,
+  "ids": 300,
+  "chars": 7599
+ },
+ {
+  "chunk": "c08",
+  "table": "0_001",
+  "count": 113,
+  "ids": 122,
+  "chars": 4970
+ },
+ {
+  "chunk": "c09",
+  "table": "FinalEpisode",
+  "count": 200,
+  "ids": 217,
+  "chars": 11149
+ },
+ {
+  "chunk": "c10",
+  "table": "FinalEpisode",
+  "count": 64,
+  "ids": 65,
+  "chars": 3794
+ },
+ {
+  "chunk": "c11",
+  "table": "Himari",
+  "count": 200,
+  "ids": 253,
+  "chars": 10493
+ },
+ {
+  "chunk": "c12",
+  "table": "Himari",
+  "count": 200,
+  "ids": 210,
+  "chars": 10971
+ },
+ {
+  "chunk": "c13",
+  "table": "Himari",
+  "count": 200,
+  "ids": 273,
+  "chars": 10066
+ },
+ {
+  "chunk": "c14",
+  "table": "Himari",
+  "count": 93,
+  "ids": 94,
+  "chars": 4014
+ },
+ {
+  "chunk": "c15",
+  "table": "Ichika",
+  "count": 200,
+  "ids": 210,
+  "chars": 10585
+ },
+ {
+  "chunk": "c16",
+  "table": "Ichika",
+  "count": 200,
+  "ids": 278,
+  "chars": 8785
+ },
+ {
+  "chunk": "c17",
+  "table": "Ichika",
+  "count": 200,
+  "ids": 247,
+  "chars": 7891
+ },
+ {
+  "chunk": "c18",
+  "table": "Ichika",
+  "count": 83,
+  "ids": 119,
+  "chars": 3741
+ },
+ {
+  "chunk": "c19",
+  "table": "Item",
+  "count": 146,
+  "ids": 155,
+  "chars": 4393
+ },
+ {
+  "chunk": "c20",
+  "table": "Keyword",
+  "count": 200,
+  "ids": 209,
+  "chars": 10320
+ },
+ {
+  "chunk": "c21",
+  "table": "Keyword",
+  "count": 21,
+  "ids": 21,
+  "chars": 1348
+ },
+ {
+  "chunk": "c22",
+  "table": "Messenger",
+  "count": 200,
+  "ids": 210,
+  "chars": 11691
+ },
+ {
+  "chunk": "c23",
+  "table": "Messenger",
+  "count": 200,
+  "ids": 204,
+  "chars": 11734
+ },
+ {
+  "chunk": "c24",
+  "table": "Messenger",
+  "count": 133,
+  "ids": 133,
+  "chars": 6804
+ },
+ {
+  "chunk": "c25",
+  "table": "PromotionParty",
+  "count": 20,
+  "ids": 20,
+  "chars": 1317
+ },
+ {
+  "chunk": "c26",
+  "table": "QuestTip",
+  "count": 138,
+  "ids": 142,
+  "chars": 10445
+ },
+ {
+  "chunk": "c27",
+  "table": "Rin",
+  "count": 200,
+  "ids": 203,
+  "chars": 14610
+ },
+ {
+  "chunk": "c28",
+  "table": "Rin",
+  "count": 200,
+  "ids": 207,
+  "chars": 12663
+ },
+ {
+  "chunk": "c29",
+  "table": "Rin",
+  "count": 200,
+  "ids": 204,
+  "chars": 9912
+ },
+ {
+  "chunk": "c30",
+  "table": "Rin",
+  "count": 200,
+  "ids": 216,
+  "chars": 8764
+ },
+ {
+  "chunk": "c31",
+  "table": "Rin",
+  "count": 5,
+  "ids": 5,
+  "chars": 378
+ },
+ {
+  "chunk": "c32",
+  "table": "Skill",
+  "count": 37,
+  "ids": 37,
+  "chars": 946
+ },
+ {
+  "chunk": "c33",
+  "table": "Tasks",
+  "count": 165,
+  "ids": 165,
+  "chars": 5221
+ },
+ {
+  "chunk": "c34",
+  "table": "UI",
+  "count": 200,
+  "ids": 264,
+  "chars": 11581
+ },
+ {
+  "chunk": "c35",
+  "table": "UI",
+  "count": 37,
+  "ids": 55,
+  "chars": 1682
+ },
+ {
+  "chunk": "c36",
+  "table": "Web",
+  "count": 200,
+  "ids": 205,
+  "chars": 19826
+ },
+ {
+  "chunk": "c37",
+  "table": "Web",
+  "count": 200,
+  "ids": 203,
+  "chars": 27266
+ },
+ {
+  "chunk": "c38",
+  "table": "Web",
+  "count": 97,
+  "ids": 97,
+  "chars": 9864
+ },
+ {
+  "chunk": "c39",
+  "table": "X",
+  "count": 88,
+  "ids": 88,
+  "chars": 5009
+ }
+]

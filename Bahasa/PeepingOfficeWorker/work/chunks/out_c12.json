@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Himari.json::promoted_gift_002",
+   "text": "Catatan itu berbunyi:"
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_003",
+   "text": "\"Selamat! Berdasarkan kontribusi luar biasa dan kinerja Anda yang gemilang untuk perusahaan, dengan ini Anda resmi dipromosikan ke posisi Manajer Departemen.\""
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_004",
+   "text": "\"Sebagai ungkapan pengakuan dan ucapan selamat dari perusahaan, kami menghadiahkan 'Two-Way Mirror Controller'. Kami harap Anda menggunakannya dengan baik, terus mengasah kemampuan profesional Anda, dan memimpin tim meraih pencapaian yang lebih besar.\""
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_005",
+   "text": "\"Kami menantikan kontribusi Anda yang berkelanjutan bagi pertumbuhan dan kemajuan perusahaan.\n—Yorozumi\""
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_006",
+   "text": "\"Keparat! Aku tahu perusahaan ini lebih dari yang terlihat... Aku diawasi, kan?\""
+  },
+  {
+   "id": "string_tables/Himari.json::promoted_gift_007",
+   "text": "\"Tapi perusahaannya sepertinya ikut senang, jadi aku tidak akan sungkan.\""
+  },
+  {
+   "id": "string_tables/Himari.json::react_to_Himari_mag_001",
+   "text": "\"Benar saja, sudah lama tidak dengan pria sampai tidak bisa menahan diri...\""
+  },
+  {
+   "id": "string_tables/Himari.json::react_to_Himari_mag_002",
+   "text": "\"Kesempatan langka. Saatnya memberi tahu manajer yang sebenarnya.\""
+  },
+  {
+   "id": "string_tables/Himari.json::itsuki_talk_passage_001",
+   "text": "\"Kenapa Anda minta saya ke sini?\""
+  },
+  {
+   "id": "string_tables/Himari.json::itsuki_talk_passage_002",
+   "text": "\"Tunggu saja. Jangan banyak omong.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Ask_Itsuki_to_tunnel_001",
+   "text": "\"Menemui Bu Himari sendirian membosankan... Bagaimana kalau aku undang manajer ke sini?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Disable_Itsuki_access_001",
+   "text": "\"Bisa kacau semua kalau manajer menyerobot masuk...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Disable_Itsuki_access_002",
+   "text": "\"Sebelum mulai, pakai sistem untuk mencabut hak aksesnya...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Double_Sex_001",
+   "text": "Mau masuk ke ruangan?"
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Double_Sex_002",
+   "text": "\"Kenapa datang tangan kosong? Bukankah saya bilang bawa sebotol anggur?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Double_Sex_003",
+   "text": "\"Jangan pura-pura bodoh. Kita sama-sama dewasa... Tidak perlu alasan.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Double_Sex_004",
+   "text": "\"Hmm... Anda benar.\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_001",
+   "text": "Himari membuka pantatnya yang bergoyang sementara aku bersiap menusukkan kontolku ke dalamnya."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_003",
+   "text": "\"Jangan terlalu tidak sabar...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_004",
+   "text": "\"Kamu bilang begitu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_005",
+   "text": "\"Tapi memek kecilmu yang nakal sudah basah menetes...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_006",
+   "text": "\"*GASP*... Haaah...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_007",
+   "text": "\"Aku menahan diri...s-sudah lama...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_008",
+   "text": "\"Aku benar-benar...merindukan kontol ini!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_010",
+   "text": "\"Enak...banget!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_011",
+   "text": "Himari mengerang seperti perempuan sundal, suaranya bergema di ruangan, cukup keras sampai menembus dinding."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_012",
+   "text": "(Aku yakin manajer bisa mendengarnya...)"
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_013",
+   "text": "Aku merasa kacanya bergetar sedikit, tapi bukan karena Himari atau aku."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_014",
+   "text": "Sepertinya manajer mendengar suara Himari..."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_015",
+   "text": "Aku bisa pakai remote untuk membuka kacanya."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_016",
+   "text": "\"Apa-apaan...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_017",
+   "text": "\"S-Sayang... I-ini kamu?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_018",
+   "text": "Kaca itu terbuka, menampakkan manajer di sisi lain dengan wajah murka yang tak tertahan."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_019",
+   "text": "Dia menghantam kaca dengan kalap, tapi sama sekali tidak berguna. Dia cuma bisa meneriakiku dengan hinaan."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_020",
+   "text": "\"D-dasar bajingan... Beraninya kamu begini ke Himari...?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_021",
+   "text": "\"S-Sayang...? Tunggu sebentar...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_023",
+   "text": "Manajer bergegas ke pintu keluar."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_032",
+   "text": "\"Nyuuungh! Mmmmmph...! Hyaaahhh...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_033",
+   "text": "\"Kamu menghantam...j-jauh lebih dalam dari suamiku...*whimper*\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_036",
+   "text": "\"Istri...ku...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_037",
+   "text": "\"Kenapa dia terlihat...bahagia...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_038",
+   "text": "\"Apa dia benar-benar...mengentotnya lebih enak dariku?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_039",
+   "text": "\"E-enak banget...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_040",
+   "text": "\"Benar-benar...enak!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_041",
+   "text": "\"Kalau dengan suamiku...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_042",
+   "text": "\"Tidak pernah terasa...seperti ini...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_043",
+   "text": "\"Kamu pasti bisa mengerti, kan...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_044",
+   "text": "\"Mengentot orang lain...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_045",
+   "text": "\"Perasaan itu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_046",
+   "text": "\"Sekali merasakannya, kamu...tidak bisa kembali...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_047",
+   "text": "\"Aku tidak peduli perselingkuhanmu... Tidur dengan perempuan lain...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_048",
+   "text": "\"M-mari kita...main-main sendiri...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_049",
+   "text": "\"Hyaaaahhhh... Ini lebih baik untuk semua...seperti ini...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_050",
+   "text": "\"K-kamu...salah paham...*sigh*...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_051",
+   "text": "\"Aku tidak berselingkuh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_052",
+   "text": "\"Aku cuma...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_053",
+   "text": "Wajah manajer tenggelam dalam keputusasaan. Air mata menggenang di matanya."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_054",
+   "text": "\"Aku cuma suka...berpakaian wanita!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_055",
+   "text": "Tiba-tiba, manajer menanggalkan semua pakaiannya, memperlihatkan lingerie wanita yang tersembunyi di balik jasnya."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_056",
+   "text": "Meski wajah manajer muram, kontolnya yang tegang dan berdenyut, mengintip dari pakaian dalamnya, membocorkan kegairahannya."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_057",
+   "text": "Tak mampu menahan hasratnya yang bengkok, manajer mulai mengocok kontol kecilnya dengan ganas."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_058",
+   "text": "\"Kamu harus percaya padaku... Istriku tersayang...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_060",
+   "text": "\"Aku tidak pernah menyadari...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_061",
+   "text": "\"Kamu benar-benar...mesum...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_062",
+   "text": "\"Aku benar-benar salah menilai kamu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_063",
+   "text": "Nada suara Himari penuh kekecewaan. Dia menatap manajer seperti sampah."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_064",
+   "text": "\"Kukira kamu cuma...tidak setia...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_065",
+   "text": "\"Tidak pernah kubayangkan kamu...membuang martabatmu sebagai pria!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_066",
+   "text": "\"*GASP*... Haaah....\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_067",
+   "text": "\"S-Sayang... J-jangan begitu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_068",
+   "text": "Manajer menangis sambil memohon pada Himari, sementara tangannya mengocok kontolnya makin cepat."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_069",
+   "text": "\"Melihat istrimu dikentot pria lain...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_070",
+   "text": "\"Sampai begitu...terangsang...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_071",
+   "text": "\"Kamu benar-benar menjijikkan...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_073",
+   "text": "Meski terlihat menyedihkan, tangan manajer tak pernah berhenti mengelus kontolnya yang memprihatinkan."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_074",
+   "text": "\"Mmmph... Lupakan pecundang ini!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_075",
+   "text": "\"Sekarang... Kentot aku lebih keras! Gyuuungh! Hyaaaah!!!  *MOOOOAN!*\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_076",
+   "text": "\"Jangan lembut padaku... H-hancurkan memekku!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_077",
+   "text": "\"Yah... Karena kamu minta...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_078",
+   "text": "\"Haaahhhh... Y-yaaaa...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_079",
+   "text": "\"Nuuuungh... Nyaaaah! Ah! Aah! Aaaaaah!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_080",
+   "text": "\"Gyuuuh... Hyuuungh! Mmmmmph... GYOOOH!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_081",
+   "text": "\"Ooooh! Hyyynnngh...! OOOOH! *MOOOOAN!*\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_082",
+   "text": "\"Haaaa... Aw, yeahhhh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_083",
+   "text": "\"*whimper*... Gyuuuh... Hyaaah... Hmmmmnygh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_084",
+   "text": "\"Aku mau...lebih...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_085",
+   "text": "\"Cepat... K-kasih ke aku... Nnnnyaaannngh...!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_086",
+   "text": "\"T-ternyata wajahmu bisa sebahagia ini... Sukacita yang murni...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_087",
+   "text": "\"Belum pernah kulihat kamu...bernafsu begitu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_088",
+   "text": "\"*sigh*... Maaf aku...tidak bisa memuaskanmu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_089",
+   "text": "Dengan air mata membasahi wajahnya, manajer menangis meminta maaf. Himari, yang benar-benar hanyut oleh kenikmatan, sama sekali tidak mendengarnya."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_090",
+   "text": "\"Aku suka...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_091",
+   "text": "\"M-memekku... Sudah...menghafal bentuk kontolmu!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_093",
+   "text": "\"Rasanya... aku mau...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_094",
+   "text": "\"Hyaaahhh... Haa... Mmmmph...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_095",
+   "text": "Memek Himari bergetar, dan tubuhnya mulai bergetar tak terkendali."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_096",
+   "text": "Mengambil kesempatan itu, aku mempercepat sodokan."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_097",
+   "text": "\"Nyuh! Gyuh! Gyuh! Gyuuuh! Nyaaaah! AH!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_098",
+   "text": "\"Hyyynnngh... Gyah! Ooh! Oooooh! OH!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_099",
+   "text": "\"Tiap sodokan...mengenai...titik terbaik!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_100",
+   "text": "Sementara Himari digempur sampai tak keruan, manajer mengocok kontolnya yang memprihatinkan makin kencang, wajahnya pelan-pelan berubah dari rasa hina jadi kenikmatan yang bengkok."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_101",
+   "text": "\"Aku tidak kuat... Aku... Aku mau muncrat...!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_102",
+   "text": "\"Sayang... Sayang!!!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_103",
+   "text": "\"Aku muncrat... Aku muncrat... AKU MUNCRAT!!! *MOOOOOAN!!!*\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_104",
+   "text": "Saat tubuh Himari kejang, mani hangat menyembur jauh ke dalam rahimnya. Panasnya yang kuat memaksanya melengkingkan erangan nikmat."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_105",
+   "text": "\"Uh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_106",
+   "text": "Saat aku selesai di dalam Himari, manajer juga memuncak. Maninya yang encer dan putih susu menghantam kaca dingin, menempel sebentar di permukaannya sebelum memulai perjalanan sunyi dan lambat menuruni kaca."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_108",
+   "text": "\"Perasaan...dipenuhi dan diregangkan...sampai aku muncrat...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_109",
+   "text": "\"Aku tidak akan pernah bisa melupakannya...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_110",
+   "text": "Terhanyut dalam sisa orgasmenya, Himari menatap kosong bayangannya di kaca."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_111",
+   "text": "\"Sayang... Maafkan aku...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_112",
+   "text": "\"Aku seharusnya bilang lebih awal... Tidak seharusnya kusembunyikan... Ini...semua salahku!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_114",
+   "text": "\"Sudah tidak penting lagi...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_115",
+   "text": "\"Bagaimana... Bagaimana kamu bisa bilang begitu...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_116",
+   "text": "\"Beri aku kesempatan lagi... Aku akan memperlakukanmu dengan benar!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_117",
+   "text": "\"Jangan khawatir soal itu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_118",
+   "text": "\"Seperti kubilang... Kamu bikin aku mual...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_119",
+   "text": "\"Mulai hari ini, aku...tidak mau melihatmu atau kontol kecilmu yang tak berguna lagi...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_120",
+   "text": "Suara Himari terdengar lemas, tapi nadanya dingin penuh jijik."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_121",
+   "text": "Sadar keputusan Himari sudah bulat, manajer berhenti menangis. Sisi lain kaca itu jadi sunyi total."
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_122",
+   "text": "\"Hei Himari... Kerjaan benar-benar menumpuk setelah promosiku. Aku butuh sekretaris. Karena kamu sudah membuang suamimu, bagaimana kalau kamu kerja untukku? Gaji bisa kita bicarakan.\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_123",
+   "text": "\"Tentu! Saya mau... Soal gaji...\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_124",
+   "text": "\"Kenapa tidak bayar saya dengan kontol itu... Hehe!\""
+  },
+  {
+   "id": "string_tables/Himari.json::two_way_mirror_125",
+   "text": "Sejak itu, Himari Kimura menjadi __VAR_0__mainan__VAR_1__ku, dan manajer telah __VAR_2__mengundurkan diri__VAR_3__."
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Daily_010",
+   "text": "\"Tak masuk akal... Mereka benar-benar pakai kata sandi rahasia! Pasti ada sesuatu...\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_001",
+   "text": "Sayang, kenapa kamu tidak mandi bersamaku lagi?"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_002",
+   "text": "Aku... aku cuma butuh sedikit ruang"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_003",
+   "text": "Hmph... Apa yang kamu sembunyikan? Ada perempuan lain yang meninggalkan bekas di tubuhmu?"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_004",
+   "text": "Jangan konyol. Kau kira aku apa?!"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_005",
+   "text": "Himari terlihat jelas lewat kaca dua arah. Dia memakai lingerie minim"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_006",
+   "text": "Sama sekali tak sadar ada yang mengintip, dia mulai mengoleskan losion ke payudaranya yang putih salju"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_007",
+   "text": "Saat itu, ponsel di meja berdering"
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_008",
+   "text": "\"Sayang! Ada yang kirim pesan!\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_009",
+   "text": "\"Bacakan pesannya untukku! Kata sandinya __VAR_0__tanggal lahirmu__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_010",
+   "text": "\"Apakah cerah...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_011",
+   "text": "\"Apa artinya itu?\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_012",
+   "text": "\"Hah? Mungkin salah kirim...\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_013",
+   "text": "\"Kau kira aku bodoh?\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_014",
+   "text": "\"Ini __VAR_0__kode__VAR_1__ macam apa?\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_015",
+   "text": "\"Siapa orang ini?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_016",
+   "text": "\"Sayang! Dengar aku! Aku benar-benar tidak tahu!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Grifer_security_issue_001",
+   "text": "\"Aku tahu aku benar soal kamu... Tombol baru lagi!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Grifer_security_issue_002",
+   "text": "\"Hm? Kamu mau login ke sistem Secret Gate, kan?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Grifer_security_issue_003",
+   "text": "\"Yang bisa kukatakan, backend mereka benar-benar memprihatinkan!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Grifer_security_issue_004",
+   "text": "\"Ya, semua orang di sini tahu sistem mereka yang lama itu lelucon...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Grifer_security_issue_005",
+   "text": "\"Cari tahu soal '__VAR_0__SQL Injection__VAR_1__' dan kamu akan paham.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_013_01",
+   "text": "\"Karena perusahaan ini begitu tidak biasa, saya bahkan tak bisa menyewa __VAR_0__detektif swasta__VAR_1__ untuk menyelidikinya.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_commission_013_02",
+   "text": "\"Saya dengar sebagai Rekrutan Khusus, Anda punya hak istimewa yang memudahkan Anda bergerak.\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_017",
+   "text": "\"Oh? Jadi kau tahu salahmu, ya? Mulai sekarang hafalkan tanggal lahirku, oke?\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_018",
+   "text": "\"Tentu... __VAR_0__Tiap hari aku lupa, aku utang satu cincin__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_019",
+   "text": "\"Beberapa hari lagi aku bakal hidup dari mi instan.\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_020",
+   "text": "\"Ya jangan lupa!\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_021",
+   "text": "\"Coba lihat...\""
+  },
+  {
+   "id": "string_tables/Himari.json::double_mirror_peeping_999",
+   "text": "__VAR_0__Untuk Cintaku G 3.00 ct __VAR_1__"
+  },
+  {
+   "id": "string_tables/Himari.json::room_intro_02",
+   "text": "\"Saya tidak menyangka ada __VAR_0__ruang tersembunyi__VAR_1__ seperti ini di belakang lemari.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Itsuki_Sleep_001",
+   "text": "\"Zzz... Zzz...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Daily_003",
+   "text": "\"Biasanya dia makan siang __VAR_0__sore__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himari_Daily_004",
+   "text": "\"Pria itu semua sama. Saya makan bento ini sendiri saja...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_001",
+   "text": "\"Anda tahu saya suka memasak?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_002",
+   "text": "\"Hari ini saya buat sesuatu yang istimewa untuk Anda.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_003",
+   "text": "\"Ini apa ya?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_004",
+   "text": "\"Nasi putih...?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_005",
+   "text": "\"Ini cuma eksperimen kuliner kecil!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_006",
+   "text": "Himari mengeluarkan sendok perak dan dengan lembut menyodok \"bola\" kontol yang dia pahat dari nasi."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_007",
+   "text": "Semburan kari muncrat dari ujungnya yang putih, memenuhi udara dengan aromanya yang pekat."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_008",
+   "text": "\"O-oh... Ini nasi kari.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_009",
+   "text": "Mulutku mulai mengeluarkan air liur, meski pemandangan itu bikin perutku mual."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_010",
+   "text": "\"Karinya...banyak sekali.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_011",
+   "text": "\"Iya. Ingatkan saya pada seseorang. Heehee.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_012",
+   "text": "\"Selalu sebanyak ini...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_013",
+   "text": "\"Anda pasti lapar!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_014",
+   "text": "\"Ayo dong! Bilang aaaaaah~!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_015",
+   "text": "Himari mendekatkan sendok itu ke bibirku."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_017",
+   "text": "Karinya lembut dan hangat pas. Nasinya meresap kuah pekatnya, dan sesendok itu turun dengan lancar."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_018",
+   "text": "\"Wah. Lebih enak dari dugaan...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_019",
+   "text": "\"Nasi kari memang tak pernah salah!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_020",
+   "text": "\"Enak sekali! Anda jelas koki berpengalaman.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_021",
+   "text": "\"Benarkah?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_022",
+   "text": "\"Benar.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_023",
+   "text": "\"A-Anda yakin tidak cuma bersikap baik? Saya tahu bentuknya agak aneh...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_024",
+   "text": "\"Ya... Bentuknya cukup aneh.\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_025",
+   "text": "\"Hei!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_026",
+   "text": "\"T-tapi rasanya luar biasa!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_027",
+   "text": "\"Dan...karena Anda buat khusus untuk saya, rasanya makin enak!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_028",
+   "text": "\"Saya senang Anda suka... J-jadi... Anda mau saya buat apa selanjutnya?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_029",
+   "text": "\"Omurice? Katsu don?\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_030",
+   "text": "\"Atau mungkin...\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_031",
+   "text": "Himari memanjangkan kata terakhirnya, hampir seperti bernyanyi. Dia mendekatkan wajahnya sedikit ke wajahku, tatapan manis dan nakal berkilau di matanya."
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_032",
+   "text": "\"Anda mau makan...saya!\""
+  },
+  {
+   "id": "string_tables/Himari.json::Himaru_toy_taak_033",
+   "text": "Kau menghabiskan beberapa jam yang lezat bersama Himari."
+  },
+  {
+   "id": "string_tables/Himari.json::check_SecurityLoophole_001",
+   "text": "\"Dia pakai software bajakan? Ternyata manajer tidak seketat itu soal aturan...\""
+  },
+  {
+   "id": "string_tables/Himari.json::check_SecurityLoophole_002",
+   "text": "\"Apa aku bisa memanfaatkan ini?\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_UnderWear_001",
+   "text": "\"Kenapa ada celana dalam wanita di ruang manajer?\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_UnderWear_002",
+   "text": "\"Baunya wangi sekali...\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_UnderWear_003",
+   "text": "\"Mungkin aku bisa biarkan Dr. Wang mencium sebentar...\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_QuestTip_001",
+   "text": "\"Tuhan! Apa yang kau suruh aku cium?!\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_QuestTip_002",
+   "text": "\"Ada pria yang pakai __VAR_0__pakaian dalam__VAR_1__ ini, kan?! Dan orangnya Kimura, dari semua orang...\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_QuestTip_003",
+   "text": "\"Bahkan kalau ada wanita yang pernah memakainya... Tidak ada yang bisa mengalahkan bau kontol si sombong itu!\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_QuestTip_004",
+   "text": "\"Aku tidak peduli apa masalahmu dengannya. Jangan bawa-bawa hidungku!\""
+  },
+  {
+   "id": "string_tables/Himari.json::1_Itsuki_QuestTip_005",
+   "text": "\"Ini punya manajer?! Nah, itu rahasia kecil yang menarik...\""
+  }
+ ]
+}

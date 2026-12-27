@@ -1,0 +1,1996 @@
+{
+ "chunk": "c01",
+ "assets": [
+  "E_Alice_CG_01_1",
+  "E_Alice_CG_01_2",
+  "E_Alice_CG_01_3",
+  "E_Alice_CG_01_4",
+  "E_Alice_CG_02_1",
+  "E_Alice_CG_02_2",
+  "E_Alice_CG_02_3"
+ ],
+ "count": 180,
+ "items": [
+  {
+   "id": "E_Alice_CG_01_1::line_001",
+   "ids": [
+    "E_Alice_CG_01_1::line_001"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Word got around, and soon the Drunken Dog was flooded with patrons."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_003",
+   "ids": [
+    "E_Alice_CG_01_1::line_003"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 3,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Business was booming, which was great, but it left the tavern chronically understaffed."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_005",
+   "ids": [
+    "E_Alice_CG_01_1::line_005"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 5,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Patrons kept pouring in and I just couldn't keep up with service."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_007",
+   "ids": [
+    "E_Alice_CG_01_1::line_007"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I had to turn customers away without being able to properly accommodate them more than a few times."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_009",
+   "ids": [
+    "E_Alice_CG_01_1::line_009"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "And it even started driving away our regulars."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_011",
+   "ids": [
+    "E_Alice_CG_01_1::line_011"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Folks used to love our place because it was an easy spot to drop by for a casual drink."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_013",
+   "ids": [
+    "E_Alice_CG_01_1::line_013"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 13,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Now, no matter when you walked in, every seat was taken."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_015",
+   "ids": [
+    "E_Alice_CG_01_1::line_015"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 15,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Little by little, our regulars began drifting away from us and going to other establishments."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_017",
+   "ids": [
+    "E_Alice_CG_01_1::line_017"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 17,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The solution was simple enough."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_019",
+   "ids": [
+    "E_Alice_CG_01_1::line_019"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 19,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Just hire more tavern staff."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_021",
+   "ids": [
+    "E_Alice_CG_01_1::line_021"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 21,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "But not just anyone would do."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_023",
+   "ids": [
+    "E_Alice_CG_01_1::line_023"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 23,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Most of this tavern's patrons are men."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_025",
+   "ids": [
+    "E_Alice_CG_01_1::line_025"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 25,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Which meant, naturally, I needed a waitress."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_027",
+   "ids": [
+    "E_Alice_CG_01_1::line_027"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 27,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Though, no one applied even after I put up help-wanted flyers all over town."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_029",
+   "ids": [
+    "E_Alice_CG_01_1::line_029"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 29,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The pay wasn't low either—I even offered twice the going rate in the area, but still no one came."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_031",
+   "ids": [
+    "E_Alice_CG_01_1::line_031"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 31,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Just when I was about ready to throw in the towel, a friend of a friend of a friend introduced someone."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_033",
+   "ids": [
+    "E_Alice_CG_01_1::line_033"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 33,
+   "token": "Alice_02",
+   "category": "dialog",
+   "masked": "\"I'm Alice. It's nice to meet you.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_035",
+   "ids": [
+    "E_Alice_CG_01_1::line_035"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 35,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "One look told me she was adorable—the kind of girl the patrons would take to right away."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_037",
+   "ids": [
+    "E_Alice_CG_01_1::line_037"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 37,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "But there was one major problem when it came to working in a tavern."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_039",
+   "ids": [
+    "E_Alice_CG_01_1::line_039"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 39,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"So, what kind of places have you worked at before?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_041",
+   "ids": [
+    "E_Alice_CG_01_1::line_041"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 41,
+   "token": "Alice_01",
+   "category": "dialog",
+   "masked": "\"Um... I've never really worked before.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_043",
+   "ids": [
+    "E_Alice_CG_01_1::line_043"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 43,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Meaning... you don't have any customer service experience?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_045",
+   "ids": [
+    "E_Alice_CG_01_1::line_045"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 45,
+   "token": "Alice_02",
+   "category": "dialog",
+   "masked": "\"N-Nope... I guess this won't work after all... Sorry to have bothered you.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_047",
+   "ids": [
+    "E_Alice_CG_01_1::line_047"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 47,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Alice looked apologetic and turned to leave, but I caught her by the hand."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_049",
+   "ids": [
+    "E_Alice_CG_01_1::line_049"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 49,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Wait, hold on! We're so swamped right now I'd even take a cat's paw if I could get one.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_051",
+   "ids": [
+    "E_Alice_CG_01_1::line_051"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 51,
+   "token": "Alice_02",
+   "category": "dialog",
+   "masked": "\"But I've never waited tables before... and I'm not confident I can do it well.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_053",
+   "ids": [
+    "E_Alice_CG_01_1::line_053"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 53,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...You don't get embarrassed standing in front of people or anything, do you?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_055",
+   "ids": [
+    "E_Alice_CG_01_1::line_055"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 55,
+   "token": "Alice_03",
+   "category": "dialog",
+   "masked": "\"Well, being on a stage with everyone staring at me would make me nervous...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_057",
+   "ids": [
+    "E_Alice_CG_01_1::line_057"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 57,
+   "token": "Alice_03",
+   "category": "dialog",
+   "masked": "\"But... just standing around in the tavern? I think I could manage that.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_059",
+   "ids": [
+    "E_Alice_CG_01_1::line_059"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 59,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...That's all I need! You're hired!\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_061",
+   "ids": [
+    "E_Alice_CG_01_1::line_061"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 61,
+   "token": "Alice_04",
+   "category": "dialog",
+   "masked": "\"Huh... W-Wait, but I...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_063",
+   "ids": [
+    "E_Alice_CG_01_1::line_063"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 63,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"You're a real looker. Just having you stand around in here would be enough to please the guys.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_065",
+   "ids": [
+    "E_Alice_CG_01_1::line_065"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 65,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"With you around, nobody's gonna complain even if their drinks or food take a little longer to come out.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_067",
+   "ids": [
+    "E_Alice_CG_01_1::line_067"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 67,
+   "token": "Alice_05",
+   "category": "dialog",
+   "masked": "\"Um... like a tavern mascot or something?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_069",
+   "ids": [
+    "E_Alice_CG_01_1::line_069"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 69,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Oh, mascot! I like that. How about it? All you have to do is stand there.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_071",
+   "ids": [
+    "E_Alice_CG_01_1::line_071"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 71,
+   "token": "Alice_05",
+   "category": "dialog",
+   "masked": "\"I think I could do that, but... well...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_073",
+   "ids": [
+    "E_Alice_CG_01_1::line_073"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 73,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Is there still a problem?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_075",
+   "ids": [
+    "E_Alice_CG_01_1::line_075"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 75,
+   "token": "Alice_05",
+   "category": "dialog",
+   "masked": "\"Um... I don't feel that uncomfortable when people look at me, but...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_077",
+   "ids": [
+    "E_Alice_CG_01_1::line_077"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 77,
+   "token": "Alice_05",
+   "category": "dialog",
+   "masked": "\"It's a little scary when intimidating-looking people stare at me...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_079",
+   "ids": [
+    "E_Alice_CG_01_1::line_079"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 79,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "\"...Seriously? Scared of rough faces? Ninety percent of the guys who drink here look like killers!\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_081",
+   "ids": [
+    "E_Alice_CG_01_1::line_081"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 81,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "So having her as a waitress is out of the question...? ...No! I'm not giving up that easily!"
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_083",
+   "ids": [
+    "E_Alice_CG_01_1::line_083"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 83,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "A girl willing to work finally showed up on my doorstep."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_085",
+   "ids": [
+    "E_Alice_CG_01_1::line_085"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 85,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "If I let her walk away now, another applicant might never come along!"
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_087",
+   "ids": [
+    "E_Alice_CG_01_1::line_087"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 87,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Scared of rough faces... What if you didn't have to look at those scary-looking guys at all?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_089",
+   "ids": [
+    "E_Alice_CG_01_1::line_089"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 89,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"You're okay with loud or gruff voices, right?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_091",
+   "ids": [
+    "E_Alice_CG_01_1::line_091"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 91,
+   "token": "Alice_03",
+   "category": "dialog",
+   "masked": "\"Yeah, sure, but... how would this work?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_093",
+   "ids": [
+    "E_Alice_CG_01_1::line_093"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 93,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"It's simple. You just stand in the tavern...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_095",
+   "ids": [
+    "E_Alice_CG_01_1::line_095"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 95,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...with your back turned to the patrons while they drink and play their games.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_097",
+   "ids": [
+    "E_Alice_CG_01_1::line_097"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 97,
+   "token": "Alice_06",
+   "category": "dialog",
+   "masked": "\"H-Huh?! I mean, I could do that, but...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_099",
+   "ids": [
+    "E_Alice_CG_01_1::line_099"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 99,
+   "token": "Alice_06",
+   "category": "dialog",
+   "masked": "\"But would I really be of any use like that?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_101",
+   "ids": [
+    "E_Alice_CG_01_1::line_101"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 101,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Like I just said, you're our mascot.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_103",
+   "ids": [
+    "E_Alice_CG_01_1::line_103"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 103,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"A lot of the men here would be perfectly happy just having a cute young girl in the same room.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_105",
+   "ids": [
+    "E_Alice_CG_01_1::line_105"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 105,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"So all you need to do is be there.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_107",
+   "ids": [
+    "E_Alice_CG_01_1::line_107"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 107,
+   "token": "Alice_07",
+   "category": "dialog",
+   "masked": "\"...Well, if that's really all it takes...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_109",
+   "ids": [
+    "E_Alice_CG_01_1::line_109"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 109,
+   "token": "Black",
+   "category": "narasi",
+   "masked": "And just like that, I brought Alice on as a temporary waitress."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_111",
+   "ids": [
+    "E_Alice_CG_01_1::line_111"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 111,
+   "token": "Alice_02",
+   "category": "dialog",
+   "masked": "(Is this really... going to be okay?)"
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_113",
+   "ids": [
+    "E_Alice_CG_01_1::line_113"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 113,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "And so, just as the Captain asked, Alice stood there with her back turned to the patrons."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_115",
+   "ids": [
+    "E_Alice_CG_01_1::line_115"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 115,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Staring at the wall, Alice had no idea that the patrons' gazes were practically licking over every curve of her body."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_117",
+   "ids": [
+    "E_Alice_CG_01_1::line_117"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 117,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Damn, that body never gets old, huh?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_119",
+   "ids": [
+    "E_Alice_CG_01_1::line_119"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 119,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Those legs... God, they're driving me nuts.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_121",
+   "ids": [
+    "E_Alice_CG_01_1::line_121"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 121,
+   "token": "Alice_03",
+   "category": "dialog",
+   "masked": "(Is it just my imagination? I feel like someone's burning holes into me with their eyes...)"
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_123",
+   "ids": [
+    "E_Alice_CG_01_1::line_123"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 123,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Faintly sensing their leering gazes, Alice kept her back turned just as she'd been told."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_125",
+   "ids": [
+    "E_Alice_CG_01_1::line_125"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 125,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Eventually, one of the patrons lost his patience, walked right up to her."
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_127",
+   "ids": [
+    "E_Alice_CG_01_1::line_127"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 127,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Hey there, how about playing a game with me?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_129",
+   "ids": [
+    "E_Alice_CG_01_1::line_129"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 129,
+   "token": "Alice_04",
+   "category": "dialog",
+   "masked": "\"...I'm sorry. The Captain told me to stand right here.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_131",
+   "ids": [
+    "E_Alice_CG_01_1::line_131"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 131,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Aw, don't be so uptight. Keeping the patrons company is part of a waitress' job, isn't it?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_133",
+   "ids": [
+    "E_Alice_CG_01_1::line_133"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 133,
+   "token": "Alice_05",
+   "category": "dialog",
+   "masked": "\"Um... that might be true, but...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_135",
+   "ids": [
+    "E_Alice_CG_01_1::line_135"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 135,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Don't worry, it's just a harmless little game.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_137",
+   "ids": [
+    "E_Alice_CG_01_1::line_137"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 137,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"...Though we'll put a small wager on it.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_139",
+   "ids": [
+    "E_Alice_CG_01_1::line_139"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 139,
+   "token": "Alice_04",
+   "category": "dialog",
+   "masked": "\"A wager? Um... what kind of bet?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_141",
+   "ids": [
+    "E_Alice_CG_01_1::line_141"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 141,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"The loser has to do whatever the winner says, no questions asked. Simple, right?\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_143",
+   "ids": [
+    "E_Alice_CG_01_1::line_143"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 143,
+   "token": "Alice_03",
+   "category": "dialog",
+   "masked": "\"B-But, I...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_145",
+   "ids": [
+    "E_Alice_CG_01_1::line_145"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 145,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Tell you what... If you win, I'll tip you however much you want.\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_147",
+   "ids": [
+    "E_Alice_CG_01_1::line_147"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 147,
+   "token": "Alice_07",
+   "category": "dialog",
+   "masked": "\"...! Th-That does sound really tempting...\""
+  },
+  {
+   "id": "E_Alice_CG_01_1::line_149",
+   "ids": [
+    "E_Alice_CG_01_1::line_149"
+   ],
+   "asset": "E_Alice_CG_01_1",
+   "line": 149,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"Alright, it's settled! Let the game begin!\""
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_001",
+   "ids": [
+    "E_Alice_CG_01_2::line_001"
+   ],
+   "asset": "E_Alice_CG_01_2",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The outcome was revealed quietly and decisively."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_003",
+   "ids": [
+    "E_Alice_CG_01_2::line_003"
+   ],
+   "asset": "E_Alice_CG_01_2",
+   "line": 3,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The cards were turned face down, and the chips were swept into the center of the table."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_005",
+   "ids": [
+    "E_Alice_CG_01_2::line_005"
+   ],
+   "asset": "E_Alice_CG_01_2",
+   "line": 5,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The onlookers murmured briefly, then looked away as if losing interest."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_007",
+   "ids": [
+    "E_Alice_CG_01_2::line_007"
+   ],
+   "asset": "E_Alice_CG_01_2",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The loser was—Alice."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_009",
+   "ids": [
+    "E_Alice_CG_01_2::line_009"
+   ],
+   "asset": "E_Alice_CG_01_2",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The rules were simple, and the game itself was perfectly harmless."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_011",
+   "ids": [
+    "E_Alice_CG_01_2::line_011"
+   ],
+   "asset": "E_Alice_CG_01_2",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "But there was no escaping the fact that she had lost."
+  },
+  {
+   "id": "E_Alice_CG_01_2::line_013",
+   "ids": [
+    "E_Alice_CG_01_2::line_013"
+   ],
+   "asset": "E_Alice_CG_01_2",
+   "line": 13,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She bit her lip without even realizing it."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_001",
+   "ids": [
+    "E_Alice_CG_01_3::line_001"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 1,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Leaning forward to steady herself, she pressed herself tightly against the man, suddenly aware of just how close they were."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_003",
+   "ids": [
+    "E_Alice_CG_01_3::line_003"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 3,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Now then, a deal's a deal. You have to do whatever I say.\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_005",
+   "ids": [
+    "E_Alice_CG_01_3::line_005"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 5,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"U-um... what exactly do you want me to do?\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_007",
+   "ids": [
+    "E_Alice_CG_01_3::line_007"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 7,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Come on, it's simple. Just stay like that and don't move.\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_009",
+   "ids": [
+    "E_Alice_CG_01_3::line_009"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 9,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"No matter what happens, you can't step away. That's the only rule.\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_011",
+   "ids": [
+    "E_Alice_CG_01_3::line_011"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 11,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"...Is that all? If that's really it...\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_013",
+   "ids": [
+    "E_Alice_CG_01_3::line_013"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 13,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Alice stood there with her back to him, completely at a loss."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_015",
+   "ids": [
+    "E_Alice_CG_01_3::line_015"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 15,
+   "token": "Alice_CG_01_Loop_moan",
+   "category": "narasi",
+   "masked": "The man suddenly reached toward her lower body."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_017",
+   "ids": [
+    "E_Alice_CG_01_3::line_017",
+    "E_Alice_CG_04_3::line_047"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 17,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "She grew hotter; her breathing turned raspy, her delicious breasts rising and falling with every ragged breath."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_019",
+   "ids": [
+    "E_Alice_CG_01_3::line_019"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 19,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"...Nnngh...?! Sir... what are you doing... ah!\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_021",
+   "ids": [
+    "E_Alice_CG_01_3::line_021"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 21,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"Hey now, no turning around. That was the deal!\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_023",
+   "ids": [
+    "E_Alice_CG_01_3::line_023"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 23,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"I know we made a deal, but still...\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_025",
+   "ids": [
+    "E_Alice_CG_01_3::line_025"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 25,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The man boldly fondled her hips, enjoying the feel of her body."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_027",
+   "ids": [
+    "E_Alice_CG_01_3::line_027"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 27,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "(I let the chips tempt me into accepting the match, but...)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_029",
+   "ids": [
+    "E_Alice_CG_01_3::line_029"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 29,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "(This is no different from working in a brothel!)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_031",
+   "ids": [
+    "E_Alice_CG_01_3::line_031"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 31,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "(And the way he's touching me...)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_033",
+   "ids": [
+    "E_Alice_CG_01_3::line_033"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 33,
+   "token": "Alice_CG_01_Loop_moanLoud",
+   "category": "narasi",
+   "masked": "His fingertips glided along the cleft of her ass, and Alice's back snapped ramrod straight."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_035",
+   "ids": [
+    "E_Alice_CG_01_3::line_035"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 35,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Haa... ♥ haa... ♥ haah... ♥ mmm... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_037",
+   "ids": [
+    "E_Alice_CG_01_3::line_037"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 37,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"What delicious moans!\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_039",
+   "ids": [
+    "E_Alice_CG_01_3::line_039"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 39,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "(I can't... ♥)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_041",
+   "ids": [
+    "E_Alice_CG_01_3::line_041"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 41,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "(Making noises is just egging him on... ♥)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_043",
+   "ids": [
+    "E_Alice_CG_01_3::line_043"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 43,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "(B-but... ♥ I just can't help from letting moans slip... ♥)"
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_045",
+   "ids": [
+    "E_Alice_CG_01_3::line_045"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 45,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "The man kneaded her ass roughly as his fingertips traced along the cleft."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_047",
+   "ids": [
+    "E_Alice_CG_01_3::line_047"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 47,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Haa... nnaaah ♥♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_049",
+   "ids": [
+    "E_Alice_CG_01_3::line_049"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 49,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Please... ♥ If you do that... ah ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_051",
+   "ids": [
+    "E_Alice_CG_01_3::line_051"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 51,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Relishing Alice's reactions, the man varied his rhythm and pressure as he continued to caress her."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_053",
+   "ids": [
+    "E_Alice_CG_01_3::line_053"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 53,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Though he hadn't gone so far as to touch her pussy directly, his fingertips were already skirting dangerously close—the most sensitive part of her inner thighs."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_055",
+   "ids": [
+    "E_Alice_CG_01_3::line_055"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 55,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Ah-woo... ♥ Nnngh... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_057",
+   "ids": [
+    "E_Alice_CG_01_3::line_057"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 57,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Not there... ah ♥ It feels so weird... ah ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_059",
+   "ids": [
+    "E_Alice_CG_01_3::line_059"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 59,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"He's only touching my ass and... my thighs... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_061",
+   "ids": [
+    "E_Alice_CG_01_3::line_061"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 61,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"So why is my whole spine... ♥ tingling and shivering like this... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_063",
+   "ids": [
+    "E_Alice_CG_01_3::line_063"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 63,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "As she grew more and more aroused, her lower body began trembling with greater intensity."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_065",
+   "ids": [
+    "E_Alice_CG_01_3::line_065"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 65,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Ahh... this... ♥ I can't... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_067",
+   "ids": [
+    "E_Alice_CG_01_3::line_067"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 67,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"If he keeps doing this, I'm going to... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_069",
+   "ids": [
+    "E_Alice_CG_01_3::line_069"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 69,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Nnh... nn, nnnngh... nnngh ♥♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_071",
+   "ids": [
+    "E_Alice_CG_01_3::line_071"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 71,
+   "token": "Alice_CG_01_Loop_Afterglow",
+   "category": "narasi",
+   "masked": "Her body convulsed violently, as if jolted by electricity."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_073",
+   "ids": [
+    "E_Alice_CG_01_3::line_073"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 73,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "Her ragged breathing carried the unmistakable heat of someone who had just reached a peak."
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_075",
+   "ids": [
+    "E_Alice_CG_01_3::line_075"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 75,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"No way... Did I just...\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_077",
+   "ids": [
+    "E_Alice_CG_01_3::line_077"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 77,
+   "token": "npc_1",
+   "category": "dialog",
+   "masked": "\"I certainly enjoyed that... Here, the chips I promised you.\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_079",
+   "ids": [
+    "E_Alice_CG_01_3::line_079"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 79,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Thank... you... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_01_3::line_081",
+   "ids": [
+    "E_Alice_CG_01_3::line_081"
+   ],
+   "asset": "E_Alice_CG_01_3",
+   "line": 81,
+   "token": "--------------------NEXT--------------------",
+   "category": "narasi",
+   "masked": "As she took the chips, Alice felt strangely weak, and a faint, sultry moan slipped through her lips."
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_001",
+   "ids": [
+    "E_Alice_CG_01_4::line_001"
+   ],
+   "asset": "E_Alice_CG_01_4",
+   "line": 1,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "The tavern was still wrapped in the quiet calm of late afternoon."
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_003",
+   "ids": [
+    "E_Alice_CG_01_4::line_003"
+   ],
+   "asset": "E_Alice_CG_01_4",
+   "line": 3,
+   "token": "BG_Black",
+   "category": "narasi",
+   "masked": "Patrons held their drinks in tight grips, their eyes naturally drawn to the girl standing behind the counter."
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_005",
+   "ids": [
+    "E_Alice_CG_01_4::line_005"
+   ],
+   "asset": "E_Alice_CG_01_4",
+   "line": 5,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"...Damn, it's my loss. You don't look the part, but you're damn good at this.\""
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_007",
+   "ids": [
+    "E_Alice_CG_01_4::line_007"
+   ],
+   "asset": "E_Alice_CG_01_4",
+   "line": 7,
+   "token": "Alice_Lose",
+   "category": "narasi",
+   "masked": "\"Um... so, could I have the chips, then?\""
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_009",
+   "ids": [
+    "E_Alice_CG_01_4::line_009"
+   ],
+   "asset": "E_Alice_CG_01_4",
+   "line": 9,
+   "token": "NPC_1",
+   "category": "dialog",
+   "masked": "\"A deal's a deal. Here, take 'em.\""
+  },
+  {
+   "id": "E_Alice_CG_01_4::line_011",
+   "ids": [
+    "E_Alice_CG_01_4::line_011"
+   ],
+   "asset": "E_Alice_CG_01_4",
+   "line": 11,
+   "token": "Alice_Lose",
+   "category": "narasi",
+   "masked": "\"So many...! Hehe, this might actually be a well-paying side job.\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_001",
+   "ids": [
+    "E_Alice_CG_02_1::line_001"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She had been working as a temporary waitress for a while now."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_003",
+   "ids": [
+    "E_Alice_CG_02_1::line_003"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 3,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "At first, she just stood there with her back to the patrons. But she must have gotten used to the place, because now she'd even greet them now and then."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_005",
+   "ids": [
+    "E_Alice_CG_02_1::line_005"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 5,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Though, she still got nervous around the rougher-looking patrons and couldn't bring herself to look them in the eye..."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_007",
+   "ids": [
+    "E_Alice_CG_02_1::line_007"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 7,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "But somewhere along the way, she learned the ropes and worked on as any regular waitress would."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_009",
+   "ids": [
+    "E_Alice_CG_02_1::line_009"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 9,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Had something happened between her and them when I wasn't looking? I couldn't say for sure."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_011",
+   "ids": [
+    "E_Alice_CG_02_1::line_011"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 11,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "All I knew was that more and more of our patrons were asking for Alice by name, and she was more than happy to oblige."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_013",
+   "ids": [
+    "E_Alice_CG_02_1::line_013"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 13,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Then there were the chips she'd been accepting when I wasn't around, always with her face flushed red."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_015",
+   "ids": [
+    "E_Alice_CG_02_1::line_015"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 15,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Had someone been secretly getting her drunk?"
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_017",
+   "ids": [
+    "E_Alice_CG_02_1::line_017"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 17,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "It was good for business that she was slowly warming up to the regulars, though."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_019",
+   "ids": [
+    "E_Alice_CG_02_1::line_019"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 19,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She was smiling more and more, and even took the initiative to bring out meals on her own."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_021",
+   "ids": [
+    "E_Alice_CG_02_1::line_021"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 21,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "That was all well and good for a waitress, but something else was bugging me."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_023",
+   "ids": [
+    "E_Alice_CG_02_1::line_023"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 23,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "She'd taken to wearing perfume at some point."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_025",
+   "ids": [
+    "E_Alice_CG_02_1::line_025"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 25,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "There was nothing wrong with that, of course, but I suspected her perfume contained some kind of aphrodisiac."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_027",
+   "ids": [
+    "E_Alice_CG_02_1::line_027"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 27,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "If she went around wearing that stuff, some drunk might end up getting handsy with her..."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_029",
+   "ids": [
+    "E_Alice_CG_02_1::line_029"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 29,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Though, I didn't have to wait long to get an answer for Alice's mysterious behavior."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_031",
+   "ids": [
+    "E_Alice_CG_02_1::line_031"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 31,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "That day, I happened to catch her in the act."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_033",
+   "ids": [
+    "E_Alice_CG_02_1::line_033"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 33,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Alice was giving patrons sexual favors in exchange for chips."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_035",
+   "ids": [
+    "E_Alice_CG_02_1::line_035"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 35,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Naturally, as the proprietor, I didn't really mind."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_037",
+   "ids": [
+    "E_Alice_CG_02_1::line_037"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 37,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "In fact, if it was fine with her, it worked greatly in my favor."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_039",
+   "ids": [
+    "E_Alice_CG_02_1::line_039"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 39,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "If I could use it as a selling point, business would definitely pick up."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_041",
+   "ids": [
+    "E_Alice_CG_02_1::line_041"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 41,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"So you've been providing sexual favors to the patrons, Alice?\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_043",
+   "ids": [
+    "E_Alice_CG_02_1::line_043"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 43,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Alice panicked the moment I asked her."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_045",
+   "ids": [
+    "E_Alice_CG_02_1::line_045"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 45,
+   "token": "Alice_03",
+   "category": "dialog",
+   "masked": "\"I-I'm sorry... but they were so happy, and I got extra chips, so before I knew it...\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_047",
+   "ids": [
+    "E_Alice_CG_02_1::line_047"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 47,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...Hey, don't get the wrong idea. I'll gladly get behind it if you're up for it.\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_049",
+   "ids": [
+    "E_Alice_CG_02_1::line_049"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 49,
+   "token": "Alice_03",
+   "category": "dialog",
+   "masked": "\"Eh...? R-really?\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_051",
+   "ids": [
+    "E_Alice_CG_02_1::line_051"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 51,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Of course. In fact, I'd welcome it... Actually, there's something I'd like to discuss with you...\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_053",
+   "ids": [
+    "E_Alice_CG_02_1::line_053"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 53,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "I told Alice about the new special services I'd come up with."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_055",
+   "ids": [
+    "E_Alice_CG_02_1::line_055"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 55,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Her face went red as soon as it sank in just how lewd they were."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_057",
+   "ids": [
+    "E_Alice_CG_02_1::line_057"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 57,
+   "token": "Alice_04",
+   "category": "dialog",
+   "masked": "\"You want me to do that...? That's way too embarrassing, I can't...!\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_059",
+   "ids": [
+    "E_Alice_CG_02_1::line_059"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 59,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Of course, I won't force you. You can just keep doing normal waitress work, or provide those services whenever you feel like it, just as before.\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_061",
+   "ids": [
+    "E_Alice_CG_02_1::line_061"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 61,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"But if you'd answer when someone called for you, it'd make things a lot easier on my end. I could even steer the big tippers your way ahead of time. That'd be a win-win, wouldn't it?\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_063",
+   "ids": [
+    "E_Alice_CG_02_1::line_063"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 63,
+   "token": "Alice_05",
+   "category": "dialog",
+   "masked": "\"I mean, maybe... but still...\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_065",
+   "ids": [
+    "E_Alice_CG_02_1::line_065"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 65,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Well, on days you're not feeling it, we'll just... settle it with a card match. That's fair, right?\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_067",
+   "ids": [
+    "E_Alice_CG_02_1::line_067"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 67,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Just keep the option in the back of your mind, that's all.\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_069",
+   "ids": [
+    "E_Alice_CG_02_1::line_069"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 69,
+   "token": "Black",
+   "category": "narasi",
+   "masked": "Alice didn't look completely convinced, but she nodded anyway."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_071",
+   "ids": [
+    "E_Alice_CG_02_1::line_071"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 71,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "A few days later, one of the regulars asked for Alice by name."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_073",
+   "ids": [
+    "E_Alice_CG_02_1::line_073"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 73,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Alice, over here. This man here wants your card service.\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_075",
+   "ids": [
+    "E_Alice_CG_02_1::line_075"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 75,
+   "token": "Alice_08",
+   "category": "dialog",
+   "masked": "\"...We're doing that again? I'm really not in the mood today...\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_077",
+   "ids": [
+    "E_Alice_CG_02_1::line_077"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 77,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "Alice had done it a few times by now, so she knew full well what the it involved."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_079",
+   "ids": [
+    "E_Alice_CG_02_1::line_079"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 79,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "That was exactly why her embarrassment was winning out, and I couldn't really blame her."
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_081",
+   "ids": [
+    "E_Alice_CG_02_1::line_081"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 81,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"...All right, then. We'll let a card match decide what you'll be doing. Ought to be fair, no?\""
+  },
+  {
+   "id": "E_Alice_CG_02_1::line_083",
+   "ids": [
+    "E_Alice_CG_02_1::line_083"
+   ],
+   "asset": "E_Alice_CG_02_1",
+   "line": 83,
+   "token": "Alice_07",
+   "category": "dialog",
+   "masked": "\"...Fine. It'll all be fine as long as I win...\""
+  },
+  {
+   "id": "E_Alice_CG_02_2::line_001",
+   "ids": [
+    "E_Alice_CG_02_2::line_001"
+   ],
+   "asset": "E_Alice_CG_02_2",
+   "line": 1,
+   "token": "BG",
+   "category": "narasi",
+   "masked": "The outcome was decided, and the chips had been swept away. All that remained was the irreversible result."
+  },
+  {
+   "id": "E_Alice_CG_02_2::line_003",
+   "ids": [
+    "E_Alice_CG_02_2::line_003"
+   ],
+   "asset": "E_Alice_CG_02_2",
+   "line": 3,
+   "token": "Me",
+   "category": "dialog",
+   "masked": "\"Come on now, a loss is a loss. You've gotta do as I say.\""
+  },
+  {
+   "id": "E_Alice_CG_02_2::line_005",
+   "ids": [
+    "E_Alice_CG_02_2::line_005"
+   ],
+   "asset": "E_Alice_CG_02_2",
+   "line": 5,
+   "token": "Alice_03",
+   "category": "dialog",
+   "masked": "\"...Okay... I understand.\""
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_001",
+   "ids": [
+    "E_Alice_CG_02_3::line_001"
+   ],
+   "asset": "E_Alice_CG_02_3",
+   "line": 1,
+   "token": "Alice_CG_02_Loop_Tease",
+   "category": "narasi",
+   "masked": "Alice climbed onto the table and spread her legs before the patrons, a deck of cards lodged between her thighs."
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_003",
+   "ids": [
+    "E_Alice_CG_02_3::line_003"
+   ],
+   "asset": "E_Alice_CG_02_3",
+   "line": 3,
+   "token": "me",
+   "category": "dialog",
+   "masked": "\"You doing all right? Ready to do a good job today too?\""
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_005",
+   "ids": [
+    "E_Alice_CG_02_3::line_005"
+   ],
+   "asset": "E_Alice_CG_02_3",
+   "line": 5,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"...I will ♥ I'll make sure to hold your cards nice and tight... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_007",
+   "ids": [
+    "E_Alice_CG_02_3::line_007"
+   ],
+   "asset": "E_Alice_CG_02_3",
+   "line": 7,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"...Mmh... ♥\""
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_009",
+   "ids": [
+    "E_Alice_CG_02_3::line_009"
+   ],
+   "asset": "E_Alice_CG_02_3",
+   "line": 9,
+   "token": "CG",
+   "category": "narasi",
+   "masked": "Each card brushed against her pussy as it was pulled free, drawing a sweet moan from her."
+  },
+  {
+   "id": "E_Alice_CG_02_3::line_011",
+   "ids": [
+    "E_Alice_CG_02_3::line_011"
+   ],
+   "asset": "E_Alice_CG_02_3",
+   "line": 11,
+   "token": "alice",
+   "category": "dialog",
+   "masked": "\"Go ahead. Don't mind me... ♥ Just enjoy the game... ♥\""
+  }
+ ]
+}

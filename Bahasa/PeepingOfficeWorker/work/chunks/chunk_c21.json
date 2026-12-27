@@ -1,0 +1,196 @@
+{
+ "chunk": "c21",
+ "table": "Keyword",
+ "count": 21,
+ "items": [
+  {
+   "id": "string_tables/Keyword.json::Key_BrownSugar",
+   "ids": [
+    "string_tables/Keyword.json::Key_BrownSugar"
+   ],
+   "key": "Key_BrownSugar",
+   "category": "dialog",
+   "masked": "Stole Omega and named it __VAR_0__Brown Sugar__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BorzoiDog",
+   "ids": [
+    "string_tables/Keyword.json::Key_BorzoiDog"
+   ],
+   "key": "Key_BorzoiDog",
+   "category": "dialog",
+   "masked": "Found the __VAR_0__Borzoi__VAR_1__ left behind by the former CTO"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_AirDuct",
+   "ids": [
+    "string_tables/Keyword.json::Key_AirDuct"
+   ],
+   "key": "Key_AirDuct",
+   "category": "dialog",
+   "masked": "The dog seems to be hiding in the __VAR_0__air duct__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_FireHydrant",
+   "ids": [
+    "string_tables/Keyword.json::Key_FireHydrant"
+   ],
+   "key": "Key_FireHydrant",
+   "category": "dialog",
+   "masked": "Tell Itsuki to appear in the secret passage behind the __VAR_0__fire hydrant__VAR_1__ on a weekend afternoon"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Remote",
+   "ids": [
+    "string_tables/Keyword.json::Key_Remote"
+   ],
+   "key": "Key_Remote",
+   "category": "dialog",
+   "masked": "Use a __VAR_0__remote control__VAR_1__ to open the mirror"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Bra",
+   "ids": [
+    "string_tables/Keyword.json::Key_Bra"
+   ],
+   "key": "Key_Bra",
+   "category": "dialog",
+   "masked": "The manager's used __VAR_0__women's underwear__VAR_1__ has been left on the sofa"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Dancing",
+   "ids": [
+    "string_tables/Keyword.json::Key_Dancing"
+   ],
+   "key": "Key_Dancing",
+   "category": "dialog",
+   "masked": "The cat can __VAR_0__dance__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BirthDate_old",
+   "ids": [
+    "string_tables/Keyword.json::Key_BirthDate_old"
+   ],
+   "key": "Key_BirthDate_old",
+   "category": "dialog",
+   "masked": "Birthday: __VAR_0__7/26__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SpecialStaff",
+   "ids": [
+    "string_tables/Keyword.json::Key_SpecialStaff"
+   ],
+   "key": "Key_SpecialStaff",
+   "category": "dialog",
+   "masked": "Job Title: __VAR_0__Special Hire__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Blueshroom_desc",
+   "ids": [
+    "string_tables/Keyword.json::Key_Blueshroom_desc"
+   ],
+   "key": "Key_Blueshroom_desc",
+   "category": "dialog",
+   "masked": "Eating a Blue Mushroom makes you __VAR_0__extremely drowsy__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_GodMeat_desc",
+   "ids": [
+    "string_tables/Keyword.json::Key_GodMeat_desc"
+   ],
+   "key": "Key_GodMeat_desc",
+   "category": "dialog",
+   "masked": "Eating Flesh of the Gods makes you __VAR_0__hallucinate__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_YardShroom_desc",
+   "ids": [
+    "string_tables/Keyword.json::Key_YardShroom_desc"
+   ],
+   "key": "Key_YardShroom_desc",
+   "category": "dialog",
+   "masked": "The Backyard Mushroom is known as the \"__VAR_0__God of Diarrhea__VAR_1__\""
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_JumpTime",
+   "ids": [
+    "string_tables/Keyword.json::Key_JumpTime"
+   ],
+   "key": "Key_JumpTime",
+   "category": "dialog",
+   "masked": "The cat jumped off the balcony on __VAR_0__03/14/2026__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_SexToySuper",
+   "ids": [
+    "string_tables/Keyword.json::Key_SexToySuper"
+   ],
+   "key": "Key_SexToySuper",
+   "category": "dialog",
+   "masked": "The Squirting Turtle's high-performance motor can pump out __VAR_0__a huge volume of water__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Gem",
+   "ids": [
+    "string_tables/Keyword.json::Key_Gem"
+   ],
+   "key": "Key_Gem",
+   "category": "dialog",
+   "masked": "Received a __VAR_0__three-carat__VAR_1__ ring as a gift"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_ItsukiPassWord",
+   "ids": [
+    "string_tables/Keyword.json::Key_ItsukiPassWord"
+   ],
+   "key": "Key_ItsukiPassWord",
+   "category": "dialog",
+   "masked": "The phone passcode is __VAR_0__19970327__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_ItsukiShower",
+   "ids": [
+    "string_tables/Keyword.json::Key_ItsukiShower"
+   ],
+   "key": "Key_ItsukiShower",
+   "category": "dialog",
+   "masked": "After fucking his wife, he goes to the bathroom to __VAR_0__shower__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Forget_BirthDate",
+   "ids": [
+    "string_tables/Keyword.json::Key_Forget_BirthDate"
+   ],
+   "key": "Key_Forget_BirthDate",
+   "category": "dialog",
+   "masked": "For every day he __VAR_0__forgets Himari's birthday, he owes her a one-carat ring__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_BraSex",
+   "ids": [
+    "string_tables/Keyword.json::Key_BraSex"
+   ],
+   "key": "Key_BraSex",
+   "category": "dialog",
+   "masked": "The manager hides his __VAR_0__cross-dressing fetish__VAR_1__ from Himari"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_MrM",
+   "ids": [
+    "string_tables/Keyword.json::Key_MrM"
+   ],
+   "key": "Key_MrM",
+   "category": "dialog",
+   "masked": "A mysterious person named __VAR_0__M__VAR_1__"
+  },
+  {
+   "id": "string_tables/Keyword.json::Key_Contest",
+   "ids": [
+    "string_tables/Keyword.json::Key_Contest"
+   ],
+   "key": "Key_Contest",
+   "category": "dialog",
+   "masked": "The company holds a __VAR_0__sales competition__VAR_1__ every year"
+  }
+ ]
+}

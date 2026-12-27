@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/0_001.json::0_first_club2_9",
+   "text": "\"Dan kamu, temanku, menemukan kami karena kamu pria bijak dan berbudi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_10",
+   "text": "\"Saat atasan menginjak-injak aku, cuma kamu yang mau membelaku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_11",
+   "text": "\"Bukannya kamu menikmatinya?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_12",
+   "text": "\"I-itu bagian dari latihanku! Cuma dengan latihan mental dan fisik yang berat seseorang bisa jadi pria bernilai tinggi yang sempurna!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_13",
+   "text": "\"Gabung Klub Gentleman dan bertarung bersama kami! Yorozumi gak akan makmur sebelum perkumpulan rahasia itu dijatuhkan!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_14",
+   "text": "\"OHHHHHH!!! Keren banget sialan!!! Di mana perkumpulan rahasianya?! Ayo!!! Bilang!!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_15",
+   "text": "\"Kami gak tahu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_16",
+   "text": "\"Apa?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_17",
+   "text": "\"...Perkumpulan rahasia itu misterius banget. Cuma buat mengungkap nama organisasi mereka, semua sumber daya kami habis.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_18",
+   "text": "\"Tapi, untungnya, aku punya beberapa barang untuk dijual. Makin tinggi __VAR_0__posisimu__VAR_1__, makin banyak barang yang bisa aku sediakan. Pasti membantu penyelidikanmu tentang perkumpulan rahasia itu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_first_club2_19",
+   "text": "\"Kamu udah habisin semua uangmu, dan sekarang coba balikin kerugian dengan jualan barang ke aku, ya...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_complete_tutorial",
+   "text": "Tutorial selesai. Kumpulkan informasi di sekitar kantor dan selesaikan misi KPI yang diberikan padamu."
+  },
+  {
+   "id": "string_tables/0_001.json::get_Iori_Underwear",
+   "text": "\"Dapat celana dalam Sato Iori.\""
+  },
+  {
+   "id": "string_tables/0_001.json::get_Rin_Underwear",
+   "text": "\"Dapat kaus kaki Rin Nakano.\""
+  },
+  {
+   "id": "string_tables/0_001.json::get_Himari_Underwear",
+   "text": "\"Dapat bra Himari Kimura.\""
+  },
+  {
+   "id": "string_tables/0_001.json::get_UnderWear",
+   "text": "\"Mungkin aku bisa bawa ini ke Dr. Wang untuk Diagnosis Penciuman.\""
+  },
+  {
+   "id": "string_tables/0_001.json::got_UnderWear",
+   "text": "Gak ada lagi pakaian dalam yang bisa diambil. Cek lagi di slot waktu berikutnya!"
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_0",
+   "text": "\"Otot itu jenis jaringan yang menakjubkan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_1",
+   "text": "\"Kalau otot rusak, dia membangun ulang dirinya lebih kuat dari sebelumnya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_2",
+   "text": "\"Itulah kenapa latihan ketahanan benturan sangat efektif.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_3",
+   "text": "\"Begitu. Jadi yang kulihat tadi bagian dari latihanmu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_4",
+   "text": "\"Tepat. Latihan terbaik datang dari kehidupan sehari-hari. Eksperimen pribadiku menunjukkan diinjak bukan cuma merusak jaringan otot dan memicu pertumbuhan sehat, tapi juga merangsang produksi testosteron dalam jumlah besar.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_5",
+   "text": "\"Aku punya __VAR_0__Darah Saikyuu__VAR_1__. Testosteron bukan cuma membuatku lebih kuat, aku juga bisa memproduksi testosteron tanpa batas.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_6",
+   "text": "\"Aku bisa melampaui batas atas spesies manusia.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_7",
+   "text": "\"Gimana rasanya melampaui batas testosteron pria?\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_8",
+   "text": "\"Sederhananya, semua orang mulai kelihatan seperti lawan jenis.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tarenSaikyuu_intro_9",
+   "text": "\"...*shudder*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_0",
+   "text": "Orang ini duduk di kursi listrik yang dimodifikasi. Papan namanya bertuliskan...__VAR_0__Griefer Nolife__VAR_1__."
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_1",
+   "text": "\"Yo n00b, suka hadiah kecilku?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_2",
+   "text": "\"Hadiah?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_3",
+   "text": "\"Kamu gak serius mikir lift itu rusak kebetulan, kan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_4",
+   "text": "\"Jangan bilang itu ulahmu?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_5",
+   "text": "\"Bingo. Sebagai __VAR_0__spesialis teknis__VAR_1__ Yorozumi, aku bisa apa aja kalau aku mau.\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_6",
+   "text": "\"Tapi kenapa bantu aku?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_7",
+   "text": "\"Aku butuh seseorang buat bantu hal kecil.\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_8",
+   "text": "\"Aku?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_9",
+   "text": "\"Tepat. Lihat ini.\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_10",
+   "text": "\"Apa ini?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_11",
+   "text": "\"Katanya CTO sebelumnya menyembunyikan __VAR_0__empat tombol__VAR_1__ di suatu tempat di kantor. Aku udah kerja tiga tahun di sini dan cuma nemu satu. Kalau kamu bantu cari sisanya, aku akan kasih __VAR_2__dukungan teknis__VAR_3__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_12",
+   "text": "\"Boleh. Tapi tombol-tombol ini fungsinya apa?\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_13",
+   "text": "\"Hmm... Untuk sekarang belum bisa kukasih tahu. Jujur, aku sendiri masih ragu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::grieferNolife_intro_14",
+   "text": "\"Paham. Aku akan mengawasi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_daily_talk",
+   "text": "\"Kalau ada masalah di kerjaan, jangan sungkan tanya aku ya!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_daily_talk",
+   "text": "\"Hei, aku tahu Iori cantik, tapi berhenti melototi dia dengan mata kotor itu atau aku cungkil matamu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_daily_balcony_talk_0",
+   "text": "\"Di sini cukup bikin stres, jadi aku bikin taman kecil ini. Lucu, kan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_daily_balcony_talk_1",
+   "text": "\"__VAR_0__Setiap Senin dan Kamis sore__VAR_1__, aku datang menyiram tanaman.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_daily_tearoom_talk",
+   "text": "\"Aneh. Dessert di kulkas mana ya?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_0",
+   "text": "Iori, kamu terlalu akrab sama orang baru itu. Itu sebabnya orang suka memanfaatkanmu!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_1",
+   "text": "M-masa? Tapi dia kelihatan baik banget!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_2",
+   "text": "Jangan bilang kamu suka sama dia?!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_3",
+   "text": "G-gak mungkin! J-jangan ngomong aneh begitu!"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_4",
+   "text": "...Bagus"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_5",
+   "text": "Dari matanya aja aku tahu dia berbahaya. Jangan terlalu dekat sama dia. __VAR_0__Aku gak suka dia__VAR_1__"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_6",
+   "text": "Tapi..."
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_7",
+   "text": "Kalau dia sampai tahu soal __VAR_0__Perkumpulan Suster Suci__VAR_1__, kita tamat"
+  },
+  {
+   "id": "string_tables/0_001.json::0_monitor_teamroom_sisters_family_8",
+   "text": "Oke... Aku akan hati-hati..."
+  },
+  {
+   "id": "string_tables/0_001.json::0_griefer_default",
+   "text": "\"Butuh sesuatu?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_griefer_givebotton1",
+   "text": "\"Bro, aku tahu kamu bisa. Ini, ambil ini. Aku tahu kamu bakal butuh.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_on_talk_0",
+   "text": "\"TOLONG!!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_0",
+   "text": "\"Wah. Ini semacam kerja lapangan jarak jauh model baru atau gimana?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_1",
+   "text": "\"Kamu ngomong apa sih?! Pipa tiba-tiba pecah dan aku basah kuyup...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_2",
+   "text": "\"K-kamu bercanda, kan? Konyol banget... Untung gak ada karyawan lain yang menyaksikan mukjizat dari langit in—\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_3",
+   "text": "\"Ya! Syukurlah, kalau nggak kita harus ganti Tujuh Misteri Yorozumi jadi delapan...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_4",
+   "text": "\"Oo, ooo! Aku punya namanya: Kasus Tukang Kebun Basah Kuyup!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_5",
+   "text": "\"Iya, iya. Berhenti menggodaku... Sekarang aku harus gimana? Kalau aku masuk kantor meneteskan air ke mana-mana, Bu Nakano pasti marahi aku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_6",
+   "text": "\"Dan dingin juga, lho...\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_7",
+   "text": "\"Ah... Ah... ACHOO!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_8",
+   "text": "\"Aku ada baju ganti di laci mejaku. Bisa ambilkan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_9",
+   "text": "\"Ini tempat lencanaku. Kunci lacinya ditempel di belakang. Bantu aku ya~?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_10",
+   "text": "\"Gampang. Aku ambilkan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_11",
+   "text": "Mungkin aku bisa bikin salinan kuncinya selagi ada di tanganku?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_timelock",
+   "text": "Kamu gak bisa ganti periode waktu sebelum mengembalikan kartu identitas Iori."
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_force_return_key",
+   "text": "Kartu identitas Iori sudah dikembalikan padanya."
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_getclothes",
+   "text": "Baju Iori didapat."
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_keycopy_check",
+   "text": "Salin kunci kamar Iori?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_room_check1",
+   "text": "Pakai kunci Iori untuk masuk kamar?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_room_check2",
+   "text": "Pakai kunci salinan untuk masuk kamar?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_1",
+   "text": "Kembalikan kunci dan baju?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_2",
+   "text": "Ya/Tidak"
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_3",
+   "text": "\"Ini bajumu! Lain kali, jangan siram diri sendiri!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_4",
+   "text": "\"...*SOBBB*... Terima kasih banyak!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_5",
+   "text": "\"K-kamu bisa menghadap dulu gak?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_0",
+   "text": "\"Bajuku masih agak lembap...tapi setidaknya Bu Nakano gak akan marahi aku sekarang.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_1",
+   "text": "\"Aku benar-benar gak tahu bagaimana berterima kasih.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_2",
+   "text": "\"Ah, gak usah. Ini bukan masalah besar kok. Aku cuma melakukan yang dilakukan rekan kerja yang baik dan gak mesum.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_3",
+   "text": "\"O-oh. Maksudku, iya, iya! Terima kasih banyak.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_4",
+   "text": "\"Ayolah, aku udah nyelametin pantatmu. Harusnya kamu tersentuh atau gimana gitu, kan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_5",
+   "text": "\"Tersentuh banget. Terharu banget. Kamu pahlawan yang luar biasa besar.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_6",
+   "text": "\"Huge Hero Inc. siap melayani. Mau daftar kartu anggota, nona?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_7",
+   "text": "\"Hahahaha! Perusahaan apa punya kartu anggota? Jadi, aku anggota percobaan atau gimana?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_8",
+   "text": "\"Tepat. Pertama kali gratis, tapi berikutnya aku mau hadiah spesial.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_9",
+   "text": "\"Oooooo? Kamu gak berencana memanfaatkan aku saat aku lemah, kan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_10",
+   "text": "\"Aku kelihatan kayak orang begitu? Huge Hero Inc. organisasi terhormat yang beroperasi dengan transparansi penuh.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_11",
+   "text": "\"Iya, iya sudah! Lain kali aku traktir kopi, oke?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_12",
+   "text": "\"Kita kelamaan di luar. Bu Nakano bakal marahi kita. Cepat masuk lagi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_clothesreturn_after_13",
+   "text": "\"Kalau gitu sepakat.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_ioricardboard",
+   "text": "Standee akrilik Iori seukuran aslinya."
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_trash",
+   "text": "Sampah menumpuk di mana-mana. Gimana orang bisa hidup di sini?"
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_sandbag",
+   "text": "Ini foto aku? Ternyata dia benar-benar benci aku."
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_niddle_0",
+   "text": "Di dalamnya ada beberapa spuit sekali pakai yang belum dibuka dan sebuah catatan. Catatannya berbunyi:"
+  },
+  {
+   "id": "string_tables/0_001.json::0_ann_niddle_1",
+   "text": "Tolong ikuti ramuannya persis supaya gak terjadi insiden yang gak perlu:\n  25% Cairan Jamur Biru (gangguan penglihatan)\n  40% Bubuk Catcom (hilang kemampuan bicara)\n  35% Air Suci (menambah durasi semua efek)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_HolywaterGathering_1",
+   "text": "Mmh... Nghh..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_HolywaterGathering_2",
+   "text": "Iori... Enak banget rasanya..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_HolywaterGathering_3",
+   "text": "K-kecilin suaranya, aku malu..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_HolywaterGathering_4",
+   "text": "(__VAR_0__Mengumpulkan cairan memek__VAR_1__ benar-benar berhasil?)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_HolywaterGathering_5",
+   "text": "(Ann bilang percaya sama Pemimpin Tertinggi. Sebagai __VAR_0__Suster Suci__VAR_1__, ini kewajiban kami. Dan...ini demi Ayah...)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_1",
+   "text": "Penjualan air suci lumayan lancar beberapa minggu terakhir"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_2",
+   "text": "Ya, semua ini berkat bimbingan Anda, Pemimpin Tertinggi"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_3",
+   "text": "Benar, benar... Kudengar ada karyawan baru masuk belum lama ini?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_4",
+   "text": "Haruskah kita singkirkan dia?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_6",
+   "text": "Jangan. Jangan langsung bunuh tiap kali hal seperti ini terjadi"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_7",
+   "text": "Tapi kita harus jaga profil rendah"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_8",
+   "text": "Dia bikin aku curiga"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_9",
+   "text": "Mulai sekarang, tugas air suci akan ditempel di __VAR_0__magnet kulkas__VAR_1__"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_10",
+   "text": "Ingat, aku mau kualitas tertinggi. Jangan malas. Jadwal ritual gak bisa diubah"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_TalkToTheMatriach_11",
+   "text": "Baik, Pemimpin Tertinggi"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_DIY_0",
+   "text": "(Ann coli sambil bergesekan dengan bantal tubuh Iori; adegan seks belum selesai. Ini placeholder.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_DIY_1",
+   "text": "Mmh... Yaaaaa... Iori... Enak banget rasanya..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_DIY_2",
+   "text": "(Sebutkan bahwa bantal tubuh ini barang paling berharga miliknya; sebaiknya kita tambahkan keyword di sini.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_0",
+   "text": "Kita benar-benar perlu sehati-hati ini?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_1",
+   "text": "Kita harus memanaskan catatan Pemimpin Tertinggi untuk membuka isinya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_2",
+   "text": "Coba lihat..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_3",
+   "text": "(Ann membaca catatan sambil mandi)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_4",
+   "text": "\"Kata sandi diperbarui.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_5",
+   "text": "\"__VAR_0__Tahan tombol panggil lift lalu masukkan 114514__VAR_1__.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_6",
+   "text": "\"Pemimpin Tertinggi terlalu obsesif soal kesegaran air suci.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_7",
+   "text": "\"Begitu selesai mengumpulkannya, kita harus langsung menjalankan Perjamuan Berkah.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_8",
+   "text": "\"Aku dan Iori kurang banget istirahat.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_9",
+   "text": "\"Kemarin aku bahkan memergoki Iori diam-diam ngantuk saat doa.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Bath_Talking_10",
+   "text": "\"Lucunya~❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_0",
+   "text": "Aku berbaring di dalam saluran ventilasi, logam dingin menempel di dadaku saat aku mengintip ke bawah."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_1",
+   "text": "Dinding kayu bilik pengakuan berbau samar lilin tua dan debu."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_2",
+   "text": "Kisi sempit menghadap langsung ke aula utama."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_3",
+   "text": "Perjamuan sudah dimulai."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_4",
+   "text": "Suster Suci menerima, dan umat menjadi saksi. Gak sembarang orang bisa melakukan mukjizat"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_5",
+   "text": "Gadis Putih menerima hasratmu, dan Gadis Hitam melepaskan kerinduan berdosa itu"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_6",
+   "text": "Doa mereka bukan untuk mengambil, tapi untuk mengembalikan cinta ke tempat yang semestinya"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_7",
+   "text": "Iori dan Ann berlutut di depan patung raksasa dengan kesetiaan yang luar biasa."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_8",
+   "text": "Walau yang mereka pakai bukan yang bisa disebut \"alim.\" __VAR_0__Pakaian__VAR_1__ itu jelas gak dirancang buat doa."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_9",
+   "text": "Jelas dirancang buat membangkitkan hasrat pria sebesar mungkin."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_10",
+   "text": "Suster Suci sendiri praktis disajikan di atas piring untuk penonton."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_11",
+   "text": "Seakan-akan mereka sendiri adalah komuni suci Perkumpulan Suster Suci."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_12",
+   "text": "Bahkan, beberapa penonton sudah coli."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_13",
+   "text": "Bukan, bukan beberapa..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_14",
+   "text": "Semuanya! Setiap dari mereka sedang coli!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_15",
+   "text": "Ruang yang seharusnya dipenuhi keheningan dan doa sunyi ini malah penuh suara paling cabul dan penuh nafsu—"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_16",
+   "text": "—suara tepukan basah dari gerakan tangan yang panik dan cairan pra-ejakulasi yang menyertainya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_17",
+   "text": "Suara lengket dan cabul itu jadi kontras penuh kemesuman dengan cahaya lilin yang berkedip."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_18",
+   "text": "Rona merah menyebar di pipi Iori saat napasnya makin gak teratur. Bahu Ann menegang, dan keringat dingin muncul di dahinya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_19",
+   "text": "Mereka berdua kelihatan seperti kelinci kecil tak berdaya di atas piring, sadar penuh mereka dikelilingi serigala kelaparan."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_20",
+   "text": "Dan satu-satunya alasan serigala-serigala itu belum lepas kendali..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_21",
+   "text": "...adalah alfa yang berdiri di atas panggung."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_22",
+   "text": "Kapel itu penuh lilin tak terhitung, dan nyala api berkedip di mana-mana."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_23",
+   "text": "Namun entah bagaimana, area sekitar panggung seperti sengaja ditimbun bayangan tebal."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_24",
+   "text": "Sebesar apa pun aku memicingkan mata, aku gak bisa memastikan siapa yang berdiri di sana."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_25",
+   "text": "Keheningan yang gak wajar memenuhi seluruh ruangan, seolah waktu dipaksa membeku. Bahkan bernapas terasa gak perlu."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_26",
+   "text": "Lalu tiba-tiba—suara pintu yang terpentang membuyarkan keheningan yang mengerikan itu."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_27",
+   "text": "Selama bertahun-tahun, murid malang ini gak bisa berdiri..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_28",
+   "text": "Tapi di bawah bimbingan ilahi Suster Suci, cintanya menumpuk..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_29",
+   "text": "Hari ini, dia akan dibaptis oleh kalian semua..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_30",
+   "text": "...dan ritualnya akan rampung!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_31",
+   "text": "Di hadapan Venus, Dewi Cinta..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_32",
+   "text": "...dan dengan disaksikan Suster Suci—"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_33",
+   "text": "Mukjizat mendekat! Cinta itu abadi!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_34",
+   "text": "Mukjizat mendekat!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_35",
+   "text": "Cinta itu abadi!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_36",
+   "text": "Aku rela mengorbankan segalanya untuk Suster Suci!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_37",
+   "text": "Dengan pantatmu yang begitu ilahi!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_38",
+   "text": "Injak bola batinku, Yang Mulia!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_39",
+   "text": "Aku akan mengabdikan hidupku untuk Suster Suci! Aku tak takut api maupun maut, karena aku memilikinya!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_40",
+   "text": "Toket! Toket! Susu!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_41",
+   "text": "Semoga Dewi Cinta memberkati kita!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_42",
+   "text": "Hormat dan kemuliaan bagi Perkumpulan Suster Suci!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_43",
+   "text": "Apa-apaan yang sedang kulihat ini..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_44",
+   "text": "Mukjizat telah menampakkan diri di hadapan kalian semua"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_45",
+   "text": "Kalian harus terus menumpuk kekuatan cinta untuk memperoleh hak dibaptis"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_46",
+   "text": "Dan tentu saja, membeli air suci Suster Suci adalah salah satu bentuk cinta paling mendasar"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_47",
+   "text": "Stok hari ini terbatas. Lelang akan dimulai dalam sepuluh menit"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_48",
+   "text": "\"Aku butuh waktu buat mencerna apa-apaan yang kulihat ini.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_temp",
+   "text": "(Suster Suci berlutut menyembah)\n (Aset HCG belum selesai, placeholder)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_temp_2",
+   "text": "(Butuh animasi yang menunjukkan semua mani yang tersisa)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_retreat_1",
+   "text": "Kerumunan orang berpakaian aneh menyerbu masuk ruangan. Mereka kelihatan gak bersahabat, dan aku hampir tertangkap."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_retreat_2",
+   "text": "Lain kali, sebaiknya aku cari tempat sembunyi di dalam sebelum perjamuan dimulai."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_retreat_3",
+   "text": "Atau mungkin..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_retreat_4",
+   "text": "\"...ada semacam lorong rahasia di sekitar sini yang memungkinkan orang mengintai apa yang terjadi di dalam?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_retreat_5",
+   "text": "\"Kerumunan orang berpakaian aneh membanjiri ruangan. Mereka kelihatan gak bersahabat... Sebaiknya aku gak langsung nyerobot.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_confessional",
+   "text": "\"Ini...bilik pengakuan? Kelihatannya cukup tersembunyi. Kalau aku sembunyi di dalam, gak ada yang akan menemukanku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_hide_title",
+   "text": "Ambil Tindakan"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_hide_check",
+   "text": "Masuk ke bilik pengakuan?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_getout_check",
+   "text": "Keluar dari bilik pengakuan?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_hide_duct",
+   "text": "Coba naik ke saluran ventilasi?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_duct_check",
+   "text": "Saluran ventilasi ini kelihatan cukup besar untuk aku rayapi."
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_duct_arrival",
+   "text": "Tempat ini sempurna. Aku bisa lihat semua yang terjadi di dalam."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_0",
+   "text": "\"Sebenarnya kamu mau bilang apa?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_1",
+   "text": "\"Tolong jangan marah... Pemimpin Tertinggi bilang dia mau kita jalankan ritualnya di waktu itu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_2",
+   "text": "\"Kamu tahu betapa pentingnya hari ini buat aku. Aku ke sana tiap minggu...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_3",
+   "text": "\"Kalau aku berhenti menjenguk ayahku gara-gara ritual, bukannya itu jadi sia-sia?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_4",
+   "text": "\"Tapi Pemimpin Tertinggi bilang...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_5",
+   "text": "\"Pemimpin Tertinggi ini, Pemimpin Tertinggi itu! Kamu cuma mengulang apa yang dia bilang. Ritual ini aneh banget!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_5_1",
+   "text": "\"Udah berapa lama kita melakukan ini? Selain pertama kali, ayahku gak pernah bangun lagi.\""
+  }
+ ]
+}

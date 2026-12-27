@@ -1,0 +1,84 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/PromotionParty.json::promotion_010",
+   "text": "\"Untuk merayakan kenaikan jabatan __VAR_0__, Ting Ting menyiapkan semua makanan ini sendiri, dan anggaran departemen yang menanggung semuanya!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_016",
+   "text": "\"Izinkan aku bicara sebentar. __VAR_0__ mendapat promosi dalam waktu singkat dan jadi teladan buat kita semua. Kerja keras terus, semuanya! Kalau kalian tekun, promosi, kenaikan gaji, dan bonus menanti!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_000",
+   "text": "Pesta Promosi"
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_001",
+   "text": "Rin Nakano tiba-tiba bersikap misterius dan menyuruhku memakai penutup mata sebelum menuntunku ke suatu tempat."
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_002",
+   "text": "Apa mereka sudah tahu semua hal buruk yang kulakukan?"
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_003",
+   "text": "Setelah melepas penutup mata, mataku butuh waktu sebentar untuk menyesuaikan diri."
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_004",
+   "text": "\"Kejutan!!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_005",
+   "text": "\"Selamat atas promosimu!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_006",
+   "text": "\"Sesuai dugaan, memang orang timku.\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_007",
+   "text": "\"Apa kamu memecahkan rekorku?\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_008",
+   "text": "Aku masih mencoba memahami apa yang terjadi, tapi setidaknya aku rasa aku tidak dalam bahaya..."
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_009",
+   "text": "\"Terima kasih, semuanya. Aku tidak akan bisa tanpa dukungan kalian semua.\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_011",
+   "text": "\"Ada yang namanya lapar, dan ada 'Ting Ting bilang kamu lapar!' Haha... Santap semuanya!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_012",
+   "text": "\"Yay!!!! Masakan Ting Ting enak bangettt!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_013",
+   "text": "\"Iori! Pencuci mulut ini hampir seimut kamu!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_014",
+   "text": "\"Whoaaaa! Bahan bakar gamer!!! Ini nektar dewa buat rakyat jelata sepertiku!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_015",
+   "text": "\"Wow... Ting Ting, ajari aku beberapa trik memasak dong?\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_017",
+   "text": "\"Pfft, cukup sudah omongan motivasi korporat! Kita mau pesta!\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_018",
+   "text": "\"Baik, baik. Santap selagi hangat.\""
+  },
+  {
+   "id": "string_tables/PromotionParty.json::promotion_019",
+   "text": "(Semua orang menikmati teh sore dan hidangan penutup bersama.)"
+  }
+ ]
+}

@@ -1,0 +1,1831 @@
+{
+ "chunk": "c06",
+ "table": "0_001",
+ "count": 200,
+ "items": [
+  {
+   "id": "string_tables/0_001.json::tadokoro_intro_22",
+   "ids": [
+    "string_tables/0_001.json::tadokoro_intro_22"
+   ],
+   "key": "tadokoro_intro_22",
+   "category": "dialog",
+   "masked": "\"Got it. I'll get a hold of the money....\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_FrontDesk_33",
+   "ids": [
+    "string_tables/0_001.json::0_FrontDesk_33"
+   ],
+   "key": "0_FrontDesk_33",
+   "category": "dialog",
+   "masked": "Ow, ow, ow!"
+  },
+  {
+   "id": "string_tables/0_001.json::tingting_intro_001",
+   "ids": [
+    "string_tables/0_001.json::tingting_intro_001"
+   ],
+   "key": "tingting_intro_001",
+   "category": "dialog",
+   "masked": "\"Oh, you're the new guy? Go on, eat up! Don't be shy!\""
+  },
+  {
+   "id": "string_tables/0_001.json::tingting_intro_002",
+   "ids": [
+    "string_tables/0_001.json::tingting_intro_002"
+   ],
+   "key": "tingting_intro_002",
+   "category": "dialog",
+   "masked": "\"Thanks, ma'am!\""
+  },
+  {
+   "id": "string_tables/0_001.json::tingting_intro_004",
+   "ids": [
+    "string_tables/0_001.json::tingting_intro_004"
+   ],
+   "key": "tingting_intro_004",
+   "category": "dialog",
+   "masked": "\"\"Call me __VAR_0__Ting Ting__VAR_1__. Like Ding Ding, or Ping Ping, but with a 'T'! Oh, or, um...Ling Ling, or Ch—\""
+  },
+  {
+   "id": "string_tables/0_001.json::tingting_intro_005",
+   "ids": [
+    "string_tables/0_001.json::tingting_intro_005"
+   ],
+   "key": "tingting_intro_005",
+   "category": "dialog",
+   "masked": "\"OKAY! Ting Ting. Got it.\""
+  },
+  {
+   "id": "string_tables/0_001.json::tingting_intro_006",
+   "ids": [
+    "string_tables/0_001.json::tingting_intro_006"
+   ],
+   "key": "tingting_intro_006",
+   "category": "dialog",
+   "masked": "(Guess she really hates being called ma'am. Better be careful.)"
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_1",
+   "ids": [
+    "string_tables/0_001.json::0_prologue_1"
+   ],
+   "key": "0_prologue_1",
+   "category": "dialog",
+   "masked": "It's human nature to be nosy."
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_2",
+   "ids": [
+    "string_tables/0_001.json::0_prologue_2"
+   ],
+   "key": "0_prologue_2",
+   "category": "dialog",
+   "masked": "But I prefer to call it \"curiosity.\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_3",
+   "ids": [
+    "string_tables/0_001.json::0_prologue_3"
+   ],
+   "key": "0_prologue_3",
+   "category": "dialog",
+   "masked": "I'm a very curious person."
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_4",
+   "ids": [
+    "string_tables/0_001.json::0_prologue_4"
+   ],
+   "key": "0_prologue_4",
+   "category": "dialog",
+   "masked": "From gossip to bra size, I want to know it all."
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_5",
+   "ids": [
+    "string_tables/0_001.json::0_prologue_5"
+   ],
+   "key": "0_prologue_5",
+   "category": "dialog",
+   "masked": "And I know I'm good at peeping."
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_6",
+   "ids": [
+    "string_tables/0_001.json::0_prologue_6"
+   ],
+   "key": "0_prologue_6",
+   "category": "dialog",
+   "masked": "I've never been caught."
+  },
+  {
+   "id": "string_tables/0_001.json::0_prologue_7",
+   "ids": [
+    "string_tables/0_001.json::0_prologue_7"
+   ],
+   "key": "0_prologue_7",
+   "category": "dialog",
+   "masked": "Until today..."
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_1",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_1"
+   ],
+   "key": "drink_with_Iori_1",
+   "category": "dialog",
+   "masked": "\"Still at the office? It's pretty late.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_2",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_2"
+   ],
+   "key": "drink_with_Iori_2",
+   "category": "dialog",
+   "masked": "\"Um, Iori... It's my first day, and I don't have anywhere to sleep.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_3",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_3"
+   ],
+   "key": "drink_with_Iori_3",
+   "category": "dialog",
+   "masked": "\"Ah... That's right. Hehe, I completely forgot.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_4",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_4"
+   ],
+   "key": "drink_with_Iori_4",
+   "category": "dialog",
+   "masked": "\"Well, don't go to sleep just yet! Since I'm your senior, you know I have to take you to the welcome party.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_5",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_5"
+   ],
+   "key": "drink_with_Iori_5",
+   "category": "dialog",
+   "masked": "\"Welcome party? Okay! Is anyone else coming?\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_6",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_6"
+   ],
+   "key": "drink_with_Iori_6",
+   "category": "dialog",
+   "masked": "\"Um... Nope! Just me!\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_7",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_7"
+   ],
+   "key": "drink_with_Iori_7",
+   "category": "dialog",
+   "masked": "\"What? You scared?\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_8",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_8"
+   ],
+   "key": "drink_with_Iori_8",
+   "category": "dialog",
+   "masked": "\"Haha. I guess I've got no choice.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_10",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_10"
+   ],
+   "key": "drink_with_Iori_10",
+   "category": "dialog",
+   "masked": "\"This bar is actually pretty nice.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_11",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_11"
+   ],
+   "key": "drink_with_Iori_11",
+   "category": "dialog",
+   "masked": "\"Hehe, this is a little secret spot the manager's wife told me about.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_12",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_12"
+   ],
+   "key": "drink_with_Iori_12",
+   "category": "dialog",
+   "masked": "\"The manager's wife?\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_13",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_13"
+   ],
+   "key": "drink_with_Iori_13",
+   "category": "dialog",
+   "masked": "\"Yeah. Have you met her?\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_14",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_14"
+   ],
+   "key": "drink_with_Iori_14",
+   "category": "dialog",
+   "masked": "\"Uh... I g-guess so.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_15",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_15"
+   ],
+   "key": "drink_with_Iori_15",
+   "category": "dialog",
+   "masked": "\"The first time I saw her was after the manager got promoted. She was sitting in the lounge area outside the manager's office.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_16",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_16"
+   ],
+   "key": "drink_with_Iori_16",
+   "category": "dialog",
+   "masked": "\"I heard that once you become a manager, you get to have a secretary.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_17",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_17"
+   ],
+   "key": "drink_with_Iori_17",
+   "category": "dialog",
+   "masked": "\"Do you want a secretary?\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_18",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_18"
+   ],
+   "key": "drink_with_Iori_18",
+   "category": "dialog",
+   "masked": "\"Duh. Preferably a big, handsome hunk. Hehe.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_19",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_19"
+   ],
+   "key": "drink_with_Iori_19",
+   "category": "dialog",
+   "masked": "\"Huh? Can I still apply for the job? Suddenly, I...don't feel like working so hard anymore.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_20",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_20"
+   ],
+   "key": "drink_with_Iori_20",
+   "category": "dialog",
+   "masked": "\"Hehehe. My interviews are no walk in the park! You ain't getting special treatment from me.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_21",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_21"
+   ],
+   "key": "drink_with_Iori_21",
+   "category": "dialog",
+   "masked": "\"Oooo... Sounds strict.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_22",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_22"
+   ],
+   "key": "drink_with_Iori_22",
+   "category": "dialog",
+   "masked": "\"Ha. Just kidding. Given my position, it'd be really hard to get promoted.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_23",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_23"
+   ],
+   "key": "drink_with_Iori_23",
+   "category": "dialog",
+   "masked": "\"Normally, I just spend __VAR_0__Monday and Thursday afternoons__VAR_1__ watering the plants and taking care of the little garden outside the office.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_24",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_24"
+   ],
+   "key": "drink_with_Iori_24",
+   "category": "dialog",
+   "masked": "\"I don't even know why they'd want someone like me.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_25",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_25"
+   ],
+   "key": "drink_with_Iori_25",
+   "category": "dialog",
+   "masked": "\"Well, they picked you. There must be something special about you.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_26",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_26"
+   ],
+   "key": "drink_with_Iori_26",
+   "category": "dialog",
+   "masked": "\"Hm... You're considerate, cute, and really nice. I mean, hey, you're taking care of the new guy.\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_27",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_27"
+   ],
+   "key": "drink_with_Iori_27",
+   "category": "dialog",
+   "masked": "\"Aww... You're making me blush!\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_28",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_28"
+   ],
+   "key": "drink_with_Iori_28",
+   "category": "dialog",
+   "masked": "\"Alright, alright. Enough with the sweet talk. Tomorrow, it's time to start kicking ass!\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_29",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_29"
+   ],
+   "key": "drink_with_Iori_29",
+   "category": "dialog",
+   "masked": "\"Here's to becoming managers—Cheers!\""
+  },
+  {
+   "id": "string_tables/0_001.json::drink_with_Iori_30",
+   "ids": [
+    "string_tables/0_001.json::drink_with_Iori_30"
+   ],
+   "key": "drink_with_Iori_30",
+   "category": "dialog",
+   "masked": "\"Cheers!\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_iori_balcony_pump_off_talk_other_0",
+   "ids": [
+    "string_tables/0_001.json::0_iori_balcony_pump_off_talk_other_0"
+   ],
+   "key": "0_iori_balcony_pump_off_talk_other_0",
+   "category": "dialog",
+   "masked": "\"Ugh… I come by to water them every __VAR_0__Monday and Thursday afternoon__VAR_1__. Why did something like this have to happen today?\""
+  },
+  {
+   "id": "string_tables/0_001.json::0_tingting_daily_talk_001",
+   "ids": [
+    "string_tables/0_001.json::0_tingting_daily_talk_001"
+   ],
+   "key": "0_tingting_daily_talk_001",
+   "category": "dialog",
+   "masked": "“Are you hungry? Have some more, don’t be shy!”"
+  },
+  {
+   "id": "string_tables/0_001.json::1_FirstRitual_tip_0",
+   "ids": [
+    "string_tables/0_001.json::1_FirstRitual_tip_0"
+   ],
+   "key": "1_FirstRitual_tip_0",
+   "category": "dialog",
+   "masked": "Perhaps I can hide in there. I wonder when the Society of Sacred Sisters will make their move."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_001",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_001"
+   ],
+   "key": "fake_ceremony_sex_001",
+   "category": "dialog",
+   "masked": "\"The ritual is about to begin. Are my two devout Sacred Sisters ready?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_002",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_002"
+   ],
+   "key": "fake_ceremony_sex_002",
+   "category": "dialog",
+   "masked": "Iori and Ann's bodies press together. They're so close they can hear each other's breathing."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_003",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_003"
+   ],
+   "key": "fake_ceremony_sex_003",
+   "category": "dialog",
+   "masked": "Under the eyes of countless believers, their breathing grows hotter and heavier."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_004",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_004"
+   ],
+   "key": "fake_ceremony_sex_004",
+   "category": "dialog",
+   "masked": "\"So this is the legendary 'sacred sandwich'... I'm so jealous of the Supreme Leader.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_005",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_005"
+   ],
+   "key": "fake_ceremony_sex_005",
+   "category": "dialog",
+   "masked": "\"If I could be squeezed between two pairs of huge tits, I could die happy.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_006",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_006"
+   ],
+   "key": "fake_ceremony_sex_006",
+   "category": "dialog",
+   "masked": "\"Yes... I'm ready...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_007",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_007"
+   ],
+   "key": "fake_ceremony_sex_007",
+   "category": "dialog",
+   "masked": "\"I-I'm ready too.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_008",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_008"
+   ],
+   "key": "fake_ceremony_sex_008",
+   "category": "dialog",
+   "masked": "\"Please bestow your blessing inside our bodies, Supreme Leader...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_009",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_009"
+   ],
+   "key": "fake_ceremony_sex_009",
+   "category": "dialog",
+   "masked": "\"Good. I can feel your devotion.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_010",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_010"
+   ],
+   "key": "fake_ceremony_sex_010",
+   "category": "dialog",
+   "masked": "\"Well, then...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_011",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_011"
+   ],
+   "key": "fake_ceremony_sex_011",
+   "category": "dialog",
+   "masked": "I turn my gaze to Ann, whose face is flushed red."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_012",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_012"
+   ],
+   "key": "fake_ceremony_sex_012",
+   "category": "dialog",
+   "masked": "\"We'll start with you.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_013",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_013"
+   ],
+   "key": "fake_ceremony_sex_013",
+   "category": "dialog",
+   "masked": "\"W-wait! Ohhhhh—!!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_014",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_014"
+   ],
+   "key": "fake_ceremony_sex_014",
+   "category": "dialog",
+   "masked": "Before Ann can finish, I drive my cock deep inside her as everyone watches."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_015",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_015"
+   ],
+   "key": "fake_ceremony_sex_015",
+   "category": "dialog",
+   "masked": "\"Haaah... It's inside...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_016",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_016"
+   ],
+   "key": "fake_ceremony_sex_016",
+   "category": "dialog",
+   "masked": "\"Whoaa... I can't believe we get to witness the sacred expressions of a real-life saint...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_017",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_017"
+   ],
+   "key": "fake_ceremony_sex_017",
+   "category": "dialog",
+   "masked": "\"I swear to follow the Supreme Leader forever! I would brave the pits of hell for him!\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_018",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_018"
+   ],
+   "key": "fake_ceremony_sex_018",
+   "category": "dialog",
+   "masked": "The followers' jealous eyes stare at us, making me even more aroused."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_019",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_019"
+   ],
+   "key": "fake_ceremony_sex_019",
+   "category": "dialog",
+   "masked": "\"Mmm... G-gentler...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_020",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_020"
+   ],
+   "key": "fake_ceremony_sex_020",
+   "category": "dialog",
+   "masked": "\"Don't...go so hard right away...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_021",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_021"
+   ],
+   "key": "fake_ceremony_sex_021",
+   "category": "dialog",
+   "masked": "\"For a Sacred Sister, you sure have a filthy body.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_022",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_022"
+   ],
+   "key": "fake_ceremony_sex_022",
+   "category": "dialog",
+   "masked": "\"Were you sent by the devil to tempt mankind?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_024",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_024"
+   ],
+   "key": "fake_ceremony_sex_024",
+   "category": "dialog",
+   "masked": "\"It's because Iori's watching... That's why...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_025",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_025"
+   ],
+   "key": "fake_ceremony_sex_025",
+   "category": "dialog",
+   "masked": "\"Haaah... Ahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_026",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_026"
+   ],
+   "key": "fake_ceremony_sex_026",
+   "category": "dialog",
+   "masked": "\"My body...feels so hot...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_027",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_027",
+    "string_tables/0_001.json::iori_sleepH_038",
+    "string_tables/Ichika.json::Ichika_level_5_74"
+   ],
+   "key": "fake_ceremony_sex_027",
+   "category": "dialog",
+   "masked": "\"Mmm... Haaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_028",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_028"
+   ],
+   "key": "fake_ceremony_sex_028",
+   "category": "dialog",
+   "masked": "\"Your pussy's getting wetter and wetter...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_029",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_029"
+   ],
+   "key": "fake_ceremony_sex_029",
+   "category": "dialog",
+   "masked": "\"I'm gonna be a good girl and make you feel good...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_030",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_030"
+   ],
+   "key": "fake_ceremony_sex_030",
+   "category": "dialog",
+   "masked": "\"Could you...*moan*...just not touch Iori?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_031",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_031"
+   ],
+   "key": "fake_ceremony_sex_031",
+   "category": "dialog",
+   "masked": "Ann whispers so softly that only I can hear her."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_033",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_033"
+   ],
+   "key": "fake_ceremony_sex_033",
+   "category": "dialog",
+   "masked": "\"I can't hear what you're saying.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_034",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_034"
+   ],
+   "key": "fake_ceremony_sex_034",
+   "category": "dialog",
+   "masked": "\"You...*gasp*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_035",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_035"
+   ],
+   "key": "fake_ceremony_sex_035",
+   "category": "dialog",
+   "masked": "Ann tries to say more, but I suddenly speed up my thrusts, and the intense pleasure instantly reduces her to a string of sweet moans."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_036",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_036",
+    "string_tables/0_001.json::ann_sleepH_041"
+   ],
+   "key": "fake_ceremony_sex_036",
+   "category": "dialog",
+   "masked": "\"Mmm... Gynghhh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_037",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_037"
+   ],
+   "key": "fake_ceremony_sex_037",
+   "category": "dialog",
+   "masked": "\"I-Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_038",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_038"
+   ],
+   "key": "fake_ceremony_sex_038",
+   "category": "dialog",
+   "masked": "\"Don't...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_039",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_039"
+   ],
+   "key": "fake_ceremony_sex_039",
+   "category": "dialog",
+   "masked": "\"You keep calling Iori's name, but you're enjoying this too, aren't you?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_040",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_040"
+   ],
+   "key": "fake_ceremony_sex_040",
+   "category": "dialog",
+   "masked": "\"Your juices are about to drip all over Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_041",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_041"
+   ],
+   "key": "fake_ceremony_sex_041",
+   "category": "dialog",
+   "masked": "\"Shut...up...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_042",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_042"
+   ],
+   "key": "fake_ceremony_sex_042",
+   "category": "dialog",
+   "masked": "\"You look so hot when you're humiliated.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_043",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_043"
+   ],
+   "key": "fake_ceremony_sex_043",
+   "category": "dialog",
+   "masked": "\"Nothing gets me hornier than seeing a bitch finally give in.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_044",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_044"
+   ],
+   "key": "fake_ceremony_sex_044",
+   "category": "dialog",
+   "masked": "The followers' praise is clearly turning her on."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_045",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_045"
+   ],
+   "key": "fake_ceremony_sex_045",
+   "category": "dialog",
+   "masked": "\"Haaaa... Mmm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_046",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_046"
+   ],
+   "key": "fake_ceremony_sex_046",
+   "category": "dialog",
+   "masked": "\"Ann looks so...satisfied.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_047",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_047"
+   ],
+   "key": "fake_ceremony_sex_047",
+   "category": "dialog",
+   "masked": "\"Relax, there's no need to rush...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_048",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_048"
+   ],
+   "key": "fake_ceremony_sex_048",
+   "category": "dialog",
+   "masked": "I turn to Iori, her face flushed, and slowly pull my cock out of Ann's pussy."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_049",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_049",
+    "string_tables/0_001.json::fake_ceremony_sex_059",
+    "string_tables/0_001.json::fake_ceremony_sex_105"
+   ],
+   "key": "fake_ceremony_sex_049",
+   "category": "dialog",
+   "masked": "\"Y-yaaaa...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_050",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_050"
+   ],
+   "key": "fake_ceremony_sex_050",
+   "category": "dialog",
+   "masked": "\"It's your turn.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_051",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_051"
+   ],
+   "key": "fake_ceremony_sex_051",
+   "category": "dialog",
+   "masked": "I yank up the white cloth covering Iori's ass and slam my cock inside her."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_054",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_054"
+   ],
+   "key": "fake_ceremony_sex_054",
+   "category": "dialog",
+   "masked": "\"The Supreme Leader's...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_055",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_055"
+   ],
+   "key": "fake_ceremony_sex_055",
+   "category": "dialog",
+   "masked": "\"...c-cock is inside me...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_056",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_056"
+   ],
+   "key": "fake_ceremony_sex_056",
+   "category": "dialog",
+   "masked": "\"Haaah... Haaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_057",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_057"
+   ],
+   "key": "fake_ceremony_sex_057",
+   "category": "dialog",
+   "masked": "\"I don't know why...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_058",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_058"
+   ],
+   "key": "fake_ceremony_sex_058",
+   "category": "dialog",
+   "masked": "\"Mmm... The Supreme Leader's cock feels...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_060",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_060"
+   ],
+   "key": "fake_ceremony_sex_060",
+   "category": "dialog",
+   "masked": "\"So...familiar...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_061",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_061"
+   ],
+   "key": "fake_ceremony_sex_061",
+   "category": "dialog",
+   "masked": "\"Every thrust...*MOAN...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_062",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_062"
+   ],
+   "key": "fake_ceremony_sex_062",
+   "category": "dialog",
+   "masked": "\"Reaches so deep inside...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_063",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_063",
+    "string_tables/0_001.json::iori_trueH_007"
+   ],
+   "key": "fake_ceremony_sex_063",
+   "category": "dialog",
+   "masked": "\"Haaah... Mmm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_064",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_064"
+   ],
+   "key": "fake_ceremony_sex_064",
+   "category": "dialog",
+   "masked": "\"My pussy keeps...leaking holy water...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_065",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_065",
+    "string_tables/0_001.json::fake_ceremony_sex_083"
+   ],
+   "key": "fake_ceremony_sex_065",
+   "category": "dialog",
+   "masked": "\"Mmm... Ooooo...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_066",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_066"
+   ],
+   "key": "fake_ceremony_sex_066",
+   "category": "dialog",
+   "masked": "\"Don't...keep staring at me...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_067",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_067"
+   ],
+   "key": "fake_ceremony_sex_067",
+   "category": "dialog",
+   "masked": "\"Hnghhh... It's so embarrassing...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_068",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_068"
+   ],
+   "key": "fake_ceremony_sex_068",
+   "category": "dialog",
+   "masked": "\"Because...your expressions are just too cute, Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_069",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_069"
+   ],
+   "key": "fake_ceremony_sex_069",
+   "category": "dialog",
+   "masked": "\"I can't look away...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_070",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_070"
+   ],
+   "key": "fake_ceremony_sex_070",
+   "category": "dialog",
+   "masked": "Iori's cheeks flush even deeper at Ann's heartfelt compliment."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_071",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_071"
+   ],
+   "key": "fake_ceremony_sex_071",
+   "category": "dialog",
+   "masked": "The two women excitedly embrace, their huge breasts squashing together and deforming as they bounce and rub with every thrust."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_072",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_072"
+   ],
+   "key": "fake_ceremony_sex_072",
+   "category": "dialog",
+   "masked": "\"Ohhh... Your pussy just squeezed me so hard.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_074",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_074"
+   ],
+   "key": "fake_ceremony_sex_074",
+   "category": "dialog",
+   "masked": "\"It's Ann's fault...for saying things like that...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_075",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_075"
+   ],
+   "key": "fake_ceremony_sex_075",
+   "category": "dialog",
+   "masked": "\"Because...you really are cute, Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_076",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_076"
+   ],
+   "key": "fake_ceremony_sex_076",
+   "category": "dialog",
+   "masked": "\"I'll tell you as many times as you want...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_077",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_077"
+   ],
+   "key": "fake_ceremony_sex_077",
+   "category": "dialog",
+   "masked": "\"Just a moment ago, you were begging me not to touch Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_078",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_078"
+   ],
+   "key": "fake_ceremony_sex_078",
+   "category": "dialog",
+   "masked": "\"But now you're getting turned on watching her get fucked.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_079",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_079"
+   ],
+   "key": "fake_ceremony_sex_079",
+   "category": "dialog",
+   "masked": "\"Iori keeps making such naughty sounds.\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_080",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_080"
+   ],
+   "key": "fake_ceremony_sex_080",
+   "category": "dialog",
+   "masked": "\"How am I supposed to resist?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_081",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_081"
+   ],
+   "key": "fake_ceremony_sex_081",
+   "category": "dialog",
+   "masked": "\"Ann...*moannn*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_084",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_084"
+   ],
+   "key": "fake_ceremony_sex_084",
+   "category": "dialog",
+   "masked": "Ann's pussy keeps overflowing with her juices, as if Iori's confession has turned her on even more."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_085",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_085"
+   ],
+   "key": "fake_ceremony_sex_085",
+   "category": "dialog",
+   "masked": "\"You look...*moan*...really happy too, Ann...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_086",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_086"
+   ],
+   "key": "fake_ceremony_sex_086",
+   "category": "dialog",
+   "masked": "\"I'm so happy... Ungh... I f-feel good too...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_087",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_087"
+   ],
+   "key": "fake_ceremony_sex_087",
+   "category": "dialog",
+   "masked": "Iori's pussy walls squeeze tightly around my cock. The intense pleasure nearly makes me lose control."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_088",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_088"
+   ],
+   "key": "fake_ceremony_sex_088",
+   "category": "dialog",
+   "masked": "\"The Supreme Leader's cock...feels even bigger...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_089",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_089"
+   ],
+   "key": "fake_ceremony_sex_089",
+   "category": "dialog",
+   "masked": "\"Oh, yeahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_090",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_090"
+   ],
+   "key": "fake_ceremony_sex_090",
+   "category": "dialog",
+   "masked": "\"Now for the final trial...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_091",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_091"
+   ],
+   "key": "fake_ceremony_sex_091",
+   "category": "dialog",
+   "masked": "I pick up the pace, pounding the head of my cock deep into Iori's honey pot."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_092",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_092"
+   ],
+   "key": "fake_ceremony_sex_092",
+   "category": "dialog",
+   "masked": "\"Mmm—!!\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_093",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_093"
+   ],
+   "key": "fake_ceremony_sex_093",
+   "category": "dialog",
+   "masked": "\"Supreme Leader... Haaah... So rough...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_094",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_094"
+   ],
+   "key": "fake_ceremony_sex_094",
+   "category": "dialog",
+   "masked": "\"Mmm... Hnghhh...*MOANNN*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_095",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_095",
+    "string_tables/0_001.json::iori_doubleH_042",
+    "string_tables/0_001.json::iori_footH_003"
+   ],
+   "key": "fake_ceremony_sex_095",
+   "category": "dialog",
+   "masked": "\"Gaaaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_096",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_096"
+   ],
+   "key": "fake_ceremony_sex_096",
+   "category": "dialog",
+   "masked": "\"Ahh... It feels...so good... Y-yessss...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_097",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_097",
+    "string_tables/0_001.json::iori_doubleH_043"
+   ],
+   "key": "fake_ceremony_sex_097",
+   "category": "dialog",
+   "masked": "\"Ohhhh! Ohhhh... Y-yessss...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_098",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_098"
+   ],
+   "key": "fake_ceremony_sex_098",
+   "category": "dialog",
+   "masked": "\"Hah... Haaah... Mmm... Ahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_099",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_099",
+    "string_tables/0_001.json::iori_doubleH_046"
+   ],
+   "key": "fake_ceremony_sex_099",
+   "category": "dialog",
+   "masked": "\"...*MOAN*... Hnghhh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_100",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_100"
+   ],
+   "key": "fake_ceremony_sex_100",
+   "category": "dialog",
+   "masked": "\"Nngh...*moannn*... Mmm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_101",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_101"
+   ],
+   "key": "fake_ceremony_sex_101",
+   "category": "dialog",
+   "masked": "\"Eeeee!\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_102",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_102"
+   ],
+   "key": "fake_ceremony_sex_102",
+   "category": "dialog",
+   "masked": "\"Gynghhh... Haaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_103",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_103",
+    "string_tables/0_001.json::iori_doubleH_045"
+   ],
+   "key": "fake_ceremony_sex_103",
+   "category": "dialog",
+   "masked": "\"Haaaaaaa... Oooo!\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_104",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_104"
+   ],
+   "key": "fake_ceremony_sex_104",
+   "category": "dialog",
+   "masked": "\"Ahh... Mmm... Yeahhhh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_106",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_106",
+    "string_tables/0_001.json::iori_sleepH_046"
+   ],
+   "key": "fake_ceremony_sex_106",
+   "category": "dialog",
+   "masked": "\"I'm...gonna cum...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_107",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_107"
+   ],
+   "key": "fake_ceremony_sex_107",
+   "category": "dialog",
+   "masked": "\"Mmmmmm—❤\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_108",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_108"
+   ],
+   "key": "fake_ceremony_sex_108",
+   "category": "dialog",
+   "masked": "The instant they climax, all the other believers in the room blow their load."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_109",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_109"
+   ],
+   "key": "fake_ceremony_sex_109",
+   "category": "dialog",
+   "masked": "\"Haaaa...*gasp*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_110",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_110"
+   ],
+   "key": "fake_ceremony_sex_110",
+   "category": "dialog",
+   "masked": "\"W-we just... We orgasmed with the Sacred Sisters, didn't we?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_111",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_111"
+   ],
+   "key": "fake_ceremony_sex_111",
+   "category": "dialog",
+   "masked": "\"O Sacred Sisters, please accept my holy essence...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_112",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_112"
+   ],
+   "key": "fake_ceremony_sex_112",
+   "category": "dialog",
+   "masked": "\"Ann's holy water and mine...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_113",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_113"
+   ],
+   "key": "fake_ceremony_sex_113",
+   "category": "dialog",
+   "masked": "\"...are mixing together...inside my womb...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_114",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_114"
+   ],
+   "key": "fake_ceremony_sex_114",
+   "category": "dialog",
+   "masked": "\"Hehe... This means I've been baptized...right?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_115",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_115"
+   ],
+   "key": "fake_ceremony_sex_115",
+   "category": "dialog",
+   "masked": "\"Dad c-can finally wake up...and I can finally be with him...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_116",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_116"
+   ],
+   "key": "fake_ceremony_sex_116",
+   "category": "dialog",
+   "masked": "\"Thank you...Ann...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_117",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_117"
+   ],
+   "key": "fake_ceremony_sex_117",
+   "category": "dialog",
+   "masked": "Iori collapses against Ann with a smile, the afterglow of her climax seemingly leaving her unconscious for a moment."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_118",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_118",
+    "string_tables/0_001.json::ann_sleepH_012"
+   ],
+   "key": "fake_ceremony_sex_118",
+   "category": "dialog",
+   "masked": "\"Haaah... Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_119",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_119"
+   ],
+   "key": "fake_ceremony_sex_119",
+   "category": "dialog",
+   "masked": "\"Listen to me...Iori's father is going to wake up, you got that?\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_120",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_120"
+   ],
+   "key": "fake_ceremony_sex_120",
+   "category": "dialog",
+   "masked": "I lean in close to Ann's ear and whisper so softly that no one else can hear."
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_121",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_121"
+   ],
+   "key": "fake_ceremony_sex_121",
+   "category": "dialog",
+   "masked": "\"O-okay...\""
+  },
+  {
+   "id": "string_tables/0_001.json::fake_ceremony_sex_122",
+   "ids": [
+    "string_tables/0_001.json::fake_ceremony_sex_122"
+   ],
+   "key": "fake_ceremony_sex_122",
+   "category": "dialog",
+   "masked": "Dazed, Ann gives a faint nod, as if too exhausted to respond."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_001",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_001"
+   ],
+   "key": "iori_sleepH_001",
+   "category": "dialog",
+   "masked": "I quietly slip into Iori's room and immediately find her fast asleep."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_002",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_002"
+   ],
+   "key": "iori_sleepH_002",
+   "category": "dialog",
+   "masked": "\"Zzz...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_003",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_003"
+   ],
+   "key": "iori_sleepH_003",
+   "category": "dialog",
+   "masked": "\"Looks like she's sound asleep...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_004",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_004"
+   ],
+   "key": "iori_sleepH_004",
+   "category": "dialog",
+   "masked": "As I take a closer look at Iori's sleeping body, I realize she isn't wearing any panties."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_005",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_005"
+   ],
+   "key": "iori_sleepH_005",
+   "category": "dialog",
+   "masked": "I never would've guessed that sweet little Iori could look this slutty in her sleep."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_007",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_007"
+   ],
+   "key": "iori_sleepH_007",
+   "category": "dialog",
+   "masked": "\"She really is in a deep sleep...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_008",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_008"
+   ],
+   "key": "iori_sleepH_008",
+   "category": "dialog",
+   "masked": "\"I could probably get away with something even naughtier\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_009",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_009"
+   ],
+   "key": "iori_sleepH_009",
+   "category": "dialog",
+   "masked": "I slowly slide my cock into her soft, pink pussy."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_011",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_011"
+   ],
+   "key": "iori_sleepH_011",
+   "category": "dialog",
+   "masked": "She doesn't seem to wake up, instead moaning instinctively."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_012",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_012"
+   ],
+   "key": "iori_sleepH_012",
+   "category": "dialog",
+   "masked": "\"I'm going to start moving, Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_015",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_015"
+   ],
+   "key": "iori_sleepH_015",
+   "category": "dialog",
+   "masked": "Still asleep, she has no idea she's being plowed."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_016",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_016"
+   ],
+   "key": "iori_sleepH_016",
+   "category": "dialog",
+   "masked": "And yet her pussy wraps around me on its own, gripping my cock tightly."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_017",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_017"
+   ],
+   "key": "iori_sleepH_017",
+   "category": "dialog",
+   "masked": "\"Your body is way too slutty...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_018",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_018"
+   ],
+   "key": "iori_sleepH_018",
+   "category": "dialog",
+   "masked": "\"I'll have to punish you for being so naughty\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_019",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_019"
+   ],
+   "key": "iori_sleepH_019",
+   "category": "dialog",
+   "masked": "I thrust harder, every stroke slamming into the entrance of her womb."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_020",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_020",
+    "string_tables/0_001.json::ann_sleepH_021"
+   ],
+   "key": "iori_sleepH_020",
+   "category": "dialog",
+   "masked": "\"Nnh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_021",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_021"
+   ],
+   "key": "iori_sleepH_021",
+   "category": "dialog",
+   "masked": "Her breathing gradually quickens, and her cheeks begin to flush."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_022",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_022"
+   ],
+   "key": "iori_sleepH_022",
+   "category": "dialog",
+   "masked": "\"Your body's begging for my love, Iori...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_023",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_023"
+   ],
+   "key": "iori_sleepH_023",
+   "category": "dialog",
+   "masked": "More and more juices spill from her pussy, soaking the sheets."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_024",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_024"
+   ],
+   "key": "iori_sleepH_024",
+   "category": "dialog",
+   "masked": "\"Aren't you a little old to still be wetting the bed, Iori?\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_025",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_025"
+   ],
+   "key": "iori_sleepH_025",
+   "category": "dialog",
+   "masked": "\"How embarrassing...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_027",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_027"
+   ],
+   "key": "iori_sleepH_027",
+   "category": "dialog",
+   "masked": "\"I didn't...wet the bed...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_029",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_029"
+   ],
+   "key": "iori_sleepH_029",
+   "category": "dialog",
+   "masked": "\"Is she awake?\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_030",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_030"
+   ],
+   "key": "iori_sleepH_030",
+   "category": "dialog",
+   "masked": "\"Teacher...don't listen to the class president...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_031",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_031"
+   ],
+   "key": "iori_sleepH_031",
+   "category": "dialog",
+   "masked": "\"I haven't...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_032",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_032"
+   ],
+   "key": "iori_sleepH_032",
+   "category": "dialog",
+   "masked": "\"...wet the bed since I was ten...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_033",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_033"
+   ],
+   "key": "iori_sleepH_033",
+   "category": "dialog",
+   "masked": "\"She's just talking in her sleep...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_034",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_034"
+   ],
+   "key": "iori_sleepH_034",
+   "category": "dialog",
+   "masked": "\"Damn... She scared me for a second\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_035",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_035"
+   ],
+   "key": "iori_sleepH_035",
+   "category": "dialog",
+   "masked": "I speed up again in retaliation."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_036",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_036",
+    "string_tables/Himari.json::himari_footH_003",
+    "string_tables/Himari.json::himari_breastH_007",
+    "string_tables/Himari.json::himari_blowjob_008"
+   ],
+   "key": "iori_sleepH_036",
+   "category": "dialog",
+   "masked": "\"Mmm... Ahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_037",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_037"
+   ],
+   "key": "iori_sleepH_037",
+   "category": "dialog",
+   "masked": "\"Haaah... Nngh... Mmm...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_039",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_039"
+   ],
+   "key": "iori_sleepH_039",
+   "category": "dialog",
+   "masked": "\"Oooo... Haaah... Ahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_040",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_040"
+   ],
+   "key": "iori_sleepH_040",
+   "category": "dialog",
+   "masked": "\"Nghhh... Haaah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_041",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_041"
+   ],
+   "key": "iori_sleepH_041",
+   "category": "dialog",
+   "masked": "\"Mmm... *MOAN*... Haaah... Ahh...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_042",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_042"
+   ],
+   "key": "iori_sleepH_042",
+   "category": "dialog",
+   "masked": "\"Nngh...*groan*... Mmm... Ahh... Hah...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_043",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_043"
+   ],
+   "key": "iori_sleepH_043",
+   "category": "dialog",
+   "masked": "Iori's body begins to tremble, her breathing growing even more ragged."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_044",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_044"
+   ],
+   "key": "iori_sleepH_044",
+   "category": "dialog",
+   "masked": "\"Her pussy's...getting so tight...\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_045",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_045"
+   ],
+   "key": "iori_sleepH_045",
+   "category": "dialog",
+   "masked": "Perhaps because she's close to climax, her pussy clamps down on my cock even harder than before."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_047",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_047"
+   ],
+   "key": "iori_sleepH_047",
+   "category": "dialog",
+   "masked": "\"Mmm... Haaah—\""
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_048",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_048"
+   ],
+   "key": "iori_sleepH_048",
+   "category": "dialog",
+   "masked": "As I cum inside her, Iori's body convulses violently, as if she's also reached orgasm."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_sleepH_049",
+   "ids": [
+    "string_tables/0_001.json::iori_sleepH_049",
+    "string_tables/0_001.json::ann_sleepH_048",
+    "string_tables/0_001.json::iori_elevatorH_016",
+    "string_tables/0_001.json::iori_elevatorH_065",
+    "string_tables/0_001.json::iori_doubleH_054",
+    "string_tables/0_001.json::iori_doubleH_119",
+    "string_tables/0_001.json::iori_doubleH_160"
+   ],
+   "key": "iori_sleepH_049",
+   "category": "dialog",
+   "masked": "\"...*moannnn*...\""
+  }
+ ]
+}

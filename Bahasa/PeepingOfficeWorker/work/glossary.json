@@ -1,0 +1,1100 @@
+{
+ "terms": [
+  {
+   "source": "Iori Sato",
+   "target": "Iori Sato",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Rin Nakano",
+   "target": "Rin Nakano",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Himari Kimura",
+   "target": "Himari Kimura",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Ichika Takahashi",
+   "target": "Ichika Takahashi",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Ann Shimizu",
+   "target": "Ann Shimizu",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Itsuki Kimura",
+   "target": "Itsuki Kimura",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Taren Saikyuu",
+   "target": "Taren Saikyuu",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Griefer Nolife",
+   "target": "Griefer Nolife",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Ting Ting",
+   "target": "Ting Ting",
+   "keep": true,
+   "notes": "nama karakter; ejaan UI: Ting-Ting"
+  },
+  {
+   "source": "Kato Ting",
+   "target": "Kato Ting",
+   "keep": true,
+   "notes": "nama asli Ting Ting"
+  },
+  {
+   "source": "Yuki Watanabe",
+   "target": "Yuki Watanabe",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Dr. Wang",
+   "target": "Dr. Wang",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Yajuu Senpai",
+   "target": "Yajuu Senpai",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Mr. M",
+   "target": "Mr. M",
+   "keep": true,
+   "notes": "nama karakter misterius"
+  },
+  {
+   "source": "Snow White",
+   "target": "Snow White",
+   "keep": true,
+   "notes": "nama akun/karakter"
+  },
+  {
+   "source": "Tony",
+   "target": "Tony",
+   "keep": true,
+   "notes": "nama karakter"
+  },
+  {
+   "source": "Ippei Sato",
+   "target": "Ippei Sato",
+   "keep": true,
+   "notes": "ayah Iori"
+  },
+  {
+   "source": "Omega",
+   "target": "Omega",
+   "keep": true,
+   "notes": "nama kucing hitam Rin"
+  },
+  {
+   "source": "Angelmon",
+   "target": "Angelmon",
+   "keep": true,
+   "notes": "nama hewan peliharaan"
+  },
+  {
+   "source": "Brown Sugar",
+   "target": "Brown Sugar",
+   "keep": true,
+   "notes": "nama panggilan kucing Omega oleh Ting Ting"
+  },
+  {
+   "source": "Soli",
+   "target": "Soli",
+   "keep": true,
+   "notes": "nama asisten rumah pintar"
+  },
+  {
+   "source": "Cute Coworker",
+   "target": "Cute Coworker",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip, biar konsisten)"
+  },
+  {
+   "source": "Strict Supervisor",
+   "target": "Strict Supervisor",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Manager's Wife",
+   "target": "istri manajer",
+   "keep": false,
+   "notes": "frasa umum di dialog ('the manager's wife'); alias nameplate UI sudah di-skip"
+  },
+  {
+   "source": "Hostile Coworker",
+   "target": "Hostile Coworker",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Aloof Receptionist",
+   "target": "Aloof Receptionist",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Muscular Coworker",
+   "target": "Muscular Coworker",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Engineer Coworker",
+   "target": "Engineer Coworker",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Arrogant Manager",
+   "target": "Arrogant Manager",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Lunch Lady",
+   "target": "Lunch Lady",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Creepy Guy",
+   "target": "Creepy Guy",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Dr. Shiba Inu",
+   "target": "Dr. Shiba Inu",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Mr. Lightbulb",
+   "target": "Mr. Lightbulb",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Master of Text Art",
+   "target": "Master of Text Art",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Chairman",
+   "target": "Chairman",
+   "keep": true,
+   "notes": "alias nama karakter (nameplate UI di-skip)"
+  },
+  {
+   "source": "Coworker",
+   "target": "rekan kerja",
+   "keep": false,
+   "notes": "kata umum; alias nameplate 'Cute Coworker' tetap Inggris"
+  },
+  {
+   "source": "Everyone",
+   "target": "semua orang",
+   "keep": false,
+   "notes": "kata umum di dialog; label pembicara UI 'Everyone' sudah di-skip Toku"
+  },
+  {
+   "source": "System",
+   "target": "sistem",
+   "keep": false,
+   "notes": "kata umum; label pembicara UI 'System' sudah di-skip Toku"
+  },
+  {
+   "source": "Protagonist",
+   "target": "protagonis",
+   "keep": false,
+   "notes": "kata umum di narasi; nameplate UI '{ProtagonistName}' sudah di-skip Toku"
+  },
+  {
+   "source": "Yorozumi",
+   "target": "Yorozumi",
+   "keep": true,
+   "notes": "nama perusahaan/tempat"
+  },
+  {
+   "source": "Yorozumi Enterprise",
+   "target": "Yorozumi Enterprise",
+   "keep": true,
+   "notes": "nama perusahaan"
+  },
+  {
+   "source": "Yorozumi Group",
+   "target": "Yorozumi Group",
+   "keep": true,
+   "notes": "nama grup chat perusahaan"
+  },
+  {
+   "source": "Saint Coast",
+   "target": "Saint Coast",
+   "keep": true,
+   "notes": "nama tempat"
+  },
+  {
+   "source": "Guangxin Bank",
+   "target": "Guangxin Bank",
+   "keep": true,
+   "notes": "nama tempat"
+  },
+  {
+   "source": "Huge Hero Inc",
+   "target": "Huge Hero Inc",
+   "keep": true,
+   "notes": "nama perusahaan"
+  },
+  {
+   "source": "SecretGate",
+   "target": "SecretGate",
+   "keep": true,
+   "notes": "nama sistem kontrol akses"
+  },
+  {
+   "source": "SG Access Control System",
+   "target": "SG Access Control System",
+   "keep": true,
+   "notes": "nama sistem"
+  },
+  {
+   "source": "LeafBook",
+   "target": "LeafBook",
+   "keep": true,
+   "notes": "nama situs web"
+  },
+  {
+   "source": "Plantopedia",
+   "target": "Plantopedia",
+   "keep": true,
+   "notes": "nama situs web"
+  },
+  {
+   "source": "JizzingNewz",
+   "target": "JizzingNewz",
+   "keep": true,
+   "notes": "nama situs berita"
+  },
+  {
+   "source": "Squirting Turtle",
+   "target": "Squirting Turtle",
+   "keep": true,
+   "notes": "nama merek mainan (Made by Squirting Turtle)"
+  },
+  {
+   "source": "CyberWheel Ultra",
+   "target": "CyberWheel Ultra",
+   "keep": true,
+   "notes": "nama produk/mount"
+  },
+  {
+   "source": "Catcom",
+   "target": "Catcom",
+   "keep": true,
+   "notes": "nama tanaman fiktif"
+  },
+  {
+   "source": "Supervisor",
+   "target": "atasan",
+   "keep": false,
+   "notes": "kata umum di dialog; jabatan Rin 'Supervisor' di nameplate UI sudah di-skip"
+  },
+  {
+   "source": "CTO",
+   "target": "CTO",
+   "keep": true,
+   "notes": "singkatan jabatan"
+  },
+  {
+   "source": "MBTI",
+   "target": "MBTI",
+   "keep": true,
+   "notes": "istilah umum"
+  },
+  {
+   "source": "ESTJ",
+   "target": "ESTJ",
+   "keep": true,
+   "notes": "tipe MBTI"
+  },
+  {
+   "source": "SQL injection",
+   "target": "SQL injection",
+   "keep": true,
+   "notes": "istilah teknis"
+  },
+  {
+   "source": "Tutorial",
+   "target": "Tutorial",
+   "keep": true,
+   "notes": "istilah gamer"
+  },
+  {
+   "source": "Senpai",
+   "target": "Senpai",
+   "keep": true,
+   "notes": "panggilan khas"
+  },
+  {
+   "source": "Society of Sacred Sisters",
+   "target": "Perkumpulan Suster Suci",
+   "keep": false,
+   "notes": "organisasi rahasia; konsisten di semua tabel"
+  },
+  {
+   "source": "Sacred Sisters",
+   "target": "Suster Suci",
+   "keep": false
+  },
+  {
+   "source": "Sacred Sister",
+   "target": "Suster Suci",
+   "keep": false
+  },
+  {
+   "source": "Blessed Gathering",
+   "target": "Perjamuan Berkah",
+   "keep": false,
+   "notes": "acara ritual; jangan jadi 'Pertemuan Terberkati'"
+  },
+  {
+   "source": "Supreme Leader",
+   "target": "Pemimpin Tertinggi",
+   "keep": false,
+   "notes": "gelar pemimpin sekte"
+  },
+  {
+   "source": "holy water",
+   "target": "air suci",
+   "keep": false
+  },
+  {
+   "source": "Holy Water",
+   "target": "air suci",
+   "keep": false
+  },
+  {
+   "source": "final ceremony",
+   "target": "ritual terakhir",
+   "keep": false
+  },
+  {
+   "source": "baptismal rite",
+   "target": "ritual baptis",
+   "keep": false
+  },
+  {
+   "source": "Gentlemen's Club",
+   "target": "Klub Gentleman",
+   "keep": false,
+   "notes": "nama toko/klub di kantor"
+  },
+  {
+   "source": "plaything",
+   "target": "mainan",
+   "keep": false,
+   "notes": "'has become your plaything' → 'telah jadi mainanmu'"
+  },
+  {
+   "source": "Lewdness",
+   "target": "Nafsu",
+   "keep": false,
+   "notes": "stat game; di UI juga 'Nafsu'"
+  },
+  {
+   "source": "Affection",
+   "target": "Afeksi",
+   "keep": false,
+   "notes": "stat game"
+  },
+  {
+   "source": "Golden Ratio",
+   "target": "Rasio Emas",
+   "keep": false
+  },
+  {
+   "source": "Fibonacci sequence",
+   "target": "deret Fibonacci",
+   "keep": false
+  },
+  {
+   "source": "Five Elements",
+   "target": "Lima Elemen",
+   "keep": false
+  },
+  {
+   "source": "Beauty Gate",
+   "target": "Gerbang Kecantikan",
+   "keep": false,
+   "notes": "objek riset Ting Ting"
+  },
+  {
+   "source": "Monkey Economics",
+   "target": "Ekonomi Monyet",
+   "keep": false
+  },
+  {
+   "source": "Blood of Saikyuu",
+   "target": "Darah Saikyuu",
+   "keep": false
+  },
+  {
+   "source": "Glasgow Coma Scale",
+   "target": "Skala Koma Glasgow",
+   "keep": false,
+   "notes": "istilah medis baku Indonesia"
+  },
+  {
+   "source": "Nobel Prize",
+   "target": "Hadiah Nobel",
+   "keep": false
+  },
+  {
+   "source": "Performance System",
+   "target": "Sistem Performa",
+   "keep": false
+  },
+  {
+   "source": "Access Control System",
+   "target": "Sistem Kontrol Akses",
+   "keep": false
+  },
+  {
+   "source": "Purification of Water",
+   "target": "Pemurnian Air",
+   "keep": false,
+   "notes": "ritual"
+  },
+  {
+   "source": "Purification of Wind",
+   "target": "Pemurnian Angin",
+   "keep": false,
+   "notes": "ritual"
+  },
+  {
+   "source": "Seven Mysteries",
+   "target": "Tujuh Misteri",
+   "keep": false
+  },
+  {
+   "source": "Unravel the School Mysteries",
+   "target": "Mengungkap Misteri Sekolah",
+   "keep": false,
+   "notes": "judul novel Ichika"
+  },
+  {
+   "source": "Unravel Yorozumi' Seven Mysteries",
+   "target": "Mengungkap Tujuh Misteri Yorozumi",
+   "keep": false,
+   "notes": "judul novel Ichika (ejaan sumber pakai apostrof)"
+  },
+  {
+   "source": "Bozo's Guide to Being a Corporate Drone",
+   "target": "Panduan Bozo Jadi Budak Korporat",
+   "keep": false,
+   "notes": "judul buku tutorial"
+  },
+  {
+   "source": "Corporate Drone Handbook",
+   "target": "Buku Panduan Budak Korporat",
+   "keep": false,
+   "notes": "nama handbook di UI tutorial"
+  },
+  {
+   "source": "sales competition",
+   "target": "kompetisi penjualan",
+   "keep": false
+  },
+  {
+   "source": "Promotion Party",
+   "target": "Pesta Promosi",
+   "keep": false
+  },
+  {
+   "source": "Lava Heart",
+   "target": "Hati Lava",
+   "keep": false,
+   "notes": "hadiah juara kompetisi"
+  },
+  {
+   "source": "Celadon Staring Fish",
+   "target": "Ikan Seladon",
+   "keep": false,
+   "notes": "nama menu sashimi; kreativitas boleh disesuaikan"
+  },
+  {
+   "source": "Emperor Polar Bear",
+   "target": "Beruang Kutub Kaisar",
+   "keep": false,
+   "notes": "nama mount game"
+  },
+  {
+   "source": "Sexy Sacred Attire",
+   "target": "Busana Suci Seksi",
+   "keep": false,
+   "notes": "kostum"
+  },
+  {
+   "source": "Iori Body Pillow",
+   "target": "Bantal Tubuh Iori",
+   "keep": false
+  },
+  {
+   "source": "God of Diarrhea",
+   "target": "Dewa Diare",
+   "keep": false,
+   "notes": "julukan jamur"
+  },
+  {
+   "source": "Invisible Cushion",
+   "target": "Bantal Tak Terlihat",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "Mysterious Button",
+   "target": "Tombol Misterius",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "Key-Cutting Kit",
+   "target": "Kit Pembuat Kunci",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "key-cutting kit",
+   "target": "kit pembuat kunci",
+   "keep": false
+  },
+  {
+   "source": "Water Pump",
+   "target": "Pompa Air",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "water pump",
+   "target": "pompa air",
+   "keep": false
+  },
+  {
+   "source": "Advanced Camera",
+   "target": "Kamera Canggih",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "advanced camera",
+   "target": "kamera canggih",
+   "keep": false
+  },
+  {
+   "source": "UV Flashlight",
+   "target": "Senter UV",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "Laser Pointer",
+   "target": "Penunjuk Laser",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "laser pointer",
+   "target": "penunjuk laser",
+   "keep": false
+  },
+  {
+   "source": "Voice Changer",
+   "target": "Pengubah Suara",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "voice changer",
+   "target": "pengubah suara",
+   "keep": false
+  },
+  {
+   "source": "Hacker USB",
+   "target": "USB Peretas",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "Elevator Hacking Device",
+   "target": "Perangkat Peretasan Lift",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "Pet Camera Hacker USB",
+   "target": "USB Peretas Kamera Hewan",
+   "keep": false,
+   "notes": "nama item"
+  },
+  {
+   "source": "Olfactory Diagnosis",
+   "target": "Diagnosis Penciuman",
+   "keep": false,
+   "notes": "ritual Dr. Wang"
+  },
+  {
+   "source": "smart home assistant",
+   "target": "asisten rumah pintar",
+   "keep": false
+  },
+  {
+   "source": "pet-training buttons",
+   "target": "tombol latihan hewan",
+   "keep": false
+  },
+  {
+   "source": "pet buttons",
+   "target": "tombol hewan",
+   "keep": false
+  },
+  {
+   "source": "employee badge",
+   "target": "lencana karyawan",
+   "keep": false
+  },
+  {
+   "source": "ID card",
+   "target": "kartu identitas",
+   "keep": false
+  },
+  {
+   "source": "magnetic chip",
+   "target": "chip magnetik",
+   "keep": false
+  },
+  {
+   "source": "coins",
+   "target": "koin",
+   "keep": false,
+   "notes": "mata uang game"
+  },
+  {
+   "source": "Trainee",
+   "target": "Magang",
+   "keep": false,
+   "notes": "jabatan awal"
+  },
+  {
+   "source": "Full-Time Employee",
+   "target": "Karyawan Tetap",
+   "keep": false,
+   "notes": "jabatan"
+  },
+  {
+   "source": "Employee",
+   "target": "Karyawan",
+   "keep": false,
+   "notes": "jabatan"
+  },
+  {
+   "source": "Manager",
+   "target": "Manajer",
+   "keep": false,
+   "notes": "jabatan"
+  },
+  {
+   "source": "Secretary",
+   "target": "Sekretaris",
+   "keep": false,
+   "notes": "jabatan"
+  },
+  {
+   "source": "Special Hire",
+   "target": "Rekrutan Khusus",
+   "keep": false
+  },
+  {
+   "source": "Receptionist",
+   "target": "Resepsionis",
+   "keep": false
+  },
+  {
+   "source": "Miss Nakano",
+   "target": "Bu Nakano",
+   "keep": false,
+   "notes": "sapaan; 'Miss Ichika' → 'Bu Ichika'"
+  },
+  {
+   "source": "Miss Ichika",
+   "target": "Bu Ichika",
+   "keep": false
+  },
+  {
+   "source": "body sushi",
+   "target": "body sushi",
+   "keep": true,
+   "notes": "istilah kuliner yang dikenal"
+  },
+  {
+   "source": "cock",
+   "target": "kontol",
+   "keep": false,
+   "notes": "vulgar, sejajar dengan sumber"
+  },
+  {
+   "source": "dick",
+   "target": "kontol",
+   "keep": false
+  },
+  {
+   "source": "pussy",
+   "target": "memek",
+   "keep": false
+  },
+  {
+   "source": "tits",
+   "target": "toket",
+   "keep": false,
+   "notes": "alternatif: 'susu' kalau kalimat butuh nada lebih ringan"
+  },
+  {
+   "source": "boobs",
+   "target": "toket",
+   "keep": false
+  },
+  {
+   "source": "nipple",
+   "target": "puting",
+   "keep": false
+  },
+  {
+   "source": "nipples",
+   "target": "puting",
+   "keep": false
+  },
+  {
+   "source": "cum",
+   "target": "mani",
+   "keep": false,
+   "notes": "KATA BENDA saja ('thick cum' → 'mani kental'). Kata kerja pakai entri 'cumming'/'to cum'/'cum inside' → muncrat/keluar."
+  },
+  {
+   "source": "cumming",
+   "target": "muncrat",
+   "keep": false,
+   "notes": "kata kerja; 'I'm cumming!' → 'Aku keluar!'/'Aku muncrat!'"
+  },
+  {
+   "source": "creampie",
+   "target": "creampie",
+   "keep": true,
+   "notes": "istilah gamer"
+  },
+  {
+   "source": "blowjob",
+   "target": "blowjob",
+   "keep": true,
+   "notes": "istilah gamer"
+  },
+  {
+   "source": "handjob",
+   "target": "handjob",
+   "keep": true,
+   "notes": "istilah gamer"
+  },
+  {
+   "source": "footjob",
+   "target": "footjob",
+   "keep": true,
+   "notes": "istilah gamer"
+  },
+  {
+   "source": "orgasm",
+   "target": "orgasme",
+   "keep": false
+  },
+  {
+   "source": "climax",
+   "target": "orgasme",
+   "keep": false
+  },
+  {
+   "source": "horny",
+   "target": "bernafsu",
+   "keep": false
+  },
+  {
+   "source": "masturbate",
+   "target": "coli",
+   "keep": false,
+   "notes": "protagonis pria; 'masturbasi' kalau konteks netral"
+  },
+  {
+   "source": "panties",
+   "target": "celana dalam",
+   "keep": false
+  },
+  {
+   "source": "underwear",
+   "target": "pakaian dalam",
+   "keep": false
+  },
+  {
+   "source": "lingerie",
+   "target": "lingerie",
+   "keep": false,
+   "notes": "kata serapan yang lazim di Indonesia; boleh 'pakaian dalam seksi' kalau perlu variasi"
+  },
+  {
+   "source": "stockings",
+   "target": "stoking",
+   "keep": false
+  },
+  {
+   "source": "bra",
+   "target": "bra",
+   "keep": true,
+   "notes": "sudah kata Indonesia"
+  },
+  {
+   "source": "womb",
+   "target": "rahim",
+   "keep": false
+  },
+  {
+   "source": "cervix",
+   "target": "serviks",
+   "keep": false
+  },
+  {
+   "source": "moan",
+   "target": "erangan",
+   "keep": false,
+   "notes": "onomatopoeia '*moan*' → '*erang*'"
+  },
+  {
+   "source": "butt",
+   "target": "pantat",
+   "keep": false
+  },
+  {
+   "source": "sex toy",
+   "target": "mainan seks",
+   "keep": false
+  },
+  {
+   "source": "vibrator",
+   "target": "vibrator",
+   "keep": true
+  },
+  {
+   "source": "sexy",
+   "target": "seksi",
+   "keep": false
+  },
+  {
+   "source": "Muffdiving Manager",
+   "target": "Manajer Penyedot",
+   "keep": false,
+   "notes": "julukan urban legend; jaga nada komedi vulgar"
+  },
+  {
+   "source": "to cum",
+   "target": "keluar",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "gonna cum",
+   "target": "mau keluar",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "about to cum",
+   "target": "hampir keluar",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "cum inside",
+   "target": "keluar di dalam",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "cum with me",
+   "target": "keluar bareng aku",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "let's cum",
+   "target": "keluar bareng",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "make me cum",
+   "target": "bikin aku keluar",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "made me cum",
+   "target": "bikin aku keluar",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "want to cum",
+   "target": "pengen keluar",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "urge to cum",
+   "target": "tahan pengen keluar",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "pre-cum",
+   "target": "cairan pra-mani",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "cum together",
+   "target": "keluar bareng",
+   "keep": false,
+   "notes": "frasa kata kerja 'cum' (bukan kata benda)"
+  },
+  {
+   "source": "Joja Pet Buttons",
+   "target": "Joja Pet Buttons",
+   "keep": true,
+   "notes": "nama merek produk di halaman web (iklan parodi); keep Inggris"
+  },
+  {
+   "source": "Pet Buttons",
+   "target": "Tombol Hewan",
+   "keep": false,
+   "notes": "tombol latihan hewan; brand 'Joja Pet Buttons' tetap Inggris"
+  }
+ ],
+ "do_not_translate": {
+  "menus_ui": "261 string menu/tombol/navigasi/HUD + 17 label menu Skill sudah di-skip Toku di extracted_strings.json (tidak masuk pipeline terjemahan). Jangan tambah key baru buat menu.",
+  "characters_keep": [
+   "Aloof Receptionist",
+   "Angelmon",
+   "Ann Shimizu",
+   "Arrogant Manager",
+   "Brown Sugar",
+   "Catcom",
+   "Chairman",
+   "Coworker",
+   "Creepy Guy",
+   "Cute Coworker",
+   "CyberWheel Ultra",
+   "Dr. Shiba Inu",
+   "Dr. Wang",
+   "Engineer Coworker",
+   "Everyone",
+   "Griefer Nolife",
+   "Guangxin Bank",
+   "Himari Kimura",
+   "Hostile Coworker",
+   "Huge Hero Inc",
+   "Ichika Takahashi",
+   "Iori Sato",
+   "Ippei Sato",
+   "Itsuki Kimura",
+   "JizzingNewz",
+   "Kato Ting",
+   "LeafBook",
+   "Lunch Lady",
+   "Manager's Wife",
+   "Master of Text Art",
+   "Mr. Lightbulb",
+   "Mr. M",
+   "Muscular Coworker",
+   "Omega",
+   "Plantopedia",
+   "Protagonist",
+   "Rin Nakano",
+   "SG Access Control System",
+   "Saint Coast",
+   "SecretGate",
+   "Snow White",
+   "Soli",
+   "Squirting Turtle",
+   "Strict Supervisor",
+   "System",
+   "Taren Saikyuu",
+   "Ting Ting",
+   "Tony",
+   "Yajuu Senpai",
+   "Yorozumi",
+   "Yorozumi Enterprise",
+   "Yorozumi Group",
+   "Yuki Watanabe"
+  ],
+  "places_brands_keep": [
+   "Yorozumi",
+   "Yorozumi Enterprise",
+   "Yorozumi Group",
+   "Saint Coast",
+   "Guangxin Bank",
+   "Huge Hero Inc",
+   "SecretGate",
+   "SG Access Control System",
+   "LeafBook",
+   "Plantopedia",
+   "JizzingNewz",
+   "Squirting Turtle",
+   "CyberWheel Ultra",
+   "Catcom",
+   "Omega",
+   "Angelmon",
+   "Brown Sugar",
+   "Soli"
+  ],
+  "protected_tokens": "placeholder __VAR_n__ (jangan diubah/dihapus), newline asli U+000A di 75 string (pertahankan posisi baris), tag <link=...>, <style=...>, <color=...>, {0}, {ProtagonistName} sudah di-mask",
+  "notes": "Nama karakter/tempat/merek di atas WAJIB tetap Inggris walau muncul di dalam kalimat yang diterjemahkan."
+ },
+ "style_guide": [
+  "Bahasa Indonesia santai-natural buat gamer; bukan terjemahan literal.",
+  "Umpatan: fuck/fucking -> 'bangsat'/'keparat'/'ngentot' sesuai kekasaran konteks; jangan dilunakkan.",
+  "Onomatopoeia erotis (Hyaaah, Mmmph, Gnnnh, *slurp*, *squelch*) dipertahankan apa adanya, jangan diterjemahkan.",
+  "Sapaan antar-rekan kerja pakai 'aku-kamu' (atau 'gue-lu' buat Griefer/Rin), atasan formal 'saya-Anda'.",
+  "Stat game: Lewdness -> Nafsu, Affection -> Afeksi, rank/jabatan ikut glossary.",
+  "Teks kategori ui: maksimal 120% panjang sumber, ringkas."
+ ],
+ "revision": "rev2 (2026-12-19): kata umum Everyone/System/Protagonist/Coworker/Supervisor/Manager's Wife di-translate; cum dipecah noun/verb; 'squirting' generik dihapus; lingerie jadi keep:false target 'lingerie'."
+}

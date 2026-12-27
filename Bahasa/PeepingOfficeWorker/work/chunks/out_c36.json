@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_yardshroom_Description",
+   "text": "Dijuluki dengan bercanda sebagai __VAR_0__'Dewa Diare'__VAR_1__—dalam sepuluh menit kamu bakal terkurung di kamar mandi."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_godmeat_Description",
+   "text": "Bisa menyebabkan tekanan darah naik, detak jantung meningkat, pupil melebar, ereksi berkepanjangan, __VAR_0__distorsi penglihatan__VAR_1__, dan efek lain."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_blueshroom_Description",
+   "text": "Jamur yang bisa dimakan. Buang seluruh pustula jamur sebelum dimasak, kalau tidak akan menyebabkan __VAR_0__kantuk ekstrem__VAR_1__."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_dotty_Description",
+   "text": "Seorang tukang pipa menemukan biji tanaman ini di saluran pembuangan. Pengujian menunjukkan bunganya bereaksi dengan mencoba menelan benda berbentuk silinder bersuhu 37°C (suhu tubuh manusia rata-rata). Durinya sudah dibuang demi keamanan. Produk populer di kalangan pria."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_dotty",
+   "text": "Bunga Totol"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_hamon_Description",
+   "text": "Dikenal meningkatkan semangat religius. Saat dibakar, asapnya membuat orang mengulang kata \"Hamon.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_hamon",
+   "text": "Rumput Hamon"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_catcom_Description",
+   "text": "Kucing sangat sensitif pada rasa dan aromanya. Katanya ini memunculkan penglihatan surga kucing, tapi menyebabkan hilang keseimbangan. Kalau dikonsumsi manusia, bisa sulit bicara sementara."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_catcom",
+   "text": "Catcom"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_sciName",
+   "text": "Nama ilmiah:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_cookie",
+   "text": "Pernyataan Cookie"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_dev",
+   "text": "Pengembang"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_rule",
+   "text": "Kode Etik"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_disclaimer",
+   "text": "Penafian"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_about",
+   "text": "Tentang Plantopedia"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_privacy",
+   "text": "Kebijakan Privasi"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_login",
+   "text": "Masuk"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_signup",
+   "text": "Buat Akun"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_donate",
+   "text": "Sponsori LeafBook"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_codex",
+   "text": "Sudah ada __VAR_0__1.520.750__VAR_1__ entri"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_slogan",
+   "text": "~ Ensiklopedia Tanaman yang Dipakai Semua Orang ~"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_leafbook_500yrs",
+   "text": "Merayakan 500 Tahun"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_news",
+   "text": "JizzingNewz"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_overview",
+   "text": "IKHTISAR"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_new",
+   "text": "BARU"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_hot",
+   "text": "HOT"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_life",
+   "text": "GAYA HIDUP"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_med",
+   "text": "MEDIS"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_eco",
+   "text": "EKONOMI"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_saintcoast",
+   "text": "SAINT COAST"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_hashtags",
+   "text": "＃saintcoast＃bikini＃wardrobemalfunction"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_article",
+   "text": "Baru-baru ini, sebuah pangkalan pulau misterius bernama “Saint Coast” terbongkar oleh sumber luar. Konon tempat itu lama jadi lokasi pertemuan pribadi kalangan elit, terkenal dengan tema pria yang berdandan pakaian lingerie seksi dan modis. Setelah berita itu mencuat, sejumlah tokoh terkemuka dan pengusaha maju membantah keterlibatan, mengklaim tak pernah ikut kegiatan apa pun di pulau itu dan menegaskan sebagian besar rumor dilebih-lebihkan. Meski begitu, jurnalis dari berbagai media terus menyelidiki daftar tamu pulau, rute kapal pribadi, dan aliran dana, berusaha mengungkap sifat asli kantong maritim rahasia ini."
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_like",
+   "text": "Suka"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_share",
+   "text": "Bagikan"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_noComment",
+   "text": "Tanpa Komentar"
+  },
+  {
+   "id": "string_tables/Web.json::saintCoast_slogan",
+   "text": "- ADIL, OBJEKTIF, TEPAT WAKTU-"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_ptt",
+   "text": "Reddit Asli Banget"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_board",
+   "text": "Diposting di r/"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_contact",
+   "text": "Kontak"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_about",
+   "text": "Tentang"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_auhor",
+   "text": "Penulis"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_caption",
+   "text": "Judul"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_caption_content",
+   "text": "(Fakta Unik) Apa lakban di kaca buram bikin transparan?"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_time",
+   "text": "Diposting"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_post",
+   "text": "Episode 8 Detective Conan menyebut ini:\n\nKaca buram dibuat dengan menciptakan tekstur kasar mungil di permukaannya, yang menyebarkan cahaya (pantulan difus) dan mengaburkan apa pun di belakangnya. Tapi kalau kamu tempel __VAR_0__lakban bening__VAR_1__ di atasnya, celah mikroskopis itu terisi sehingga permukaannya lebih halus—jadi kacanya lebih transparan.\n\nAku baru coba dan ternyata berhasil. Dapat ilmu dari anime wkwk. Ada yang punya fakta acak \"anime ngajarin aku ini\" buat dibagi?"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_url",
+   "text": "Tautan: https://www.btt.cc/ProbablyTrue/M.23445932.B.html"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_reply_boldIdea",
+   "text": "Aku punya ide nekat…"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_reply_no_boldIdea",
+   "text": "Bro, simpan sendiri ide itu"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_reply_getCaught",
+   "text": "Sudah kucoba, sekarang aku di kantor polisi. Ada \"life hack\" buat kabur?"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_reply_daily",
+   "text": "Detektif kecil itu benar-benar salah pakai kemampuannya"
+  },
+  {
+   "id": "string_tables/Web.json::frostedGlass_update_off",
+   "text": "Komentar dikunci"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_kiwi",
+   "text": "Kiwi Wiki"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_slogan",
+   "text": "Ensiklopedia Pengetahuan Gratis"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_donate",
+   "text": "Sponsori Kiwi Wiki"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_content",
+   "text": "Daftar Isi"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_prologue",
+   "text": "Pendahuluan"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_array",
+   "text": "Deret Fibonacci"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_reference",
+   "text": "Referensi"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_citation",
+   "text": "Kutipan"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_moreArticles",
+   "text": "Bacaan Lanjutan"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_ratio",
+   "text": "Rasio Emas"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_content_ratio",
+   "text": "Memancarkan rasa artistik dan harmoni yang halus, Rasio Emas mewujudkan nilai estetika mendalam dan muncul secara alami pada struktur berbagai flora dan fauna. Kini, rasio ini banyak dipakai di produk industri, elektronik konsumen, arsitektur, dan seni rupa untuk memperkuat daya tarik estetikanya.__VAR_0____VAR_1__[1]__VAR_2____VAR_3__"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_content_array",
+   "text": "Bilangan Fibonacci didapat dengan menjumlahkan dua suku sebelumnya, seperti ini:__VAR_0____VAR_1____VAR_2__1, 1, 2, 3, 5, 8, 13, 21...__VAR_3__ __VAR_4____VAR_5__Kalau tiap bilangan Fibonacci berikutnya dibagi bilangan sebelumnya, hasilnya:__VAR_6____VAR_7__1 / 1 = 1, 2 / 1 = 2, 3 / 2 = 1.5, 5 / 3 = 1.67, 8 / 5 = 1.6, 13 / 8 = 1.625, 21 / 13 = 1.615... __VAR_8____VAR_9__ Sekarang kamu pasti sudah melihat sesuatu yang luar biasa. Semakin deretnya berlanjut dan dibagi, nilainya makin mendekati Rasio Emas. Karena itu deret Fibonacci juga disebut \"Deret Emas.\"__VAR_10____VAR_11__[2]__VAR_12____VAR_13__"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_newbie",
+   "text": "Memulai dengan Kiwi Wiki"
+  },
+  {
+   "id": "string_tables/Web.json::goldenRatio_QA",
+   "text": "Pertanyaan yang Sering Diajukan"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_petMarket",
+   "text": "Pasar Hewan"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_home",
+   "text": "Beranda"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_Training_Buttons",
+   "text": "Tombol Latihan Hewan"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_member",
+   "text": "Anggota"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_favorites",
+   "text": "Favorit"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_shoppingCart",
+   "text": "Keranjang Belanja"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_subtitle",
+   "text": "Tombol Hewan Keluarga"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_content",
+   "text": "Biarkan hewanmu menemukan suaranya dengan Joja Pet Buttons! Fitur rekam khusus memungkinkanmu menyimpan suaramu sendiri—rekam frasa seperti \"Waktunya makan!\", \"Jalan-jalan?\", atau \"Sayang\" untuk membantu hewanmu menyampaikan kebutuhannya. Dirancang dengan sentuhan sensitif dan suara jernih, ini alat latihan terbaik untuk mempererat ikatanmu dengan anjing atau kucingmu."
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_addFavorites",
+   "text": "Tambah ke favorit"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_addShoppingCartcart",
+   "text": "Tambah ke keranjang"
+  },
+  {
+   "id": "string_tables/Web.json::PetButton_buyNow",
+   "text": "Beli sekarang"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Name",
+   "text": "Perkumpulan Suster Suci"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_History",
+   "text": "Sejarah"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Saintes",
+   "text": "Suster Suci"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Goods",
+   "text": "Produk"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_History_Content",
+   "text": "Pada 1857, Parlemen Inggris mengesahkan Obscene Publications Act, yang secara tegas melarang penjualan buku cabul, majalah, dan barang terkait, sekaligus memberi wewenang pemerintah untuk menyita dan memusnahkan terbitan semacam itu.\n\nNamun di sudut London, sebuah kios buku kecil menolak dibungkam. Diam-diam kios itu mengumpulkan sekelompok pembaca berpikiran radikal dan membentuk lingkaran baca yang mengabdi pada pertanyaan yang dianggap berbahaya di zamannya: \"Kalau orang tidak lebih dulu memahami seks, bagaimana mungkin mereka benar-benar memahami cinta?\"\n\nLingkaran itu cepat membesar, begitu pula koleksi sastra erotis terlarang, manuskrip bawah tanah, dan filsafat sesatnya. Ia bukan hanya menarik anak muda yang haus gagasan baru, tapi perlahan meresap ke setiap lapisan masyarakat Inggris. Kaum muda melihatnya sebagai simbol pemberontakan yang modis. Kelas menengah memujanya sebagai panduan rahasia cinta dan pernikahan. Bangsawan menganggap keikutsertaan sebagai tanda selera paling tinggi. Seiring pengaruhnya meluas, pemilik kios mengubah lingkaran baca itu menjadi agama. Pada 1887, ia resmi mendirikan Perkumpulan Suster Suci.\n\nDalam ajarannya, Suster Suci dipandang sebagai utusan ilahi Venus, dewi cinta, yang turun ke dunia manusia. Mereka menerima hasrat manusia, mendengarkan pertanyaan soal cinta dan seks, serta berkhotbah dan memberi bimbingan atas nama wahyu ilahi, menuntun orang memahami makna sejati persatuan tubuh dan jiwa. \n\nDengan bergesernya sikap sosial dan dukungan bangsawan, Perkumpulan Suster Suci mencapai puncak kekuasaannya pada 1892. Ordo ini bahkan sempat diangkat menjadi agama resmi Inggris, memasuki masa keemasan paling gemilang. Namun kesulitan sering menyusul kemakmuran. Tahun 1907 ditandai \"Insiden Pelayan Tua Kerajaan.\" Insiden itu meremukkan keseimbangan rapuh antara keluarga kerajaan dan agama, dan Perkumpulan Suster Suci jadi korban dalam perebutan kekuasaan sesudahnya. Meski pengikutnya tersebar di seluruh negeri, dua tahun kemudian ordo itu terpaksa menarik diri dari pandangan publik di bawah tekanan kerajaan demi menjaga garis keturunan religiusnya. Ia kembali ke bayang-bayang kota, salon bawah tanah, dan pertemuan rahasia. Sejak itu Perkumpulan tak lagi mengejar iman di bawah terang, tapi melanjutkan mukjizatnya dalam gelap. Bahkan hari ini, sebagian orang masih mengklaim mukjizat Suster Suci bisa dirasakan di kedalaman beberapa jalan tertua London."
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Iori",
+   "text": "Suster Suci: Murni"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Iori_title",
+   "text": "Pemandu yang Lembut"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Iori_intro",
+   "text": "Iori yang Murni adalah salah satu figur paling dicintai di ordo ini. Ia selalu mendengarkan kesulitan orang dengan kelembutan yang nyaris merangkul segalanya, menenangkan kekosongan dan kegelisahan di hati mereka dengan kata-kata halus dan penuh perhatian."
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Ann",
+   "text": "Suster Suci: Gelap"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Ann_title",
+   "text": "Pembangkit Derita"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Ann_intro",
+   "text": "Ann yang Gelap mewakili jalan lain yang lebih keras di Perkumpulan Suster Suci. Suaranya dingin dan tatapannya tajam. Ia piawai memakai teguran tanpa ampun, pencabutan, dan tekanan tak tertahankan untuk memaksa umat menghadapi hasrat dan kelemahan terdalam mereka, dengan hasil luar biasa bagi sebagian pengikut."
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Holywater",
+   "text": "Air Suci"
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_Holywater_Intro",
+   "text": "Dibuat sendiri oleh Suster Suci Iori yang Murni dan Ann yang Gelap, air ini mewujudkan dua ekspresi cinta ilahi yang berbeda namun terjalin. Setelah memakainya, umat bisa perlahan mengumpulkan \"energi cinta\". Begitu energinya mencapai level yang dibutuhkan, mereka boleh menghadap pemimpin untuk __VAR_0__ritual baptis__VAR_1__, menyaksikan mukjizat Suster Suci langsung, dan menerima cinta serta wahyu yang lebih dalam."
+  },
+  {
+   "id": "string_tables/Web.json::saintesSect_BuyNow",
+   "text": "Beli Sekarang"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_Title",
+   "text": "Pelacakan Insiden SQLi"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_Content",
+   "text": "Baru-baru ini, forum peretas terkenal \"Hacker's Gate\" mengklaim telah melancarkan serangan SQL injection (SQLi) ke Sistem Kontrol Akses SG yang banyak dipakai, berupaya melewati proses autentikasi dan mendapat akses tanpa izin.\nTerungkapnya insiden ini memicu kekhawatiran besar di kalangan pengguna perusahaan soal keamanan sistem kontrol akses pintar.\nTim teknis terkait langsung mengaktifkan mekanisme respons darurat, melakukan audit keamanan menyeluruh pada autentikasi, sinkronisasi cloud, dan modul Bluetooth, sekaligus meluncurkan patch keamanan mendesak.\nInsiden ini sekali lagi menegaskan bahwa selain kepraktisan, perangkat pintar harus membangun arsitektur keamanan dan kemampuan deteksi anomali tingkat lebih tinggi."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_cipherFlow_web",
+   "text": "CipherFlow Web"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_enterprise_security",
+   "text": "Keamanan Perusahaan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_cybersecurity_wiki",
+   "text": "Wiki Keamanan Siber"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_cipherFlow_security_technology",
+   "text": "Teknologi Keamanan CipherFlow"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_security_alert",
+   "text": "Peringatan Keamanan | \"Hacker's Gate\" Melancarkan Serangan ke Sistem Kontrol Akses SG"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_subtitle",
+   "text": "Apa itu SQL Injection (SQLi)?"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_content_info",
+   "text": "SQL injection adalah celah keamanan yang terjadi antara lapisan aplikasi dan database."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_login",
+   "text": "Masuk"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_example",
+   "text": "Contoh:\nMisalkan sebuah situs memakai query SQL berikut untuk autentikasi login:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_example_content",
+   "text": "Jika penyerang sengaja memasukkan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_example_transforms",
+   "text": "string SQL aslinya akan dimanipulasi jadi\nstrSQL = \"SELECT * FROM users WHERE (name = '' O"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_summary",
+   "text": "Ini memungkinkan penyerang masuk tanpa username atau password yang valid. Karena itu SQL injection sering disebut orang sebagai Permainan Isi Bagian Kosong ala Peretas."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_cyberSec_expo",
+   "text": "CyberSec Expo"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_Inside_Look ",
+   "text": "Intip CipherFlow AI >>>"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_newsletter",
+   "text": "Selangkah di Depan Peretas,Berlangganan Buletin"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_buttion_subscribe",
+   "text": "Berlangganan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_latest",
+   "text": "Postingan Terbaru"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_latest_Q&A",
+   "text": "Peringatan Keamanan | \"Hacker's Gate\" Melancarkan Serangan ke Sistem Kontrol Akses SG\nApa itu SQL Injection (SQLi)?\nApa itu Permainan Isi Bagian Kosong ala Peretas？"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SQLInjection_mainContent",
+   "text": "Baru-baru ini, situs peretas terkenal \"Hacker's Gate\" mengklaim telah melancarkan serangan senyap ke sistem kontrol akses SG yang banyak dipakai, berupaya melewati proses verifikasi yang ada dan mendapat akses tanpa izin. Setelah insiden itu, pengguna perusahaan jadi sangat khawatir soal keamanan sistem kontrol akses pintar. Tim teknis terkait langsung mengaktifkan mekanisme responsnya, memeriksa menyeluruh verifikasi identitas, sinkronisasi cloud, dan keamanan modul Bluetooth, sekaligus mengirim patch dan pembaruan darurat. Insiden ini sekali lagi menegaskan bahwa selain kepraktisan, perangkat pintar juga harus membangun arsitektur perlindungan dan kemampuan deteksi anomali tingkat lebih tinggi."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_PetCamera_pet_camera",
+   "text": "Kamera Hewan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_PetCamera_pet_heart",
+   "text": "Pet Heart - RXB-2857"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_PetCamera_content",
+   "text": "Entah kamu sedang kerja, jalan-jalan, atau bepergian, kamera hewan kami membuatmu bisa memantau gerak-gerik sahabat berbulumu secara real-time. Penyimpanan cloud otomatis menyimpan momen terbaik tiap hari dan aktivitas tak biasa, jadi kamu tak pernah melewatkan momen menggemaskan dan bisa memutarnya ulang kapan saja.\n\nSelain kamera rumah standar, kamu juga bisa membeli versi portabel sebagai tambahan opsional. Cocok untuk jalan-jalan, penitipan hewan, perjalanan mobil, atau liburan, jadi kamu bisa mengawasi hewanmu ke mana pun pergi."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SmartButler_smart_butler",
+   "text": "Asisten Rumah Pintar"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SmartButler_smart_home_pavilion",
+   "text": "Toko Hunian"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SmartButler_smart_butler_Soli",
+   "text": "Asisten Rumah Pintar (Soli)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SmartButler_Soli",
+   "text": "Soli"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_SmartButler_ content",
+   "text": "Soli adalah teman AI yang penuh perhatian untuk kehidupan sehari-harimu. Cukup ucapkan \"Hey Soli\" dengan lembut untuk membangunkannya. Ia bisa membantu berbagai sistem di rumah, termasuk buka kunci pintu pintar, koneksi perangkat Bluetooth, pengaturan lampu dan audio, serta menyalakan peralatan, membuat tugas harian lebih intuitif dan mulus."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_WaterTurtleMassageStick_title",
+   "text": "Love Ching-Chu"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_WaterTurtleMassageStick_aquaShell_assager",
+   "text": "AquaShell Massager"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_WaterTurtleMassageStick_content",
+   "text": "Squirting Turtle dari AquaShell memadukan relaksasi dengan teknologi mutakhir untuk menciptakan produk kebugaran pintar bagi generasi baru. Perangkat ini memakai koneksi Bluetooth pintar untuk menjaga suhu dan sirkulasi air tetap stabil. Hasilnya pengalaman yang andal, hangat, dan menenangkan. Motornya yang bertenaga memompa __VAR_0__air dalam jumlah besar__VAR_1__ melalui perangkat untuk pembersihan otomatis. Praktis, bersih, dan tanpa bekas."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_WaterTurtleMassageStick_warning",
+   "text": "Gambar hanya ilustrasi. Produk asli bisa berbeda."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_gameInfo",
+   "text": "Info Game"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_title",
+   "text": "Main Sekarang — Mulai Petualangan Tanpa Akhir!"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_exclusiveWeapons",
+   "text": "Senjata Eksklusif"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_MedusaStare",
+   "text": "Mata Medusa"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_gameTitle",
+   "text": "Kaisar Menunggangi Beruang Kutub"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_gameSubtitle",
+   "text": "Sudah Diberkati Qin Shi Huang Hari Ini?!"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_mainTitle",
+   "text": "Beruang Kutub Kaisar"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_WAWDate",
+   "text": "WAW — 3 Juni 2026"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_content",
+   "text": "WAW merilis tunggangan acara terbatas terbaru: Beruang Kutub Kaisar!\n\nSaat kemegahan kaisar kuno berpadu dengan aura tirani penguasa wilayah kutub, seorang pemimpin tertinggi akan turun ke medan perang. Berhias ornamen mulia dan melangkah dengan hentakan yang mengguncang gunung, setiap langkahnya memancarkan aura raja tanpa tanding. Entah balapan melintasi kota utama atau menyeberangi dataran bersalju, kamu akan selalu jadi pusat perhatian.\nPadukan dengan senjata terbatas eksklusif \"Mata Medusa\" dan buat sejarah bersama Terracotta Warriors di WAW!"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_entertainmentInc",
+   "text": "© 2026 PolarBear Entertainment, Inc."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_QinShiHuang-riding-PolarBear_limit",
+   "text": "Terbatas"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_title",
+   "text": "Tes MBTI"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_subtitle",
+   "text": "MBTI"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_MBTI-english",
+   "text": "(Meeting Break Toilet Inbox)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_ESTJ",
+   "text": "ESTJ"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_ESTJ-info",
+   "text": "Kepribadian ESTJ (General Manager) itu terbuka, praktis, rasional, dan tegas. Mereka pembela ketertiban yang klasik, fokus pada efisiensi, detail, dan perencanaan. Mereka menaati aturan, unggul dalam organisasi, manajemen, eksekusi tugas, dan tanggung jawab, serta sering mengambil peran kepemimpinan di komunitas atau tempat kerja. Ciri intinya adalah rasa tanggung jawab yang kuat serta kejujuran dan keterusterangan, meski kadang tampak terlalu keras kepala atau memaksa.\n\n\"Ketertiban yang baik adalah fondasi segala hal.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_pros",
+   "text": "Kekuatan Inti ESTJ:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_pros_info",
+   "text": "Manajer lahir yang menjalankan tugas secara efisien — Mereka tetap fokus, piawai menyistemkan tugas rumit, dan sangat berorientasi tujuan, sehingga rencana dijalankan dengan tepat.\n\nTerorganisir dan teliti — Mereka cakap menjaga aturan dan ketertiban, bekerja metodis, dan menangani setiap detail secara rapi."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_cons",
+   "text": "Kelemahan Inti ESTJ:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_cons_info",
+   "text": "Kendali kuat, tapi kurang mendengar — Demi efisiensi tinggi, mereka cenderung menguasai gambaran besar dan sering tampak otoriter. Saat pendapat orang lain bertentangan, mereka bisa mengabaikannya atau bahkan memaksa orang lain bertindak sesuai pandangan mereka.\n\nTerlalu peduli status dan penilaian — Mereka bisa terlalu mementingkan status sosial, reputasi, dan cara orang lain memandang mereka, sehingga mengabaikan hal terpenting demi detail yang lebih dangkal."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_entertainmentInc",
+   "text": "© 2026 MBTI Entertainment, Inc."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_list_online_courses",
+   "text": "Kursus Online"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_MBTI_quiz_now",
+   "text": "Ikuti Tes Sekarang"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_ultra_patent",
+   "text": "Permohonan Paten CyberWheel Ultra"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_ultra_number",
+   "text": "No. Permohonan: 342774221"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_applicant_Griefr",
+   "text": "Pemohon: Cyber Wheel"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_smart_commodeMount",
+   "text": "Produk: CyberWheel Ultra - Tunggangan Ekskresi Pintar Multifungsi Berpendorong Turbo"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_summary",
+   "text": "Ringkasan Permohonan:\n\nPenemuan ini adalah perangkat pintar gabungan yang menyatukan toilet, pendorong turbo, keyboard Bluetooth, dan kursi nyaman ergonomis, bertujuan menghibur pengguna dan meningkatkan efisiensi saat di toilet. Struktur utamanya mencakup kursi nyaman bergaya kokpit yang nyaman diduduki lama. Keyboard Bluetooth lepas-pasang dipasang di depan, memungkinkan pengguna mengurus dokumen, main game, atau ikut rapat jarak jauh sambil buang air. Di bawahnya terpasang modul toilet berpendorong turbo bertekanan tinggi. Sistem pemberian tekanan udara memperbaiki efisiensi buang air dan siram, menghadirkan pengalaman tiga-dalam-satu yang inovatif: buang air cepat, kerja kantor efisien, dan gerakan yang nyaman."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_functional_description",
+   "text": "Deskripsi Fungsi"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_turbo-thruster ",
+   "text": "Pendorong Turbo"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_cozy-recliner",
+   "text": "Kursi Nyaman"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_toilet ",
+   "text": "Toilet"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_bluetooth-keyboard",
+   "text": "Keyboard Bluetooth"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_examination",
+   "text": "Hasil Pemeriksaan: Ditolak"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_declined",
+   "text": "Ditolak"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-ultrapatent_reason",
+   "text": "Alasan Penolakan:\n\nPengujian prototipe menemukan masalah keamanan dan kebersihan yang serius. Saat pemohon mengaktifkan mode gabungan pendorong turbo dan siram bertekanan tinggi, tekanan udara pendorong dan semprotan air toilet naik bersamaan, menciptakan efek semprotan balik seketika di dalam dudukan. Lokasi uji mengalami insiden tak terkendali: air bertekanan tinggi bercampur kotoran menyembur ke segala arah. Kontaminasi menutupi dinding, langit-langit, keyboard Bluetooth, dan seluruh tubuh personel uji, sementara kursinya tergelincir dari posisi dan kendali hilang. Pemandangan bencananya seperti neraka. Komite peninjau dengan suara bulat menyimpulkan penemuan ini belum memenuhi syarat kesehatan publik maupun keselamatan pribadi dasar, dan tak bisa memenuhi standar kegunaan paten atau penerapan industri. Karena itu ditolak."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-title",
+   "text": "Hierarki Kebutuhan Maslow"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-category03",
+   "text": "Kebutuhan Aktualisasi Diri"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo05",
+   "text": "Memenuhi potensi pribadi, mewujudkan mimpi, dan melampaui diri untuk mencapai pengalaman puncak."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-category02",
+   "text": "Kebutuhan Psikologis"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-esteemNeeds",
+   "text": "Kebutuhan Penghargaan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo04",
+   "text": "Harga diri: Percaya diri, kompetensi, rasa berprestasi, nilai diri, kemandirian. Status/Citra: Pengaruh, prestise, reputasi, kedudukan sosial, status VIP."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-socialNeeds",
+   "text": "Kebutuhan Sosial"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo03",
+   "text": "Hubungan antarpribadi (cinta, persahabatan, ikatan keluarga)."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-category01",
+   "text": "Kebutuhan Dasar"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-safetyNeeds",
+   "text": "Kebutuhan Keamanan"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo02",
+   "text": "Keamanan pribadi, keamanan finansial, kesehatan/kebugaran, rasa aman."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-physiologicalNeeds",
+   "text": "Kebutuhan Fisiologis"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-Maslow-hierarchy-needInfo01",
+   "text": "Udara, air, makanan, tidur, pakaian/kehangatan, tempat tinggal, homeostasis, seks/reproduksi."
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-title",
+   "text": "Oculuspiscus Biru Langit"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-traits",
+   "text": "Ciri"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-webMeme",
+   "text": "Meme Internet"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-content01",
+   "text": "The Azure Stargazer| Legenda Laut Dalam (nama ilmiah: Azure Oculuspiscus) adalah spesies ikan hias yang sangat langka. Sisiknya berkilau sian-biru seperti glasir porselen yang baru dicuci hujan. Di bawah lampu akuarium, ia memancarkan cahaya lembut berkabut, seolah seharian langit mendung terkurung di dalam tangki.The Azure Stargazer pertama muncul di komunitas kreatif online, namanya datang dari warna sian-biru pucatnya yang sangat mirip nuansa porselen biru langit setelah hujan. Ciri paling ikoniknya adalah sepasang mata bulat raksasa yang nyaris tak pernah menutup, sering digambarkan berada dalam kondisi \"kaget abadi.\"Sebagian aquarist percaya saat langit mendung atau hujan akan turun, pupil Azure Stargazer menunjukkan pantulan khas, membuat ikan ini punya reputasi mistis karena diyakini bisa \"meramal hujan.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-content02",
+   "text": "Setelah meledak viral di internet, ikan ini memicu gelombang besar karya penggemar turunan. Yang paling terkenal adalah cover lagu meme berjudul \"Azure Stargazer\" oleh penyanyi pop terkenal Jay Chou.\"Ikan biru langit itu menatapmu, sementara aku menatap balik.\"\"Gelembung melengkung naik, terpisah ribuan mil di balik kaca tangki.\"Karya ini sempat jadi tren audio viral di platform video pendek, memberi spesies ini julukan bercanda sebagai \"ikan hias paling musikal.\""
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-quote",
+   "text": "2.YouTube \"Advanced Marine Aquaria\" – Seri Biologi: The ChromisKategori: Istilah BiologiMegaopsidae (famili Stargazer/Bigeye)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-biologicaIterms",
+   "text": "Kategori: Istilah biologi"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-megaopsidae",
+   "text": "Megaopsidae"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-scientificClassification",
+   "text": "Klasifikasi Ilmiah"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-kingdom",
+   "text": "Kingdom:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-animalia",
+   "text": "Animalia"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-phylum",
+   "text": "Filum:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-chordata",
+   "text": "Chordata"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-class:",
+   "text": "Kelas:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-actinopterygii",
+   "text": "Actinopterygii"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-superorder",
+   "text": "Superordo:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-percomorpha",
+   "text": "Percomorpha"
+  },
+  {
+   "id": "string_tables/Web.json::webpage-BlueStaringFish-family: ",
+   "text": "Famili:"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_title",
+   "text": "Nyotaimori (Body Sushi)"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_definition_content",
+   "text": "Nyotaimori, juga dikenal sebagai body sushi atau sushi telanjang, adalah bentuk penyajian katering di mana sushi, sashimi, atau makanan dingin lain disajikan langsung di atas tubuh manusia. Istilah ini sering dipakai berpadanan dengan \"Nyotaimori\" (女体盛り) dari Jepang, yang memakai tubuh perempuan sebagai alas penyajian makanan; versi prianya disebut \"Nantaimori\" (男体盛り)."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_overview",
+   "text": "Ikhtisar"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_overview_content",
+   "text": "Body sushi biasanya muncul di pesta pribadi, acara makan khusus, tempat hiburan dewasa, atau layanan makan mewah dengan unsur pertunjukan. Pesertanya umumnya diminta diam, sementara koki atau staf menata makanan mengikuti kontur tubuh, dan tamu menyantapnya langsung dari tubuh."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_References_01",
+   "text": "1. Pengalamanku dengan Nyotaimori di Jepang [2014-09-02]."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_References_02",
+   "text": "2. Menelusuri sejarah mendalam \"Nyotaimori\": Kerinduan pilu bangsa Jepang pada tubuh telanjang."
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_JapaneseTerminology",
+   "text": "Istilah Jepang"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_femaleServer",
+   "text": "Pelayan wanita: Nyotaimori 女体盛り"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_maleServer",
+   "text": "Pelayan pria: Nantaimori 男体盛り"
+  },
+  {
+   "id": "string_tables/Web.json::webpage_Body-Sush_scenario",
+   "text": "Pelanggan menyantap makanan langsung dari tubuh para pelayan."
+  }
+ ]
+}

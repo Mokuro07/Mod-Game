@@ -1,0 +1,852 @@
+string_tables/0_001.json::0_MeetIori_20
+  IS ["glosarium: 'Cute Coworker' -> 'Cute Coworker'"]
+  SRC '"Nice to meet you. Wow... So lucky to have such a <link=Key_FemaleCoWorker>cute coworker</link> like you."'
+  FIN '"Senang kenal kamu. Wah... Beruntung banget dapat <link=Key_FemaleCoWorker>rekan kerja cantik</link> kayak kamu."'
+string_tables/0_001.json::0_MeetRin_19
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"She\'s super strict with the employees... Everyone\'s scared of her."'
+  FIN '"Dia galak banget sama karyawan... Semua takut sama dia."'
+string_tables/0_001.json::0_Himari_OfficeH_3
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaahh...*moan*..."'
+  FIN '"Haaahh...*moan*..."'
+string_tables/0_001.json::0_Himari_OfficeH_14
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Whose fault is that... *MOAN*... You never satisfy me..."'
+  FIN '"Salah siapa... *MOAN*... Kamu gak pernah memuaskanku..."'
+string_tables/0_001.json::0_Himari_OfficeH_30
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'moan' -> 'erangan'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"I\'m...*moan*...about to cum..."'
+  FIN '"Aku...*moan*...hampir muncrat..."'
+string_tables/0_001.json::0_Himari_OfficeH_37
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"I\'m gonna...cum soon..."'
+  FIN '"Aku...mau muncrat..."'
+string_tables/0_001.json::0_Himari_OfficeH_42
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m gonna cum!"'
+  FIN '"Aku mau muncrat!"'
+string_tables/0_001.json::ann_hospital_sex_9
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Don\'t...*moan*...push your luck..."'
+  FIN '"Jangan... *moan*... nekat..."'
+string_tables/0_001.json::ann_hospital_sex_27
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaa...*moan*..."'
+  FIN '"Haaa... *moan*..."'
+string_tables/0_001.json::ann_hospital_sex_36
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"I—told—you—t-to stop! *MOAN*"'
+  FIN '"Aku—bilang—k-kamu—berhenti! *MOAN*"'
+string_tables/0_001.json::ann_hospital_sex_51
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Who are you calling...a b-bitch...*moan*"'
+  FIN '"Siapa yang kamu sebut... j-jalang... *moan*"'
+string_tables/0_001.json::ann_hospital_sex_56
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gaah! *MOAN*"'
+  FIN '"Gaah! *MOAN*"'
+string_tables/0_001.json::ann_hospital_sex_63
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*"'
+  FIN '"*MOAN*"'
+string_tables/0_001.json::ann_hospital_sex_67
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"Don\'t tell me...you\'re about to cum?"'
+  FIN '"Jangan bilang... kamu mau muncrat?"'
+string_tables/0_001.json::ann_hospital_sex_69
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Just from this? You could...*moan*...never satisfy me..."'
+  FIN '"Cuma gini? Kamu... *moan*... nggak akan pernah bisa memuaskanku..."'
+string_tables/0_001.json::ann_hospital_sex_71
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"So just hurry up and cum already...and end this bullshit..."'
+  FIN '"Jadi cepetan muncrat... dan akhiri omong kosong ini..."'
+string_tables/0_001.json::ann_hospital_sex_72
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*gasp*...*moan*..."'
+  FIN '"*gasp*... *moan*..."'
+string_tables/0_001.json::ann_hospital_sex_76
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'moan' -> 'erangan'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Who said you could...*MOAN*...cum inside me..."'
+  FIN '"Siapa bilang kamu boleh... *MOAN*... muncrat di dalamku..."'
+string_tables/0_001.json::iori_hospital_sex_38
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"We only ever...*moan*..."'
+  FIN '"Kami cuma pernah... *moan*..."'
+string_tables/0_001.json::iori_hospital_sex_52
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Ahhh...*moan*..."'
+  FIN '"Ahhh... *moan*..."'
+string_tables/0_001.json::iori_hospital_sex_54
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Thinking about Dad listening to us do something like this...*MOAN*..."'
+  FIN '"Mikir kalau Ayah dengar kita ngelakuin kayak gini... *MOAN*..."'
+string_tables/0_001.json::iori_hospital_sex_72
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"I c-can\'t...*moan*..."'
+  FIN '"A-aku nggak bisa... *moan*..."'
+string_tables/0_001.json::iori_hospital_sex_77
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan*... I th-think it just sped up..."'
+  FIN '"*moan*... Kayaknya barusan makin cepat..."'
+string_tables/0_001.json::iori_hospital_sex_84
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan*"'
+  FIN '"*moan*"'
+string_tables/0_001.json::iori_hospital_sex_91
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"Fuck... I think I\'m gonna cum..."'
+  FIN '"Sial... Kayaknya aku mau muncrat..."'
+string_tables/0_001.json::iori_hospital_sex_95
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan*... Haaaaa!"'
+  FIN '"*moan*... Haaaaa!"'
+string_tables/0_001.json::iori_ann_holywater_sex_37
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaaaa...*moan*..."'
+  FIN '"Haaaaa... *moan*..."'
+string_tables/0_001.json::iori_ann_holywater_sex_39
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"And...*moan*...you look way cuter than me..."'
+  FIN '"Dan... *moan*... kamu jauh lebih imut dari aku..."'
+string_tables/0_001.json::iori_ann_holywater_sex_49
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"Just seeing that expression is enough to make me almost cum..."'
+  FIN '"Cuma lihat ekspresi itu aja aku hampir muncrat..."'
+string_tables/0_001.json::iori_ann_holywater_sex_67
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Iori\'s actually...*MOAN*...trembling all over from pleasure..."'
+  FIN '"Iori beneran... *MOAN*... gemetar sekujur tubuh karena nikmat..."'
+string_tables/0_001.json::iori_ann_holywater_sex_74
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum with me' -> 'keluar bareng aku'"]
+  SRC '"...and cum with me."'
+  FIN '"...dan muncrat bareng aku."'
+string_tables/0_001.json::iori_ann_holywater_sex_75
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I c-c-can\'t! I\'m really gonna cum!!!"'
+  FIN '"A-aku nggak bisa! Aku beneran mau muncrat!!!"'
+string_tables/0_001.json::iori_ann_holywater_sex_78
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Ohhhhh!!! Yaaaa!!! ❤"'
+  FIN '"*MOAN*... Ohhhhh!!! Yaaaa!!! ❤"'
+string_tables/0_001.json::ann_pillow_sex_13
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"...two people enjoy together...*moan*"'
+  FIN '"...yang dinikmati dua orang bareng... *moan*"'
+string_tables/0_001.json::ann_pillow_sex_26
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Guhhhh...*MOAN*"'
+  FIN '"Guhhhh... *MOAN*"'
+string_tables/0_001.json::ann_pillow_sex_34
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*gasp*...*moan*..."'
+  FIN '"*gasp*... *moan*..."'
+string_tables/0_001.json::ann_pillow_sex_39
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Every time we have sex...*moan*...I say such sappy stuff..."'
+  FIN '"Tiap kali kita seks... *moan*... aku ngomong hal cengeng kayak gitu..."'
+string_tables/0_001.json::ann_pillow_sex_41
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"I feel like... Yessss... I could cum at any second..."'
+  FIN '"Rasanya... Yaa... Aku bisa muncrat kapan saja..."'
+string_tables/0_001.json::ann_pillow_sex_44
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"I\'m gonna...*gasp*...cum with you, Iori..."'
+  FIN '"Aku bakal... *gasp*... muncrat bareng kamu, Iori..."'
+string_tables/0_001.json::ann_pillow_sex_45
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m really...g-gonna cum..."'
+  FIN '"Aku beneran... b-bakal muncrat..."'
+string_tables/0_001.json::ann_pillow_sex_49
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'made me cum' -> 'bikin aku keluar'"]
+  SRC '"Iori...made me cum..."'
+  FIN '"Iori... bikin aku muncrat..."'
+string_tables/0_001.json::fake_ceremony_sex_030
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Could you...*moan*...just not touch Iori?"'
+  FIN '"Bisakah kamu... *moan*... nggak nyentuh Iori?"'
+string_tables/0_001.json::fake_ceremony_sex_061
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Every thrust...*MOAN..."'
+  FIN '"Tiap tusukan... *MOAN..."'
+string_tables/0_001.json::fake_ceremony_sex_085
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"You look...*moan*...really happy too, Ann..."'
+  FIN '"Kamu kelihatan... *moan*... bahagia banget juga, Ann..."'
+string_tables/0_001.json::fake_ceremony_sex_099
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"...*MOAN*... Hnghhh..."'
+  FIN '"...*MOAN*... Hnghhh..."'
+string_tables/0_001.json::fake_ceremony_sex_106
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m...gonna cum..."'
+  FIN '"Aku... mau muncrat..."'
+string_tables/0_001.json::iori_sleepH_041
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Mmm... *MOAN*... Haaah... Ahh..."'
+  FIN '"Mmm... *MOAN*... Haaah... Ahh..."'
+string_tables/0_001.json::iori_sleepH_046
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m...gonna cum..."'
+  FIN '"Aku... mau muncrat..."'
+string_tables/0_001.json::iori_sleepH_048
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC "As I cum inside her, Iori's body convulses violently, as if she's also reached orgasm."
+  FIN 'Saat aku muncrat di dalamnya, tubuh Iori kejang hebat, seolah dia juga orgasme.'
+string_tables/0_001.json::ann_sleepH_032
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'make me cum' -> 'bikin aku keluar'"]
+  SRC '"Iori\'s...about to make me cum..."'
+  FIN '"Iori...hampir bikin aku muncrat..."'
+string_tables/0_001.json::ann_sleepH_038
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaahh...*moan*..."'
+  FIN '"Haaahh...*moan*..."'
+string_tables/0_001.json::iori_elevatorH_082
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Aaah... Mmmnh...*MOAN*... Haaaah..."'
+  FIN '"Aaah... Mmmnh...*MOAN*... Haaaah..."'
+string_tables/0_001.json::iori_doubleH_021
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'moan' -> 'erangan'", "glosarium: 'let's cum' -> 'keluar bareng'"]
+  SRC '"I want to c-cum with Iori... Let\'s cum...*moan*...together..."'
+  FIN '"Aku pengin m-muncrat bareng Iori... Ayo muncrat...*moan*...barengan..."'
+string_tables/0_001.json::iori_doubleH_024
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC 'The instant I cum inside Iori, both women climax together.'
+  FIN 'Begitu aku muncrat di dalam Iori, kedua wanita itu orgasme bersamaan.'
+string_tables/0_001.json::iori_doubleH_036
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Nnnh...*MOAN*... So intense... Haaaah..."'
+  FIN '"Nnnh...*MOAN*... Kuat banget... Haaaah..."'
+string_tables/0_001.json::iori_doubleH_046
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"...*MOAN*... Hnghhh..."'
+  FIN '"...*MOAN*... Hnghhh..."'
+string_tables/0_001.json::iori_doubleH_050
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'moan' -> 'erangan'", "glosarium: 'let's cum' -> 'keluar bareng'"]
+  SRC '"I want to c-cum with Iori... Let\'s cum...*moan*...together..."'
+  FIN '"Aku pengin m-muncrat bareng Iori... Ayo muncrat...*moan*...barengan..."'
+string_tables/0_001.json::iori_doubleH_053
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC 'The instant I cum inside Ann, both women climax together.'
+  FIN 'Begitu aku muncrat di dalam Ann, kedua wanita itu orgasme bersamaan.'
+string_tables/0_001.json::iori_doubleH_070
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Nnnh...*MOAN*... So intense... Haaaah..."'
+  FIN '"Nnnh...*MOAN*... Kuat banget... Haaaah..."'
+string_tables/0_001.json::iori_doubleH_078
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Iori... Let\'s...*moan*..."'
+  FIN '"Iori... Ayo...*moan*..."'
+string_tables/0_001.json::iori_doubleH_079
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum together' -> 'keluar bareng'"]
+  SRC '"...cum together..."'
+  FIN '"...muncrat bareng..."'
+string_tables/0_001.json::iori_doubleH_106
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaahh...*moan*..."'
+  FIN '"Haaahh...*moan*..."'
+string_tables/0_001.json::iori_doubleH_108
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"Are you gonna cum...?"'
+  FIN '"Kamu mau muncrat...?"'
+string_tables/0_001.json::iori_doubleH_149
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"If you\'re gonna cum, just hurry up and do it..."'
+  FIN '"Kalau mau muncrat, cepetan saja..."'
+string_tables/0_001.json::iori_breastH_012
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"Nngh... Yaaa... Are you gonna cum? Mmm..."'
+  FIN '"Nngh... Yaaa... Mau muncrat? Mmm..."'
+string_tables/0_001.json::iori_footH_005
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaahh...*moan*..."'
+  FIN '"Haaahh...*moan*..."'
+string_tables/0_001.json::iori_trueH_006
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Harder...*moan*..."'
+  FIN '"Lebih keras...*moan*..."'
+string_tables/0_001.json::ann_footH_012
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Ooooo... It\'s getting even harder. You pervert...*moan*..."'
+  FIN '"Ooooo... Makin keras saja. Dasar cabul...*moan*..."'
+string_tables/0_001.json::ann_footH_018
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'want to cum' -> 'pengen keluar'"]
+  SRC '"If you want to cum, just do it..."'
+  FIN '"Kalau mau muncrat, ya muncrat saja..."'
+string_tables/0_001.json::ann_breastH_019
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"Then...just cum already..."'
+  FIN '"Kalau begitu...cepat muncrat saja..."'
+string_tables/0_001.json::ann_trueH_014
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Every thrust...*moan*...is so hard..."'
+  FIN '"Tiap dorongan...*moan*...keras banget..."'
+string_tables/0_001.json::ann_trueH_019
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"...*gasp*... Who said you could cum that much?"'
+  FIN '"...*gasp*... Siapa yang bilang kamu boleh muncrat sebanyak itu?"'
+string_tables/FinalEpisode.json::ting_labH_039
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"I want to collect this data...m-myself...*MOAN*..."'
+  FIN '"Aku mau mengumpulkan data ini...s-sendiri...*MOAN*..."'
+string_tables/FinalEpisode.json::ting_labH_068
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"If you can\'t hold it...just...cum inside me!"'
+  FIN '"Kalau nggak tahan...keluarin...di dalam aku aja!"'
+string_tables/FinalEpisode.json::ting_labH_073
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'"]
+  SRC '"I\'ve waited to cum like that for...s-so long... It was incredible..."'
+  FIN '"Aku udah lama banget nunggu muncrat kayak gitu... B-beneran... Luar biasa..."'
+string_tables/Himari.json::Itsuki_Intro_016
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"And I\'m the only one who knows everyone\'s roles in this department."'
+  FIN '"Dan hanya saya yang tahu peran setiap orang di departemen ini."'
+string_tables/Himari.json::Itsuki_Intro_024
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"So as long as everyone does their job, things will go smoothly." '
+  FIN '"Jadi selama semua menjalankan tugasnya, semuanya akan lancar."'
+string_tables/Himari.json::sofa_revenge_004
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'"]
+  SRC '"Just slipping it in, and...I already feel like I\'m going to cum...!"'
+  FIN '"Baru masuk, dan... aku sudah merasa mau muncrat...!"'
+string_tables/Himari.json::sofa_revenge_046
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Hyaaah! I love it! I love it...so much! *MOAN*..."'
+  FIN '"Hyaaah! Aku suka! Aku suka...sekali! *MOAN*..."'
+string_tables/Himari.json::two_way_mirror_049
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Hyaaaahhhh... It\'s better for everyone...like this...!"'
+  FIN '"Hyaaaahhhh... Ini lebih baik untuk semua...seperti ini...!"'
+string_tables/Himari.json::two_way_mirror_101
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'"]
+  SRC '"I can\'t... I\'m... I\'m going to cum...!!!"'
+  FIN '"Aku tidak kuat... Aku... Aku mau muncrat...!!!"'
+string_tables/Himari.json::two_way_mirror_108
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"The feeling of...being filled up and stretched open...until I cum..."'
+  FIN '"Perasaan...dipenuhi dan diregangkan...sampai aku muncrat..."'
+string_tables/Himari.json::Grifer_security_issue_003
+  IS ["glosarium: 'System' -> 'sistem'"]
+  SRC '"All I can say is that their backend system is absolutely pathetic!"'
+  FIN '"Yang bisa kukatakan, backend mereka benar-benar memprihatinkan!"'
+string_tables/Himari.json::himari_two_sleepH_014
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'"]
+  SRC '"I\'ve barely even moved, and...I already feel like I\'m going to cum!"'
+  FIN '"Belum seberapa kugerakkan, dan...aku sudah merasa mau muncrat!"'
+string_tables/Himari.json::himari_two_sleepH_015
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'urge to cum' -> 'tahan pengen keluar'"]
+  SRC 'I fight the urge to cum, and slowly start thrusting.'
+  FIN 'Aku melawan dorongan buat muncrat, lalu perlahan mulai mendorong.'
+string_tables/Himari.json::himari_two_sleepH_043
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Honey... C-cum inside me..."'
+  FIN '"Sayang... M-muncrat di dalam aku..."'
+string_tables/Himari.json::himari_sleepH_061
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'"]
+  SRC '"I\'ve barely even moved, and...I already feel like I\'m going to cum!"'
+  FIN '"Belum seberapa kugerakkan, dan...aku sudah merasa mau muncrat!"'
+string_tables/Himari.json::himari_sleepH_062
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'urge to cum' -> 'tahan pengen keluar'"]
+  SRC 'I fight the urge to cum, and slowly start thrusting.'
+  FIN 'Aku melawan dorongan buat muncrat, lalu perlahan mulai mendorong.'
+string_tables/Himari.json::himari_sleepH_089
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Honey... C-cum inside me..."'
+  FIN '"Sayang... M-muncrat di dalam aku..."'
+string_tables/Himari.json::himari_elevatorH_017
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gyaaah! ...*moan*..."'
+  FIN '"Gyaaah! ...*moan*..."'
+string_tables/Himari.json::himari_elevatorH_037
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC 'My clone and I cum at the same time, filling both her pretty pink mouth and pussy. Our huge, thick loads drip down both her chin and her thi'
+  FIN 'Aku dan klonku muncrat bersamaan, memenuhi mulut Himari yang merah muda dan memeknya. Semburan tebal kami menetes di dagu dan pahanya.'
+string_tables/Himari.json::himari_elevatorH_058
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gyaaah! ...*moan*..."'
+  FIN '"Gyaaah! ...*moan*..."'
+string_tables/Himari.json::himari_footH_019
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"You can cum...whenever you want... *whimper*..."'
+  FIN '"Kamu boleh muncrat...kapan pun kamu mau... *whimper*..."'
+string_tables/Himari.json::himari_breastH_023
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC "As I'm about to cum, Himari flicks the tip of her tongue against the bulging head of my cock."
+  FIN 'Pas aku hampir muncrat, Himari menyentil ujung lidahnya ke kepala kontolku yang membengkak.'
+string_tables/Himari.json::himari_trueH_015
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"Ngh... Haaah... S-s-so hot... It feels soooooooo good... *MOAN*..."'
+  FIN '"Ngh... Haaah... P-p-panas... Enaknya baaaaaaaaanget... *MOAN*..."'
+string_tables/Himari.json::himari_trueH_018
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"Hyaaah... I\'m about to cum! ...*mooooooan*..."'
+  FIN '"Hyaaah... Aku hampir muncrat! ...*mooooooan*..."'
+string_tables/Himari.json::himari_blowjob_026
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"...*slurp*... Mmmm... Yaaaa... *moan*..."'
+  FIN '"...*slurp*... Mmmm... Yaaaa... *moan*..."'
+string_tables/Himari.json::blind_h_bed_009
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Hyaaah..."'
+  FIN '"*MOAN*... Hyaaah..."'
+string_tables/Himari.json::blind_h_bed_064
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"Honey... I-I\'m about to cum...!"'
+  FIN '"Sayang... A-aku hampir muncrat...!"'
+string_tables/Himari.json::blind_h_bed_073
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'make me cum' -> 'bikin aku keluar'"]
+  SRC '"It\'s bad enough he didn\'t make me cum. He can\'t even cuddle me afterward?"'
+  FIN '"Sudah cukup parah dia nggak bikin aku muncrat. Setelah itu dia bahkan nggak mau memelukku?"'
+string_tables/Himari.json::himari_DIY_037
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"...*MOAN*... Yeahhh... *whimper*..."'
+  FIN '"...*MOAN*... Yeahhh... *whimper*..."'
+string_tables/Ichika.json::Ichika_vibrator_44
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"I couldn\'t help but cum..."'
+  FIN '"Aku nggak bisa nahan buat muncrat..."'
+string_tables/Ichika.json::Ichika_handjob_72
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"I-it\'s been d-dripping with pre-cum...this whole time! Gyah! Ooooh!"'
+  FIN '"I-ini dari tadi...n-netesin cairan...! Gyah! Ooooh!"'
+string_tables/Ichika.json::Ichika_handjob_92
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m gonna cum!"'
+  FIN '"Aku mau muncrat!"'
+string_tables/Ichika.json::Ichika_footjob_54
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"My pantyhose are already stained with your pre-cum..."'
+  FIN '"Stokingku udah kotor kena cairanmu..."'
+string_tables/Ichika.json::Ichika_footjob_57
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"With my own pre-cum as lube, the touch of her pantyhose feels even more intense."'
+  FIN '"Dengan cairanku sendiri jadi pelumas, sentuhan stokingnya jadi makin intens."'
+string_tables/Ichika.json::Ichika_sex_13
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Y-you\'re leaking...s-so much pre-cum... So salty! *gag*..."'
+  FIN '"K-kamu netesin...banyak banget cairan... Asin banget! *gag*..."'
+string_tables/Ichika.json::Ichika_licking_19
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Your pre-cum is leaking all over the place!"'
+  FIN '"Cairanmu netes ke mana-mana!"'
+string_tables/Ichika.json::Ichika_jizz_0
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'want to cum' -> 'pengen keluar'"]
+  SRC '"I know you want to cum...!!!"'
+  FIN '"Aku tahu kamu pengen muncrat...!!!"'
+string_tables/Ichika.json::Ichika_jizz_2
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"*grunt*... I\'m...gonna...CUM!!!" '
+  FIN '"*grunt*... A-aku...mau...MUNCRAT!!!" '
+string_tables/Ichika.json::Ichika_level_5_14
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Hyaaah...."'
+  FIN '"*MOAN*... Hyaaah...."'
+string_tables/Ichika.json::Ichika_level_5_77
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"I\'m about to cum..."'
+  FIN '"Aku mau muncrat..."'
+string_tables/Ichika.json::Ichika_level_5_78
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Can I...cum inside you...?"'
+  FIN '"Boleh...aku muncrat di dalem...?"'
+string_tables/Ichika.json::Ichika_level_5_84
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m really gonna cum... Haaaah..."'
+  FIN '"Aku beneran mau muncrat... Haaaah..."'
+string_tables/Ichika.json::Ichika_level_6_41
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_level_6_43
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *moan* *slurp*..."'
+  FIN '"*lick* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_level_6_80
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Mmm... Cum inside me...!"'
+  FIN '"Mmm... Muncrat di dalem...!"'
+string_tables/Ichika.json::Ichika_level_6_82
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"Let\'s...c-cum...together!"'
+  FIN '"Ayo...m-muncrat...bareng!"'
+string_tables/Ichika.json::Ichika_level_7_16
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gyuuuuuuh... *MOAN*..."'
+  FIN '"Gyuuuuuuh... *MOAN*..."'
+string_tables/Ichika.json::Ichika_level_7_38
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *sluuuurp*..."'
+  FIN '"*lick* *spit* *moan* *sluuuurp*..."'
+string_tables/Ichika.json::Ichika_level_7_54
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Haaah..."'
+  FIN '"*MOAN*... Haaah..."'
+string_tables/Ichika.json::Ichika_level_7_74
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m really gonna cum..."'
+  FIN '"Aku beneran mau muncrat..."'
+string_tables/Ichika.json::Ichika_level_7_75
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'about to cum' -> 'hampir keluar'"]
+  SRC '"You\'re...about to cum too, aren\'t you...?"'
+  FIN '"Kamu...mau muncrat juga, kan...?"'
+string_tables/Ichika.json::Ichika_level_7_86
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"Idiot... Saying my name while...you cum inside me..."'
+  FIN '"Bego... Nyebut nama aku...pas muncrat di dalem aku..."'
+string_tables/Ichika.json::Ichika_level_7_87
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'made me cum' -> 'bikin aku keluar'"]
+  SRC '"You made me cum...s-so hard..."'
+  FIN '"Kamu bikin aku muncrat...k-keras banget..."'
+string_tables/Ichika.json::Ichika_blowjob_41
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Your pre-cum is leaking all over the place!"'
+  FIN '"Cairanmu netes ke mana-mana!"'
+string_tables/Ichika.json::Ichika_blowjob_44
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_51
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_55
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp*..."'
+  FIN '"*lick* *spit* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_57
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*choke* *moan*... Nyaaangh... Gyuuumph! *LIIIIICK* *GULP*..."'
+  FIN '"*choke* *moan*... Nyaaangh... Gyuuumph! *LIIIIICK* *GULP*..."'
+string_tables/Ichika.json::Ichika_blowjob_62
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Y-you\'re leaking...s-so much pre-cum... So salty! *gag*..."'
+  FIN '"K-kamu netesin...banyak banget cairan... Asin banget! *gag*..."'
+string_tables/Ichika.json::Ichika_blowjob_63
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan* *slurp* *LICK* *KISS* *SUUUUUCK*..."'
+  FIN '"*moan* *slurp* *LICK* *KISS* *SUUUUUCK*..."'
+string_tables/Ichika.json::Ichika_blowjob_72
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_76
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN* *MOOOOOAN* *SMACK* *LICK* *SLUUUUURP*..."'
+  FIN '"*MOAN* *MOOOOOAN* *SMACK* *LICK* *SLUUUUURP*..."'
+string_tables/Ichika.json::Ichika_blowjob_78
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp*..."'
+  FIN '"*lick* *spit* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_81
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*SUCKKKK* *SLUUUURP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+  FIN '"*SUCKKKK* *SLUUUURP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+string_tables/Ichika.json::Ichika_blowjob_84
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp*..."'
+  FIN '"*lick* *spit* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_86
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_90
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'want to cum' -> 'pengen keluar'"]
+  SRC '"I know you want to cum...!!!"'
+  FIN '"Aku tahu kamu pengen muncrat...!!!"'
+string_tables/Ichika.json::Ichika_blowjob_92
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"*grunt*... I\'m...gonna...CUM!!!"'
+  FIN '"*grunt*... A-aku...mau...MUNCRAT!!!"'
+string_tables/Ichika.json::Ichika_blowjob_total_41
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Your pre-cum is leaking all over the place!"'
+  FIN '"Cairanmu netes ke mana-mana!"'
+string_tables/Ichika.json::Ichika_blowjob_total_44
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_51
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_55
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp*..."'
+  FIN '"*lick* *spit* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_57
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*choke* *moan*... Nyaaangh... Gyuuumph! *LIIIIICK* *GULP*..."'
+  FIN '"*choke* *moan*... Nyaaangh... Gyuuumph! *LIIIIICK* *GULP*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_62
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'pre-cum' -> 'cairan pra-mani'"]
+  SRC '"Y-you\'re leaking...s-so much pre-cum... So salty! *gag*..."'
+  FIN '"K-kamu netesin...banyak banget cairan... Asin banget! *gag*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_63
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan* *slurp* *LICK* *KISS* *SUUUUUCK*..."'
+  FIN '"*moan* *slurp* *LICK* *KISS* *SUUUUUCK*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_72
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_76
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN* *MOOOOOAN* *SMACK* *LICK* *SLUUUUURP*..."'
+  FIN '"*MOAN* *MOOOOOAN* *SMACK* *LICK* *SLUUUUURP*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_78
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp*..."'
+  FIN '"*lick* *spit* *moan* *slurp*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_81
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*SUCKKKK* *SLUUUURP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+  FIN '"*SUCKKKK* *SLUUUURP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_83
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Ichika.json::Ichika_blowjob_total_85
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'to cum' -> 'keluar'", "glosarium: 'want to cum' -> 'pengen keluar'"]
+  SRC '"I know you want to cum...!!!"'
+  FIN '"Aku tahu kamu pengen muncrat...!!!"'
+string_tables/Ichika.json::Ichika_blowjob_total_87
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"*grunt*... I\'m...gonna...CUM!!!" '
+  FIN '"*grunt*... A-aku...mau...MUNCRAT!!!" '
+string_tables/Item.json::item_ItsukiUnderWear_desc
+  IS ["glosarium: 'lingerie' -> 'lingerie'"]
+  SRC 'A set of lingerie with a faint fragrance.'
+  FIN 'Set lingeri dengan wangi samar.'
+string_tables/Keyword.json::Key_SGSecuritySystem
+  IS ["glosarium: 'System' -> 'sistem'", "glosarium: 'Access Control System' -> 'Sistem Kontrol Akses'"]
+  SRC 'The room\'s access control uses the <style="iKey">SG Access Control System</style>'
+  FIN 'Kontrol akses kamar ini pakai <style="iKey">SG Access Control System</style>'
+string_tables/Messenger.json::101002
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC "The system added {ProtagonistName}. Everyone welcome {ProtagonistName}. Starting today, he's part of our team"
+  FIN 'Sistem menambahkan {ProtagonistName}. Semua sambut {ProtagonistName}. Mulai hari ini, dia bagian dari tim kita'
+string_tables/Messenger.json::101003a
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC "Hi, everyone. I'm {ProtagonistName}, the new hire. Nice to meet you!"
+  FIN 'Hai semua. Aku {ProtagonistName}, karyawan baru. Salam kenal!'
+string_tables/Messenger.json::201006
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC 'And everyone still wants to work here?'
+  FIN 'Dan orang-orang masih mau kerja di sini?'
+string_tables/PromotionParty.json::promotion_016
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Let me say a few words. {ProtagonistName} earned a promotion in record time and has set an example for us all. Keep working hard, everyone!'
+  FIN '"Izinkan aku bicara sebentar. {ProtagonistName} mendapat promosi dalam waktu singkat dan jadi teladan buat kita semua. Kerja keras terus, se'
+string_tables/PromotionParty.json::promotion_009
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Thank you, everyone. I couldn\'t have done it without all your support."'
+  FIN '"Terima kasih, semuanya. Aku tidak akan bisa tanpa dukungan kalian semua."'
+string_tables/Rin.json::rin_friday_meeting_004
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Everyone! Listen to me while you dig in."'
+  FIN '"Semuanya! Dengar aku sambil makan."'
+string_tables/Rin.json::rin_sale_competition_prologue_001
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Welcome everyone, to this year\'s sales competition. I\'m your head judge, Ting Ting."'
+  FIN '"Selamat datang semua, di kompetisi penjualan tahun ini. Aku ketua jurimu, Ting Ting."'
+string_tables/Rin.json::rin_sale_competition_prologue_011
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"I\'m sure everyone is very eager to start."'
+  FIN '"Aku yakin semua sudah tidak sabar untuk mulai."'
+string_tables/Rin.json::rin_sale_competitionfinal_072
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Everyone, please wait a moment. This soup still needs some \'seasoning.\'"'
+  FIN '"Semua, tunggu sebentar. Sup ini masih perlu \'bumbu\'."'
+string_tables/Rin.json::rin_sale_competitionfinal_077
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"This soup is called \'Yin-Yang Delta\'. Everyone, please enjoy!"'
+  FIN '"Sup ini namanya \'Yin-Yang Delta\'. Silakan nikmati, semuanya!"'
+string_tables/Rin.json::rin_sale_competitionfinal_081
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC 'I obviously join everyone in tasting it.'
+  FIN 'Aku tentu ikut mencicipinya bersama yang lain.'
+string_tables/Rin.json::rin_sale_competitionfinal_087
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC 'After everyone finishes drinking, the water level in the "delta" drops. This makes everyone even more excited.'
+  FIN 'Setelah semua selesai minum, permukaan air di "delta" turun. Ini bikin semua makin heboh.'
+string_tables/Rin.json::rin_sale_competitionfinal_099
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Thank you everyone for your support!"'
+  FIN '"Terima kasih atas dukungan kalian semua!"'
+string_tables/Rin.json::water_cleanse_017
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*Moan*... It\'s so fucking deep..."'
+  FIN '"*Moan*... Dalem banget bangsat..."'
+string_tables/Rin.json::water_cleanse_026
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Yeahhh...."'
+  FIN '"*MOAN*... Yeahhh...."'
+string_tables/Rin.json::water_cleanse_060
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... That feels so fucking goooood!!!"'
+  FIN '"*MOAN*... Enak banget bangsat!!!"'
+string_tables/Rin.json::water_cleanse_071
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Haaah...."'
+  FIN '"*MOAN*... Haaah...."'
+string_tables/Rin.json::water_cleanse_077
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"I\'m gonna...c-cum..."'
+  FIN '"Aku mau... m-muncrat..."'
+string_tables/Rin.json::meeting_room_bj_007
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*kiss* *suck* *slurp* *moan* *lick*..."'
+  FIN '"*kiss* *suck* *slurp* *moan* *lick*..."'
+string_tables/Rin.json::meeting_room_bj_011
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp* *giggle*..."'
+  FIN '"*lick* *spit* *moan* *slurp* *giggle*..."'
+string_tables/Rin.json::meeting_room_bj_015
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Mmmm... *slurp* *moan* *lick* *SLURRPP*..."'
+  FIN '"Mmmm... *slurp* *moan* *lick* *SLURRPP*..."'
+string_tables/Rin.json::meeting_room_bj_020
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*choke* *moan* *LICKKK* *GULP*..."'
+  FIN '"*choke* *moan* *LICKKK* *GULP*..."'
+string_tables/Rin.json::meeting_room_bj_034
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan* *slurp* *LICK* *KISS* *SUCCKK*..."'
+  FIN '"*moan* *slurp* *LICK* *KISS* *SUCCKK*..."'
+string_tables/Rin.json::meeting_room_bj_067
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*KISS* *SLURP* *GULP* *SMACK* *MOAN* *SLURPP*..."'
+  FIN '"*KISS* *SLURP* *GULP* *SMACK* *MOAN* *SLURPP*..."'
+string_tables/Rin.json::meeting_room_bj_070
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN* *SUCK* *KISS* *SLURP* *GAG* *SPIT*..."'
+  FIN '"*MOAN* *SUCK* *KISS* *SLURP* *GAG* *SPIT*..."'
+string_tables/Rin.json::meeting_room_bj_072
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*SUCKKKK* *SLURRRP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+  FIN '"*SUCKKKK* *SLURRRP* *MOAN* *KISS* *CHOKE* *GAG*..."'
+string_tables/Rin.json::meeting_room_bj_073
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN* *MOANNNN* *SMACK* *LICK* *SLURPPP*...."'
+  FIN '"*MOAN* *MOANNNN* *SMACK* *LICK* *SLURPPP*...."'
+string_tables/Rin.json::meeting_room_bj_075
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*lick* *spit* *moan* *slurp* *giggle*..."'
+  FIN '"*lick* *spit* *moan* *slurp* *giggle*..."'
+string_tables/Rin.json::meeting_room_bj_089
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Everyone! Look at Miss Nakano!"'
+  FIN '"Semua! Lihat Bu Nakano!"'
+string_tables/Rin.json::meeting_room_bj_092
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Everyone, please, let\'s show Miss Nakano just how much we support her!"'
+  FIN '"Semua, ayo kita tunjukkan betapa besar dukungan kita buat Bu Nakano!"'
+string_tables/Rin.json::meeting_room_bj_094
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Please, everyone, remember Miss Nakano\'s actions today and look to her as an example."'
+  FIN '"Semua, ingatlah tindakan Bu Nakano hari ini dan jadikan dia contoh."'
+string_tables/Rin.json::life_connection_018
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan*... Aaaaaah..."'
+  FIN '"*moan*... Aaaaaah..."'
+string_tables/Rin.json::life_connection_021
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"*MOAN*... Haaah...."'
+  FIN '"*MOAN*... Haaah...."'
+string_tables/Rin.json::life_connection_028
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"You can\'t take advantage of Mommy while she\'s having sex...*moan*..."'
+  FIN '"Kamu nggak boleh manfaatkan Mommy waktu dia lagi berhubungan...*moan*..."'
+string_tables/Rin.json::life_connection_036
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Haaahh...*moan*..."'
+  FIN '"Haaahh...*moan*..."'
+string_tables/Rin.json::life_connection_048
+  IS ["glosarium: 'moan' -> 'erangan'"]
+  SRC '"*moan*... Right now, Mommy..."'
+  FIN '"*moan*... Sekarang, Mommy..."'
+string_tables/Rin.json::life_connection_082
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'moan' -> 'erangan'"]
+  SRC '"I could cum at any...*moan*...second..."'
+  FIN '"Aku bisa muncrat kapan... *moan*... saja..."'
+string_tables/Rin.json::life_connection_083
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I-I\'m...gonna cum too..."'
+  FIN '"A-aku... mau muncrat juga..."'
+string_tables/Rin.json::rin_water_unwife_cleanse_hint_000
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC 'Seems like everyone has their own desires. If only I knew how to control this toy...'
+  FIN 'Kayaknya tiap orang punya hasratnya sendiri. Coba saja aku tahu cara mengendalikan mainan ini...'
+string_tables/Rin.json::rin_elevatorH_039
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"A stranger is...m-making me...cum...!"'
+  FIN '"Orang asing... b-bikin aku... muncrat...!"'
+string_tables/Rin.json::rin_elevatorH_078
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"A stranger is...making me...cum...!"'
+  FIN '"Orang asing... bikin aku... muncrat...!"'
+string_tables/Rin.json::rin_footH_003
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gyhhh... *moan*..."'
+  FIN '"Gyhhh... *moan*..."'
+string_tables/Rin.json::rin_breastH_013
+  IS ['masih sama dengan teks sumber (belum diterjemahkan)', "glosarium: 'moan' -> 'erangan'"]
+  SRC '"Gyuuuuh... *MOAN*..."'
+  FIN '"Gyuuuuh... *MOAN*..."'
+string_tables/Rin.json::rin_breastH_021
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"D-do you want to...c-cum?"'
+  FIN '"K-kamu mau... m-muncrat?"'
+string_tables/Rin.json::rin_trueH_019
+  IS ["glosarium: 'cum' -> 'mani'"]
+  SRC '"Gyaah...! Hyaaaah... I\'m going to...c-cum!"'
+  FIN '"Gyaah...! Hyaaaah... Aku mau... m-muncrat!"'
+string_tables/Rin.json::rin_sleepH_034
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'gonna cum' -> 'mau keluar'"]
+  SRC '"I\'m gonna cum! MEOOOOOW...!!!"'
+  FIN '"Aku mau muncrat! MEOOOOOW...!!!"'
+string_tables/Rin.json::rin_sleepH_040
+  IS ["glosarium: 'cum' -> 'mani'", "glosarium: 'cum inside' -> 'keluar di dalam'"]
+  SRC '"C-cum inside me...!"'
+  FIN '"M-muncrat di dalam aku...!"'
+string_tables/Rin.json::rin_sale_competition_talk_004
+  IS ["glosarium: 'Everyone' -> 'semua orang'"]
+  SRC '"Let\'s go check out what everyone\'s come up with."'
+  FIN '"Ayo lihat apa yang sudah orang-orang buat."'
+string_tables/Tasks.json::Task_Daily_13_Content
+  IS ["glosarium: 'System' -> 'sistem'", "glosarium: 'Access Control System' -> 'Sistem Kontrol Akses'"]
+  SRC 'In which month was the SG Access Control System released?'
+  FIN 'Bulan berapa SG Access Control System dirilis?'
+string_tables/UI.json::Contract_Content_2-4
+  IS ["glosarium: 'System' -> 'sistem'"]
+  SRC 'To ensure corporate information security, all employees are subject to a mandatory residential system, except for medical needs or essential'
+  FIN 'Demi keamanan informasi perusahaan, semua karyawan wajib tinggal di asrama, kecuali untuk keperluan medis atau tugas penting.'
+string_tables/Web.json::PetButton_content
+  IS ["glosarium: 'pet buttons' -> 'tombol hewan'"]
+  SRC 'Let your pet find their voice with Joja Pet Buttons! Our custom recording feature lets you save your own voice—record phrases like "Dinner t'
+  FIN 'Biarkan hewanmu menemukan suaranya dengan Joja Pet Buttons! Fitur rekam khusus memungkinkanmu menyimpan suaramu sendiri—rekam frasa seperti '
+string_tables/Web.json::webpage_SQLInjection_mainContent
+  IS ["glosarium: 'SG Access Control System' -> 'SG Access Control System'"]
+  SRC 'Recently, the well-known hacker website "Hacker\'s Gate" claimed to have launched a stealth attack against the widely used SG access control '
+  FIN 'Baru-baru ini, situs peretas terkenal "Hacker\'s Gate" mengklaim telah melancarkan serangan senyap ke sistem kontrol akses SG yang banyak dip'
+string_tables/Web.json::webpage_MBTI_ESTJ-info
+  IS ["glosarium: 'Manager' -> 'Manajer'"]
+  SRC 'ESTJ (General Manager) personalities are outgoing, practical, rational, and decisive. They are classic defenders of order, focused on effici'
+  FIN 'Kepribadian ESTJ (General Manager) itu terbuka, praktis, rasional, dan tegas. Mereka pembela ketertiban yang klasik, fokus pada efisiensi, d'
+string_tables/Web.json::WanJian_Specialist_Day5_content
+  IS ["glosarium: 'Lunch Lady' -> 'Lunch Lady'"]
+  SRC "The System assigned me a role.\nI'm now the cafeteria lunch lady.\nThere was no room for negotiation.\nNo explanation given.\nThere was a single"
+  FIN 'Sistem memberiku peran.\nSekarang aku jadi juru masak kantin.\nTak ada ruang negosiasi.\nTak ada penjelasan.\nAda satu catatan tertempel:\n"Kamu '
+string_tables/Web.json::WanJian_Specialist_Day82_content
+  IS ["glosarium: 'Lunch Lady' -> 'Lunch Lady'"]
+  SRC "Every day, I repeat the same routine. I cook, and I serve meals. I'm constantly overhearing workplace gossip. People seem less guarded with "
+  FIN 'Tiap hari aku mengulangi rutinitas yang sama. Aku memasak, dan aku menyajikan makanan. Aku terus-menerus menguping gosip kantor. Orang-orang'
+string_tables/Web.json::mysteries_aunt_description
+  IS ["glosarium: 'Lunch Lady' -> 'Lunch Lady'", "glosarium: 'Everyone' -> 'semua orang'"]
+  SRC "A lunch lady in the Yorozumi cafeteria always greets people with a warm smile, but she can't stand anyone bringing up her age. They say some"
+  FIN 'Seorang pelayan kantin di kantin Yorozumi selalu menyapa orang dengan senyum hangat, tapi dia nggak tahan kalau ada yang menyinggung umurnya'
+string_tables/Web.json::mysteries_aunt_sentence_9
+  IS ["glosarium: 'Lunch Lady' -> 'Lunch Lady'"]
+  SRC "The lunch lady's name is [[0]]."
+  FIN 'Nama pelayan kantin itu [[0]].'

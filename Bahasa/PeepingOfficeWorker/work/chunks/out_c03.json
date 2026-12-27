@@ -1,0 +1,804 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_6",
+   "text": "\"Terserah. Kamu ikut atau nggak? Kalau kamu gak mau pergi, aku pergi sendiri!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_7",
+   "text": "\"Iori... Aku...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_8",
+   "text": "\"Kenapa, Iori?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_10",
+   "text": "\"Aku mau jenguk ayahku di rumah sakit. Kamu mau ikut?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_11",
+   "text": "\"Tentu saja.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_12",
+   "text": "\"Oke, ayo.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_Ann_Fight_13",
+   "text": "Iori!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_0",
+   "text": "Kami masuk ke ruang rumah sakit yang remang. Monitor di mana-mana, mengeluarkan bunyi bip dengan jeda tak teratur. Ayahnya terbaring tenang di ranjang dengan mata tertutup, bernapas lemah tapi teratur."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_1",
+   "text": "\"Ayah... Aku di sini.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_2",
+   "text": "\"...Ayah bakal sembuh, kan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_3",
+   "text": "Bahunya sedikit bergetar saat ujung jarinya mengencang. Air mata jatuh diam-diam di punggung tangan ayahnya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_4",
+   "text": "Aku berjalan di sampingnya dan dengan lembut menggenggam tangannya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_5",
+   "text": "\"Dia pasti mengerti.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_6",
+   "text": "Ayahnya masih gak menunjukkan reaksi, tapi napasnya tetap teratur."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_7",
+   "text": "\"Ayah, aku akan menemanimu selamanya... Jadi tolong bangun, ya?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_8",
+   "text": "\"Dan aku juga akan menemanimu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_9",
+   "text": "Iori menoleh ke arahku, cahaya lembut berkedip di matanya. Dia mengangguk pelan, lalu senyum tipis muncul di sudut bibirnya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_10",
+   "text": "\"...Terima kasih.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_11",
+   "text": "Dia menunduk. Tangannya terkuncup erat di pangkuan. Setelah beberapa detik hening, akhirnya dia bicara."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_12",
+   "text": "\"Terima kasih sudah menemaniku hari ini.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_13",
+   "text": "Mengangkat kepala, pandangannya melayang ke dinding di seberang ruangan. Matanya terlihat kosong dan jauh, seperti sedang mengulang kenangan lama."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_14",
+   "text": "\"Dulu dia sehat banget. Hampir gak pernah sakit. Lalu suatu hari sepulang kerja, dia pulang bilang agak pusing. Aku bahkan bercanda mungkin dia mulai tua, tapi kemudian...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_15",
+   "text": "\"Keesokan paginya...aku menemukannya tergeletak di dapur, gak sadarkan diri. Aku begitu ketakutan sampai hampir gak bisa menjerit. Setelah kami membawanya ke rumah sakit, dokter bilang itu pendarahan otak...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_17",
+   "text": "\"Dia langsung masuk ruang intensif. Kondisinya memburuk cepat, dan dokter bahkan bilang dia mungkin...gak akan bangun lagi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_18",
+   "text": "\"Waktu itu, aku benar-benar merasa akan kehilangan dia...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_19",
+   "text": "\"Lalu...Pemimpin Tertinggi mendekatiku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_20",
+   "text": "\"Pemimpin Tertinggi?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_21",
+   "text": "\"Ya... Tapi secara teknis, dia gak datang sendiri. Dia bicara padaku lewat Ann.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_22",
+   "text": "\"Dia bilang kalau aku mau menyelamatkan ayahku, aku harus jadi 'suster suci' dan melakukan ritual untuk menyembuhkannya. Pakai kekuatan spiritual atau apa gitu...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_23",
+   "text": "\"Waktu itu aku gak bisa berpikir jernih. Aku rela mencoba apa pun.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_24",
+   "text": "\"Jadi aku ikut ritual yang, ehm, aneh banget ini.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_25",
+   "text": "\"Ritual seperti apa?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_26",
+   "text": "\"Aku...gak bisa bicara soal itu. Tapi intinya, dia benar-benar bangun.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_27",
+   "text": "\"Luar biasa!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_28",
+   "text": "\"Saat bangun, dia melihatku, memanggil namaku, dan bertanya kenapa aku kelihatan capek banget... Saat itu, jujur aku pikir semuanya sudah berakhir.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_29",
+   "text": "\"...Terus apa yang terjadi?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_30",
+   "text": "Dia menunduk, suaranya sedikit bergetar."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_31",
+   "text": "\"Tapi...itu cuma bertahan beberapa menit. Setelah beberapa kalimat, dia tiba-tiba hilang kesadaran lagi...dan gak pernah bangun setelah itu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_32",
+   "text": "\"Pemimpin Tertinggi bilang kekuatan ritualnya gak permanen...tapi kalau aku bisa menyelesaikan ritual terakhir, dia mungkin bangun selamanya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_33",
+   "text": "\"Jadi itu sebabnya kamu... Aku paham.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_34",
+   "text": "\"Tapi sebenarnya kapan 'ritual terakhir' itu harus terjadi?!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_35",
+   "text": "\"Tiap kali aku melakukannya, itu cuma bikin aku makin cemas.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_36",
+   "text": "\"Tapi aku terlalu takut buat ambil risiko. Bagaimana kalau aku berhenti datang, dan dia gak pernah bangun?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_37",
+   "text": "\"Saat waktu ritualnya akhirnya bentrok dengan jadwal jengukku... Aku mengambil keputusan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_38",
+   "text": "Ekspresinya dalam saat menatapku."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_39",
+   "text": "\"Bukan... Mungkin karena kamu juga ada di sana.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_40",
+   "text": "\"Daripada menunggu 'mukjizat' ini terjadi, aku lebih memilih menemani ayahku saat dia paling membutuhkanku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_41",
+   "text": "\"Kamu sudah melakukan cukup banyak.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_42",
+   "text": "Dia membeku sejenak dan menatapku."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_43",
+   "text": "\"Kamu sudah berkorban banyak untuknya. Kamu harus menanggung beban berat. Gak ada yang berhak meminta lebih darimu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_44",
+   "text": "Mata Iori bergetar tipis. Bibirnya bergetar sebelum dia menunduk lagi, air mata mengalir di pipinya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_45",
+   "text": "\"Tapi...aku benar-benar gak tahu apa yang kulakukan ini benar...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_46",
+   "text": "\"Gak ada yang tahu jawabannya. Tapi aku tahu ini... Kalau dia bangun, orang yang paling ingin dia lihat pasti kamu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_47",
+   "text": "\"Kamu memilih bertahan di sisinya. Itu lebih berarti dari apa pun, dan itu datang dari hati.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_48",
+   "text": "\"...Ya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_49",
+   "text": "Aku dengan lembut menyeka air mata di wajahnya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_50",
+   "text": "Saat dia menatapku, aku melihat kerapuhan dan rasa syukur berkilau di matanya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_52",
+   "text": "\"Sama-sama.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_53",
+   "text": "Aku tertawa kecil saat mata kami bertemu."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_54",
+   "text": "Ekspresinya melunak, dan aku melihat cahaya tipis harapan berkedip di dalam dirinya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_55",
+   "text": "Napasnya makin lembut dan teratur, matanya perlahan melayang ke bibirku."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_56",
+   "text": "Aku menggenggam tangannya sedikit lebih erat."
+  },
+  {
+   "id": "string_tables/0_001.json::1_iori_seedad_57",
+   "text": "Wajahnya perlahan mendekat, napas kami bertaut saat udara jadi sunyi dan hening."
+  },
+  {
+   "id": "string_tables/0_001.json::iori_can_touch",
+   "text": "\"Nanti ada yang lihat kita...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_1",
+   "text": "Iori...kamu masih marah?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_2",
+   "text": "Akhirnya aku sadar sesuatu"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_3",
+   "text": "Kamu terus bilang ayahku akan membaik setelah ritual terakhir"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_4",
+   "text": "Tapi selain lima menit pertama itu..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_5",
+   "text": "...dia gak pernah membuka mata lagi"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_6",
+   "text": "Pemimpin Tertinggi gak pernah berniat menyembuhkan ayahku"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_7",
+   "text": "G-gak... Itu gak benar! Waktunya memang belum datang"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_8",
+   "text": "Aku muak dengar itu!"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_9",
+   "text": "Ngobrol sama aku kalau ada yang benar-benar terjadi"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_10",
+   "text": "Soal omong kosong \"suster suci\" ini, biar orang lain aja yang lakukan"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_11",
+   "text": "Iori, aku sahabatmu. Kamu gak serius mikir aku akan menyakitimu, kan?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_12",
+   "text": "Kamu bukan __VAR_0__temanku__VAR_1__. Teman sejati ada saat aku paling membutuhkannya"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Iori_fight_Ann_TeaRoom_13",
+   "text": "Selamat tinggal"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_1",
+   "text": "Iori..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_2",
+   "text": "Gimana semua bisa jadi begini..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_3",
+   "text": "Aku cuma ingin bersamamu selamanya"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_4",
+   "text": "Kalau kamu pergi, hidupku gak berarti apa-apa..."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_5",
+   "text": "(Placeholder: Tambahkan efek suara dan visual bilah yang mengiris daging.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_6",
+   "text": "Ann terbaring diam di bak mandi berisi cairan merah, satu lengannya menggantung di tepi sementara darah mengalir dari pergelangannya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_7",
+   "text": "\"Bangsat! Aku harus bawa Ann ke rumah sakit!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_Ann_Suicide_8",
+   "text": "Bawa dia ke rumah sakit"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_0",
+   "text": "Syukurlah, setelah Ann dilarikan ke rumah sakit, kondisinya perlahan membaik."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_1",
+   "text": "Namun, karena anemia berat dan depresi mayor, dia harus tetap dirawat untuk observasi."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_2",
+   "text": "Ann sadar, tapi nyawa di matanya sudah hilang."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_4",
+   "text": "\"Ehm... Kamu gak apa-apa?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_6",
+   "text": "\"Kamu gak mau tanya gimana aku bisa masuk kamarmu?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_8",
+   "text": "Sepertinya kondisi mental Ann sangat buruk sampai dia gak menanggapi siapa pun."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_9",
+   "text": "\"Mungkin aku harus bawakan sesuatu yang bisa memancing reaksi.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_sick_10",
+   "text": "\"...Mungkin ada sesuatu di kamar Ann yang bisa menghiburnya\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_getPillow_0",
+   "text": "\"Ini...?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_getPillow_1",
+   "text": "\"Aku ingat Ann bilang ini barang paling berharganya\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_getPillow_2",
+   "text": "Bawa bantal tubuh itu ke rumah sakit untuk Ann?"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_0",
+   "text": "Setelah aku memberikan bantal tubuh itu ke Ann, cahaya perlahan kembali ke matanya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_1",
+   "text": "Dia sepertinya mengenang semua memori yang dia bagi dengan Iori."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_2",
+   "text": "Saat menatap wajah Iori yang tercetak di bantal itu, akhirnya dia jebol juga."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_3_Temp",
+   "text": "(CG Ann menangis)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_3",
+   "text": "\"Maaf... Maafkan aku!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_4",
+   "text": "Ann mendekap bantal tubuh itu dan meledak dalam isak tangis."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_5",
+   "text": "Dia terus meminta maaf,"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_6",
+   "text": "mengucapkan maaf berulang-ulang."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_7",
+   "text": "Seperti dia berusaha membuang setiap ons hal negatif yang selama ini dia bawa."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_8",
+   "text": "Tangisnya bikin kata-katanya terputus dan tergesa, kalimatnya sesekali tersela batuk."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_9",
+   "text": "Aku berdiri diam di sampingnya saat dia memproses emosinya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_10",
+   "text": "Suara isak tangisnya dan bunyi bip monitor yang teratur bergema pelan di ruangan."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_11",
+   "text": "Akhirnya, dia mulai tenang."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_recover_12",
+   "text": "\"Kamu gak apa-apa?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_0",
+   "text": "Dia berbalik dan menatapku dengan tatapan tajam."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_1",
+   "text": "\"Aku buruk banget.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_2",
+   "text": "\"Gimana kamu bisa masuk kamarku?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_3",
+   "text": "\"...Terserah. Lagian kamu juga gak akan bilang. Seberapa banyak yang kamu tahu?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_4",
+   "text": "\"Aku tahu semua yang perlu kuketahui. Termasuk soal Perkumpulan Suster Suci.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_5",
+   "text": "\"Kenapa kamu membius ayah Iori?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_6",
+   "text": "Sekilas keraguan melintas di matanya. Dia perlahan mendekap bantal tubuh itu lebih erat dan bicara pelan."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_7",
+   "text": "\"Semua yang kulakukan demi Iori.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_8",
+   "text": "\"Kamu tahu, dulu kami kerja bareng, nongkrong, dan ngobrol di ruang istirahat.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_9",
+   "text": "\"Dia baik banget. Dia memperlakukan semua orang dengan baik... Tapi aku ingin lebih dari sekadar teman baik.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_10",
+   "text": "\"Aku menginginkannya. Aku ingin menciumnya, tidur di sampingnya...dan menikmati tubuh telanjangnya menyentuh tubuhku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_11",
+   "text": "\"Jadi aku butuh...kesempatan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_12",
+   "text": "\"Saat itulah Pemimpin Tertinggi muncul dan menceritakan rencananya. Dia ingin kami jadi Suster Suci.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_13",
+   "text": "\"Aku kenal dia luar dalam. Dia akan melakukan apa pun untuk menyelamatkan ayahnya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_14",
+   "text": "\"Ritual itu satu-satunya pilihan kami. Dan itu butuh dua orang.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_15",
+   "text": "\"Jelas itu palsu. Ritualnya cuma kedok untuk memproduksi 'air suci.'\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_16",
+   "text": "\"Aku dapat tubuh Iori, Pemimpin Tertinggi jadi kaya dari menjual air suci, dan Iori dapat dukungan emosional yang dia butuhkan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_17",
+   "text": "\"Seharusnya ini menang untuk kita bertiga...sampai kamu merusak semuanya.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_18",
+   "text": "\"I-itu gila... Itu benar-benar psikopat!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_19",
+   "text": "\"Apa?! Lihat siapa yang bicara. Kamu juga bukan orang suci, kan? Intuisiku selalu benar.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_20",
+   "text": "\"Hm... Kalau gitu, gimana kalau kita kerja sama?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_21",
+   "text": "\"Kerja sama? Aku bahkan gak peduli hidup atau mati. Apa yang bisa kamu tawarkan padaku?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_22",
+   "text": "\"Aku bisa bikin Iori berbaikan denganmu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_23",
+   "text": "Raut kaget murni melintas di wajah Ann sebelum dia cepat memaksa diri mengendalikan ekspresinya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_24",
+   "text": "\"Dan kenapa aku harus percaya kamu?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_25",
+   "text": "\"Anggap saja aku cukup percaya diri dengan kemampuanku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_26",
+   "text": "\"Lagipula, kamu udah gak punya apa pun untuk hilang, kan?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_27",
+   "text": "\"Kamu dapat apa dari ini?\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_28",
+   "text": "Masih waspada, dia mendesakku dengan hati-hati."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_29",
+   "text": "Aku menyesuaikan kacamataku dan melirik ikatan longgar yang menahan gaun rumah sakitnya. Senyum tipis melintas di wajahku."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_30",
+   "text": "Ann sedikit menggigil karena niat jahat yang jelas tersembunyi di senyum itu."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_31",
+   "text": "\"Kamu dan aku menginginkan hal yang sama.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_32",
+   "text": "\"Tapi sebelum membantumu, aku perlu ambil 'uang muka' sedikit.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_33",
+   "text": "\"Mesum.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_34",
+   "text": "\"Dari mulutmu sendiri, lucu banget.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_36",
+   "text": "Setelah hening lama, akhirnya dia memutuskan dan perlahan melepas pakaiannya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_37",
+   "text": "\"Cepat. Nanti dokter datang buat memeriksaku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_38",
+   "text": "(Deskripsikan adegan seks di ranjang rumah sakit) (HCG)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_39",
+   "text": "(Deskripsikan Ann merasa lebih nikmat daripada saat coli atau seks lesbian. Ini jauh lebih nikmat dari bayangannya.)"
+  },
+  {
+   "id": "string_tables/0_001.json::1_ann_firstsex_40",
+   "text": "(Setelah orgasme, deskripsikan Ann terbaring lemas sambil menanyakan soal berbaikan dengan Iori. Sebutkan kalimat yang selalu Ann pakai: \"Waktunya memang belum datang.\")"
+  },
+  {
+   "id": "string_tables/0_001.json::ann_can_touch",
+   "text": "\"Keparat. Jaga tanganmu.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_0",
+   "text": "Aku berdiri di panggung tengah."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_1",
+   "text": "Jubah Pemimpin Tertinggi menutupi wajah dan sosokku sepenuhnya, dan pengubah suara membuat suaraku kosong dan gak bisa dikenali."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_2",
+   "text": "Ini pasti berhasil."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_3",
+   "text": "Dari panggung, aku melihat Iori dan Ann berdoa di bawah."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_4",
+   "text": "Mereka pakai baju biarawati, tapi itu mungkin hal paling tidak suci yang pernah kulihat."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_5",
+   "text": "Seperti anak domba yang dengan sadar dibawa ke altar,"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_6",
+   "text": "gak satu pun dari mereka bicara."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_7",
+   "text": "Ketegangan di udara terasa mencekik,"
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_8",
+   "text": "dan keringat mengumpul di dahi dan telapak tanganku."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_9",
+   "text": "Cuma membayangkan apa yang akan kami lakukan bikin darah langsung mengalir ke selangkanganku."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_10",
+   "text": "Tidak, belum. Aku gak boleh mulai menyeringai sekarang. Waktunya tampil."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_11",
+   "text": "\"...*A-hem*...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_12",
+   "text": "Seluruh aula langsung hening begitu mereka mendengar batukku."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_13",
+   "text": "\"Hari ini adalah hari yang sangat penting.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_14",
+   "text": "\"Suster Suci telah berdiri di hadapan kita semua, menyaksikan mukjizat yang tak terhitung.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_15",
+   "text": "\"Hanya berkat berkat dan belas kasih mereka, Perkumpulan Suster Suci masih ada hari ini.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_16",
+   "text": "\"Dan kini, perwujudan keilahian feminin merindukan mukjizatnya sendiri.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_17",
+   "text": "Iori sedikit mengetatkan bibirnya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_18",
+   "text": "Rasa menanti di matanya gak bisa disembunyikan."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_19",
+   "text": "Aku menaikkan suaraku."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_20",
+   "text": "\"Namun tetap saja...waktunya belum datang!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_21",
+   "text": "\"Energi yang dibutuhkan untuk membaptis seorang Suster Suci jauh melebihi pendosa biasa!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_22",
+   "text": "Kerumunan langsung gaduh kebingungan."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_23",
+   "text": "Iori tanpa sadar mengangkat kepala dan menatap ke panggung."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_24",
+   "text": "\"'Waktunya belum datang?! Terus kenapa kita semua berkumpul di sini hari ini?\" Aku bisa membaca pikiran Iori dari ekspresinya yang bingung."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_25",
+   "text": "Bahkan Ann mengerutkan kening, jelas gak bisa memahami apa yang aku rencanakan."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_26",
+   "text": "\"Tapi gak perlu khawatir.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_27",
+   "text": "\"Hari ini, aku akan mempersembahkan tubuhku sendiri sebagai korban dan langsung menyalurkan energi yang dibutuhkan untuk menyelesaikan baptisan terakhir Suster Suci.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_28",
+   "text": "Warna wajah Iori langsung memudar."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_29",
+   "text": "Dia paham persis apa maksud kata-kata itu."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_30",
+   "text": "\"Pemimpin Tertinggi, aku belum pernah dengar baptisan yang dilakukan dengan cara ini!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_31",
+   "text": "Aku tahu dia panik."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_32",
+   "text": "Iori yang dia cintai akan segera dientot pria lain tepat di depan matanya."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_33",
+   "text": "Gak ada yang akan menerima itu begitu saja."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_34",
+   "text": "\"Kamu boleh memilih.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_35",
+   "text": "\"Tapi untuk menyelesaikan ritualnya, bantuanmu diperlukan.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_36",
+   "text": "Aku menatapnya dari atas."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_37",
+   "text": "\"Sebagai Suster Suci, energi kalian sudah saling bertaut.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_38",
+   "text": "\"Hanya melalui baptisan bersamaan mukjizat akan menampakkan diri.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_39",
+   "text": "\"Itu omong kosong! Kamu...\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_40",
+   "text": "Aku bisa merasakan kegelisahan dan kekesalan Ann, tapi dia gak berani merusak situasi."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_41",
+   "text": "...Karena dia bergantung padaku untuk memulihkan hubungannya dengan Iori."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_42",
+   "text": "Dan bahkan sekarang, ini memberinya alasan sah untuk menyentuh tubuh Iori lagi."
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_43",
+   "text": "\"Aku menerima.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_44",
+   "text": "\"Iori!\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_45",
+   "text": "\"Maaf, Ann.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_46",
+   "text": "\"Aku gak bisa membiarkan kesempatan ini lepas.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_47",
+   "text": "\"Aku harus menyelamatkan ayahku.\""
+  },
+  {
+   "id": "string_tables/0_001.json::1_fake_ceremony_48",
+   "text": "\"Dan...sekarang ada juga seseorang yang ingin bersamaku.\""
+  }
+ ]
+}

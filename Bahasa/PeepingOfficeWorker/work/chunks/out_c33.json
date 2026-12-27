@@ -1,0 +1,664 @@
+{
+ "strings": [
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_1",
+   "text": "Apa nama perusahaan tempat kamu bekerja?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_2",
+   "text": "Siapa atasanmu?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_3",
+   "text": "Hewan peliharaan apa yang dulu dimiliki Rin Nakano?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_4",
+   "text": "Siapa nama rekan kerja di sebelah kirimu?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_5",
+   "text": "Siapa teman Iori Sato?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_6",
+   "text": "Kapan Iori menyirami petak bunga?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_7",
+   "text": "Di mana Iori menyimpan bajunya?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_8",
+   "text": "Apa pertemuan rahasia yang dihadiri Iori dan Ann?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_9",
+   "text": "Buat Iori basah"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_9.5",
+   "text": "Selidiki Perkumpulan Suster Suci"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_10",
+   "text": "Berapa umur Ann?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_10.5",
+   "text": "Selidiki magnet di kulkas"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_11",
+   "text": "Berapa total skor Skala Koma Glasgow ayah Iori?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_12",
+   "text": "Kapan Iori menjenguk ayahnya?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_12.5",
+   "text": "Cegah Ann menemani Iori ke rumah sakit"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_13",
+   "text": "Bagaimana hubungan Iori dan Ann?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_1_Content",
+   "text": "Pakai sabun cuci tangan dan laporkan hari itu"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_2_Content",
+   "text": "Curi satu potong pakaian dari ruang cuci dan laporkan hari itu"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_3_Content",
+   "text": "Apa jabatan Iori Sato?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_4_Content",
+   "text": "Hari apa Iori Sato tidak ada di kantor?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_5_Content",
+   "text": "Perkumpulan Suster Suci yang asli masuk bawah tanah pada 190_. Angka berapa yang hilang?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_6_Content",
+   "text": "Berapa umur kucing hitam Rin Nakano?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_1",
+   "text": "Kenali Perusahaan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_2",
+   "text": "Kenali Atasanmu"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_3",
+   "text": "Kenali Atasanmu (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_4",
+   "text": "Kenali Rekan Kerjamu"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_5",
+   "text": "Kenali Rekan Kerjamu (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_6",
+   "text": "Taman Kecil"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_7",
+   "text": "Selidiki Iori"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_8",
+   "text": "Pertemuan Rahasia"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_9",
+   "text": "Layanan Hero"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_9.5",
+   "text": "Selidiki Perkumpulan Suster Suci"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_10",
+   "text": "Selidiki Ann"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_10.5",
+   "text": "Persiapan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_11",
+   "text": "Laporan Medis"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_12",
+   "text": "Selidiki Iori (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_12.5",
+   "text": "Orang Kepercayaan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_13",
+   "text": "Keretakan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_1",
+   "text": "Kebiasaan Baik"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_2",
+   "text": "Makanan Segar"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_3",
+   "text": "Sahabat"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_4",
+   "text": "Janji Penting"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_5",
+   "text": "Turun ke Bawah Tanah"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_6",
+   "text": "Sayang"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_13_demo",
+   "text": "(Cerita tidak tersedia di demo)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_10.75",
+   "text": "Ada berapa magnet berbentuk di kulkas?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_11.5",
+   "text": "Selidiki bahan-bahan air suci"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_11.75",
+   "text": "Apa harta karun Ann?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_0.5",
+   "text": "Jam berapa Klub Gentleman buka?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_10.75",
+   "text": "Persiapan (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_11.5",
+   "text": "Selidiki air suci"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_11.75",
+   "text": "Selidiki Ann (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_0.5",
+   "text": "Gerbang Kebenaran"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_5.5",
+   "text": "Masuk ke kamar tidur lantai 4"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_14",
+   "text": "Raba-raba Iori Sato sampai Nafsu-nya maksimal"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_15",
+   "text": "Raba-raba Ann Shimizu sampai Nafsu-nya maksimal"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_16",
+   "text": "Ganti pemimpin Perkumpulan Suster Suci dan gelar ritual terakhir untuk Iori Sato"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_1",
+   "text": "Di mana Rin Nakano punya tato?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_2",
+   "text": "Main game dengan Taren Saikyuu di balkon"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_3",
+   "text": "Buka gorden di balkon lantai 4"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_4",
+   "text": "Masuk ke kamar Rin Nakano"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_5",
+   "text": "Siapa nama hewan peliharaan Rin Nakano yang hilang?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_6",
+   "text": "Sambungkan Squirting Turtle milik Rin Nakano ke asisten rumah pintar dan bikin bencana air"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_7",
+   "text": "Bikin Rin Nakano memberimu blowjob saat rapat Jumat"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_8",
+   "text": "Raba-raba Rin Nakano sampai Nafsu-nya maksimal"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_9",
+   "text": "Lakukan ritual ikatan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_1",
+   "text": "Kapan Manajer biasanya makan siang?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_2",
+   "text": "Masuk ke ruang Manajer"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_3",
+   "text": "Dari mana bau parfum itu berasal?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_4",
+   "text": "Masuk ke lorong rahasia di kamarmu sendiri"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_5",
+   "text": "Retas sistem kontrol akses di ruang Manajer"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_6",
+   "text": "Apa makanan favorit Itsuki Kimura?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_7",
+   "text": "Selidiki kehidupan pribadi Itsuki dan Himari Kimura"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_8",
+   "text": "Dari mana asal bekas pakaian dalam Itsuki Kimura?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_7_Content",
+   "text": "Snow White peringkat berapa di antara psikik hewan teratas 2026?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_8_Content",
+   "text": "Episode berapa Detective Conan yang menjelaskan cara menempelkan selotip ke kaca buram agar tembus pandang?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_9_Content",
+   "text": "Apa yang dijual Rin Nakano?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_10_Content",
+   "text": "Peran apa yang paling cocok untuk ESTJ?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_11_Content",
+   "text": "Apa hobi tersembunyi Itsuki Kimura?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_12_Content",
+   "text": "Berapa nomor versi sistem akses kamar Itsuki Kimura?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_13_Content",
+   "text": "Bulan berapa SG Access Control System dirilis?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_14_Content",
+   "text": "Apa yang dicari Griefer Nolife?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_15_Content",
+   "text": "Mount apa yang diinginkan Griefer Nolife?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_16_Content",
+   "text": "Bunga merah apa yang ditanam Iori Sato di kamarnya?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_17_Content",
+   "text": "Apa yang membentuk 40% dari obat yang dipakai Ann Shimizu?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_18_Content",
+   "text": "Hidangan apa yang menang di kompetisi penjualan tahun ini?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_19_Content",
+   "text": "Apa yang membuat Corpus Coast terkenal?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_20_Content",
+   "text": "Di mana kebutuhan akan penghargaan berada dalam hierarki kebutuhan Maslow?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_5.5",
+   "text": "Ruang Pribadi"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_14",
+   "text": "Dekat dengan Iori"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_15",
+   "text": "Dekat dengan Ann"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_16",
+   "text": "Ritual Terakhir"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_1",
+   "text": "Selidiki Rin (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_2",
+   "text": "Kenangan Masa Kecil"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_3",
+   "text": "Bimbingan Cahaya"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_4",
+   "text": "Si Penolong Kecil"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_5",
+   "text": "Dukun Kota"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_6",
+   "text": "Pemurnian Air"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_7",
+   "text": "Pesan Angin"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_8",
+   "text": "Dekat dengan Rin"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_9",
+   "text": "Ritual Ikatan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_1",
+   "text": "Selidiki Itsuki"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_2",
+   "text": "Rencanakan Lebih Dulu"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_3",
+   "text": "Ikuti Hidungmu?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_4",
+   "text": "Lorong Rahasia"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_5",
+   "text": "Intrusi Teknologi"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_6",
+   "text": "Selidiki Itsuki (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_7",
+   "text": "Mesum?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_8",
+   "text": "Bekas Misterius"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_7",
+   "text": "Bahasa Asing Kedua"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_8",
+   "text": "Sains Animasi"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_9",
+   "text": "Modal Kecil, Untung Besar"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_10",
+   "text": "Ramalan Modern"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_11",
+   "text": "Waktu Pribadi"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_12",
+   "text": "Dioptimalkan Jadi Lebih Buruk"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_13",
+   "text": "Catatan Pembaruan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_14",
+   "text": "Saling Menguntungkan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_15",
+   "text": "Perhentian Terakhir Grinder"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_16",
+   "text": "Blok Tersembunyi World 1-1"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_17",
+   "text": "Barang Mewah"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_18",
+   "text": "Penjualan Kelas Atas"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_19",
+   "text": "Pekan Mode Suci"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_20",
+   "text": "Manusia atau Binatang?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_11",
+   "text": "Fotokopi dan dapatkan \"bukti\" perselingkuhan itu lalu serahkan ke Himari Kimura"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_15",
+   "text": "Kirim Itsuki Kimura ke lorong rahasia, lalu pakai sakelar cermin dua arah untuk menunjukkan kebenarannya ke Himari Kimura"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_4.5",
+   "text": "Temui Lunch Lady Yorozumi"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_13.5",
+   "text": "Cari Ann"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_0.75",
+   "text": "Lihat apa yang dilakukan Rin Nakano di kantor"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_4.5",
+   "text": "Jam berapa Rin Nakano mandi?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_4.75",
+   "text": "Dapatkan kaus kaki setinggi lutut yang baru dipakai Rin Nakano"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_Content_6.5",
+   "text": "Gelar kompetisi penjualan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_1.5",
+   "text": "Apa yang mengganggu istri Manajer?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_9",
+   "text": "Hari apa Himari Kimura mandi?"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_10",
+   "text": "Masuk ke ruang Manajer saat Itsuki Kimura sedang makan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_12",
+   "text": "Intip pertengkaran Himari Kimura dan Itsuki Kimura, lalu bicara dari hati ke hati dengan Himari"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_13",
+   "text": "Raba-raba Himari Kimura sampai Nafsu-nya penuh"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_Content_14",
+   "text": "Cari tahu kabar Himari Kimura"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Final_Content_01",
+   "text": "Adakan pesta merayakan promosimu jadi Manajer"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Final_Content_02",
+   "text": "Selesaikan eksperimen Gerbang Kecantikan"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Final_Content_03",
+   "text": "Bertemu dengan Chairman"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_21_Content",
+   "text": "Jual foto celana dalam Iori ke Dr. Wang"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_22_Content",
+   "text": "Jual foto celana dalam Himari ke Dr. Wang"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_23_Content",
+   "text": "Jual foto celana dalam Rin ke Dr. Wang"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_24_Content",
+   "text": "Jual foto celana dalam Ann ke Dr. Wang"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_4.5",
+   "text": "Temui Lunch Lady"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_13.5",
+   "text": "Darurat"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_0.75",
+   "text": "Selidiki Rin"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_4.5",
+   "text": "Kecantikan Buram"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_4.75",
+   "text": "Kesepakatan Bawah Tanah"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Rin_6.5",
+   "text": "Ujian Api"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_1.5",
+   "text": "Misi Rahasia"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_9",
+   "text": "Selidiki Himari"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_10",
+   "text": "Momen Kritis"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_12",
+   "text": "Teman Dekat"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_13",
+   "text": "Dekat dengan Himari"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_14",
+   "text": "Selidiki Himari (2)"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Himari_15",
+   "text": "Kebenaran"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Final_01",
+   "text": "Pesta Ria"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Final_02",
+   "text": "Keajaiban"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_21",
+   "text": "Musim Yorozumi: Semi"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_22",
+   "text": "Musim Yorozumi: Panas"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_23",
+   "text": "Musim Yorozumi: Gugur"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Daily_24",
+   "text": "Musim Yorozumi: Dingin"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Iori_Content_Buttons",
+   "text": "Pakai tombol itu untuk menukar Perangkat Peretasan Lift milik Griefer Nolife"
+  },
+  {
+   "id": "string_tables/Tasks.json::Task_Main_Buttons",
+   "text": "Dukungan Teknis"
+  }
+ ]
+}
